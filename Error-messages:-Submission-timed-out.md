@@ -35,7 +35,7 @@ Process timed out    | Your code is to slow and has exceeded the time limit. Try
 If you want to link a user to this page, feel free to use the following snippets:
 
 ```markdown
-@---: This error is not kata related. Instead, it is caused by some hiccup in the Codewars system, don't worry. It's usually fixed after a while. For more information, see [this page on the github wiki](insert link after next revision).
+@---: This error is not kata related. Instead, it is caused by some hiccup in the Codewars system, don't worry. It's usually fixed after a while. For more information, see [this page on the github wiki](https://github.com/Codewars/codewars.com/wiki/Error-messages:-Submission-timed-out).
 ```
 
  [status-page]: http://status.codewars.com
