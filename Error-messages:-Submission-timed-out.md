@@ -6,9 +6,9 @@ This page tries to clear some of the confusion that occurs when the error happen
 
 # What does this mean?
 
-First of all, don't worry. This doesn't mean that your code is wrong. However, it doesn't mean that your code is correct either. Instead, your code wasn't event tested. Instead, the very process of _submitting the code_ timed out. This can happen under heavy load, if all worker pools are exhausted, all queues are full, or some other behind the scenes detail gave up.
+First of all, don't worry. This doesn't mean that your code is wrong. However, it doesn't mean that your code is correct either. Instead, your code wasn't event tested. The very process of _submitting the code_ timed out. This can happen under heavy load, if all worker pools are exhausted, all queues are full, or some other behind the scenes detail gave up.
 
-The actual source of the problem [isn't fully known yet][issue-18]. Sometimes, it's background jobs not processing items from the job queue. Sometimes, it's another, completely unrelated process on the same machine, that takes too much resources from our virtual machine.
+The actual source of the problem [isn't fully known yet][issue-18]. Sometimes, it's background jobs not processing items from the job queue. Sometimes, it's another, completely unrelated process on the same machine, that takes too much resources from a Codewars virtual machine.
 
 # What should I do?
 
