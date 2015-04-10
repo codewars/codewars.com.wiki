@@ -1,0 +1,17 @@
+Sometimes, a user will create a translation of your kata. Many users usually notify you with a comment. So where can you find those translations? Lets have a look at the language icon bar:
+
+![language icons](http://i.imgur.com/IXzYWcO.png)
+
+Notice the little `+` next to the language icons? Click on it to see the current list of translations:
+
+![translation list](http://i.imgur.com/pLm5l7T.png)
+
+Here you get a quick overview of all translations. To see them in detail and approve, decline or fork them, click on the translation's title, in this case "Nth Root of a Number" Haskell translation.
+
+Now, in order to *approve* or *decline* the translation, a click on the correct buttons (top on the right hand side) is sufficient (Note: this isn't an actual screenshot, please provide one if you can). 
+
+![buttons](http://i.imgur.com/QeQaTg1.png)
+
+If you want to comment on the translation, you can do that on the "Discourse" page, just as in normal katas or kumites. This is especially helpful if you're not sure whether the translation really reflects your original intentions.
+
+*(Note: this tutorial is a stub. Please expand it)*
