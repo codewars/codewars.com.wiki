@@ -47,8 +47,7 @@ var randomAssertEquals = function(generator, userSolution, referenceSolution, te
  * The `referenceSolution` should be pure, it shouldn't modify it's arguments, 
  * since `userSolution` will work on the same array afterwards.
  *
- * The values are compared via equality (===), and the number of shown tests is
- * limited to three. 
+ * The values are compared via assertSimilar.
 */
 var randomAssertSimilar = function(generator, userSolution, referenceSolution, tests){
 	tests = tests || 100;
