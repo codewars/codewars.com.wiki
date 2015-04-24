@@ -2,7 +2,11 @@ Unlike Haskell, JavaScript doesn't provide an automatic framework like QuickChec
 
 Note that both expect your solution to be pure (don't change the argument, for example if it's an object or an array) and cannot check side-effects, so you probably edit the functions for your needs. Also note that `randomAssertSimilar` is rather verbose.
 
+`generator` should return an array.
+
 Feel free to edit this page for any improvements.
+
+**NOTE:** The functions haven't been tested thoroughly. Use them with care and feel free to edit them if they contain any errors.
 
 ```javascript
 /**
