@@ -8,9 +8,9 @@ Notice the little `+` next to the language icons? Click on it to see the current
 
 Here you get a quick overview of all translations. To see them in detail and approve, decline or fork them, click on the translation's title, in this case "Nth Root of a Number" Haskell translation.
 
-Now, in order to *approve* or *decline* the translation, a click on the correct buttons (top on the right hand side) is sufficient (Note: this isn't an actual screenshot, please provide one if you can). 
+Now, in order to *approve* or *decline* the translation, a click on the correct buttons (top on the right hand side) is sufficient. 
 
-![buttons](http://i.imgur.com/QeQaTg1.png)
+![buttons](http://i.imgur.com/6mHcQUA.png)
 
 If you want to comment on the translation, you can do that on the "Discourse" page, just as in normal katas or kumites. This is especially helpful if you're not sure whether the translation really reflects your original intentions.
 
