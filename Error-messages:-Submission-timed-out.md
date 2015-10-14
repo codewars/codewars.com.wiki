@@ -29,7 +29,7 @@ Sure.
 Error message        | Interpretation / meaning
 ---------------------|-------------------------
 Submission timed out | The Codewars platform has some problems. Try again later. Your code wasn't checked.
-Process timed out    | Your code is to slow and has exceeded the time limit. Try another approach, algorithm, or optimize.
+Process timed out    | Your code is too slow and has exceeded the time limit. Try another approach, algorithm, or optimize.
 
 # For warriors
 If you want to link a user to this page, feel free to use the following snippets:
