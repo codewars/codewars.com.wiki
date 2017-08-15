@@ -1,4 +1,4 @@
-> Note: Any item an `*` is a placeholder.
+> Note: Any item with an `*` is a placeholder and looking for contributions.
 
 ### About
 - [[*Codewars|about-codewars]]
