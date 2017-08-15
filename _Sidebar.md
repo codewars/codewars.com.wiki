@@ -9,7 +9,7 @@
 
 ### Reference
 - Languages & Test Frameworks
-- [[Markdown Formatting|Codewars-Editor-formatting]]
+- [[Markdown Formatting|Markdown-Formatting]]
 - Kata Trainer
 - Kata Editor
 
