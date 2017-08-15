@@ -7,7 +7,7 @@ This wiki is editable by the community and meant to be a resource for learning m
 
 If you are new to Codewars, you will want to checkout some of the following articles to help get you started: 
 
-- [[Codewars and the Key Concepts|about-codewars]]
+- [[Codewars & Key Concepts|about-codewars]]
 - [[Kata|kata]]
 - [[Honor and Ranks|honor-ranks]]
 
