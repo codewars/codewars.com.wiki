@@ -15,3 +15,4 @@ If you are looking to create kata or translate them into a new language, these r
 
 - [[Languages & Test Frameworks|languages-and-frameworks]]
 - [[Kata Creator Reference|kata-creator]]
+- [[Markdown Formatting|markdown-formatting]]
