@@ -9,7 +9,7 @@ If you are new to Codewars, you will want to checkout some of the following arti
 
 - [[About Codewars|about-codewars]]
 - [[About Kata|kata]]
-- [[Honor and Ranks|honor-and-ranks]]
+- [[Honor and Ranks|honor-ranks]]
 
 If you are looking to create kata or translate them into a new language, these resources are a good place to get started:
 
