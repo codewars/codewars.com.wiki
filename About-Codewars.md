@@ -1,4 +1,4 @@
-Codewars is a community of developers, which are called Code Warriors (or just warriors), that train on improving their development skills. Think of it like a dojo, or a gym - where developers train with each other and help each other get better.
+Codewars is a community of developers, which are called Code Warriors (or just warriors), that train on improving their development skills. Think of it like a coding dojo - where developers train with each other and help each other get better through practice.
 
 ## Why Codewars?
 There are a number of reasons why Codewars is unique. 
