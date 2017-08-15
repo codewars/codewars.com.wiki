@@ -1,7 +1,7 @@
-> Note: Any item not a link is a placeholder
+> Note: Any item an `*` is a placeholder.
 
 ### About
-- Codewars
+- [[Codewars*|About Codewars]]
 - This Wiki
 - Honor & Ranks
 - Beta Process
