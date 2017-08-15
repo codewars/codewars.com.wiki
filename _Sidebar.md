@@ -3,5 +3,5 @@
 - b
 
 ### Tutorials
-- a
+- [[How to Translate a Kata|Tutorial:-Approving-translations]]
 - b
