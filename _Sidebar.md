@@ -6,6 +6,7 @@
 - [[Kata & The Beta Process|kata]]
 - [[Kumite|kumite]]
 - [[Commenting System|commenting-system]]
+- [[Code of Conduct|code-of-conduct]]
 
 ### Reference
 - [[Languages & Test Frameworks|languages-and-test-frameworks]]
