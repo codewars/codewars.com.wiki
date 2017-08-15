@@ -3,7 +3,7 @@
 ### About
 - [[Codewars|about-codewars]]
 - [[Honor & Ranks|honor-ranks]]
-- [[Kata & the Beta Process|kata]]
+- [[Kata & The Beta Process|kata]]
 - [[Kumite|kumite]]
 - [[Commenting System|commenting-system]]
 
