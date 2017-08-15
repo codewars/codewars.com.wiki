@@ -1,19 +1,21 @@
 > Note: Any item an `*` is a placeholder.
 
 ### About
-- [[*Codewars|About-Codewars]]
-- [[*Honor & Ranks|About-Honor-Ranks]]
-- [[*Beta Process]]
-- Commenting System
+- [[*Codewars|about-codewars]]
+- [[*Honor & Ranks|about-honor-ranks]]
+- [[*Kata|about-kata]]
+- [[*Kumite|about-kumite]]
+- [[*Beta Process||about-beta-process]]
+- [[*Commenting System|about-commenting-system]]
 
 ### Reference
-- Languages & Test Frameworks
+- [[*Languages & Test Frameworks|languages-and-frameworks]]
 - [[Markdown Formatting|Markdown-Formatting]]
-- Kata Trainer
-- Kata Editor
+- [[*Kata Trainer|kata-trainer]]
+- [[*Kata Creator|kata-editor]]
 
 ### Tutorials
-- Creating your first kata
+- [[*Creating your first kata|tutorial-create-first-kata]]
 - [[Translating kata into a new Language|Tutorial:-Approving-translations]]
 - [[Approving translations|Tutorial:-Approving-translations]]
 
