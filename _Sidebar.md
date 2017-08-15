@@ -1,7 +1,17 @@
+### About
+- Codewars (TODO)
+- This Wiki (TODO)
+
 ### Reference
-- a
-- b
+- Languages & Test Frameworks (TODO)
+- Kata Trainer (TODO)
+- Kata Editor (TODO)
+- Commenting System (TODO)
 
 ### Tutorials
-- [[How to Translate a Kata|Tutorial:-Approving-translations]]
-- b
+- Creating your first kata (TODO)
+- [[Translating kata into a new Language|Tutorial:-Approving-translations]]
+- [[Approving translations|Tutorial:-Approving-translations]]
+
+### Snippets
+- [[Random testing in JavaScript|Snippets:-Random-testing-in-JavaScript]]
