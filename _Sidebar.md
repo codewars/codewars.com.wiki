@@ -6,13 +6,14 @@
 - [[Kata & The Beta Process|kata]]
 - [[Kumite|kumite]]
 - [[Code of Conduct|code-of-conduct]]
-- [[Commenting System|commenting-system]]
+
 
 ### Reference
 - [[Languages & Test Frameworks|languages-and-test-frameworks]]
 - [[Markdown Formatting|Markdown-Formatting]]
 - [[Kata Trainer|kata-trainer]]
 - [[Kata Creator|kata-editor]]
+- [[Commenting System|commenting-system]]
 
 ### Tutorials
 - [[Creating your first kata|tutorial-create-first-kata]]
