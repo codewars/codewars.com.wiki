@@ -16,7 +16,7 @@
 When you **finished** a kata, you can translate it to other languages.
 
 >You may check **Whether the author is still active or not** at first.
->Only the author of the kata could *approve* or *decline* the translation
+>An author of the kata is most likely to *approve* or *decline* the translation. However high level Code Warriors on the site (4000+ honor) are also able to approve translations, so if the author is not around you may want to add a comment letting other users know there is a translation that can be approved. Only the author will get a notification email about the translation.
 
 ![author](http://i.imgur.com/P45WQRM.png)
 
