@@ -1,0 +1,25 @@
+The following languages are supported. Click on one to learn more about the environment it runs in and the test frameworks that are supported.
+
+## Languages
+
+    - [[Clojure]]
+    - [[CoffeeScript]]
+    - [[C]]
+    - [[C++]]
+    - [[C#]]
+    - [[Crystal]]
+    - [[Dart]]
+    - [[Elixir]]
+    - [[F#]]
+    - [[Go]]
+    - [[Haskell]]
+    - [[Java]]
+    - [[JavaScript]]
+    - [[Php]]
+    - [[Python]]
+    - [[Ruby]]
+    - [[Rust]]
+    - [[Shell]]
+    - [[SQL]]
+    - [[Swift]]
+    - [[TypeScript]]
