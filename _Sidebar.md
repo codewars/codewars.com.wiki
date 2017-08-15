@@ -2,14 +2,14 @@
 
 ### About
 - [[Codewars|about-codewars]]
-- [[Honor & Ranks|about-honor-ranks]]
-- [[Kata|about-kata]]
-- [[Kumite|about-kumite]]
-- [[Beta Process||about-beta-process]]
-- [[Commenting System|about-commenting-system]]
+- [[Honor & Ranks|honor-ranks]]
+- [[Kata|kata]]
+- [[Kumite|kumite]]
+- [[Beta Process||beta-process]]
+- [[Commenting System|commenting-system]]
 
 ### Reference
-- [[Languages & Test Frameworks|languages-and-frameworks]]
+- [[Languages & Test Frameworks|languages-and-test-frameworks]]
 - [[Markdown Formatting|Markdown-Formatting]]
 - [[Kata Trainer|kata-trainer]]
 - [[Kata Creator|kata-editor]]
