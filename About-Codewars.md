@@ -1,13 +1,27 @@
-Codewars is a community of developers, which are called Code Warriors, that train on improving their development skills. It is much like a dojo. The content on the site is created by the community. 
+Codewars is a community of developers, which are called Code Warriors (or just warriors), that train on improving their development skills. Think of it like a dojo, or a gym - where developers train with each other and help each other get better.
+
+## Why Codewars?
+There are a number of reasons why Codewars is unique. 
+
+### Powerful Real World Testing
+Codewars is built around the idea that we should be testing code using real testing frameworks. We don't feed STDIN data to your code and expect you to output to STDOUT some primitive format. What this means is that our challenges are very natural to work with, and the solutions you create can be very natural to the type of code that you would write in production. It also means that more things can be tested - allowing for more comprehensive, creative and powerful challenges to be given.
+
+### Learning from Others
+Every time you complete a challenge (which we call "kata") you will be shown the solutions that others came up with. Until you try it yourself, you really won't know how great of a feeling it is to complete a kata thinking you nailed it and then see how others did it, or how many different types of approaches are possible. It is an amazing way to learn and adapt new techniques.
+
+### Vibrant community
+The Codewars community has large and active. The content on Codewars is created by other warriors, with new challenges being created and expanded every day. Each kata has its own discourse page where you can interact with others and seek help - or provide it.
 
 ## Key Concepts
 
+There are a few important concepts that you should be aware of.
+
 ### Kata
-In our dojo, kata are code challenges focused on improving skill and technique. Some train programming fundamentals, while others focus on complex problem solving. 
+In our dojo, kata are code challenges focused on improving skill and technique. Some train programming fundamentals, while others focus on complex problem solving. Others are puzzles meant to test your creative problem solving, while others are based on real world coding scenarios.
 
 Each kata is crafted for and by the community. The author (or Sensei) who created kata will initially include one or more languages to train in. Other Code Warriors later can "translate" the kata into additional languages.
 
-You can read more about kata [[here|about-kata]].
+You can read more about kata [[here|kata]].
 
 ### Ranks
 Ranks are used to indicate progression and difficulty. Code Warriors complete Kata which are assigned a rank, which in turn earns them a higher rank once they complete enough of them. There are two classes of ranks, Kyu and Dan. You begin with Kyu at level 8 and work your way down to level 1. Then you progress to Dan, where you work your way up from level 1 to level 8.
@@ -16,3 +30,5 @@ Why the names Kyu and Dan? The terms are borrowed from a system in Japanese mart
 
 ### Honor
 Honor represents the level of respect a user has earned from the community, based on their skill and contributions. While ranks are an indication of your skill only, honor is an indication mostly of your activity and contributions. 
+
+You can learn more about Ranks and Honor [[here|ranks-honor]]
