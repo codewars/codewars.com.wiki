@@ -5,8 +5,8 @@
 - [[Honor & Ranks|honor-ranks]]
 - [[Kata & The Beta Process|kata]]
 - [[Kumite|kumite]]
-- [[Commenting System|commenting-system]]
 - [[Code of Conduct|code-of-conduct]]
+- [[Commenting System|commenting-system]]
 
 ### Reference
 - [[Languages & Test Frameworks|languages-and-test-frameworks]]
