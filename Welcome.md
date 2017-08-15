@@ -13,7 +13,7 @@ If you are new to Codewars, you will want to checkout some of the following arti
 
 If you are looking to create kata or translate them into a new language, these resources are a good place to get started:
 
+- [[Creating your first kata||tutorial-create-first-kata]]
 - [[Languages & Test Frameworks|languages-and-frameworks]]
 - [[Kata Creator Reference|kata-creator]]
 - [[Markdown Formatting|markdown-formatting]]
-- [[Creating your first kata||tutorial-create-first-kata]]
