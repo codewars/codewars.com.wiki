@@ -2,9 +2,8 @@
 
 ### About
 - [[*Codewars|About-Codewars]]
-- [[This Wiki|About-Wiki]]
-- [[Honor & Ranks|About-Honor-Ranks]]
-- Beta Process
+- [[*Honor & Ranks|About-Honor-Ranks]]
+- [[*Beta Process]]
 - Commenting System
 
 ### Reference
