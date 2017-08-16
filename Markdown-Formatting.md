@@ -81,7 +81,7 @@ At some point you need to refer to something written by someone else. At this po
 
 If you want to link a user to this page, feel free to use the following snippets:
 
-`@---: To increase the readability of comments or descriptions, see [this page in the github wiki](https://github.com/Codewars/codewars.com/wiki/Codewars-Editor-formatting).`
+`@---: To increase the readability of comments or descriptions, see [this page in the github wiki](https://github.com/Codewars/codewars.com/wiki/Markdown-Formatting).`
 
 *For more information you may visit these official pages:*
 
