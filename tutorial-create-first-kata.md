@@ -118,13 +118,28 @@ So unless revealing the expected result would spoil the kata, you should not hid
 ...Yes, who said writing tests are easy? You need to learn how to use the testing framework properly!
 
 # Finally...
-## Marvelous katas should let people learn something new
-A perfect, well-thought, tough kata should not just require people to code brainlessly and pass in a few minutes. It should have some stellar qualities:
+## Qualities a kata should have
+
+### Easy, fundamental katas
+Easy, fundamental katas are intended to teach people basic aspects of programming and concepts.
+
+Hence, in such katas everything should be clear, concise and complete.
+Good qualities in these katas include:
+- A well-written and concise description explaining the concept
+- Links to necessary resources
+- Good example tests
+
+These things will immensely help people not familiar with the subject in question to grasp the concept.
+
+### Tough, challenges katas
+Tough katas are intended to give a challenge to even the veterans, which are difficult to be challenged (otherwise they wouldn't be "veterans" ;-)), so one has to really go far to impress them.
+
+Hence, a perfect, well-thought, tough kata should not just require people to code brainlessly and pass in a few minutes. It should have some stellar qualities:
 
 - It requires background research to even figure out the possible approaches
 - It requires careful planning to formulate a line of attack
 - Even with that, it requires hard work and clever approaches to succeed
 
-After all, a kata is just like a puzzle. The best puzzles are not about puzzles, they're about *experiences*. When you can craft puzzles that makes people experience the process of figuring it out, you'll have truly become the master.
+After all, a kata is just like a puzzle, and the best puzzles are not about puzzles, they're about *experiences*. When you can craft puzzles that makes people experience the process of figuring it out, you'll have truly become the master.
 
 Also, that's more in line with doing actual, tough programming tasks in real life ;-)
