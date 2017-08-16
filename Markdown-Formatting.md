@@ -68,10 +68,44 @@ console.log("This is Javascript code");
 
 At Codewars.com this works for clojure, coffeescript, csharp, haskell, java, javascript, python and ruby, fsharp, c, cpp, etc.
 
-#### Optional Section Formatting
-This feature is completely unique to Codewars. It takes the block formatting syntax and makes it possible to only include the content if the selected language **is** or **is not** active. 
+#### Sequenced Code Blocks
+This feature is completely unique to Codewars. If you include multiple code blocks in sequence when creating a kata, then only the relevant code block will be shown to users. This means that you can create a kata description for all languages, include code blocks for each language within sequence of each other and when a code warrior takes the challenge, they will only be shown the code block that is relevant to the active language they are training on. 
 
-> **Note**: This feature is for kata markdown only, not comments.
+> **Note**: This feature is for kata and translation markdown only, not comments.
+
+For example:
+
+~~~
+The method should be called like so:
+
+```javascript
+solveProblem(1);
+```
+```ruby
+solve_problem(1)
+```
+~~~
+
+If Ruby was the active language, then the markdown shown to users would be formatted like so:
+
+-------
+
+The method should be called like so:
+
+```javascript
+solveProblem(1);
+```
+
+---------
+
+Did you catch that? The Ruby code block was not shown. 
+
+**Note:** If multiple language code blocks are found on a page but one matching the active language is not, then the first code block in each sequence will be used as the default.
+
+#### Optional Section Formatting
+This feature is also completely unique to Codewars. It takes the block formatting syntax and makes it possible to only include the content if the selected language **is** or **is not** active. 
+
+> **Note**: This feature is for kata and translation markdown only, not comments.
 
 For example, say you have a kata that supports 3 languages, JavaScript, Ruby and C#. You would like to include special instructions only for C# users and special instructions only for JavaScript and Ruby users. You could do it like so:
 
@@ -109,4 +143,5 @@ If you want to link a user to this page, feel free to use the following snippets
 
 * [Markdown Basics](https://help.github.com/articles/markdown-basics/)
 * [GitHub Flavoured Mardown](https://help.github.com/articles/github-flavored-markdown/)
+
 
