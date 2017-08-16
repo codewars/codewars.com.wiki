@@ -28,12 +28,68 @@ Similarly, while a kata sensei can mark an estimated rank, each rank vote will h
 
 ## Kata Approval
 
-After a kata has received 5 approval votes from the community,
+After a kata has received enough approval votes from the community,
 fixed any issues, and reached a consensus on it's ranking,
 it's ready for the final step to come out of beta.
 
 At this point a moderator will review it to make sure all this criteria has been met,
 and release it as an official kata onto the site!
+
+As you get more katas approved, you'll become established as an experiences kata maker, and less votes will be needed for future katas to be approved.
+
+The following table lists the requirements for a beta kata to be able to be approved:
+
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Satisfaction %</th>
+<th colspan="4">Required Votes by # of Approved Katas</th>
+</tr>
+<tr>
+<th></th>
+<th></th>
+<th>&lt;10</th>
+<th>&lt;20</th>
+<th>&lt;30</th>
+<th>30+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>White</td>
+<td>90+</td>
+<td>12</td>
+<td>10</td>
+<td>8</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Yellow</td>
+<td>85+</td>
+<td>10</td>
+<td>8</td>
+<td>7</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Blue</td>
+<td>75+</td>
+<td>8</td>
+<td>6</td>
+<td>5</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Purple</td>
+<td>70+</td>
+<td>5</td>
+<td>4</td>
+<td>3</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
 
 ## Earning Honor on Beta Kata
 
