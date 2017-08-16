@@ -79,7 +79,7 @@ For example, say you have a kata that supports 3 languages, JavaScript, Ruby and
 This is some shared instructions.
 
 ```if:javascript,ruby
-This is only shown to javascript and ruby users
+This is only shown to JavaScript and Ruby users
 - markdown is supported inside of here
 - you can even include code blocks by using the alternate ~~~ format instead of ```
 ```
