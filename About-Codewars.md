@@ -16,7 +16,7 @@ The Codewars community has large and active. The content on Codewars is created 
 There are a few important concepts that you should be aware of.
 
 ### Kata
-In our dojo, kata are code challenges focused on improving skill and technique. Some train programming fundamentals, while others focus on complex problem solving. Others are puzzles meant to test your creative problem solving, while others are based on real world coding scenarios.
+In our dojo, kata are code challenges focused on improving skill and technique. They are the main activity performed on the site. Some of these challenges train programming fundamentals, while others focus on complex problem solving. Others are puzzles meant to test your creative problem solving, while others are based on real world coding scenarios. 
 
 Each kata is crafted for and by the community. The author (or Sensei) who created kata will initially include one or more languages to train in. Other Code Warriors later can "translate" the kata into additional languages.
 
