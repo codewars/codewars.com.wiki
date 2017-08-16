@@ -81,7 +81,7 @@ This is some shared instructions.
 ```if:javascript,ruby
 This is only shown to javascript and ruby users
 - markdown is supported inside of here
-- you can even include code blocks by using the alternate <kbd>~~~</kbd> format instead of <kbd>```</kbd>
+- you can even include code blocks by using the alternate ~~~ format instead of ```
 ```
 ```if:csharp
 this is only shown to C# users
