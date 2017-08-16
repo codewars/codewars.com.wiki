@@ -2,13 +2,13 @@ Codewars is a community of developers, which are called Code Warriors (or just w
 
 ## Why Codewars?
 
-#### Learning from Others
+### Learning from Others
 Every time you complete a challenge (which we call "kata") you will be shown the solutions that others came up with. Until you try it yourself, you really won't know how great of a feeling it is to complete a kata thinking you nailed it and then see how others did it, or how many different types of approaches are possible. It is an amazing way to learn and adapt new techniques.
 
-#### Powerful Real World Testing
+### Powerful Real World Testing
 Codewars is built around the idea that we should be testing code using real testing frameworks. We don't feed STDIN data to your code and expect you to output to STDOUT some primitive format. This is something unique about Codewars, who pioneered this type of online code challenge testing. What this means is that our challenges are very natural to work with, and the solutions you create can be very natural to the type of code that you would write in production. It also means that more things can be tested - allowing for more comprehensive, creative and powerful challenges to be given.
 
-#### Vibrant community
+### Vibrant community
 The Codewars community has large and active. The content on Codewars is created by other warriors, with new challenges being created and expanded every day. Each kata has its own discourse page where you can interact with others and seek help - or provide it.
 
 ## Key Concepts
