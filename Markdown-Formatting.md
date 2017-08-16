@@ -39,8 +39,20 @@ console.log('This is badly formatted');
 }
 
 Nobody enjoys reading this. And if the code is even more complex, nobody will be able to help you. So why don't we format this like code? Look, it works like this:
-* If you want to show the name of a variable, you just have to put it in between two single backticks. For example <code>`i`</code> should equal 0 gets formatted as "`i` should equal 0".
-* If you want to highlight your code like it's done when your coding Javascript, Python, C# or something else, you have to write it like this. Watch closely!
+
+#### Inline Code Formatting
+If you want to show the name of a variable, you just have to put it in between two single backticks. For example :
+
+```
+`var i` should equal 0
+```
+
+... gets formatted as ...
+
+`i` should equal 0"
+
+#### Block Code Formatting
+If you want to highlight your code like it's done when your coding Javascript, Python, C# or something else, you have to write it like this. Watch closely!
 
 ~~~
 ```javascript
