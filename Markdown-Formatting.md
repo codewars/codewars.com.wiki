@@ -39,14 +39,14 @@ console.log('This is badly formatted');
 }
 
 Nobody enjoys reading this. And if the code is even more complex, nobody will be able to help you. So why don't we format this like code? Look, it works like this:
-* If you want to show the name of a variable, you just have to put it in between **graves <kbd>`</kbd>**. Then your `variable` will look like this. Awesome, isn't it? But this is shown as neutral code.
+* If you want to show the name of a variable, you just have to put it in between two single backticks. For example <code>`i` should equal 0</code> gets formatted as "`i` should equal 0".
 * If you want to highlight your code like it's done when your coding Javascript, Python, C# or something else, you have to write it like this. Watch closely!
 
-> \`\`\`javascript
-
-> console.log("This is Javascript code");
-
-> \`\`\`
+<code>
+```javascript
+console.log("This is Javascript code");
+```
+</code>
 
 ... will look like ...
 
@@ -54,7 +54,7 @@ Nobody enjoys reading this. And if the code is even more complex, nobody will be
 console.log("This is Javascript code");
 ```
 
-At Codewars.com this works for clojure, coffeescript, csharp, haskell, java, javascript, python and ruby.
+At Codewars.com this works for clojure, coffeescript, csharp, haskell, java, javascript, python and ruby, fsharp, c, cpp, etc.
 
 ### Blockquotes
 
