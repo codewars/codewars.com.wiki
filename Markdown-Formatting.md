@@ -92,13 +92,13 @@ If Ruby was the active language, then the markdown shown to users would be forma
 
 The method should be called like so:
 
-```javascript
-solveProblem(1);
+```ruby
+solve_problem(1)
 ```
 
 ---------
 
-Did you catch that? The Ruby code block was not shown. 
+Did you catch that? The JavaScript code block was not shown. 
 
 **Note:** If multiple language code blocks are found on a page but one matching the active language is not, then the first code block in each sequence will be used as the default.
 
