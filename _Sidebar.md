@@ -14,6 +14,7 @@
 - [[Kata Trainer|kata-trainer]]
 - [[Kata Creator|kata-editor]]
 - [[Commenting System|commenting-system]]
+- [[Collections||collections]]
 
 ### Tutorials
 - [[Creating your first kata|tutorial-create-first-kata]]
