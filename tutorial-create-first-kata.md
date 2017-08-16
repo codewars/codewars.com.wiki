@@ -83,9 +83,9 @@ But if you ask people to do 1 kata which needs to do 10 different things for inp
 This often happens for unbalanced katas - while they're asking for doing one thing, because of how the kata is written the actual difficulty lies on something **completely unrelated** to the proposed intent of the kata itself, e.g doing a task with a very unnatural and hard to work with input format.
 
 If you find that your kata is too long, mostly from these symptoms:
-- your kata has a very long descriptions
-- a typical solution is very long and none of them is hard, it's just tedious
-- your kata requires one to do many things together
+- your kata has a very long description
+- a typical solution is very long and yet none of them is hard, the only difficulty is from the tediousness
+- your kata requires doing many things together
 
 , you might want to break up your kata in separate parts if appropriate.
 
