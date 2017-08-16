@@ -49,7 +49,7 @@ If you want to show the name of a variable, you just have to put it in between t
 
 ... gets formatted as ...
 
-`var i` should equal 0
+> `var i` should equal 0
 
 #### Block Code Formatting
 If you want to highlight your code like it's done when your coding Javascript, Python, C# or something else, you have to write it like this. Watch closely!
@@ -67,6 +67,28 @@ console.log("This is Javascript code");
 ```
 
 At Codewars.com this works for clojure, coffeescript, csharp, haskell, java, javascript, python and ruby, fsharp, c, cpp, etc.
+
+#### Optional Section Formatting
+This feature is completely unique to Codewars. It takes the block formatting syntax and makes it possible to only include the content if the selected language **is** or **is not** active. 
+
+> **Note**: This feature is for kata markdown only, not comments.
+
+For example, say you have a kata that supports 3 languages, JavaScript, Ruby and C#. You would like to include special instructions only for C# users and special instructions only for JavaScript and Ruby users. You could do it like so:
+
+~~~
+This is some shared instructions.
+
+```if:javascript,ruby
+This is only shown to javascript and ruby users
+- markdown is supported inside of here
+- you can even include code blocks by using the alternate <kbd>~~~</kbd> format instead of <kbd>```</kbd>
+```
+```if:csharp
+this is only shown to C# users
+```
+~~~
+
+You can also use `if-not`. Multiple languages can be targetted. The contents within the code block are considered markdown.
 
 ### Blockquotes
 
@@ -87,3 +109,4 @@ If you want to link a user to this page, feel free to use the following snippets
 
 * [Markdown Basics](https://help.github.com/articles/markdown-basics/)
 * [GitHub Flavoured Mardown](https://help.github.com/articles/github-flavored-markdown/)
+
