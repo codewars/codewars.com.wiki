@@ -8,7 +8,7 @@ There is an obvious elephant in the room: Where do the katas come from? Obviousl
 
 Being intrigued, you looked at the [Kata Creator](https://github.com/Codewars/codewars.com/wiki/kata-editor) again. Maybe you should create a kata.
 
-Creating a kata is a totally different kind of task from solving a kata. You might be able to solve a purple kata in under an hour, and still get flummoxed by the process of making a new kata. Being a good player doesn't always make you a good level maker, after all.
+Creating a kata is a totally different kind of task from solving a kata. You might be able to solve a purple kata in under an hour, and still get flummoxed by the process of making a new kata. Being a good player doesn't always make you a good level maker, after all. (Or a teacher. We all suck at that. ;-) )
 
 While a kata with minor problems can be easily fixed, a kata with fundamental issues is basically doomed. You don't want to make too much of the latter, it'll make you notorious.
 
