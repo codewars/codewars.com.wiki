@@ -5,7 +5,7 @@
 - [[Honor & Ranks|honor-ranks]]
 - [[Kata & The Beta Process|kata]]
 - [[Kumite|kumite]]
-- [[Code of Conduct|code-of-conduct]]
+- [[Code of Conduct|community-code-of-conduct]]
 
 
 ### Reference
