@@ -12,6 +12,8 @@ On codewars the idea of repetition is encouraged at your own pace. You will not 
 ### Practice and Repeat Training
 On the Codewars dashboard you will always find a kata that you can train with. These kata are chosen at random based off of a training routine. If you select your routine to be "Practice and Repeat" then you will only be given kata you have already trained on. This is an excellent way to hone your skills. Repeatedly completing the same kata will allow you to discover and master efficient ways of handling common programming tasks.
 
+You can learn more about training routines [[here|training-routines]].
+
 ## What is the Beta Process?
 
 After a kata is published and before it gets approved, it has to go through community approval (and difficulty ranking) in our beta process. The feedback during this process is vital to making sure all kata are of the highest quality. 
