@@ -12,7 +12,7 @@ Once you have completed all of the tests and submitted your final version, you w
 If you choose to give up on the kata, you can click the "Unlock Solutions" button within the kata trainer. This will forfeit any honor and rank progression that you could earn on the kata. You will then be taken to the solutions page. 
 
 ### Solution Groupings
-A basic algorithm is used to try to match new solutions to existing ones, so that the list does not become littered with duplicate solutions. Basic syntax structures and in some cases, alias method names, will be removed so that solutions can be compared. 
+A basic algorithm is used to try to match new solutions to existing ones, so that the list does not become littered with duplicate solutions. Basic syntax structures, comments and in some cases, alias method names, will be removed so that solutions can be compared. 
 
 ## Voting
 
