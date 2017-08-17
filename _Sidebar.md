@@ -8,7 +8,7 @@
   - [[Beta Process|kata-beta-process]]
   - [[Translations|kata-translations]]
   - [[Best Practices|Kata-Best-Practices]]
-  - [[Solutions & Voting|kata-solutions-voting]]
+  - [[Solutions & Voting|kata-solutions-&-voting]]
   - [[Discourse|Kata-Discourse]]
 - [[Kumite|kumite]]
 - [[Clans, Allies & Followers|Clans-Allies-Followers]]
