@@ -1,6 +1,6 @@
 # Creating your first kata
 
-Okay, so you might have completed all the published katas on CodeWars (which if you do ~~without savestates~~, congratulations!).
+Okay, so you might have completed all the published katas on Codewars (which if you do ~~without savestates~~, congratulations!).
 
 But... that's only half of the bottle.
 
