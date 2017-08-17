@@ -3,7 +3,7 @@
 ### About
 - [[Codewars|about-codewars]]
 - [[Honor & Ranks|honor-ranks]]
-- Kata
+- **Kata**
   - [[About|kata]]
   - [[Beta Process|kata-beta-process]]
   - [[Best Practices|kata-best-practices]]
