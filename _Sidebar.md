@@ -7,7 +7,7 @@
   - [[About|kata]]
   - [[Beta Process|kata-beta-process]]
   - [[Translations|kata-translations]]
-  - [[Authoring: Best Practices|kata-best-practices]]
+  - [[Best Practices|kata-best-practices]]
 - [[Kumite|kumite]]
 - [[Code of Conduct|community-code-of-conduct]]
 
