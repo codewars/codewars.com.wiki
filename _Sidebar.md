@@ -8,7 +8,8 @@
   - [[Beta Process|kata-beta-process]]
   - [[Translations|kata-translations]]
   - [[Best Practices|kata-best-practices]]
-  - [[Discourse & Voting|kata-discourse-voting]]
+  - [[Solutions & Voting|kata-solutions-voting]]
+  - [[Discourse|kata-discourse]]
 - [[Kumite|kumite]]
 - [[Code of Conduct|community-code-of-conduct]]
 
