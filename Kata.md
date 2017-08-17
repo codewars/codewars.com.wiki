@@ -13,3 +13,7 @@ On Codewars the idea of repetition is encouraged at your own pace. You will not 
 On the Codewars dashboard you will always find a kata that you can train with. These kata are chosen at random based off of a training routine. If you select your routine to be "Practice and Repeat" then you will only be given kata you have already trained on. This is an excellent way to hone your skills. Repeatedly completing the same kata will allow you to discover and master efficient ways of handling common programming tasks.
 
 You can learn more about training routines [[here|training-routines]].
+
+## How Are Kata Created?
+
+Kata are created by other code warriors. They giving this privilege once they have earned 75+ honor. When a kata is published by an author, it will go into a [[beta process|kata-beta-process]] where the community can help test and provide quality assurance feedback. 
