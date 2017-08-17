@@ -8,8 +8,9 @@ Why the names Kyu and Dan? The terms are borrowed from a system in Japanese mart
 
 Honor represents the level of respect a user has earned from the community, based on their skill and contributions. While ranks are an indication of your skill only, honor is an indication mostly of your activity and contributions.
 
-## TODO
+### Honor Points
 
-Mandatory table:
+You earn honor when you accomplish certain goals on Codewars. You can view the [honor table](https://airtable.com/embed/shrDt7USqZ7GStRb0) that lists the different types of honor that you can achieve.
 
-https://airtable.com/embed/shrDt7USqZ7GStRb0"
+> **TODO:** convert this table to an inline one, only show the "revised" honor. Provide a basic description of each.
+
