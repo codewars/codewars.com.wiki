@@ -112,8 +112,7 @@ So unless revealing the expected result would spoil the kata, you should not hid
 
 ...Yes, who said writing tests are easy? You need to learn how to use the testing framework properly!
 
-## Finally...
-Qualities a kata should have
+## Qualities a kata should have
 
 ### Easy, fundamental katas
 Easy, fundamental katas are intended to teach people basic aspects of programming and concepts.
@@ -138,3 +137,15 @@ Hence, a perfect, well-thought, tough kata should not just require people to cod
 After all, a kata is just like a puzzle, and the best puzzles are not about puzzles, they're about *experiences*. When you can craft puzzles that makes people experience the process of figuring it out, you'll have truly become the master.
 
 Also, that's more in line with doing actual, tough programming tasks in real life ;-)
+
+### Random Test Cases
+
+The community is pretty serious about writing random test cases. You can be pretty sure someone is going to complain if you forget them. 
+
+What are random test cases? They are test cases that are not statically defined. Most kata have them (except for the really old ones) and they are usually in addition to some static tests. Using both static and random test cases with make it both easy for warriors to see what they are supposed to do, as well as make it much harder to brute force a solution. 
+
+### Sample Test Cases
+
+Another thing the community is pretty serious about. They are not required, but you should provide sample test cases. These are the starter test cases that warriors will see when they load the kata. Typically authors will take their static test cases from their full test suite and copy them over here, but you can also just include a few tests to get someone started. 
+
+Old kata and kata that specifically want you to write your own tests are typically the only ones that don't provide sample test cases.
