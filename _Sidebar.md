@@ -3,10 +3,13 @@
 ### About
 - [[Codewars|about-codewars]]
 - [[Honor & Ranks|honor-ranks]]
-- [[Kata & The Beta Process|kata]]
+- Kata
+  - [[About|kata]]
+  - [[Beta Process|kata-beta-process]]
+  - [[Best Practices|kata-best-practices]]
 - [[Kumite|kumite]]
 - [[Code of Conduct|community-code-of-conduct]]
-- [[Kata Best Practices|kata-best-practices]]
+
 
 
 ### Reference
