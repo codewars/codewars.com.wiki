@@ -7,10 +7,11 @@
   - [[About|kata]]
   - [[Beta Process|kata-beta-process]]
   - [[Translations|kata-translations]]
-  - [[Best Practices|kata-best-practices]]
+  - [[Best Practices|Kata-Best-Practices]]
   - [[Solutions & Voting|kata-solutions-voting]]
-  - [[Discourse|kata-discourse]]
+  - [[Discourse|Kata-Discourse]]
 - [[Kumite|kumite]]
+- [[Clans, Allies & Followers|Clans-Allies-Followers]]
 - [[Code of Conduct|community-code-of-conduct]]
 
 
