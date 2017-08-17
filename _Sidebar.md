@@ -6,6 +6,7 @@
 - [[Kata & The Beta Process|kata]]
 - [[Kumite|kumite]]
 - [[Code of Conduct|community-code-of-conduct]]
+- [[Kata Best Practices|kata-best-practices]]
 
 
 ### Reference
