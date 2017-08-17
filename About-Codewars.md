@@ -8,8 +8,9 @@ Every time you complete a challenge (which we call "kata") you will be shown the
 ### Powerful Real World Testing
 Codewars is built around the idea that we should be testing code using real testing frameworks. We don't feed STDIN data to your code and expect you to output to STDOUT some primitive format. This is something unique about Codewars, who pioneered this type of online code challenge testing. What this means is that our challenges are very natural to work with, and the solutions you create can be very natural to the type of code that you would write in production. It also means that more things can be tested - allowing for more comprehensive, creative and powerful challenges to be given.
 
-### Vibrant community
-The Codewars community has large and active. The content on Codewars is created by other warriors, with new challenges being created and expanded every day. Each kata has its own discourse page where you can interact with others and seek help - or provide it.
+### Community Driven
+The Codewars community has large and active. The content on Codewars is created by other warriors, with new challenges being created and expanded every day. Each kata has its own discourse page where you can interact with others and seek help - or provide it. Each kata goes through a [[beta process|kata-beta-process]] where the community helps provide feedback, raise issues, collaborate, translate and rank each kata.
+
 
 ## Key Concepts
 
