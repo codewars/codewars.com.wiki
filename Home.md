@@ -9,11 +9,11 @@ If you are new to Codewars, you will want to checkout some of the following arti
 
 - [[Codewars & Key Concepts|about-codewars]]
 - [[Kata|kata]]
-- [[Honor and Ranks|honor-ranks]]
+- [[Honor and Ranks|honor-&-ranks]]
 
 If you are looking to create kata or translate them into a new language, these resources are a good place to get started:
 
-- [[Creating your first kata||tutorial-create-first-kata]]
+- [[Creating your first kata||Tutorial:-Create-Your-First-Kata]]
 - [[Languages & Test Frameworks|languages-and-test-frameworks]]
 - [[Kata Best Practices ||kata-best-practices]]
 - [[Kata Creator Reference|kata-creator]]
