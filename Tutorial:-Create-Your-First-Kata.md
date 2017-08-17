@@ -1,26 +1,21 @@
 # Creating your first kata
 
-Okay, so you might have completed all the published katas on Codewars (which if you do ~~without savestates~~, congratulations!).
+Okay, so you might have completed many (all?) of the published katas on Codewars. But... that's only half of the battle.
 
-But... that's only half of the bottle.
+There is an obvious elephant in the room: Where do the katas come from? Obviously they didn't come out of nowhere like inside a stone or from a big bang, so clearly someone, or *something*, must have created the kata.
 
-There is an obvious elephant in the room: Where do the katas come from? Obviously they didn't come out of nowhere like inside a stone or from a big bang, so clearly someone, or *something*, must have created the katas.
+Being intrigued, you looked at the [[Kata Creator|Kata-Creator]] again. Maybe you should create a kata.
 
-Being intrigued, you looked at the [Kata Creator](https://github.com/Codewars/codewars.com/wiki/kata-editor) again. Maybe you should create a kata.
+Creating a kata is a totally different kind of task from solving a kata. You might be able to solve a purple kata in under an hour, and still get flummoxed by the process of making a new kata. Being a good player doesn't always make you a good level maker, after all. 
 
-Creating a kata is a totally different kind of task from solving a kata. You might be able to solve a purple kata in under an hour, and still get flummoxed by the process of making a new kata. Being a good player doesn't always make you a good level maker, after all. (Or a teacher. We all suck at that. ;-) )
-
-While a kata with minor problems can be easily fixed, a kata with fundamental issues is basically doomed. You don't want to make too much of the latter, it'll make you notorious.
-
-The following things, coming from the precursors with insurmountable amount of experience on making their own kata ~~and criticizing other's katas~~, should help you create your first kata that is not *too* bad. Or maybe you'll hit the jackpot on first try! But at least you won't get a royal straight 0% satisfaction rate anymore.
-
+While a kata with minor problems can be easily fixed, a kata with fundamental issues will get stuck in the beta process forever. You don't want that.
 
 ## Use a novel/unique idea, avoid creating duplicate katas
 At the time of writing, there are already **over 3500** published katas, and almost 3000 beta katas. It's a vast red ocean out there - if you're still sticking to ideas like Fizzbuzz, Fibonacci numbers or Caesar/ROT cipher, it's pretty much `99.999999...%` i.e `100%` that someone will have done this before you.
 
 This is bad because creating a kata about them again constitutes a **duplicate** kata, and we certainly don't want 100 Fizzbuzz katas out in the wild. Thinking about this alone already makes one dizzy, and just like a roller coaster, if a ride is too nauseous, its rating will go down.
 
-How to avoid making people nauseous:
+## Tips
 
 ### Search for keywords to see if someone has done the idea before
 As we all know, before you even engage your enemies, you need to send scouts forward.
@@ -32,21 +27,21 @@ In a way, knowing the katas in the wild is very similar to knowing your enemies:
 Then, maybe you can decide whether to retreat, or make a **harder** version of the kata as return.
 
 ### Use a novel/original idea
-If you find yourself keep worrying about hitting duplicates all the time, then maybe your ideas were good enough in the first place ;-). Don't worry, coming up with good ideas are hard! But if you can make sure your ideas are always novel and/or original, then you can be almost certain nobody will have taken the flag before you.
+If you find yourself worrying about hitting duplicates all the time, then try to push yourself to think out-of-the-box. Don't worry, coming up with good ideas are hard! But if you can make sure your ideas are always novel and/or original, then you can be almost certain nobody will have taken the flag before you.
 
 It also has a side benefit of making people think that you're clever, which will be reflected on the satisfaction rating.
 
 ### Solve more katas
-Naturally, when you've already solved 10 fibonacci katas already, solving another one will make you very nauseous ;-)
+Naturally, when you've already solved 10 fibonacci kata already, solving another one will make you very nauseous ;-)
 
-## Solve more katas (again)
+### Solve more katas (again)
 While the minimum honor for creating a kata is merely 75 honor, if you try to create a kata with just 75 honor, it'll most likely inadvertently be bad.
 
 Why? With just 75 honor, you haven't even get a grasp of what katas are actually like.
 
 Anyone can reach 75 honor in a very short time, from a few hours to a day or two. This is, obviously, far from enough. Thus, you need to train more.
 
-Solving more katas with more experiences can help one very significantly on these aspects:
+Solving more kata with more experiences can help one very significantly on these aspects:
 
 - Getting more experienced will help you *understand* how hard your kata is, so that you can tune your kata to your desire easily.
 - As you train more, you tend to know what the most efficient solution for a kata is. This is crucial to performance and golf katas: you don't want to make a performance kata when you can only write sub-par solutions! You'll get pwned hard by veterans ;-)
@@ -54,7 +49,7 @@ Solving more katas with more experiences can help one very significantly on thes
 - Looking at solutions (and more importantly, solution comment sections) will give you insight to what'd be good practice
 - It also allows you to see how others write their tests. Writing good tests are **hard**, period.
 
-## Be clear about the intent, and write good descriptions
+### Be clear about the intent, and write good descriptions
 Have you encountered that feeling when you're met with a requirement you can't understand because it's poorly and inadequately written, and you still have to fulfill the requirement?
 
 Don't let yourself be the guy who wrote this. If you ended up conjuring such hot garbage, everyone will just keep themselves away from 10 miles away and nobody will finish your kata.
@@ -67,13 +62,13 @@ A description should:
 - Structured well so that people can read from top to bottom as they implement the requirement sequencially
 - Putting important things (e.g `round to 2 decimal places`) in emphasis, e.g in bold
 
-An extensive use of Markdown will significant help the readability of the descriptions. There is a outline of Markdown syntax [here](https://github.com/Codewars/codewars.com/wiki/Markdown-Formatting).
+An extensive use of Markdown will significant help the readability of the descriptions. Codewars uses an expanded version of GF Markdown so make sure to check the [[documentation|Markdown-Formatting]].
 
 Fortunately, if your kata description is not very good, people will be eager to point this out in the comments, so you have more than enough chances to fix them.
 
 Additionally, if you're writing performance/algorithm katas, you should provide the data range. It helps people to gauge how good their solution needs to be.
 
-Oh, by the way, "guess your intent", or guessing in general, is seldom a good puzzle. It requires very delicate skills and experience to pull off well, and most likely you don't have such.
+Oh, by the way, "guess your intent", or guessing in general, is seldom a good puzzle. It requires very delicate skills and experience to pull off well. If you are going to attempt this, please make sure to seek out other kata and learn from what works and what doesn't.
 
 ## Stick to the intent, focus on one key thing per kata
 If you ask people to do 10 katas about 10 different things, that's okay.
@@ -95,7 +90,7 @@ Quoting power user @JohanWiltink's comment on one of the beta katas:
 >
 > (Please note: a pointe is not a point. I'm not implying this kata is pointless. If anything, it seems overpointed - in width, not in depth.)
 
-## Write good tests, and utilize both fixed and random test cases
+### Write good tests, and utilize both fixed and random test cases
 While the old katas are usually lazy and only has a few tests, nowadays if you try to pull off the same trick you'll instantly get yelled at `Needs random tests!!!!!11!1` and your satisfaction rating plummets to 0%.
 
 For normal katas, a good set of tests should cover all these aspects:
@@ -117,8 +112,8 @@ So unless revealing the expected result would spoil the kata, you should not hid
 
 ...Yes, who said writing tests are easy? You need to learn how to use the testing framework properly!
 
-# Finally...
-## Qualities a kata should have
+## Finally...
+Qualities a kata should have
 
 ### Easy, fundamental katas
 Easy, fundamental katas are intended to teach people basic aspects of programming and concepts.
