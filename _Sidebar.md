@@ -12,7 +12,7 @@
   - [[Solutions & Voting|kata-solutions-&-voting]]
   - [[Discourse|Kata-Discourse]]
 - [[Kumite|kumite]]
-- [[Clans, Allies & Followers|Clans-Allies-&-Followers]]
+- [[Clans, Allies & Followers|Clans,-Allies-&-Followers]]
 - [[Code of Conduct|community-code-of-conduct]]
 
 
