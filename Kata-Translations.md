@@ -12,7 +12,7 @@ This will take you to the translations page where you can view existing translat
 
 ## Honor & Rank
 
-Translations are worth twice the honor you would normally receive for completing the kata. You will also receive `2` honor for publishing the translation in the first place, regardless of approval. 
+Translations are worth twice the honor you would normally receive for completing the kata. You will also receive an additional +2 honor for publishing the translation in the first place, regardless of approval. 
 
 Once approved you will also receive the rank progression associated with the kata. If the kata is in beta, you will receive the rank progression once it gets approved and its rank assigned.
 
