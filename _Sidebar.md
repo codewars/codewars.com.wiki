@@ -2,6 +2,7 @@
 
 ### About
 - [[Codewars|about-codewars]]
+- [[Code of Conduct|community-code-of-conduct]]
 - [[Honor & Ranks|honor-&-ranks]]
 - [[Privileges|Privileges]]
 - **Kata**
@@ -13,7 +14,6 @@
   - [[Discourse|Kata-Discourse]]
 - [[Kumite|kumite]]
 - [[Clans, Allies & Followers|Clans,-Allies-&-Followers]]
-- [[Code of Conduct|community-code-of-conduct]]
 - [[Collections||Collections]]
 - [[Training Routines|Training-Routines]]
 
