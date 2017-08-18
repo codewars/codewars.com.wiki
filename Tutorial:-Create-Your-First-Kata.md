@@ -13,7 +13,7 @@ While a kata with minor problems can be easily fixed, a kata with fundamental is
 ## Use a novel/unique idea, avoid creating duplicate katas
 At the time of writing, there are already **over 3500** published katas, and almost 3000 beta katas. It's a vast red ocean out there - if you're still sticking to ideas like Fizzbuzz, Fibonacci numbers or Caesar/ROT cipher, it's pretty much `99.999999...%` i.e `100%` that someone will have done this before you.
 
-This is bad because creating a kata about them again constitutes a **duplicate** kata, and we certainly don't want 100 Fizzbuzz katas out in the wild. Thinking about this alone already makes one dizzy, and just like a roller coaster, if a ride is too nauseous, its rating will go down.
+This is bad because creating a kata about them again constitutes a **duplicate** kata, and we certainly don't want 100 Fizzbuzz katas out in the wild. When a duplicate is found it will be "retired", which basically means it gets taken out of the kata catalog.
 
 ## Tips
 
