@@ -2,6 +2,14 @@ Kata authors must write test cases for each specific language that they want to 
 
 This is where translations come in. They allow other warriors to translate the language into a new one. They then publish the translation, where the author, an admin, or a power user with the Co-Author privilege can then approve the changes. Once a translation is approved, it will be added to the kata. 
 
+## How to Find Them
+
+Once you have completed a kata, there will be a new choice within the languages menu to add a new language. 
+
+![Language Menu](https://www.evernote.com/l/AAW0GaebQllDBb_YS-AfeaUiwq5PoxaDPIoB/image.png)
+
+This will take you to the translations page where you can view existing translations and create new ones.
+
 ## Honor & Rank
 
 Translations are worth twice the honor you would normally receive for completing the kata. You will also receive `2` honor for publishing the translation in the first place, regardless of approval. 
