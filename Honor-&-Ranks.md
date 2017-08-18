@@ -10,7 +10,51 @@ Honor represents the level of respect a user has earned from the community, base
 
 ### Honor Points
 
-You earn honor when you accomplish certain goals on Codewars. You can view the [honor table](https://airtable.com/embed/shrDt7USqZ7GStRb0) that lists the different types of honor that you can achieve.
+You earn honor when you accomplish certain goals on Codewars.
 
-> **TODO:** convert this table to an inline one, only show the "revised" honor. Provide a basic description of each.
+> **TODO:** Provide a basic description of each.
 
+|           Name                | Honor |       Description       |
+| :---------------------------- | ----: | :---------------------- |
+| Reached 7 kyu                 |    20 |                         |
+| Reached 6 kyu                 |    30 |                         |
+| Reached 5 kyu                 |    45 |                         |
+| Reached 4 kyu                 |    70 |                         |
+| Reached 3 kyu                 |   100 |                         |
+| Reached 2 kyu                 |   150 |                         |
+| Reached 1 kyu                 |   225 |                         |
+| Reached 1 dan                 |   450 |                         |
+| Completed Kata (White)        |     2 |                         |
+| Completed Kata (Yellow)       |     8 |                         |
+| Completed Kata (Blue)         |    32 |                         |
+| Completed Kata (Purple)       |   128 |                         |
+| Completed Kata (Beta)         |     2 |                         |
+| Assessed Beta Kata Rank       |     1 |                         |
+| Assessed Kata Satisfaction    |     1 |                         |
+| Published Kata                |     3 |                         |
+| Published Kumite              |     2 |                         |
+| Kata        Approved (White)  |     3 |                         |
+| Kata        Approved (Yellow) |    15 |                         |
+| Kata        Approved (Blue)   |    75 |                         |
+| Kata        Approved (Purple) |   375 |                         |
+| Translation Approved (White)  |     4 |                         |
+| Translation Approved (Yellow) |    16 |                         |
+| Translation Approved (Blue)   |    64 |                         |
+| Translation Approved (Purple) |   256 |                         |
+| Kumite Fork Published         |     1 |                         |
+| Authored Kata Up Voted        |     2 |                         |
+| Kata Solution Up Voted        |     1 |                         |
+| Comment       Up Voted        |     1 |                         |
+| Referral Signup (first 5)     |     3 |                         |
+| Referral Signup (6+)          |     1 |                         |
+| Added GitHub Account          |     1 |                         |
+
+
+
+**Placeholders**
+
+|           Name                | Honor |       Description       |
+| :---------------------------- | ----: | :---------------------- |
+| Solved Kata First             |     5 |                         |
+| Completed Kata (Black)        |   512 |                         |
+| Kata Approved (Black)         |  1875 |                         |
