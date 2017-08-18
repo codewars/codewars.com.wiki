@@ -13,7 +13,7 @@ Warriors earn new privileges as they use the site more. Privileges are earned by
 |Vote 2X power	                     | 1000         ||
 |Vote 3X power	                     | 2000         ||
 |Vote 4X power	                     | 3000         ||
-|Coauthor challenge	             | 4000         ||
+|Coauthor challenge	             | 4000         | Ability to edit other author's kata and approve translations|
 |Resolve comment	             | 5000         ||
 |Approve code challenge	             | 6000         ||
 
