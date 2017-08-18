@@ -28,8 +28,6 @@
 
 ### Tutorials
 - [[Creating your first kata|Tutorial:-Create-Your-First-Kata]]
-- [[Translating kata into a new Language|Tutorial:-Approving-translations]]
-- [[Approving translations|Tutorial:-Approving-translations]]
 
 ### Snippets
 - [[Random testing in JavaScript|Snippets:-Random-testing-in-JavaScript]]
