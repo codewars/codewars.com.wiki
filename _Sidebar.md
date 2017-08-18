@@ -12,10 +12,10 @@
   - [[Best Practices|Kata-Best-Practices]]
   - [[Solutions & Voting|kata-solutions-&-voting]]
   - [[Discourse|Kata-Discourse]]
+  - [[Collections||Collections]]
+  - [[Training Routines|Training-Routines]]
 - [[Kumite|kumite]]
 - [[Clans, Allies & Followers|Clans,-Allies-&-Followers]]
-- [[Collections||Collections]]
-- [[Training Routines|Training-Routines]]
 
 
 ### Reference
