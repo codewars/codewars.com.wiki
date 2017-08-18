@@ -8,7 +8,7 @@ Warriors earn new privileges as they use the site more. Privileges are earned by
 |Mark another's comment as a spoiler | 50           ||
 |Create code challenge	             | 75           ||
 |Estimate your own kata rank	     | 75           ||
-|Assess Rank	                     |  100         ||
+|Assess Rank	                     | 100          ||
 |Unmark comment as spoiler 	     | 500          ||
 |Vote 2X power	                     | 1000         ||
 |Vote 3X power	                     | 2000         ||
