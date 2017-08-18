@@ -18,4 +18,4 @@ Often times if two translations are created around the same time, they will both
 
 Once you have fixed the description merge issues you can publish the translation. If you are not the author then you will need to have someone else verify your changes and approve the translation.
 
-For more on the approval process, you can [[visit the tutorial|Tutorial%3A-Approving-translations]].
+For more on the approval process, you can [[visit the tutorial|Tutorial:-Approving-translations]].
