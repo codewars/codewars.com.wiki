@@ -14,15 +14,15 @@
 - [[Kumite|kumite]]
 - [[Clans, Allies & Followers|Clans,-Allies-&-Followers]]
 - [[Code of Conduct|community-code-of-conduct]]
-- [[Collections||collections]]
-- [[Training Routines|training-routines]]
+- [[Collections||Collections]]
+- [[Training Routines|Training-Routines]]
 
 
 ### Reference
 - [[Languages & Test Frameworks|languages-and-test-frameworks]]
 - [[Markdown Formatting|Markdown-Formatting]]
-- [[Kata Trainer|kata-trainer]]
-- [[Kata Creator|kata-editor]]
+- [[Kata Trainer|Kata-Trainer]]
+- [[Kata Creator|Kata-Editor]]
 
 ### Tutorials
 - [[Creating your first kata|Tutorial:-Create-Your-First-Kata]]
