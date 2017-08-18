@@ -16,3 +16,5 @@ Warriors earn new privileges as they use the site more. Privileges are earned by
 |Coauthor challenge	             | 4000         ||
 |Resolve comment	             | 5000         ||
 |Approve code challenge	             | 6000         ||
+
+> NOTE: This page is a stub, please consider contributing useful details.
