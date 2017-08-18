@@ -1,6 +1,6 @@
 You can associate yourself with other Codewars users in 3 different ways. 
 
-## Follow
+## Following
 
 You can follow any warrior. There are two reasons why you would want to follow someone. 
 
