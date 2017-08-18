@@ -1,6 +1,6 @@
 Warriors earn new privileges as they use the site more. Privileges are earned by reaching a certain level of honor. 
 
-### Privileges
+### Table
 
 | Privilege                          | Honor Target | Description                                     |
 |------------------------------------|--------------|-------------------------------------------------|
