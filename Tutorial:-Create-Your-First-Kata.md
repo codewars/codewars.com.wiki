@@ -29,7 +29,7 @@ Then, maybe you can decide whether to retreat, or make a **harder** version of t
 ### Use a novel/original idea
 If you find yourself worrying about hitting duplicates all the time, then try to push yourself to think out-of-the-box. Don't worry, coming up with good ideas are hard! But if you can make sure your ideas are always novel and/or original, then you can be almost certain nobody will have taken the flag before you.
 
-It also has a side benefit of making people think that you're clever, which will be reflected on the satisfaction rating.
+It also has a side benefit of making people think that you're clever, which will be reflected on the [[satisfaction rating|Satisfaction Rating]].
 
 ### Solve more katas
 Naturally, when you've already solved 10 fibonacci kata already, solving another one will make you very nauseous ;-)
