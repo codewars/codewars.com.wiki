@@ -14,7 +14,8 @@
 - [[Kumite|kumite]]
 - [[Clans, Allies & Followers|Clans,-Allies-&-Followers]]
 - [[Code of Conduct|community-code-of-conduct]]
-
+- [[Collections||collections]]
+- [[Training Routines|training-routines]]
 
 
 ### Reference
@@ -22,9 +23,6 @@
 - [[Markdown Formatting|Markdown-Formatting]]
 - [[Kata Trainer|kata-trainer]]
 - [[Kata Creator|kata-editor]]
-- [[Commenting System|commenting-system]]
-- [[Collections||collections]]
-- [[Training Routines|training-routines]]
 
 ### Tutorials
 - [[Creating your first kata|Tutorial:-Create-Your-First-Kata]]
