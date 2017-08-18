@@ -17,3 +17,5 @@ Code Warriors can fork a translation to improve it and help it get approved fast
 Often times if two translations are created around the same time, they will both update the description. When approving the 2nd translation, the 1st approved translation will have already updated the description. This will cause a merge conflict which will need to be resolved. You can do this by forking the 2nd translation and updating the description. `<<<<<<<<`, `=========` and `>>>>>>>>` merge labels will show up in the description to help identify where the merge issues are. 
 
 Once you have fixed the description merge issues you can publish the translation. If you are not the author then you will need to have someone else verify your changes and approve the translation.
+
+For more on the approval process, you can [[visit the tutorial|Tutorial%3A-Approving-translations]].
