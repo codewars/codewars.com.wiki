@@ -23,7 +23,7 @@
 - [[Languages & Test Frameworks|languages-and-test-frameworks]]
 - [[Markdown Formatting|Markdown-Formatting]]
 - [[Kata Trainer|Kata-Trainer]]
-- [[Kata Creator|Kata-Editor]]
+- [[Kata Creator|Kata-Creator]]
 
 ### Tutorials
 - [[Creating your first kata|Tutorial:-Create-Your-First-Kata]]
