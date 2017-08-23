@@ -13,7 +13,7 @@
   - [[Solutions & Voting|kata-solutions-&-voting]]
   - [[Satisfaction Rating|Satisfaction-Rating]]
   - [[Discourse|Kata-Discourse]]
-  - [[Collections||Collections]]
+  - [[Collections|Collections]]
   - [[Training Routines|Training-Routines]]
 - [[Kumite|kumite]]
 - [[Clans, Allies & Followers|Clans,-Allies-&-Followers]]
