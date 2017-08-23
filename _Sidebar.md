@@ -1,5 +1,3 @@
-> Note: Any red link is a placeholder and looking for contributions.
-
 ### About
 - [[Codewars|about-codewars]]
 - [[Code of Conduct|community-code-of-conduct]]
