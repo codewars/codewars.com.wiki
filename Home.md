@@ -15,6 +15,6 @@ If you are looking to create kata or translate them into a new language, these r
 
 - [[Creating your first kata|Tutorial:-Create-Your-First-Kata]]
 - [[Languages & Test Frameworks|languages-and-test-frameworks]]
-- [[Kata Best Practices ||kata-best-practices]]
+- [[Kata Best Practices |Kata-Best-Practices]]
 - [[Kata Creator Reference|kata-creator]]
 - [[Markdown Formatting|markdown-formatting]]
