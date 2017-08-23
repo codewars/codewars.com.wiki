@@ -21,9 +21,11 @@ If you wish to give up trying to complete the kata on your own, you can unlock t
 
 When completing a kata, there are a number of shortcuts that you can use to depend on the UI less.
 
-- **Command/Control + Enter** to run the code without having to manually click the Run button.
-- **Command/Control + '** to run the sample tests without having to manually click the button.
-- **Command/Control + U** will toggle focus between the Code and Test Cases editors.
-- **Command/Control + I** cycle through the left side sections.
+- <kbd>Command</kbd>+<kbd>Enter</kbd> Attempt
+- <kbd>Command</kbd>+<kbd>'</kbd> Run sample tests
+- <kbd>Command</kbd>+<kbd>U</kbd> Toggle focus between editors
+- <kbd>Command</kbd>+<kbd>I</kbd> Cycle through the left side sections
+
+**Needs feedback from Windows users** if using <kbd>Control</kbd> instead of <kbd>Command</kbd> works. See [Codewars/codewars.com#212](https://github.com/Codewars/codewars.com/issues/212)
 
 *This page is a stub, please consider contributing to it*
