@@ -33,4 +33,4 @@ A good kata should be as simple as possible. Even though there are no hard and f
 - Unless specified explicitly, only test on valid inputs declared in the description
 - Focus on testing for behavior, rather than implementation details
 
-*This page is a stub, please consider contributing
+*This page is a stub, please consider contributing*
