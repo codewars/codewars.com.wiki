@@ -3,7 +3,7 @@ Warriors earn new privileges as they use the site more. Privileges are earned by
 ### Table
 
 | Privilege                          | Honor Target | Description                                     |
-|------------------------------------|--------------|-------------------------------------------------|
+|------------------------------------|-------------:|-------------------------------------------------|
 |Vote Kata                           | 25           | Vote on how satisfied you were with a kata|
 |Mark comment as spoiler             | 50           | Mark another's comment as a spoiler |
 |Create Kata       	             | 75           | Contribute your own kata to the community|
