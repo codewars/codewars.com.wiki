@@ -1,5 +1,0 @@
-Versions:: C++14
-Test Frameworks:: http://igloo-testing.org/[Igloo]
-Timeout:: 12 seconds
-Packages:: None
-Services:: None

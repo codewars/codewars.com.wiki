@@ -1,6 +1,0 @@
-Versions:: 1.8
-Test Frameworks:: http://onsi.github.io/ginkgo/[Ginkgo]
-Timeout:: 15 seconds
-Packages::
-- http://onsi.github.io/gomega/[Gomega]
-Services:: None

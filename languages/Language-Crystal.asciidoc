@@ -1,5 +1,0 @@
-Versions:: 0.21.1
-Test Frameworks:: https://crystal-lang.org/api/0.21.1/Spec.html[Spec]
-Timeout:: 12 seconds
-Packages:: None 
-Services:: None

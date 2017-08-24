@@ -1,5 +1,0 @@
-Versions:: Clang 3.6/C11
-Test Frameworks:: https://criterion.readthedocs.io/en/master/[Criterion]
-Timeout:: 12 seconds
-Packages:: None 
-Services:: None

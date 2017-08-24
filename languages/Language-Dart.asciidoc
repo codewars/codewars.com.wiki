@@ -1,5 +1,0 @@
-Versions:: 1.16.1
-Test Frameworks:: https://pub.dartlang.org/packages/test[test]
-Timeout:: 12 seconds
-Packages:: None 
-Services:: None

@@ -1,7 +1,0 @@
-Versions::
-- 2.4/ES3
-- 2.4/ES6
-Test Frameworks:: http://mochajs.org/[Mocha]
-Timeout:: 12 seconds
-Packages:: None 
-Services:: None
