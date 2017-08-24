@@ -48,7 +48,7 @@ Unlike [`Test.assertSimilar`](#testassertsimilaractual-expected-msg), values are
 
 Checks that the actual value does not equal the unexpected value by performing deep comparison.
 
-Unlike [`Test.assertNotSimilar`](#testassertsimilaractual-expected-msg), values are not turned into strings.
+Unlike [`Test.assertNotSimilar`](#testassertnotsimilaractual-unexpected-msg), values are not turned into strings.
 
 #### `Test.assertApproxEquals(actual, expected[, msg])`
 
