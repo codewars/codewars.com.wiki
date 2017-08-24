@@ -10,6 +10,8 @@ describe("Example Tests", function() {
 
 ### Assertions
 
+**TODO Improve descriptions while keeping them simple.**
+
 #### `Test.expect(passed[, msg])`
 
 Core assertion method testing if `passed` is truthy.
@@ -26,27 +28,27 @@ Checks that the actual value does not equal (`!==`) the unexpected value.
 
 Checks that the actual value equals (`===`) the expected value.
 
-[`Test.inspect`](#testinspect) is used to wrap the values being tested,
+[`Test.inspect`](#testinspectobject) is used to wrap the values being tested,
 allowing for similar values to be considered the same.
 
 #### `Test.assertNotSimilar(actual, unexpected[, msg])`
 
 Checks that the actual value does not equal (`!==`) the unexpected value.
 
-[`Test.inspect`](#testinspect) is used to wrap the values being tested,
+[`Test.inspect`](#testinspectobject) is used to wrap the values being tested,
 allowing for similar values to be considered the same.
 
 #### `Test.assertDeepEquals(actual, expected[, msg])`
 
 Checks that the actual value equals the expected value by performing deep comparison.
 
-Unlike [`Test.assertSimilar`](#testassertsimilar), values are not turned into strings.
+Unlike [`Test.assertSimilar`](#testassertsimilaractual-expected-msg), values are not turned into strings.
 
 #### `Test.assertNotDeepEquals(actual, unexpected[, msg])`
 
 Checks that the actual value does not equal the unexpected value by performing deep comparison.
 
-Unlike [`Test.assertNotSimilar`](#testassertnotsimilar), values are not turned into strings.
+Unlike [`Test.assertNotSimilar`](#testassertsimilaractual-expected-msg), values are not turned into strings.
 
 #### `Test.assertApproxEquals(actual, expected[, msg])`
 
