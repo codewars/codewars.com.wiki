@@ -3,7 +3,7 @@
 - [BF](Language-BF)
 - [C](Language-C)
 - [C#](Language-C-Sharp)
-- [C++](Language-C++)
+- [C++](Language-Cpp)
 - [Clojure](Language-Clojure)
 - [CoffeeScript](Language-CoffeeScript)
 - [Crystal](Language-Crystal)

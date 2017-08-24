@@ -5,7 +5,7 @@ The following languages are supported. Click on one to learn more about the envi
 - [BF](https://github.com/Codewars/codewars.com/wiki/Language-BF)
 - [C](https://github.com/Codewars/codewars.com/wiki/Language-C)
 - [C#](https://github.com/Codewars/codewars.com/wiki/Language-C-Sharp)
-- [C++](https://github.com/Codewars/codewars.com/wiki/Language-C++)
+- [C++](https://github.com/Codewars/codewars.com/wiki/Language-Cpp)
 - [Clojure](https://github.com/Codewars/codewars.com/wiki/Language-Clojure)
 - [CoffeeScript](https://github.com/Codewars/codewars.com/wiki/Language-CoffeeScript)
 - [Crystal](https://github.com/Codewars/codewars.com/wiki/Language-Crystal)
