@@ -31,4 +31,4 @@ Why the names Kyu and Dan? The terms are borrowed from a system in Japanese mart
 ### Honor
 Honor represents the level of respect a user has earned from the community, based on their skill and contributions. While ranks are an indication of your skill only, honor is an indication mostly of your activity and contributions. 
 
-You can learn more about Ranks and Honor [[here|ranks-honor]].
+You can learn more about Ranks and Honor [[here|Honor-&-Ranks]].
