@@ -1,5 +1,5 @@
 Versions:: 5.2
-Test Frameworks:: busted
+Test Frameworks:: https://olivinelabs.com/busted/[busted]
 Timeout:: 12 seconds
 Packages:: None 
 Services:: None
