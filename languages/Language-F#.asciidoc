@@ -1,0 +1,5 @@
+Versions:: 4.0
+Test Frameworks:: Fuchu
+Timeout:: 12 seconds
+Packages:: None 
+Services:: None

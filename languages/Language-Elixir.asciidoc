@@ -1,0 +1,5 @@
+Versions:: 1.2.4
+Test Frameworks:: ExUnit
+Timeout:: 12 seconds
+Packages:: None 
+Services:: None

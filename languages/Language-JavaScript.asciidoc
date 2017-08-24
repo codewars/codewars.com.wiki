@@ -1,0 +1,13 @@
+Versions::
+- Node 0.10.x, 0.10.x/Babel
+- Node 6.x, 6.x/Babel
+- Node 8.x
+Test Frameworks::
+- Codewars
+- Mocha
+Timeout:: 12 seconds
+Packages:: **TODO**
+Services::
+- sqlite3
+- redis
+- mongodb

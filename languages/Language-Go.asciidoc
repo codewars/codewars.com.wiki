@@ -1,0 +1,5 @@
+Versions:: 1.8
+Test Frameworks:: Ginkgo
+Timeout:: 15 seconds
+Packages:: None 
+Services:: None

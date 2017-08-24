@@ -1,0 +1,5 @@
+Versions:: 5.2
+Test Frameworks:: busted
+Timeout:: 12 seconds
+Packages:: None 
+Services:: None

@@ -1,0 +1,5 @@
+Versions:: C++14
+Test Frameworks:: Igloo
+Timeout:: 12 seconds
+Packages:: None
+Services:: None
