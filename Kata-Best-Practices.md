@@ -18,7 +18,7 @@ It should be clear in the instructions what the codewarrior is expected to compl
 
 Something important to consider when one is writing or editing kata: Is the concept behind this kata novel?
 
-There are many standard exercises in programming that are well represented on CodeWars. Some examples include:
+There are many standard exercises in programming that are well represented on Codewars. Some examples include:
 - FizzBuzz
 - Fibonacci Sequences
 - String Reversal
