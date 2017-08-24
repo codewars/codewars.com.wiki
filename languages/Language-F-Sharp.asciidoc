@@ -1,5 +1,5 @@
 Versions:: 4.0
-Test Frameworks:: Fuchu
+Test Frameworks:: https://github.com/mausch/Fuchu[Fuchu]
 Timeout:: 12 seconds
 Packages:: None 
 Services:: None
