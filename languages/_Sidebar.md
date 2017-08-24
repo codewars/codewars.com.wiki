@@ -2,7 +2,7 @@
 
 - [BF](Language-BF)
 - [C](Language-C)
-- [C#](Language-C#)
+- [C#](Language-C-Sharp)
 - [C++](Language-C++)
 - [Clojure](Language-Clojure)
 - [CoffeeScript](Language-CoffeeScript)
@@ -10,7 +10,7 @@
 - [Dart](Language-Dart)
 - [Elixir](Language-Elixir)
 - [Erlang](Language-Erlang)
-- [F#](Language-F#)
+- [F#](Language-F-Sharp)
 - [Go](Language-Go)
 - [Haskell](Language-Haskell)
 - [Java](Language-Java)
