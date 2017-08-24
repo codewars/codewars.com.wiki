@@ -4,7 +4,7 @@ Versions::
 - Node 8.x
 Test Frameworks::
 - Codewars
-- Mocha *(currently only available on Kumite)*
+- Mocha _(currently only available on Kumite)_
 Timeout:: 12 seconds
 Packages:: **TODO**
 Services::
