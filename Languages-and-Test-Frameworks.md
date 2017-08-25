@@ -2,7 +2,6 @@ The following languages are supported. Click on one to learn more about the envi
 
 ## Languages
 
-- [BF](https://github.com/Codewars/codewars.com/wiki/Language-BF)
 - [C](https://github.com/Codewars/codewars.com/wiki/Language-C)
 - [C#](https://github.com/Codewars/codewars.com/wiki/Language-C-Sharp)
 - [C++](https://github.com/Codewars/codewars.com/wiki/Language-Cpp)
@@ -11,22 +10,35 @@ The following languages are supported. Click on one to learn more about the envi
 - [Crystal](https://github.com/Codewars/codewars.com/wiki/Language-Crystal)
 - [Dart](https://github.com/Codewars/codewars.com/wiki/Language-Dart)
 - [Elixir](https://github.com/Codewars/codewars.com/wiki/Language-Elixir)
-- [Erlang](https://github.com/Codewars/codewars.com/wiki/Language-Erlang)
 - [F#](https://github.com/Codewars/codewars.com/wiki/Language-F-Sharp)
 - [Go](https://github.com/Codewars/codewars.com/wiki/Language-Go)
 - [Haskell](https://github.com/Codewars/codewars.com/wiki/Language-Haskell)
 - [Java](https://github.com/Codewars/codewars.com/wiki/Language-Java)
 - [JavaScript](https://github.com/Codewars/codewars.com/wiki/Language-JavaScript)
-- [Lua](https://github.com/Codewars/codewars.com/wiki/Language-Lua)
-- [Nim](https://github.com/Codewars/codewars.com/wiki/Language-Nim)
-- [Objective-C](https://github.com/Codewars/codewars.com/wiki/Language-Objective-C)
-- [OCaml](https://github.com/Codewars/codewars.com/wiki/Language-OCaml)
 - [PHP](https://github.com/Codewars/codewars.com/wiki/Language-PHP)
 - [Python](https://github.com/Codewars/codewars.com/wiki/Language-Python)
-- [R](https://github.com/Codewars/codewars.com/wiki/Language-R)
 - [Ruby](https://github.com/Codewars/codewars.com/wiki/Language-Ruby)
 - [Rust](https://github.com/Codewars/codewars.com/wiki/Language-Rust)
 - [Shell](https://github.com/Codewars/codewars.com/wiki/Language-Shell)
 - [SQL](https://github.com/Codewars/codewars.com/wiki/Language-SQL)
 - [Swift](https://github.com/Codewars/codewars.com/wiki/Language-Swift)
 - [TypeScript](https://github.com/Codewars/codewars.com/wiki/Language-TypeScript)
+
+### Beta
+
+- [BF](https://github.com/Codewars/codewars.com/wiki/Language-BF)
+- [Erlang](https://github.com/Codewars/codewars.com/wiki/Language-Erlang)
+- [Lua](https://github.com/Codewars/codewars.com/wiki/Language-Lua)
+- [Nim](https://github.com/Codewars/codewars.com/wiki/Language-Nim)
+- [Objective-C](https://github.com/Codewars/codewars.com/wiki/Language-Objective-C)
+- [OCaml](https://github.com/Codewars/codewars.com/wiki/Language-OCaml)
+- [R](https://github.com/Codewars/codewars.com/wiki/Language-R)
+
+### Upcoming
+
+- [Kotlin](https://github.com/Codewars/codewars.com/wiki/Language-Kotlin)
+- [Groovy](https://github.com/Codewars/codewars.com/wiki/Language-Groovy)
+- [Scala](https://github.com/Codewars/codewars.com/wiki/Language-Scala)
+- [Solidity](https://github.com/Codewars/codewars.com/wiki/Language-Solidity)
+- [PowerShell](https://github.com/Codewars/codewars.com/wiki/Language-PowerShell)
+- [Julia](https://github.com/Codewars/codewars.com/wiki/Language-Julia)
