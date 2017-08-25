@@ -42,3 +42,4 @@ The following languages are supported. Click on one to learn more about the envi
 - [Solidity](https://github.com/Codewars/codewars.com/wiki/Language-Solidity)
 - [PowerShell](https://github.com/Codewars/codewars.com/wiki/Language-PowerShell)
 - [Julia](https://github.com/Codewars/codewars.com/wiki/Language-Julia)
+- [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
