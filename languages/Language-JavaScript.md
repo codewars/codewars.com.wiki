@@ -10,7 +10,10 @@
 
 ### Node Packages
 
+- ansi-to-html
 - async
+- axios
+- axios-mock-adapter
 - baconjs
 - base64-js
 - bcrypt
@@ -59,6 +62,7 @@
 - dclassify
 - deepcopy
 - deku
+- escape-html
 - event-stream
 - expect
 - express
@@ -115,8 +119,10 @@
 - stylus
 - superagent
 - supertest
+- temp
 - underscore
 - url-parse
+- utf8
 - vuex
 - ws
 - xlsx
