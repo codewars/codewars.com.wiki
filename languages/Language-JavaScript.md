@@ -3,7 +3,7 @@
 - Node 6.x, 6.x/Babel
 - Node 8.x
 ### Test Frameworks
-- [Codewars](https://github.com/Codewars/codewars.com/wiki/Testing-JavaScript-with-Codewars-framework)
+- [Codewars](https://github.com/Codewars/codewars.com/wiki/Codewars-JavaScript-Test-Framework)
 - Mocha _(currently only available on Kumite)_
 ### Timeout
 12 seconds
