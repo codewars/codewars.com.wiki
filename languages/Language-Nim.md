@@ -1,7 +1,7 @@
 ### Versions
 0.17.0
 ### Test Frameworks
-unittest
+[unittest](https://nim-lang.org/docs/unittest.html)
 ### Timeout
 12 seconds
 ### Packages
