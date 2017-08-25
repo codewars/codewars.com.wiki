@@ -1,7 +1,7 @@
 ### Versions
 20.0
 ### Test Frameworks
-EUnit
+[EUnit](http://erlang.org/doc/apps/eunit/chapter.html)
 ### Timeout
 12 seconds
 ### Packages
