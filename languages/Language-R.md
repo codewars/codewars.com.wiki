@@ -1,7 +1,7 @@
 ### Versions
 3.4.1
 ### Test Frameworks
-testthat
+[testthat](https://github.com/hadley/testthat)
 ### Timeout
 12 seconds
 ### Packages
