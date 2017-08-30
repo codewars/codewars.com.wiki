@@ -3,7 +3,7 @@
 - 3.4
 - 3.6
 ### Test Frameworks
-- Codewars
+- [Codewars](https://github.com/Codewars/codewars.com/wiki/Codewars-Python-Test-Framework)
 - unittest
 ### Timeout
 12 seconds
