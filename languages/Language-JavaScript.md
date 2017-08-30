@@ -8,7 +8,9 @@
 ### Timeout
 12 seconds
 
-### Node Packages
+### Node Modules
+
+> NOTE: Module versions are locked but may be updated. If an update happens, existing kata may need to be manually updated.
 
 - ansi-to-html
 - async
