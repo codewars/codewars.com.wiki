@@ -12,10 +12,6 @@ describe("Example Tests", function() {
 
 **TODO Improve descriptions while keeping them simple.**
 
-#### `Test.expect(passed[, msg])`
-
-Core assertion method testing if `passed` is truthy.
-
 #### `Test.assertEquals(actual, expected[, msg])`
 
 Checks that the actual value equals (`===`) the expected value.
@@ -75,6 +71,9 @@ Checks that `fn` throws.
 
 Checks that `fn` does not throw.
 
+#### `Test.expect(passed[, msg])`
+
+Core assertion method testing if `passed` is truthy.
 
 ### Utilities
 
