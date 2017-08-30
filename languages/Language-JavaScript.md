@@ -84,8 +84,6 @@
 - mongodb
 - mongoose
 - mysql
-- natural
-- nlp_compromise
 - pg
 - pg-hstore
 - quickcheck
