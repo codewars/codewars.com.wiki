@@ -16,4 +16,4 @@ You can learn more about training routines [[here|training-routines]].
 
 ## How Are Kata Created?
 
-Kata are created by other code warriors. They giving this privilege once they have earned 75+ honor. When a kata is published by an author, it will go into a [[beta process|kata-beta-process]] where the community can help test and provide quality assurance feedback. 
+Kata are created by other code warriors. They are given this privilege once they have earned 75+ honor. When a kata is published by an author, it will go into a [[beta process|kata-beta-process]] where the community can help test and provide quality assurance feedback. 
