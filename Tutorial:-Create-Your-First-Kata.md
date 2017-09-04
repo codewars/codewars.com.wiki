@@ -221,6 +221,6 @@ Remember: just like in real life, if we failed a test, we want to know:
 - what input failed
 - expected and actual result
 
-So unless revealing the expected result would spoil the kata, you should not hide them. [[Consult the testing framework|Languages-and-Test-Frameworks]] and pick the best method for your tests. (Protip: `except` is almost always never it.)
+So unless revealing the expected result would spoil the kata, you should not hide them. [[Consult the testing framework|Languages-and-Test-Frameworks]] and pick the best method for your tests. (Protip: `expect` is almost never the best pick.)
 
 ...Yes, who said writing tests are easy? Learning how to use the testing framework properly is part of learning how to code!
