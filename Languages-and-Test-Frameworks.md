@@ -28,18 +28,18 @@ The following languages are supported. Click on one to learn more about the envi
 
 - [BF](https://github.com/Codewars/codewars.com/wiki/Language-BF)
 - [Erlang](https://github.com/Codewars/codewars.com/wiki/Language-Erlang)
+- [Groovy](https://github.com/Codewars/codewars.com/wiki/Language-Groovy)
+- [Kotlin](https://github.com/Codewars/codewars.com/wiki/Language-Kotlin)
 - [Lua](https://github.com/Codewars/codewars.com/wiki/Language-Lua)
 - [Nim](https://github.com/Codewars/codewars.com/wiki/Language-Nim)
 - [Objective-C](https://github.com/Codewars/codewars.com/wiki/Language-Objective-C)
 - [OCaml](https://github.com/Codewars/codewars.com/wiki/Language-OCaml)
 - [R](https://github.com/Codewars/codewars.com/wiki/Language-R)
+- [Scala](https://github.com/Codewars/codewars.com/wiki/Language-Scala)
+- [Solidity](https://github.com/Codewars/codewars.com/wiki/Language-Solidity)
 
 ### Upcoming
 
-- [Kotlin](https://github.com/Codewars/codewars.com/wiki/Language-Kotlin)
-- [Groovy](https://github.com/Codewars/codewars.com/wiki/Language-Groovy)
-- [Scala](https://github.com/Codewars/codewars.com/wiki/Language-Scala)
-- [Solidity](https://github.com/Codewars/codewars.com/wiki/Language-Solidity)
 - [PowerShell](https://github.com/Codewars/codewars.com/wiki/Language-PowerShell)
 - [Julia](https://github.com/Codewars/codewars.com/wiki/Language-Julia)
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
