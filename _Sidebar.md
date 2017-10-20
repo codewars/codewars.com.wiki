@@ -8,7 +8,7 @@
   - [[Beta Process|kata-beta-process]]
   - [[Translations|kata-translations]]
   - [[Best Practices|Kata-Best-Practices]]
-  - [[Solutions & Voting|Kata-Solutions-&-Voting]]
+  - [Solutions & Voting](https://github.com/Codewars/codewars.com/wiki/Kata-Solutions-&-Voting)
   - [[Satisfaction Rating|Satisfaction-Rating]]
   - [[Ranking|kata-ranking]]
   - [[Discourse|Kata-Discourse]]
