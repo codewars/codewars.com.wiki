@@ -1,14 +1,14 @@
 ### About
 - [[Codewars|about-codewars]]
 - [[Code of Conduct|community-code-of-conduct]]
-- [[Honor & Ranks|honor-&-ranks]]
+- [[Honor & Ranks|Honor-&-Ranks]]
 - [[Privileges|Privileges]]
 - **Kata**
   - [[About|kata]]
   - [[Beta Process|kata-beta-process]]
   - [[Translations|kata-translations]]
   - [[Best Practices|Kata-Best-Practices]]
-  - [[Solutions & Voting|kata-solutions-&-voting]]
+  - [[Solutions & Voting|Kata-Solutions-&-Voting]]
   - [[Satisfaction Rating|Satisfaction-Rating]]
   - [[Ranking|kata-ranking]]
   - [[Discourse|Kata-Discourse]]
