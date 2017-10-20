@@ -1,7 +1,7 @@
 ### About
 - [[Codewars|about-codewars]]
 - [[Code of Conduct|community-code-of-conduct]]
-- [[Honor & Ranks|Honor-&-Ranks]]
+- [Honor & Ranks](https://github.com/Codewars/codewars.com/wiki/Honor-&-Ranks)
 - [[Privileges|Privileges]]
 - **Kata**
   - [[About|kata]]
