@@ -15,7 +15,7 @@
   - [[Collections|Collections]]
   - [[Training Routines|Training-Routines]]
 - [[Kumite|kumite]]
-- [[Clans, Allies & Followers|Clans,-Allies-&-Followers]]
+- [Clans, Allies & Followers](https://github.com/Codewars/codewars.com/wiki/Clans,-Allies-&-Followers)
 
 
 ### Reference
