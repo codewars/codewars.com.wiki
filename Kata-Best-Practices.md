@@ -41,8 +41,8 @@ A good kata includes a thorough and clear set of tests that match the descriptio
 - Include fixed tests with full coverage of common cases and any corner cases specified in the kata description.
 - Include random tests with parameters that match the description. 
 - Do not include any surprises:
-  1. If a special case is tested, it should be in the description 
-  2. If you test very large inputs, say so in the description
+  - If a special case is tested, it should be in the description 
+  - If you test very large inputs, say so in the description
 
 [Random tests cases for beginners](https://github.com/codingforeveryone/READMEs/blob/master/codewars/random-test-cases-for-complete-beginners.md)
 
