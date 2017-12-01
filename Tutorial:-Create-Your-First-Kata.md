@@ -146,7 +146,7 @@ A good project kata can teach people how to build up a full, working project tha
 ## Be clear about the intent, and write good descriptions
 Have you encountered that feeling when you're met with a requirement you can't understand because it's poorly and inadequately written, and you still have to fulfill the requirement?
 
-Don't let yourself be the guy who wrote this. If you ended up conjuring such hot garbage, everyone will just keep themselves away from 10 miles away and nobody will finish your kata.
+Don't let yourself be the guy who wrote this. If you ended up conjuring such hot garbage, everyone will just stay 10 miles away from you and your katas, and nobody will finish them at all.
 
 A description should:
 - Provide a sufficient and complete description and requirements of the task
