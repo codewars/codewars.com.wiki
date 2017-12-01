@@ -223,7 +223,7 @@ Random test cases are test cases that cannot be predicted. Most kata have them (
 
 ### Points that floats around
 
-If your test involves comparing two floating point numbers, note that due to the nature of floating point numbers, different arithmetic expressions will generally incur tiny errors in the result. Hence you should never ever check if they're equal. Instead, you should check if two numbers are equal by a tiny threshold.
+If your test involves comparing two floating point numbers, note that due to the nature of floating point numbers, arithmetic expressions with the same result but expressed differently will generally incur tiny errors between them. Hence you should never ever check if they're equal. Instead, you should check if two numbers are equal by a tiny threshold.
 
 Some languages' test frameworks have the corresponding test functions to do this, e.g JavaScript's `Test.assertApproxEquals`. You should really [[consult the testing framework|Languages-and-Test-Frameworks]] for your language, or roll one yourself. The logic is roughly as:
 
