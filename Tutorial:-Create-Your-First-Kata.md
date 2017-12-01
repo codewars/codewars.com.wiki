@@ -190,20 +190,26 @@ Quoting power user @JohanWiltink's comment on one of the beta katas:
 ## Write good tests, and utilize both fixed and random test cases
 While the old katas are usually lazy and only has a few tests, nowadays if you try to pull off the same trick you'll instantly get yelled at with all the `Needs random tests!!!!!11!1` and your satisfaction rating plummets to 0%.
 
+The key thing about tests is that a test should perform two things:
+1. Accept all conforming solutions
+2. Reject all non-conforming solutions
+
+Some people might think that only point 1 is necessary, which is obviously untrue: test that accepts **everything** is pointless. Good tests will let the correct solutions, *and only* the correct solutions, to pass.
+
 For normal katas, a good set of tests should cover all these aspects:
 - Test basic functionality
 - Has full coverage (if that's impossible, at least have decent coverage)
 - Covers edge cases thoroughly
-- Randomized so pattern-matching against the tests are impossible
+- Randomized tests to probe user solution with random samples (and so that pattern-matching against the tests are impossible)
 - Stress/performance/code characteristic tests if needed
 
-The first three should be put into fixed tests. The fourth item should be put into random tests. The last item should be put in isolation, though it is optional.
+The first three should be put into fixed tests. The fourth item should be put into random tests. Ideally the last item would be in isolation, or covered by random tests. The last item is optional.
 
 ### An additional note on sample tests
 
-Sample tests are not required in general, but you should provide sample test cases. These are the starter test cases that users will see when they load the kata.
+Sample tests are not required in general, but you should provide sample test cases. These are some basic test cases that users will see when they load the kata.
 
-You can include a few tests to get someone started, though of course if you're lazy you can just copy static test cases from the actual tests over. Just don't copy your reference solution there as well. 
+You can include a few tests to get someone started, though of course if you're lazy you can just copy the fixed test cases from the actual tests over there. Just don't copy your reference solution there as well. 
 
 Unless you intend the users to write tests themselves, or such is not applicable for your kata (Example: [Diffuse the bombs](https://www.codewars.com/kata/diffuse-the-bombs/)), it's usually considered a good practice to provide example test cases to the users.
 
@@ -213,12 +219,29 @@ Unless you intend the users to write tests themselves, or such is not applicable
 
 ###### (Source: [xkcd](https://xkcd.com/221/))
 
-Random test cases are test cases that cannot be predicted. Most kata have them (except for the really old ones) and they are usually in addition to some static tests. Using both static and random test cases with make it both easy for warriors to see what they are supposed to do, as well as make it impossible to write a solution that just pattern match the inputs (i.e return hard-coded outputs depending on a fixed set of inputs). 
+Random test cases are test cases that cannot be predicted. Most kata have them (except for the really old ones) and they are usually in addition to some static tests. Using both static and random test cases with make it both easy for warriors to see what they are supposed to do, as well as make it impossible to write a solution that just pattern match the inputs (i.e return hard-coded outputs depending on a fixed set of inputs). Random tests are also good at finding edge cases.
+
+### Points that floats around
+
+If your test involves comparing two floating point numbers, note that due to the nature of floating point numbers, different arithmetic expressions will generally incur tiny errors in the result. Hence you should never ever check if they're equal. Instead, you should check if two numbers are equal by a tiny threshold.
+
+Some languages' test frameworks have the corresponding test functions to do this, e.g JavaScript's `Test.assertApproxEquals`. You should really [[consult the testing framework|Languages-and-Test-Frameworks]] for your language, or roll one yourself. The logic is roughly as:
+
+```
+Suppose we already have the expected and actual value, and the threshold.
+
+if abs(expected) <= threshold: then we check abs(expected - actual) < threshold
+else: we check abs((expected - actual) / expected) < threshold
+
+(abs is the absolute value function).
+```
+
+The threshold is usually around `1e-10` to `1e-12`, though depending on the situation at hand this can easily go up to `1e-4`, especially for numerical computation tasks.
 
 ### Test feedback
 
 Remember: just like in real life, if we failed a test, we want to know:
-- what input failed
+- what was the input
 - expected and actual result
 
 So unless revealing the expected result would spoil the kata, you should not hide them. [[Consult the testing framework|Languages-and-Test-Frameworks]] and pick the best method for your tests. (Protip: `expect` is almost never the best pick.)
