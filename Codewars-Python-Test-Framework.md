@@ -80,7 +80,17 @@ Leads to:
 1. Even if not absolutely necessary, it's a good idea to wrap your random tests and the related methods in a function and then call to this function to execute them. This way:
    - it's more difficult for a cheater to access to them
    - it avoid scopes problem (see below)
-1. Do __NEVER__ put you internal solution in the preloaded part or objects/structure that contain critical information about it!
+```python
+def random_tests():
+    """
+    Put all the stuff the you need and that the warrior shouldn't have access to here:
+    import, constants, classes, functions, assertions, ... 
+    ...
+    """
+
+random_tests()   # This will execute your random tests
+```
+7. Do __NEVER__ put you internal solution in the preloaded part or objects/structure that contain critical information about it!
 
 ### Scopes problems and usual mistakes
 
