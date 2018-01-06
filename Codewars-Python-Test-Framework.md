@@ -8,29 +8,32 @@ print("<COMPLETEDIN::>")
 print("<COMPLETEDIN::>")
 ```
 
-### Assertions
+### Available assertions
 
-**TODO Improve the descriptions while keeping them simple.**
-
+#### `test.assert_equals(actual, expected)`
 #### `test.assert_equals(actual, expected, message)`
-Checks that the actual value equals the expected value.
+* Checks that the actual value equals the expected value.
 
+#### `test.assert_not_equals(actual, unexpected)`
 #### `test.assert_not_equals(actual, unexpected, message)`
-Checks that the actual value does not equal the expected value.
+* Checks that the actual value does not equal the expected value.
 
 #### `test.expect_error(message, function)`
-Checks that `function` throws`.
+* Checks that `function` throws something.
 
+#### `test.expect(passed)`
 #### `test.expect(passed, message)`
 #### `test.expect(passed, message, allow_raise=True)`
 #### `test.expect(passed, allow_raise=True)`
-Checks that `passed` is truthy. Note that the test suite will continue its execution if the keyword `allow_raise` isn't manually set to `True`.
+* Checks that `passed` is truthy. Note that the test suite will continue its execution if the keyword `allow_raise` isn't manually set to `True`.
+* You should absolutely avoid the call toe `test.expect` without the message argument because it won't give any feedback about the reason why the assertion failed.
+* So, provide an useful `message`!
 
-### The `print("<COMPLETEDIN::>")` element:
+### The `print("<COMPLETEDIN::>")` things:
 
 In Python, the `Test.describe` and `Test.it` will concatenate themselves if you do not use this element to close the blocks. Note that the statement will not show up in the console.
 
-```
+```python
 Test.describe("1")
 Test.it("A")
 Test.describe("2")
@@ -64,4 +67,41 @@ Leads to:
 2
   B
   C
+```
+
+### Test suite good practices
+
+
+1. Fixed tests first.
+1. Use all your `example tests` at the beginning of the `test cases`.
+1. Create enough fixed tests so that it would be "more boring" to store/hardcode their results than to implement the needed code.
+1. Implement random tests
+1. Never define utility methods (such as your internal solution!) at the beginning of the test cases: this way it's easy for the warrior to find it and to use it to complete your kata without implementing anything.
+1. Even if not absolutely necessary, it's a good idea to wrap your random tests and the related methods in a function and then call to this function to execute them. This way:
+   - it's more difficult for a cheater to access to them
+   - it avoid scopes problem (see below)
+1. Do __NEVER__ put you internal solution in the preloaded part or objects/structure that contain critical information about it!
+
+### Scopes problems and usual mistakes
+
+Be aware that when the test suite is executed, all the preloaded part, the warrior's code and the test cases are merged together (in this order) before execution. So a global scope exists with several possible troubles:
+* Check that you didn't forget the imports needed for the internal solution in the test cases: they are already present in your own solution so your test suite in the edit panel will work even if your forget those in the test cases.
+* Do not use too simple names for your variables/methods that are defined in the global scope: `is_prime` as an utility method is the worst choice you could make because it has 90% chances to override the one of the warrior! => `is_prime_34s35fh3s5g42dfhg` is better. Same for simple variables of course (`x` => bad!). Using a wrapper function is especially useful to get rid of this kind of problem.
+* Last but not least, think about the problems that could appear when a warrior is mutating your input during the random tests (if you pass lists, dictionaries,...). Two ways to avoid problems:
+  - compute the expected result first, before passing the input to the warrior
+  - or pass a copy (deepcopy if needed) of the input to the warrior
+
+```python
+test.assert_equals(user_func(input), ref_func(input))    =>   very bad!!
+```
+```python
+test.assert_equals(user_func(input[:]), ref_func(input))    =>   OK for list of depth one only (input = [1,2,3])
+```
+```python
+from copy import deepcopy
+test.assert_equals(deepcopy(user_func(input)), ref_func(input))    =>   OK whatever the input is (almost)
+```
+```python
+expected = ref_func(input)
+test.assert_equals(user_func(input), expected)    =>   OK ! (unless your internal solution mutate the input!)
 ```
