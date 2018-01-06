@@ -26,7 +26,7 @@ print("<COMPLETEDIN::>")
 #### `test.expect(passed, message, allow_raise=True)`
 #### `test.expect(passed, allow_raise=True)`
 * Checks that `passed` is truthy. Note that the test suite will continue its execution if the keyword `allow_raise` isn't manually set to `True`.
-* You should absolutely avoid the call toe `test.expect` without the message argument because it won't give any feedback about the reason why the assertion failed.
+* You should absolutely avoid the call to `test.expect` without the message argument because it won't give any feedback about the reason why the assertion failed.
 * So, provide an useful `message`!
 
 ### The `print("<COMPLETEDIN::>")` things:
