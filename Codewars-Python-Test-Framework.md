@@ -29,48 +29,8 @@ print("<COMPLETEDIN::>")
 * You should absolutely avoid the call to `test.expect` without the message argument because it won't give any feedback about the reason why the assertion failed.
 * So, provide an useful `message`!
 
-### The `print("<COMPLETEDIN::>")` things:
-
-In Python, the `Test.describe` and `Test.it` will concatenate themselves if you do not use this element to close the blocks. Note that the statement will not show up in the console.
-
-```python
-Test.describe("1")
-Test.it("A")
-Test.describe("2")
-Test.it("B")
-Test.it("C")
-
-Leads to:
-
-1
-  A
-    2
-      B
-      C
-
-
-Test.describe("1")
-Test.it("A")
-print("<COMPLETEDIN::>")          #  <-  close it
-print("<COMPLETEDIN::>")          #  <-  close describe
-Test.describe("2")
-Test.it("B")
-print("<COMPLETEDIN::>")          #  <-  close it
-Test.it("C")
-print("<COMPLETEDIN::>")          #  <-  close it
-print("<COMPLETEDIN::>")          #  <-  close describe
-
-Leads to:
-
-1
-  A
-2
-  B
-  C
-```
 
 ### Test suite good practices
-
 
 1. Fixed tests first.
 1. Use all your `example tests` at the beginning of the `test cases`.
@@ -114,4 +74,49 @@ test.assert_equals(deepcopy(user_func(input)), ref_func(input))    =>   OK whate
 ```python
 expected = ref_func(input)
 test.assert_equals(user_func(input), expected)    =>   OK ! (unless your internal solution mutate the input!)
+```
+
+
+
+### `Test.describe`, `Test.it` and the `print("<COMPLETEDIN::>")` things:
+
+The `Test.describe` and `Test.it` blocks allow you to structure your test suite.
+Note that the statements in `Test.it` wont show up in the console if they are not followed by an assertion test at any point.
+
+In Python, the `Test.describe` and `Test.it` will concatenate themselves if you do not use this element to close the blocks. Note that the statement will not show up in the console.
+
+```python
+Test.describe("1")
+Test.it("A")
+Test.describe("2")
+Test.it("B")
+Test.it("C")
+
+Leads to:
+
+1
+  A
+    2
+      B
+      C
+
+
+Test.describe("1")
+Test.it("A")
+print("<COMPLETEDIN::>")          #  <-  close it
+print("<COMPLETEDIN::>")          #  <-  close describe
+Test.describe("2")
+Test.it("B")
+print("<COMPLETEDIN::>")          #  <-  close it
+Test.it("C")
+print("<COMPLETEDIN::>")          #  <-  close it
+print("<COMPLETEDIN::>")          #  <-  close describe
+
+Leads to:
+
+1
+  A
+2
+  B
+  C
 ```
