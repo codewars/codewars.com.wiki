@@ -48,14 +48,14 @@ Leads to:
 
 Test.describe("1")
 Test.it("A")
-print("<COMPLETEDIN::>")
-print("<COMPLETEDIN::>")
+print("<COMPLETEDIN::>")          #  <-  close it
+print("<COMPLETEDIN::>")          #  <-  close describe
 Test.describe("2")
 Test.it("B")
-print("<COMPLETEDIN::>")
+print("<COMPLETEDIN::>")          #  <-  close it
 Test.it("C")
-print("<COMPLETEDIN::>")
-print("<COMPLETEDIN::>")
+print("<COMPLETEDIN::>")          #  <-  close it
+print("<COMPLETEDIN::>")          #  <-  close describe
 
 Leads to:
 
