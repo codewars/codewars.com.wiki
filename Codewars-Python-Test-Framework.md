@@ -62,18 +62,22 @@ Be aware that when the test suite is executed, all the preloaded part, the warri
   - or pass a copy of the input to the warrior (use `copy.deepcopy` if needed)
 
 ```python
-test.assert_equals(user_func(input), ref_func(input))    =>   very bad!! (user_func(input) is executed before your internal solution)
+test.assert_equals(user_func(input), ref_func(input))
+    =>   very bad!! (user_func(input) is executed before your internal solution)
 ```
 ```python
-test.assert_equals(user_func(input[:]), ref_func(input))    =>   OK for list of depth one only (input = [1,2,3])
+test.assert_equals(user_func(input[:]), ref_func(input))
+    =>   OK for list of depth one only (input = [1,2,3])
 ```
 ```python
 from copy import deepcopy
-test.assert_equals(deepcopy(user_func(input)), ref_func(input))    =>   OK whatever the input is (almost)
+test.assert_equals(deepcopy(user_func(input)), ref_func(input))
+    =>   OK whatever the input is (almost)
 ```
 ```python
 expected = ref_func(input)
-test.assert_equals(user_func(input), expected)    =>   OK ! (unless your internal solution mutate the input!)
+test.assert_equals(user_func(input), expected)
+    =>   OK ! (unless your internal solution mutate the input!)
 ```
 
 
