@@ -39,7 +39,7 @@ print("<COMPLETEDIN::>")
 1. Never define utility methods (such as your internal solution!) at the beginning of the test cases: this way it's easy for the warrior to find it and to use it to complete your kata without implementing anything.
 1. Even if not absolutely necessary, it's a good idea to wrap your random tests and the related methods in a function and then call to this function to execute them. This way:
    - it's more difficult for a cheater to access to them
-   - it avoid scopes problem (see below)
+   - it may avoid some scope problems (see below)
 ```python
 def random_tests():
     """
@@ -50,12 +50,13 @@ def random_tests():
 
 random_tests()   # This will execute your random tests
 ```
-7. Do __NEVER__ put your internal solution or objects/structures that contain critical information about it in the preloaded part!
+7. Do __NEVER__ put your internal solution or objects/structures that contain critical information about it in the preloaded part! (all the things in there are completely accessible to the warriors)
 
-### Scopes problems and usual mistakes
+### Scope problems and usual mistakes
 
 Be aware that when the test suite is executed, all the preloaded part, the warrior's code and the test cases/sample tests are merged together before their execution. So a global scope exists, which may lead to possible troubles:
-* Check that you didn't forget the imports needed for the internal solution in the test cases: they are already present in your own solution so your test suite in the edit panel will work even if your forget those in the test cases.
+* Check that you didn't forget the imports needed for the internal solution in the test cases: they are already in your own solution so your test suite will work even if your forget those in the test cases. 
+But if a warrior do not use the same imports, the test suite will fail.
 * Do not use too simple names for your variables/methods that are defined in the global scope: `is_prime` as an utility method is the worst choice you could make because it has 90% chances to override the one of the warrior! => `is_prime_34s35fh3s5g42dfhg` is better. Same for simple variables of course (`x` => bad!). Using a wrapper function is especially efficient to get rid of this kind of problems.
 * Last but not least, think about the problems that could appear when a warrior is mutating your input during the random tests (if you pass lists, dictionaries,...). Two ways to avoid problems:
   - compute the expected result first, before passing the input to the warrior
@@ -84,7 +85,7 @@ test.assert_equals(user_func(input), expected)
 
 ### `Test.describe`, `Test.it` and the `print("<COMPLETEDIN::>")` things:
 
-The `Test.describe` and `Test.it` blocks allow you to structure your test suite.
+The `Test.describe` and `Test.it` blocks allow you to structure the display of your test suite.
 Note that the statements in `Test.it` wont show up in the console if they are not followed by an assertion test at any point.
 
 In Python, the `Test.describe` and `Test.it` will concatenate themselves if you do not use `print("<COMPLETEDIN::>")` to close each block. Note that the statement will not show up in the console.
