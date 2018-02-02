@@ -19,7 +19,7 @@ it's ready for the final step to come out of beta.
 At this point a moderator will review it to make sure all this criteria has been met,
 and release it as an official kata onto the site!
 
-As you get more katas approved, you'll become established as an experiences kata maker, and less votes will be needed for future katas to be approved.
+As you get more katas approved, you'll become established as an experienced kata maker, and less votes will be needed for future katas to be approved.
 
 The following table lists the requirements for a beta kata to be able to be approved:
 
