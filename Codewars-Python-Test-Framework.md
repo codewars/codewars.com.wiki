@@ -43,7 +43,7 @@ print("<COMPLETEDIN::>")
 ```python
 def random_tests():
     """
-    Put here all the stuff the you need the warrior shouldn't have access to:
+    Put here all the stuff you need and that the warrior shouldn't have access to:
     import, constants, classes, functions, assertions, ... 
     ...
     """
