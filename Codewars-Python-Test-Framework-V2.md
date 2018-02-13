@@ -84,6 +84,15 @@ def some_function():
 
 Runs the function within the time limit. Generates a failed assertion when the function fails to complete in time, and its execution is terminated immediately. The time limit (in seconds) can be a float.
 
+## Unicode Print Utility
+
+```python
+test.uni_print(*args, sep=' ', end='\n', file=sys.stdout)
+test.uni_print(u'any string containing unicode')
+```
+
+The default `print` throws `UnicodeEncodeError` when you try to print a Unicode character out of ASCII. This utility function is the same as Python 3's `print`, but displays the Unicode characters correctly. Internally, this function encodes Unicode chars in the form `&#12345;`, which in turn is rendered into the original char on a browser.
+
 # Test Suite Best Practices
 
 ## Example Test Fixture
