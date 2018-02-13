@@ -60,6 +60,7 @@
 - csv
 - deepcopy
 - escape-html
+- enzyme
 - event-stream
 - expect
 - express
