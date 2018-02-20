@@ -211,7 +211,7 @@ Sample tests are not required in general, but you should provide sample test cas
 
 You can include a few tests to get someone started, though of course if you're lazy you can just copy the fixed test cases from the actual tests over there. Just don't copy your reference solution there as well. 
 
-Unless you intend the users to write tests themselves, or such is not applicable for your kata (Example: [Diffuse the bombs](https://www.codewars.com/kata/diffuse-the-bombs/)), it's usually considered a good practice to provide example test cases to the users.
+Unless you intend the users to write tests themselves, or such is not applicable for your kata (Example: [Defuse the bombs](https://www.codewars.com/kata/defuse-the-bombs/)), it's usually considered a good practice to provide example test cases to the users.
 
 ### An additional note on random tests
 
