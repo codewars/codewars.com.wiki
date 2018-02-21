@@ -36,6 +36,8 @@ Codewars is a site where programmers can train on their programming skills and a
 
 Apart from exceptional circumstances (such as golfing Kata where coding best practices are irrelevant), each and every Kata you author should observe and follow the conventions set forth by the programming language(s) you are authoring your Kata in.  This is to ensure that those solving your Kata will become familiar with the conventions of the selected language and in turn follow them in the workplace as well.  It is a known fact that programmers who often fail to observe such conventions in their real-world project(s) are often seen by employers as less skilled and unsuitable for work in a team environment.  Therefore, if your Kata fails to observe such conventions, it is *perfectly acceptable* for others to raise one or more Issues on your Kata and it is **your responsibility** to address them thoroughly (either by editing the Kata to follow such conventions or provide a *good* explanation as to why such convention should not be followed in your case) before resolving the Issue report.
 
+*N.B. Language conventions are in no way limited to naming conventions; obvious anti-patterns can also be considered to be violation of convention.  For example, in a language like TypeScript where simple standalone functions can be easily (and are often so) defined, requiring the solver to wrap a single function as a static method in a class which is never instantiated is an obvious violation of convention.*
+
 ## Simplicity
 
 A good kata should be as simple as possible. Even though there are no hard and fast rules for ensuring simplicity, the following is recommended:
