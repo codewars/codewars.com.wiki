@@ -25,6 +25,17 @@ There are many standard exercises in programming that are well represented on Co
 
 When working on a kata, make sure to check that it has not been done already. Every new kata should ideally teach something different.
 
+## Follow Established Conventions
+
+Codewars is a site where programmers can train on their programming skills and apply them to the workplace in turn.  In the workplace, developers follow a large number (and variety) of conventions which are best understood as a set of "soft" rules that everyone follows to enhance communication within the developer community and make code more easy to read, understand and maintain.  For example, many programming languages each have their own naming conventions which when followed results in neat and easier-to-read code:
+
+- Class names use `PascalCase` in almost all programming languages
+- Identifier names in C/C++, Python and Ruby (and probably many other languages) are *always* in `snake_case`
+- Identifier names in JavaScript, Java and Haskell (for example) are *always* in `camelCase`
+- Identifier names in C# is *always* in `PascalCase`
+
+Apart from exceptional circumstances (such as golfing Kata where coding best practices are irrelevant), each and every Kata you author should observe and follow the conventions set forth by the programming language(s) you are authoring your Kata in.  This is to ensure that those solving your Kata will become familiar with the conventions of the selected language and in turn follow them in the workplace as well.  It is a known fact that programmers who often fail to observe such conventions in their real-world project(s) are often seen by employers as less skilled as less able to work in a team environment.  Therefore, if your Kata fails to observe such conventions, it is *perfectly acceptable* for others to raise one or more Issues on your Kata and it is **your responsibility** to address them thoroughly (either by editing the Kata to follow such conventions or provide a *good* explanation as to why such convention should not be followed in your case) before resolving the Issue report.
+
 ## Simplicity
 
 A good kata should be as simple as possible. Even though there are no hard and fast rules for ensuring simplicity, the following is recommended:
