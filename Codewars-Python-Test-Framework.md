@@ -55,7 +55,7 @@ random_tests()   # This will execute your random tests
 ### Scope problems and usual mistakes
 
 Be aware that when the test suite is executed, all the preloaded part, the warrior's code and the test cases/sample tests are merged together before their execution. So a global scope exists, which may lead to possible troubles:
-* Check that you didn't forget the imports needed for the internal solution in the test cases: they are already in your own solution so your test suite will work even if your forget those in the test cases. 
+* Check that you didn't forget the imports needed for the internal solution in the test cases: they are already in your own solution so your test suite will work even if you forget those in the test cases. 
 But if a warrior do not use the same imports, the test suite will fail.
 * Do not use too much simple names for your variables/methods that are defined in the global scope: `is_prime` as an utility method is the worst choice you could make because it has 90% chances to override the one of the warrior! => `is_prime_34s35fh3s5g42dfhg` is better. Same for simple variables of course (`x` => bad!). Using a wrapper function is especially efficient to get rid of this kind of problems.
 * Last but not least, think about the problems that could appear when a warrior is mutating your input during the random tests (if you pass lists, dictionaries,...). Two ways to avoid problems:
