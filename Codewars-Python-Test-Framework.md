@@ -64,22 +64,22 @@ But if a warrior do not use the same imports, the test suite will fail.
 
 ```python
 test.assert_equals(user_func(input), ref_func(input))
-    =>   very bad!! (user_func(input) is executed before your internal solution)
 ```
+=>   very bad!! (user_func(input) is executed before your internal solution)
 ```python
 test.assert_equals(user_func(input[:]), ref_func(input))
-    =>   OK for list of depth one only (input = [1,2,3])
 ```
+=>   OK for list of depth one only (input = [1,2,3])
 ```python
 from copy import deepcopy
 test.assert_equals(deepcopy(user_func(input)), ref_func(input))
-    =>   OK whatever the input is (almost)
 ```
+=>   OK whatever the input is (almost)
 ```python
 expected = ref_func(input)
 test.assert_equals(user_func(input), expected)
-    =>   OK ! (unless your internal solution mutate the input!)
 ```
+=>   OK ! (unless your internal solution mutate the input!)
 
 
 
