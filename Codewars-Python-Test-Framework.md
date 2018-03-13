@@ -72,7 +72,7 @@ test.assert_equals(user_func(input[:]), ref_func(input))
 =>   OK for list of depth one only (input = [1,2,3])
 ```python
 from copy import deepcopy
-test.assert_equals(deepcopy(user_func(input)), ref_func(input))
+test.assert_equals(user_func(deepcopy(input)), ref_func(input))
 ```
 =>   OK whatever the input is (almost)
 ```python
