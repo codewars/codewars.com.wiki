@@ -91,7 +91,7 @@
 - quixote
 - ramda
 - react
-- react-addon-test-utils
+- react-addons-test-utils
 - react-dom
 - react-redux
 - redis
