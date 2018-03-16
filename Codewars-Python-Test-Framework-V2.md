@@ -93,7 +93,7 @@ test.uni_print(u'any string containing unicode')
 
 ~~The default `print` throws `UnicodeEncodeError` when you try to print a Unicode character out of ASCII. This utility function is the same as Python 3's `print`, but displays the Unicode characters correctly. Internally, this function encodes Unicode chars in the form `&#12345;`, which in turn is rendered into the original char on a browser.~~
 
-On the new framework, you can both include and print Unicode characters freely, which is done via environment variables. This utility function will be removed in the future.
+On the new framework, you can both include and print Unicode characters freely (e.g. `print('가나다')` prints out `가나다` correctly without error), which is done via environment variables. This utility function will be removed in the future.
 
 # Test Suite Best Practices
 
