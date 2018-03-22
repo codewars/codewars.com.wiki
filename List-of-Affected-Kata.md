@@ -3,10 +3,14 @@ This page lists kata affected by [the changes in the new runner](https://github.
 ## Python
 
 The following are affected by the change to avoid concatenation.
+
 Main causes are:
-- using variables with leading underscore
+- using variables with leading underscore across boundaries
+  - using `_foo` declared in preloaded from test
 - using global variables declared in test from setup or solution
-- solution missing import statement (using the import statement in tests)
+  - globals in preloaded are accessible from solution and tests, globals in solution are accessible from tests, but hot the other way around
+- solution missing import statement
+  - worked when concatenated because the test contains required import statements
 
 ---
 
