@@ -188,7 +188,7 @@ Main causes are:
 - [ ] [Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)
   - NameError: name 'string' is not defined
 - [ ] [Return 1, 2, 3 randomly](https://codewars.com/kata/593e84f16e836ca9a9000054)
-  - ImportError: from-import-* object has no __dict__ and no __all__
+  - `ImportError: from-import-* object has no __dict__ and no __all__`
   - don't disable import
 - [ ] [Simple  division](https://codewars.com/kata/59ec2d112332430ce9000005)
   - NameError: name 'gcd' is not defined
