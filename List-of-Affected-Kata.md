@@ -217,3 +217,42 @@ The following 4 kata needs to be updated.
 - [ ] [Square into Squares. Protect trees!](https://codewars.com/kata/54eb33e5bc1a25440d000891)
 - [ ] [Two fighters, one winner.](https://codewars.com/kata/577bd8d4ae2807c64b00045b)
 
+
+## JavaScript
+
+The following emits wanings. Should be fixed by following the warning message.
+
+- [ ] [Help Mr... Dr. Strange to bargain!](https://codewars.com/kata/58278683932d0cb06000008f)
+  - `(node:1) DeprecationWarning: 'GLOBAL' is deprecated, use 'global'`
+- [ ] [Image Processing](https://codewars.com/kata/5239078120eeabe18f0000da)
+  - `(node:1) DeprecationWarning: 'GLOBAL' is deprecated, use 'global'`
+
+
+## Rust
+
+The following emits wanings. Should be fixed by following the warning message.
+
+- [ ] [Easy Cyclist's Training](https://codewars.com/kata/5879f95892074d769f000272)
+  - `warning: unreachable expression`
+- [ ] [Getting along with Integer Partitions](https://codewars.com/kata/55cf3b567fc0e02b0b00000b)
+  - `warning: variable does not need to be mutable`
+- [ ] [String destroyer (plus extra credit)](https://codewars.com/kata/5872637c2eefcb1216000081)
+  - `warning: variable does not need to be mutable`
+- [ ] [Tiny Three-Pass Compiler](https://codewars.com/kata/5265b0885fda8eac5900093b)
+  - `warning: variable does not need to be mutable`
+
+## Haskell
+
+The following emits wanings. Should be fixed by following the warning message.
+
+- [ ] [Wind component calculation](https://codewars.com/kata/542c1a6b25808b0e2600017c)
+  - Module `Test.Hspec.HUnit' is deprecated	use "Test.Hspec.Contrib.HUnit"
+
+## Swift
+
+The following emits wanings. Should be fixed by following the warning message.
+
+- [ ] [Assembler interpreter (part II)](https://codewars.com/kata/58e61f3d8ff24f774400002c)
+  - `main.swift:21:17: warning: result of operator '+' is unused`
+- [ ] [Basic Encryption](https://codewars.com/kata/5862fb364f7ab46270000078)
+  - `main.swift:38:13: warning: immutable value 'i' was never used; consider replacing with '_' or removing it`
