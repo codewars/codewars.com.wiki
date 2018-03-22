@@ -44,3 +44,4 @@ The following languages are supported. Click on one to learn more about the envi
 - [Julia](https://github.com/Codewars/codewars.com/wiki/Language-Julia)
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
 - [NASM](https://github.com/Codewars/codewars.com/wiki/Language-NASM)
+- [Fortran](https://github.com/Codewars/codewars.com/wiki/Language-Fortran)
