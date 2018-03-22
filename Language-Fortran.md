@@ -32,6 +32,21 @@ end program
 
 Module names can be anything valid. Preloaded can be used to add another module.
 
+Using `describe` and `it`:
+```fortran
+program TestCases
+  use CW2
+  use Solution
+  implicit none
+  call describe("add")
+    call it("adds integers")
+      call assertEquals(add(1, 1), 2)
+    call endContext()
+  call endContext()
+end program
+```
+
+
 ### Timeout
 12 seconds
 
