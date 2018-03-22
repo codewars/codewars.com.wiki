@@ -6,7 +6,7 @@ Fortran 95
 
 ### Test Frameworks
 
-[CW2](https://github.com/DonaldKellett/fortran-kata)
+[CW2](https://github.com/DonaldKellett/fortran-kata/blob/master/documentation/fortran.md)
 
 ```fortran
 module Solution
