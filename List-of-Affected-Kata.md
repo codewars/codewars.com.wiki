@@ -17,7 +17,7 @@ Main causes are:
   - NameError: global name 'get_socks' is not defined (setup.py)
   - don't reference solution code from setup. make the utility function take as argument
 - [ ] [Algebraic string](https://codewars.com/kata/5759513c94aba6a30900094d)
-  - NameError: name '__randexp__' is not defined
+  - `NameError: name '__randexp__' is not defined`
   - change to `randexp__`
 - [ ] [Array element parity](https://codewars.com/kata/5a092d9e46d843b9db000064)
   - NameError: name 'math' is not defined
@@ -86,7 +86,7 @@ Main causes are:
   - NameError: name 'random' is not defined
   - add imports
 - [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
-  - NameError: name '__CALLS__' is not defined
+  - `NameError: name '__CALLS__' is not defined`
 - [ ] [Find a Bunch of Common Elements of Two Lists in a Certain Range](https://codewars.com/kata/58161c5ac7e37d17fc00002f)
   - NameError: global name 'rng' is not defined
 - [ ] [Find the missed number](https://codewars.com/kata/5a1d86dbba2a142e040000ee)
@@ -201,11 +201,11 @@ Main causes are:
 - [ ] [Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)
   - NameError: name 'quadratic_formula' is not defined
 - [ ] [To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)
-  - NameError: name '__BF__' is not defined
+  - `NameError: name '__BF__' is not defined`
 - [ ] [Triangle type](https://codewars.com/kata/53907ac3cd51b69f790006c5)
-  - NameError: name '__tt__' is not defined
+  - `NameError: name '__tt__' is not defined`
 - [ ] [What is my name score? #1](https://codewars.com/kata/576a29ab726f4bba4b000bb1)
-  - NameError: name 'alpha' is not defined
+  - `NameError: name 'alpha' is not defined`
 
 ## Clojure
 
