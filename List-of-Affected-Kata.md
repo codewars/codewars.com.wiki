@@ -29,10 +29,10 @@ Main causes are:
 - [ ] [Bin to Hex and back](https://codewars.com/kata/55d1b0782aa1152115000037)
   - preloaded disables import so cw-2.py is not imported
   - Test contents of /workspace/solution.txt instead
-- [ ] [CIS 122  #2 Simple Input](https://codewars.com/kata/55ceadf20f7ff25be1000026)
+- [ ] ~~[CIS 122  #2 Simple Input](https://codewars.com/kata/55ceadf20f7ff25be1000026)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [CIS 122 #1 Simple Printing](https://codewars.com/kata/55cd156ead636caae3000099)
+- [ ] ~~[CIS 122 #1 Simple Printing](https://codewars.com/kata/55cd156ead636caae3000099)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
 - [ ] [CIS 122 #10 Object Properties](https://codewars.com/kata/55f5de649371ec7f80000063)
