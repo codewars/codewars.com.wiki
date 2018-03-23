@@ -14,7 +14,7 @@ Main causes are:
 
 ---
 
-- [ ] [15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)
+- [ ] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
   - NameError: name '_time_start' is not defined
   - Change to `time_start_`
 - [ ] [80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)
@@ -108,9 +108,9 @@ Main causes are:
   - NameError: name 'GuessWho2' is not defined
 - [ ] [Implement Classes by using Functions](https://codewars.com/kata/59a6f0d3589d2a112700000e)
   - NameError: name '_class' is not defined
-- [ ] [Insane Circular Limited Sums](https://codewars.com/kata/59953009d65a278783000062)
+- [ ] ~~[Insane Circular Limited Sums](https://codewars.com/kata/59953009d65a278783000062)~~ **Resolved**
   - NameError: name 'max_fn' is not defined
-- [ ] [Insane Permutation Promenade (from AoC 2017 Day 16)](https://codewars.com/kata/5a45edc4d39ec5632000003f)
+- [ ] [Insane Permutation Promenade (from AoC 2017 Day 16)](https://codewars.com/kata/5a45edc4d39ec5632000003f) **In progress**
   - test.it_end() AttributeError: 'module' object has no attribute 'it_end'
   - Remove calls to this method
 - [ ] [Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)
