@@ -110,7 +110,7 @@ Main causes are:
   - NameError: name '_class' is not defined
 - [ ] ~~[Insane Circular Limited Sums](https://codewars.com/kata/59953009d65a278783000062)~~ **Resolved**
   - NameError: name 'max_fn' is not defined
-- [ ] [Insane Permutation Promenade (from AoC 2017 Day 16)](https://codewars.com/kata/5a45edc4d39ec5632000003f) **In progress**
+- [ ] ~~[Insane Permutation Promenade (from AoC 2017 Day 16)](https://codewars.com/kata/5a45edc4d39ec5632000003f)~~ **Resolved**
   - test.it_end() AttributeError: 'module' object has no attribute 'it_end'
   - Remove calls to this method
 - [ ] [Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)
@@ -191,9 +191,9 @@ Main causes are:
   - ImportError: import of 'sys' halted; None in sys.modules
 - [ ] [Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)
   - NameError: name 'string' is not defined
-- [ ] [Return 1, 2, 3 randomly](https://codewars.com/kata/593e84f16e836ca9a9000054)
+- [ ] ~~[Return 1, 2, 3 randomly](https://codewars.com/kata/593e84f16e836ca9a9000054)~~ **Resolved**
   - `ImportError: from-import-* object has no __dict__ and no __all__`
-  - don't disable import
+  - ~~don't disable import~~ Allow `cw-2`, `setup`, `solution` as exceptions
 - [ ] [Simple  division](https://codewars.com/kata/59ec2d112332430ce9000005)
   - NameError: name 'gcd' is not defined
 - [ ] [Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)
