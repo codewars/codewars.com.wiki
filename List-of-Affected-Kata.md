@@ -35,34 +35,35 @@ Main causes are:
 - [ ] ~~[CIS 122 #1 Simple Printing](https://codewars.com/kata/55cd156ead636caae3000099)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [CIS 122 #10 Object Properties](https://codewars.com/kata/55f5de649371ec7f80000063)
+- [ ] ~~[CIS 122 #10 Object Properties](https://codewars.com/kata/55f5de649371ec7f80000063)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [CIS 122 #11 Private Properties and Methods](https://codewars.com/kata/55f5f629704b7041b800001f)
+- [ ] ~~[CIS 122 #11 Private Properties and Methods](https://codewars.com/kata/55f5f629704b7041b800001f)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [CIS 122 #12 Constructors](https://codewars.com/kata/55f6200006a7c854a0000093)
+- [ ] ~~[CIS 122 #12 Constructors](https://codewars.com/kata/55f6200006a7c854a0000093)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [CIS 122 #3 Simple Operations](https://codewars.com/kata/55e2279fe6beae2d3700007b)
+- [ ] ~~[CIS 122 #3 Simple Operations](https://codewars.com/kata/55e2279fe6beae2d3700007b)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [CIS 122 #4 Modules and Parameters](https://codewars.com/kata/55e8ec4f6e59675b2f0000f7)
+- [ ] ~~[CIS 122 #4 Modules and Parameters](https://codewars.com/kata/55e8ec4f6e59675b2f0000f7)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [CIS 122 #5 Functions and Return Values](https://codewars.com/kata/55ea0bbbf6d229c1c90000ff)
+- [ ] ~~[CIS 122 #5 Functions and Return Values](https://codewars.com/kata/55ea0bbbf6d229c1c90000ff)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [CIS 122 #6 Selection](https://codewars.com/kata/55eb511767a9e66a5900005b)
+- [ ] ~~[CIS 122 #6 Selection](https://codewars.com/kata/55eb511767a9e66a5900005b)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [CIS 122 #7 Repetition](https://codewars.com/kata/55eba75a742310010400005f)
+- [ ] ~~[CIS 122 #7 Repetition](https://codewars.com/kata/55eba75a742310010400005f)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [CIS 122 #8 Input Validation](https://codewars.com/kata/55edf0b81cda99e1ea00007f)
+- [ ] ~~[CIS 122 #8 Input Validation](https://codewars.com/kata/55edf0b81cda99e1ea00007f)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [CIS 122 #9 Arrays](https://codewars.com/kata/55ee31aa0bfe247cbe000046)
+  - Also fixed another issue which made the kata unsolvable
+- [ ] ~~[CIS 122 #9 Arrays](https://codewars.com/kata/55ee31aa0bfe247cbe000046)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
 - [ ] [Coin Flipper](https://codewars.com/kata/5847359784f3e66bd700000b)
