@@ -26,9 +26,9 @@ Main causes are:
 - [ ] [Array element parity](https://codewars.com/kata/5a092d9e46d843b9db000064)
   - NameError: name 'math' is not defined
   - Add `import math` in solution.
-- [ ] [Bin to Hex and back](https://codewars.com/kata/55d1b0782aa1152115000037)
+- [ ] ~~[Bin to Hex and back](https://codewars.com/kata/55d1b0782aa1152115000037)~~ **Resolved**
   - preloaded disables import so cw-2.py is not imported
-  - Test contents of /workspace/solution.txt instead
+  - ~~Test contents of /workspace/solution.txt instead~~ disable import in a different way so `cw-2`, `solution`, `setup` can be imported as usual
 - [ ] ~~[CIS 122  #2 Simple Input](https://codewars.com/kata/55ceadf20f7ff25be1000026)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
@@ -188,7 +188,7 @@ Main causes are:
   - NameError: name 'wrap_mystery' is not defined
 - [ ] [Querysets](https://codewars.com/kata/572a03a8ca1f70a005000b84)
   - NameError: global name 'ResultSet' is not defined
-- [ ] [Quick sorting algorithm](https://codewars.com/kata/5a9fd22efd8c0610bd00019e)
+- [ ] ~~[Quick sorting algorithm](https://codewars.com/kata/5a9fd22efd8c0610bd00019e)~~ **Resolved**
   - ImportError: import of 'sys' halted; None in sys.modules
 - [ ] [Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)
   - NameError: name 'string' is not defined
