@@ -72,7 +72,7 @@ Main causes are:
 - [ ] [Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)
   - NameError: name 'log' is not defined
   - add import statements to solution
-- [ ] [Convert between radians and degrees](https://codewars.com/kata/544e2c60908f2da03600022a)
+- [ ] ~~[Convert between radians and degrees](https://codewars.com/kata/544e2c60908f2da03600022a)~~ **Resolved**
   - import is disabled so cw-2.py is not imported
 - [ ] [Count Connectivity Components](https://codewars.com/kata/5856f3ecf37aec45e6000091)
   - NameError: global name 'randrange' is not defined
