@@ -219,7 +219,7 @@ The following 4 kata needs to be updated.
 
 - [ ] [Batman Quotes](https://codewars.com/kata/551614eb77dd9ee37100003e)
 - [ ] [Parse HTML/CSS Colors](https://codewars.com/kata/58b57ae2724e3c63df000006)
-- [ ] [Square into Squares. Protect trees!](https://codewars.com/kata/54eb33e5bc1a25440d000891)
+- [ ] ~~[Square into Squares. Protect trees!](https://codewars.com/kata/54eb33e5bc1a25440d000891)~~ **Resolved**
 - [ ] [Two fighters, one winner.](https://codewars.com/kata/577bd8d4ae2807c64b00045b)
 
 
@@ -237,9 +237,9 @@ The following emits wanings. Should be fixed by following the warning message.
 
 The following emits wanings. Should be fixed by following the warning message.
 
-- [ ] [Easy Cyclist's Training](https://codewars.com/kata/5879f95892074d769f000272)
+- [ ] ~~[Easy Cyclist's Training](https://codewars.com/kata/5879f95892074d769f000272)~~ **Resolved**
   - `warning: unreachable expression`
-- [ ] [Getting along with Integer Partitions](https://codewars.com/kata/55cf3b567fc0e02b0b00000b)
+- [ ] ~~[Getting along with Integer Partitions](https://codewars.com/kata/55cf3b567fc0e02b0b00000b)~~ **Resolved**
   - `warning: variable does not need to be mutable`
 - [ ] [String destroyer (plus extra credit)](https://codewars.com/kata/5872637c2eefcb1216000081)
   - `warning: variable does not need to be mutable`
