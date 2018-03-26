@@ -79,7 +79,7 @@ Main causes are:
   - add imports
 - [ ] [Count the Domain Names](https://codewars.com/kata/595120ac5afb2e5c1d000001)
   - NameError: name '_' is not defined
-- [ ] [Create a House Cleaning Rota](https://codewars.com/kata/56c89644b2f1981874000046)
+- [ ] ~~[Create a House Cleaning Rota](https://codewars.com/kata/56c89644b2f1981874000046)~~ **Resolved**
   - NameError: global name 'rota' is not defined (setup.py)
   - Avoid using global name defined in solution/fixture
 - [ ] [Data mining #2](https://codewars.com/kata/591748b3f014a2593d0000d9)
