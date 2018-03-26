@@ -66,7 +66,7 @@ Main causes are:
 - [ ] ~~[CIS 122 #9 Arrays](https://codewars.com/kata/55ee31aa0bfe247cbe000046)~~ **Resolved**
   - NameError: name '_printOuts' is not defined
   - change to printOuts_
-- [ ] [Coin Flipper](https://codewars.com/kata/5847359784f3e66bd700000b)
+- [ ] ~~[Coin Flipper](https://codewars.com/kata/5847359784f3e66bd700000b)~~ **Retired**
   - NameError: name 'mat' is not defined
   - don't use global variable defined in fixture from setup
 - [ ] [Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)
