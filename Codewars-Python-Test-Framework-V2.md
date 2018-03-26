@@ -66,10 +66,24 @@ Checks if the passed value is truthy. This function can be helpful when you test
 ## Error Test
 
 ```python
-test.expect_error(message, function)
+test.expect_error(message, function, exception=Exception)
 ```
 
-Checks that function throws something. It does not matter which exception the function exactly throws.
+Checks that invoking `function` throws an exception of type `exception`.
+
+* `Exception` is a catch-all type. You can check *if a function throws anything* by calling without `exception` argument.
+* `exception` argument can be a tuple of multiple exception types. Throwing any one of the specified types will pass the test.
+
+Examples:
+
+```python
+# Raises Exception >> LookupError >> KeyError
+def f(): return {}[0]
+test.expect_error(msg, f) # Pass
+test.expect_error(msg, f, LookupError) # Pass
+test.expect_error(msg, f, OSError) # Fail
+test.expect_error(msg, f, (LookupError, OSError)) # Pass
+```
 
 # Utilities
 
