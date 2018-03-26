@@ -227,9 +227,9 @@ The following 4 kata needs to be updated.
 
 The following emits wanings. Should be fixed by following the warning message.
 
-- [ ] [Help Mr... Dr. Strange to bargain!](https://codewars.com/kata/58278683932d0cb06000008f)
+- [ ] ~~[Help Mr... Dr. Strange to bargain!](https://codewars.com/kata/58278683932d0cb06000008f)~~ **Resolved**
   - `(node:1) DeprecationWarning: 'GLOBAL' is deprecated, use 'global'`
-- [ ] [Image Processing](https://codewars.com/kata/5239078120eeabe18f0000da)
+- [ ] ~~[Image Processing](https://codewars.com/kata/5239078120eeabe18f0000da)~~ **Resolved**
   - `(node:1) DeprecationWarning: 'GLOBAL' is deprecated, use 'global'`
 
 
