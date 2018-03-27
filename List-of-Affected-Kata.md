@@ -125,10 +125,10 @@ Main causes are:
 - [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
   - NameError: name 'get_coordinates' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Alternating Split](https://codewars.com/kata/55dd5386575839a74f0000a9)
+- [ ] ~~[Linked Lists - Alternating Split](https://codewars.com/kata/55dd5386575839a74f0000a9)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Append](https://codewars.com/kata/55d17ddd6d7868493e000074)
+- [ ] ~~[Linked Lists - Append](https://codewars.com/kata/55d17ddd6d7868493e000074)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
 - [ ] [Linked Lists - Front Back Split](https://codewars.com/kata/55e1d2ba1a3229674d000037)
