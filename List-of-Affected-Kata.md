@@ -23,7 +23,7 @@ Main causes are:
 - [ ] [Algebraic string](https://codewars.com/kata/5759513c94aba6a30900094d)
   - `NameError: name '__randexp__' is not defined`
   - change to `randexp__`
-- [ ] [Array element parity](https://codewars.com/kata/5a092d9e46d843b9db000064)
+- [ ] ~~[Array element parity](https://codewars.com/kata/5a092d9e46d843b9db000064)~~ **Resolved**
   - NameError: name 'math' is not defined
   - Add `import math` in solution.
 - [ ] ~~[Bin to Hex and back](https://codewars.com/kata/55d1b0782aa1152115000037)~~ **Resolved**
