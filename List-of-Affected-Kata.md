@@ -134,34 +134,34 @@ Main causes are:
 - [ ] [Linked Lists - Front Back Split](https://codewars.com/kata/55e1d2ba1a3229674d000037)
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Get Nth Node](https://codewars.com/kata/55befc42bfe4d13ab1000007)
+- [ ] ~~[Linked Lists - Get Nth Node](https://codewars.com/kata/55befc42bfe4d13ab1000007)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Insert Nth Node](https://codewars.com/kata/55cacc3039607536c6000081)
+- [ ] ~~[Linked Lists - Insert Nth Node](https://codewars.com/kata/55cacc3039607536c6000081)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Insert Sort](https://codewars.com/kata/55d0c7ee7c0d30a12b000045)
+- [ ] ~~[Linked Lists - Insert Sort](https://codewars.com/kata/55d0c7ee7c0d30a12b000045)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Iterative Reverse](https://codewars.com/kata/55e72695870aae78c4000026)
+- [ ] ~~[Linked Lists - Iterative Reverse](https://codewars.com/kata/55e72695870aae78c4000026)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Length & Count](https://codewars.com/kata/55beec7dd347078289000021)
+- [ ] ~~[Linked Lists - Length & Count](https://codewars.com/kata/55beec7dd347078289000021)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Merge Sort](https://codewars.com/kata/55e5fa3501fd9c3f4d000050)
+- [ ] ~~[Linked Lists - Merge Sort](https://codewars.com/kata/55e5fa3501fd9c3f4d000050)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Move Node](https://codewars.com/kata/55da347204760ba494000038)
+- [ ] ~~[Linked Lists - Move Node](https://codewars.com/kata/55da347204760ba494000038)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Move Node In-place](https://codewars.com/kata/55e1ecd8758018ba6b000001)
+- [ ] ~~[Linked Lists - Move Node In-place](https://codewars.com/kata/55e1ecd8758018ba6b000001)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Recursive Reverse](https://codewars.com/kata/55e725b930957a038a000042)
+- [ ] ~~[Linked Lists - Recursive Reverse](https://codewars.com/kata/55e725b930957a038a000042)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Remove Duplicates](https://codewars.com/kata/55d9f257d60c5fd98d00001b)
+- [ ] ~~[Linked Lists - Remove Duplicates](https://codewars.com/kata/55d9f257d60c5fd98d00001b)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
 - [ ] [Linked Lists - Shuffle Merge](https://codewars.com/kata/55e5253dcd20f821c400008e)
@@ -170,7 +170,7 @@ Main causes are:
 - [ ] [Linked Lists - Sorted Insert](https://codewars.com/kata/55cc33e97259667a08000044)
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Sorted Intersect](https://codewars.com/kata/55e67e44bf97fa66900000a0)
+- [ ] ~~[Linked Lists - Sorted Intersect](https://codewars.com/kata/55e67e44bf97fa66900000a0)~~ **Resolved**
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
 - [ ] [Linked Lists - Sorted Merge](https://codewars.com/kata/55e5d31bf7ca1e44980000a7)
