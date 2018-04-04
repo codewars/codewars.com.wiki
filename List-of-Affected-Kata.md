@@ -154,10 +154,10 @@ Main causes are:
 Preloaded code for Clojure requires namespace now.
 The following 4 kata needs to be updated.
 
-- [ ] [Batman Quotes](https://codewars.com/kata/551614eb77dd9ee37100003e)
-- [ ] [Parse HTML/CSS Colors](https://codewars.com/kata/58b57ae2724e3c63df000006)
+- [x] ~~[Batman Quotes](https://codewars.com/kata/551614eb77dd9ee37100003e)~~ **Resolved**
+- [x] ~~[Parse HTML/CSS Colors](https://codewars.com/kata/58b57ae2724e3c63df000006)~~ **Resolved**
 - [x] ~~[Square into Squares. Protect trees!](https://codewars.com/kata/54eb33e5bc1a25440d000891)~~ **Resolved**
-- [ ] [Two fighters, one winner.](https://codewars.com/kata/577bd8d4ae2807c64b00045b)
+- [x] ~~[Two fighters, one winner.](https://codewars.com/kata/577bd8d4ae2807c64b00045b)~~ **Resolved**
 
 ### Packages
 
