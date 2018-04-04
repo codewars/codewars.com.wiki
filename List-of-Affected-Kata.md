@@ -233,7 +233,7 @@ The following emits warnings. Should be fixed by following the warning message.
 
 The following emits warnings. Should be fixed by following the warning message.
 
-- [ ] [Assembler interpreter (part II)](https://codewars.com/kata/58e61f3d8ff24f774400002c)
+- [x] ~~[Assembler interpreter (part II)](https://codewars.com/kata/58e61f3d8ff24f774400002c)~~ **Resolved**
   - `main.swift:21:17: warning: result of operator '+' is unused`
-- [ ] [Basic Encryption](https://codewars.com/kata/5862fb364f7ab46270000078)
+- [x] ~~[Basic Encryption](https://codewars.com/kata/5862fb364f7ab46270000078)~~ **Resolved**
   - `main.swift:38:13: warning: immutable value 'i' was never used; consider replacing with '_' or removing it`
