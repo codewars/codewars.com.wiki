@@ -222,6 +222,17 @@ The following 4 kata needs to be updated.
 - [ ] ~~[Square into Squares. Protect trees!](https://codewars.com/kata/54eb33e5bc1a25440d000891)~~ **Resolved**
 - [ ] [Two fighters, one winner.](https://codewars.com/kata/577bd8d4ae2807c64b00045b)
 
+### Packages
+
+The following packages are not installed at the moment.
+
+- https://github.com/clojure/core.match
+- https://github.com/clojure/math.combinatorics
+
+The follwoing kata are affected:
+
+- [ ] [Function Composition](https://codewars.com/kata/5421c6a2dda52688f6000af8)
+- [ ] [Phonewords](https://codewars.com/kata/584219caa87f764712000016)
 
 ## JavaScript
 
