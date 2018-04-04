@@ -14,39 +14,20 @@ Main causes are:
 
 ---
 
-- [x] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
 - [ ] [80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)
   - NameError: global name 'get_socks' is not defined (setup.py)
   - don't reference solution code from setup. make the utility function take as argument
 - [ ] [Algebraic string](https://codewars.com/kata/5759513c94aba6a30900094d)
   - `NameError: name '__randexp__' is not defined`
   - change to `randexp__`
-- [x] ~~[Array element parity](https://codewars.com/kata/5a092d9e46d843b9db000064)~~ **Resolved**
-- [x] ~~[Bin to Hex and back](https://codewars.com/kata/55d1b0782aa1152115000037)~~ **Resolved**
-- [x] ~~[CIS 122  #2 Simple Input](https://codewars.com/kata/55ceadf20f7ff25be1000026)~~ **Resolved**
-- [x] ~~[CIS 122 #1 Simple Printing](https://codewars.com/kata/55cd156ead636caae3000099)~~ **Resolved**
-- [x] ~~[CIS 122 #10 Object Properties](https://codewars.com/kata/55f5de649371ec7f80000063)~~ **Resolved**
-- [x] ~~[CIS 122 #11 Private Properties and Methods](https://codewars.com/kata/55f5f629704b7041b800001f)~~ **Resolved**
-- [x] ~~[CIS 122 #12 Constructors](https://codewars.com/kata/55f6200006a7c854a0000093)~~ **Resolved**
-- [x] ~~[CIS 122 #3 Simple Operations](https://codewars.com/kata/55e2279fe6beae2d3700007b)~~ **Resolved**
-- [x] ~~[CIS 122 #4 Modules and Parameters](https://codewars.com/kata/55e8ec4f6e59675b2f0000f7)~~ **Resolved**
-- [x] ~~[CIS 122 #5 Functions and Return Values](https://codewars.com/kata/55ea0bbbf6d229c1c90000ff)~~ **Resolved**
-- [x] ~~[CIS 122 #6 Selection](https://codewars.com/kata/55eb511767a9e66a5900005b)~~ **Resolved**
-- [x] ~~[CIS 122 #7 Repetition](https://codewars.com/kata/55eba75a742310010400005f)~~ **Resolved**
-- [x] ~~[CIS 122 #8 Input Validation](https://codewars.com/kata/55edf0b81cda99e1ea00007f)~~ **Resolved**
-  - Also fixed another issue which made the kata unsolvable
-- [x] ~~[CIS 122 #9 Arrays](https://codewars.com/kata/55ee31aa0bfe247cbe000046)~~ **Resolved**
-- [x] ~~[Coin Flipper](https://codewars.com/kata/5847359784f3e66bd700000b)~~ **Retired**
 - [ ] [Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)
   - NameError: name 'log' is not defined
   - add import statements to solution
-- [x] ~~[Convert between radians and degrees](https://codewars.com/kata/544e2c60908f2da03600022a)~~ **Resolved**
 - [ ] [Count Connectivity Components](https://codewars.com/kata/5856f3ecf37aec45e6000091)
   - NameError: global name 'randrange' is not defined
   - add imports
 - [ ] [Count the Domain Names](https://codewars.com/kata/595120ac5afb2e5c1d000001)
   - NameError: name '_' is not defined
-- [x] ~~[Create a House Cleaning Rota](https://codewars.com/kata/56c89644b2f1981874000046)~~ **Resolved**
 - [ ] [Data mining #2](https://codewars.com/kata/591748b3f014a2593d0000d9)
   - NameError: name '_polynom' is not defined
 - [ ] [Did you mean ...?](https://codewars.com/kata/5259510fc76e59579e0009d4)
@@ -74,8 +55,6 @@ Main causes are:
   - NameError: name 'GuessWho2' is not defined
 - [ ] [Implement Classes by using Functions](https://codewars.com/kata/59a6f0d3589d2a112700000e)
   - NameError: name '_class' is not defined
-- [x] ~~[Insane Circular Limited Sums](https://codewars.com/kata/59953009d65a278783000062)~~ **Resolved**
-- [x] ~~[Insane Permutation Promenade (from AoC 2017 Day 16)](https://codewars.com/kata/5a45edc4d39ec5632000003f)~~ **Resolved**
 - [ ] [Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)
   - NameError: name 'jumble' is not defined
 - [ ] [Keyword Cipher Helper](https://codewars.com/kata/535c1c80cdbf5011e600030f)
@@ -87,28 +66,15 @@ Main causes are:
 - [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
   - NameError: name 'get_coordinates' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [x] ~~[Linked Lists - Alternating Split](https://codewars.com/kata/55dd5386575839a74f0000a9)~~ **Resolved**
-- [x] ~~[Linked Lists - Append](https://codewars.com/kata/55d17ddd6d7868493e000074)~~ **Resolved**
 - [ ] [Linked Lists - Front Back Split](https://codewars.com/kata/55e1d2ba1a3229674d000037)
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [x] ~~[Linked Lists - Get Nth Node](https://codewars.com/kata/55befc42bfe4d13ab1000007)~~ **Resolved**
-- [x] ~~[Linked Lists - Insert Nth Node](https://codewars.com/kata/55cacc3039607536c6000081)~~ **Resolved**
-- [x] ~~[Linked Lists - Insert Sort](https://codewars.com/kata/55d0c7ee7c0d30a12b000045)~~ **Resolved**
-- [x] ~~[Linked Lists - Iterative Reverse](https://codewars.com/kata/55e72695870aae78c4000026)~~ **Resolved**
-- [x] ~~[Linked Lists - Length & Count](https://codewars.com/kata/55beec7dd347078289000021)~~ **Resolved**
-- [x] ~~[Linked Lists - Merge Sort](https://codewars.com/kata/55e5fa3501fd9c3f4d000050)~~ **Resolved**
-- [x] ~~[Linked Lists - Move Node](https://codewars.com/kata/55da347204760ba494000038)~~ **Resolved**
-- [x] ~~[Linked Lists - Move Node In-place](https://codewars.com/kata/55e1ecd8758018ba6b000001)~~ **Resolved**
-- [x] ~~[Linked Lists - Recursive Reverse](https://codewars.com/kata/55e725b930957a038a000042)~~ **Resolved**
-- [x] ~~[Linked Lists - Remove Duplicates](https://codewars.com/kata/55d9f257d60c5fd98d00001b)~~ **Resolved**
 - [ ] [Linked Lists - Shuffle Merge](https://codewars.com/kata/55e5253dcd20f821c400008e)
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
 - [ ] [Linked Lists - Sorted Insert](https://codewars.com/kata/55cc33e97259667a08000044)
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [x] ~~[Linked Lists - Sorted Intersect](https://codewars.com/kata/55e67e44bf97fa66900000a0)~~ **Resolved**
 - [ ] [Linked Lists - Sorted Merge](https://codewars.com/kata/55e5d31bf7ca1e44980000a7)
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
@@ -124,11 +90,8 @@ Main causes are:
   - NameError: name 'wrap_mystery' is not defined
 - [ ] [Querysets](https://codewars.com/kata/572a03a8ca1f70a005000b84)
   - NameError: global name 'ResultSet' is not defined
-- [x] ~~[Quick sorting algorithm](https://codewars.com/kata/5a9fd22efd8c0610bd00019e)~~ **Resolved**
 - [ ] [Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)
   - NameError: name 'string' is not defined
-- [x] ~~[Return 1, 2, 3 randomly](https://codewars.com/kata/593e84f16e836ca9a9000054)~~ **Resolved**
-  - ~~don't disable import~~ Allow `cw-2`, `setup`, `solution` as exceptions
 - [ ] [Simple  division](https://codewars.com/kata/59ec2d112332430ce9000005)
   - NameError: name 'gcd' is not defined
 - [ ] [Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)
@@ -145,6 +108,46 @@ Main causes are:
   - `NameError: name '__tt__' is not defined`
 - [ ] [What is my name score? #1](https://codewars.com/kata/576a29ab726f4bba4b000bb1)
   - `NameError: name 'alpha' is not defined`
+
+---
+
+- [x] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
+- [x] ~~[Array element parity](https://codewars.com/kata/5a092d9e46d843b9db000064)~~ **Resolved**
+- [x] ~~[Bin to Hex and back](https://codewars.com/kata/55d1b0782aa1152115000037)~~ **Resolved**
+- [x] ~~[CIS 122  #2 Simple Input](https://codewars.com/kata/55ceadf20f7ff25be1000026)~~ **Resolved**
+- [x] ~~[CIS 122 #1 Simple Printing](https://codewars.com/kata/55cd156ead636caae3000099)~~ **Resolved**
+- [x] ~~[CIS 122 #10 Object Properties](https://codewars.com/kata/55f5de649371ec7f80000063)~~ **Resolved**
+- [x] ~~[CIS 122 #11 Private Properties and Methods](https://codewars.com/kata/55f5f629704b7041b800001f)~~ **Resolved**
+- [x] ~~[CIS 122 #12 Constructors](https://codewars.com/kata/55f6200006a7c854a0000093)~~ **Resolved**
+- [x] ~~[CIS 122 #3 Simple Operations](https://codewars.com/kata/55e2279fe6beae2d3700007b)~~ **Resolved**
+- [x] ~~[CIS 122 #4 Modules and Parameters](https://codewars.com/kata/55e8ec4f6e59675b2f0000f7)~~ **Resolved**
+- [x] ~~[CIS 122 #5 Functions and Return Values](https://codewars.com/kata/55ea0bbbf6d229c1c90000ff)~~ **Resolved**
+- [x] ~~[CIS 122 #6 Selection](https://codewars.com/kata/55eb511767a9e66a5900005b)~~ **Resolved**
+- [x] ~~[CIS 122 #7 Repetition](https://codewars.com/kata/55eba75a742310010400005f)~~ **Resolved**
+- [x] ~~[CIS 122 #8 Input Validation](https://codewars.com/kata/55edf0b81cda99e1ea00007f)~~ **Resolved**
+  - Also fixed another issue which made the kata unsolvable
+- [x] ~~[CIS 122 #9 Arrays](https://codewars.com/kata/55ee31aa0bfe247cbe000046)~~ **Resolved**
+- [x] ~~[Coin Flipper](https://codewars.com/kata/5847359784f3e66bd700000b)~~ **Retired**
+- [x] ~~[Convert between radians and degrees](https://codewars.com/kata/544e2c60908f2da03600022a)~~ **Resolved**
+- [x] ~~[Create a House Cleaning Rota](https://codewars.com/kata/56c89644b2f1981874000046)~~ **Resolved**
+- [x] ~~[Insane Circular Limited Sums](https://codewars.com/kata/59953009d65a278783000062)~~ **Resolved**
+- [x] ~~[Insane Permutation Promenade (from AoC 2017 Day 16)](https://codewars.com/kata/5a45edc4d39ec5632000003f)~~ **Resolved**
+- [x] ~~[Linked Lists - Alternating Split](https://codewars.com/kata/55dd5386575839a74f0000a9)~~ **Resolved**
+- [x] ~~[Linked Lists - Append](https://codewars.com/kata/55d17ddd6d7868493e000074)~~ **Resolved**
+- [x] ~~[Linked Lists - Get Nth Node](https://codewars.com/kata/55befc42bfe4d13ab1000007)~~ **Resolved**
+- [x] ~~[Linked Lists - Insert Nth Node](https://codewars.com/kata/55cacc3039607536c6000081)~~ **Resolved**
+- [x] ~~[Linked Lists - Insert Sort](https://codewars.com/kata/55d0c7ee7c0d30a12b000045)~~ **Resolved**
+- [x] ~~[Linked Lists - Iterative Reverse](https://codewars.com/kata/55e72695870aae78c4000026)~~ **Resolved**
+- [x] ~~[Linked Lists - Length & Count](https://codewars.com/kata/55beec7dd347078289000021)~~ **Resolved**
+- [x] ~~[Linked Lists - Merge Sort](https://codewars.com/kata/55e5fa3501fd9c3f4d000050)~~ **Resolved**
+- [x] ~~[Linked Lists - Move Node](https://codewars.com/kata/55da347204760ba494000038)~~ **Resolved**
+- [x] ~~[Linked Lists - Move Node In-place](https://codewars.com/kata/55e1ecd8758018ba6b000001)~~ **Resolved**
+- [x] ~~[Linked Lists - Recursive Reverse](https://codewars.com/kata/55e725b930957a038a000042)~~ **Resolved**
+- [x] ~~[Linked Lists - Remove Duplicates](https://codewars.com/kata/55d9f257d60c5fd98d00001b)~~ **Resolved**
+- [x] ~~[Linked Lists - Sorted Intersect](https://codewars.com/kata/55e67e44bf97fa66900000a0)~~ **Resolved**
+- [x] ~~[Quick sorting algorithm](https://codewars.com/kata/5a9fd22efd8c0610bd00019e)~~ **Resolved**
+- [x] ~~[Return 1, 2, 3 randomly](https://codewars.com/kata/593e84f16e836ca9a9000054)~~ **Resolved**
+  - ~~don't disable import~~ Allow `cw-2`, `setup`, `solution` as exceptions
 
 ## Clojure
 
