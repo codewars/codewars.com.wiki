@@ -178,6 +178,39 @@ The following emits wanings. Should be fixed by following the warning message.
 - [x] ~~[Help Mr... Dr. Strange to bargain!](https://codewars.com/kata/58278683932d0cb06000008f)~~ **Resolved**
 - [x] ~~[Image Processing](https://codewars.com/kata/5239078120eeabe18f0000da)~~ **Resolved**
 
+### Node.js (6.x) `canvas` package
+
+[node-canvas](https://github.com/Automattic/node-canvas) is not installed at the moment.
+This package requires native dependencies and need more time to be looked into.
+So the following kata will be broken until this is resolved.
+
+- [ ] [Ascii Art Generator](https://codewars.com/kata/59276216356e51478900005b)
+- [ ] [Canvas Fun #1: Draw Lines](https://codewars.com/kata/5928da5f1fad49c34d00013a)
+- [ ] [Canvas Fun #2: Draw Rectangles](https://codewars.com/kata/592993301fad491f26000072)
+- [ ] [Canvas Fun #3: Draw Screen Unlock Pattern](https://codewars.com/kata/5a7baed40136a177b300001c)
+- [ ] [Canvas Fun #4: Warning! Traffic Light Ahead!](https://codewars.com/kata/5a7e4e3a5084d7a75d0000b4)
+- [ ] [Canvas Fun #5: Count The Smiling Face](https://codewars.com/kata/5a81041cfd8c06b403000099)
+
+Also, this package never worked on Node 8 because it's compiled against Node 6.
+```
+Error: The module '/runner/node_modules/canvas/build/Release/canvas.node'
+was compiled against a different Node.js version using
+NODE_MODULE_VERSION 48. This version of Node.js requires
+NODE_MODULE_VERSION 57. Please try re-compiling or re-installing the module.
+```
+
+### Node.js (6.x) `web3` package
+
+Having some issues installing `1.0.0-beta.22`:
+```
+error Couldn't find package "web3-core-promiEvent" on the "npm" registry.
+```
+
+So following kata won't work at the moment:
+
+- [ ] [Retrieve Ether Balance](https://codewars.com/kata/59b85549afcda2beb80000ab)
+- [ ] [Where did my Ether go?](https://codewars.com/kata/59b98874460387687a0000af)
+
 
 ## Rust
 
@@ -205,36 +238,3 @@ The following emits wanings. Should be fixed by following the warning message.
   - `main.swift:21:17: warning: result of operator '+' is unused`
 - [ ] [Basic Encryption](https://codewars.com/kata/5862fb364f7ab46270000078)
   - `main.swift:38:13: warning: immutable value 'i' was never used; consider replacing with '_' or removing it`
-
-## Node.js (6.x) `canvas` package
-
-[node-canvas](https://github.com/Automattic/node-canvas) is not installed at the moment.
-This package requires native dependencies and need more time to be looked into.
-So the following kata will be broken until this is resolved.
-
-- [ ] [Ascii Art Generator](https://codewars.com/kata/59276216356e51478900005b)
-- [ ] [Canvas Fun #1: Draw Lines](https://codewars.com/kata/5928da5f1fad49c34d00013a)
-- [ ] [Canvas Fun #2: Draw Rectangles](https://codewars.com/kata/592993301fad491f26000072)
-- [ ] [Canvas Fun #3: Draw Screen Unlock Pattern](https://codewars.com/kata/5a7baed40136a177b300001c)
-- [ ] [Canvas Fun #4: Warning! Traffic Light Ahead!](https://codewars.com/kata/5a7e4e3a5084d7a75d0000b4)
-- [ ] [Canvas Fun #5: Count The Smiling Face](https://codewars.com/kata/5a81041cfd8c06b403000099)
-
-Also, this package never worked on Node 8 because it's compiled against Node 6.
-```
-Error: The module '/runner/node_modules/canvas/build/Release/canvas.node'
-was compiled against a different Node.js version using
-NODE_MODULE_VERSION 48. This version of Node.js requires
-NODE_MODULE_VERSION 57. Please try re-compiling or re-installing the module.
-```
-
-## Node.js (6.x) `web3` package
-
-Having some issues installing `1.0.0-beta.22`:
-```
-error Couldn't find package "web3-core-promiEvent" on the "npm" registry.
-```
-
-So following kata won't work at the moment:
-
-- [ ] [Retrieve Ether Balance](https://codewars.com/kata/59b85549afcda2beb80000ab)
-- [ ] [Where did my Ether go?](https://codewars.com/kata/59b98874460387687a0000af)
