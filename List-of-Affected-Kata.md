@@ -169,7 +169,7 @@ The following packages are not installed at the moment.
 The follwoing kata are affected:
 
 - [ ] [Function Composition](https://codewars.com/kata/5421c6a2dda52688f6000af8)
-- [ ] [Phonewords](https://codewars.com/kata/584219caa87f764712000016)
+- [x] ~~[Phonewords](https://codewars.com/kata/584219caa87f764712000016)~~ **Should not be fixed**, the Clojure version is not even half-finished
 
 ## JavaScript
 
@@ -234,6 +234,4 @@ The following emits warnings. Should be fixed by following the warning message.
 The following emits warnings. Should be fixed by following the warning message.
 
 - [x] ~~[Assembler interpreter (part II)](https://codewars.com/kata/58e61f3d8ff24f774400002c)~~ **Resolved**
-  - `main.swift:21:17: warning: result of operator '+' is unused`
 - [x] ~~[Basic Encryption](https://codewars.com/kata/5862fb364f7ab46270000078)~~ **Resolved**
-  - `main.swift:38:13: warning: immutable value 'i' was never used; consider replacing with '_' or removing it`
