@@ -171,6 +171,11 @@ The follwoing kata are affected:
 - [ ] [Function Composition](https://codewars.com/kata/5421c6a2dda52688f6000af8)
 - [x] ~~[Phonewords](https://codewars.com/kata/584219caa87f764712000016)~~ **Should not be fixed**, the Clojure version is not even half-finished
 
+## Java
+
+- [ ] [Hack-22](https://codewars.com/kata/5510caecaacf801f820002ac)
+  - `"/usr/lib/jvm/java-8-oracle/lib/tools.jar"` doesn't exist any more. Change to `"/usr/lib/jvm/default-jvm/lib/tools.jar"`
+
 ## JavaScript
 
 The following emits warnings. Should be fixed by following the warning message.
