@@ -282,3 +282,15 @@ was compiled against a different Node.js version using
 NODE_MODULE_VERSION 48. This version of Node.js requires
 NODE_MODULE_VERSION 57. Please try re-compiling or re-installing the module.
 ```
+
+## Node.js (6.x) `web3` package
+
+Having some issues installing `1.0.0-beta.22`:
+```
+error Couldn't find package "web3-core-promiEvent" on the "npm" registry.
+```
+
+So following kata won't work at the moment:
+
+- [ ] [Retrieve Ether Balance](https://codewars.com/kata/59b85549afcda2beb80000ab)
+- [ ] [Where did my Ether go?](https://codewars.com/kata/59b98874460387687a0000af)
