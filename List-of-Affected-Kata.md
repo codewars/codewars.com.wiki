@@ -173,7 +173,7 @@ The follwoing kata are affected:
 
 ## JavaScript
 
-The following emits wanings. Should be fixed by following the warning message.
+The following emits warnings. Should be fixed by following the warning message.
 
 - [x] ~~[Help Mr... Dr. Strange to bargain!](https://codewars.com/kata/58278683932d0cb06000008f)~~ **Resolved**
 - [x] ~~[Image Processing](https://codewars.com/kata/5239078120eeabe18f0000da)~~ **Resolved**
@@ -214,7 +214,7 @@ So following kata won't work at the moment:
 
 ## Rust
 
-The following emits wanings. Should be fixed by following the warning message.
+The following emits warnings. Should be fixed by following the warning message.
 
 - [x] ~~[Easy Cyclist's Training](https://codewars.com/kata/5879f95892074d769f000272)~~ **Resolved**
 - [x] ~~[Getting along with Integer Partitions](https://codewars.com/kata/55cf3b567fc0e02b0b00000b)~~ **Resolved**
@@ -225,14 +225,14 @@ The following emits wanings. Should be fixed by following the warning message.
 
 ## Haskell
 
-The following emits wanings. Should be fixed by following the warning message.
+The following emits warnings. Should be fixed by following the warning message.
 
 - [ ] [Wind component calculation](https://codewars.com/kata/542c1a6b25808b0e2600017c)
   - Module `Test.Hspec.HUnit' is deprecated	use "Test.Hspec.Contrib.HUnit"
 
 ## Swift
 
-The following emits wanings. Should be fixed by following the warning message.
+The following emits warnings. Should be fixed by following the warning message.
 
 - [ ] [Assembler interpreter (part II)](https://codewars.com/kata/58e61f3d8ff24f774400002c)
   - `main.swift:21:17: warning: result of operator '+' is unused`
