@@ -59,8 +59,7 @@ Main causes are:
   - NameError: name 'jumble' is not defined
 - [ ] [Keyword Cipher Helper](https://codewars.com/kata/535c1c80cdbf5011e600030f)
   - NameError: name 'abc' is not defined
-- [ ] [Largest 5 digit number in a series](https://codewars.com/kata/51675d17e0c1bed195000001)
-  - NameError: name '__solution' is not defined
+- [x] ~~[Largest 5 digit number in a series](https://codewars.com/kata/51675d17e0c1bed195000001)~~ **Resolved**
 - [ ] [Learning Remote Control](https://codewars.com/kata/56c4a2c803a14dd036000976)
   - NameError: name 'on_start_learning_mode' is not defined
 - [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
@@ -169,7 +168,7 @@ The following packages are not installed at the moment.
 The follwoing kata are affected:
 
 - [ ] [Function Composition](https://codewars.com/kata/5421c6a2dda52688f6000af8)
-- [x] ~~[Phonewords](https://codewars.com/kata/584219caa87f764712000016)~~ **Should not be fixed**, the Clojure version is not even half-finished
+- [x] ~~[Phonewords](https://codewars.com/kata/584219caa87f764712000016)~~ **WONTFIX** because the Clojure version is not even half-finished
 
 ## Java
 
