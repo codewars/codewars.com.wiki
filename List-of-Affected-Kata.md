@@ -20,9 +20,7 @@ Main causes are:
 - [ ] [Algebraic string](https://codewars.com/kata/5759513c94aba6a30900094d)
   - `NameError: name '__randexp__' is not defined`
   - change to `randexp__`
-- [ ] [Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)
-  - NameError: name 'log' is not defined
-  - add import statements to solution
+- [x] ~~[Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)~~ **Resolved**
 - [ ] [Count Connectivity Components](https://codewars.com/kata/5856f3ecf37aec45e6000091)
   - NameError: global name 'randrange' is not defined
   - add imports
