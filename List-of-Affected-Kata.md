@@ -56,7 +56,6 @@ Main causes are:
   - NameError: name 'jumble' is not defined
 - [ ] [Keyword Cipher Helper](https://codewars.com/kata/535c1c80cdbf5011e600030f)
   - NameError: name 'abc' is not defined
-- [x] ~~[Largest 5 digit number in a series](https://codewars.com/kata/51675d17e0c1bed195000001)~~ **Resolved**
 - [ ] [Learning Remote Control](https://codewars.com/kata/56c4a2c803a14dd036000976)
   - NameError: name 'on_start_learning_mode' is not defined
 - [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
@@ -184,6 +183,7 @@ Initial Solution
 - [x] ~~[Return 1, 2, 3 randomly](https://codewars.com/kata/593e84f16e836ca9a9000054)~~ **Resolved**
   - ~~don't disable import~~ Allow `cw-2`, `setup`, `solution` as exceptions
 - [x] ~~[Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)~~ **Resolved**
+- [x] ~~[Largest 5 digit number in a series](https://codewars.com/kata/51675d17e0c1bed195000001)~~ **Resolved**
 
 ## Clojure
 
