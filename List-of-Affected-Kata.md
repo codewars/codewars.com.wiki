@@ -30,9 +30,7 @@ Main causes are:
 - [ ] [Did you mean ...?](https://codewars.com/kata/5259510fc76e59579e0009d4)
   - NameError: global name 'words' is not defined
   - Avoid using global name defined in fixture from solution
-- [ ] [Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://codewars.com/kata/58678d29dbca9a68d80000d7)
-  - NameError: name 'random' is not defined
-  - add imports
+- [x] ~~[Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://codewars.com/kata/58678d29dbca9a68d80000d7)~~ **Resolved**
 - [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
   - `NameError: name '__CALLS__' is not defined`
 - [ ] [Find a Bunch of Common Elements of Two Lists in a Certain Range](https://codewars.com/kata/58161c5ac7e37d17fc00002f)
