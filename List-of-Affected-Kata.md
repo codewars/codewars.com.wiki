@@ -75,8 +75,7 @@ Main causes are:
   - don't use global defined in solution/fixture from preloaded
 - [ ] [List of pairs instead of dictionary](https://codewars.com/kata/56fba2a707cff40aa800078a)
   - NameError: global name 'fill' is not defined
-- [ ] [Minutes to Midnight](https://codewars.com/kata/58528e9e22555d8d33000163)
-  - NameError: name 'datetime' is not defined
+- [x] ~~[Minutes to Midnight](https://codewars.com/kata/58528e9e22555d8d33000163)~~ **Resolved**
 - [ ] [Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)
   - NameError: name 'crew' is not defined
 - [ ] [Prime ant](https://codewars.com/kata/5a2c084ab6cfd7f0840000e4)
