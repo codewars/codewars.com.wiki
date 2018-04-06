@@ -84,8 +84,7 @@ Main causes are:
   - NameError: name 'wrap_mystery' is not defined
 - [ ] [Querysets](https://codewars.com/kata/572a03a8ca1f70a005000b84)
   - NameError: global name 'ResultSet' is not defined
-- [ ] [Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)
-  - NameError: name 'string' is not defined
+- [ ] ~~[Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)~~ **Resolved**
 - [ ] [Simple  division](https://codewars.com/kata/59ec2d112332430ce9000005)
   - NameError: name 'gcd' is not defined
 - [ ] [Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)
