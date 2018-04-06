@@ -20,7 +20,6 @@ Main causes are:
 - [ ] [Algebraic string](https://codewars.com/kata/5759513c94aba6a30900094d)
   - `NameError: name '__randexp__' is not defined`
   - change to `randexp__`
-- [x] ~~[Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)~~ **Resolved**
 - [ ] [Count Connectivity Components](https://codewars.com/kata/5856f3ecf37aec45e6000091)
   - NameError: global name 'randrange' is not defined
   - add imports
@@ -184,6 +183,7 @@ Initial Solution
 - [x] ~~[Quick sorting algorithm](https://codewars.com/kata/5a9fd22efd8c0610bd00019e)~~ **Resolved**
 - [x] ~~[Return 1, 2, 3 randomly](https://codewars.com/kata/593e84f16e836ca9a9000054)~~ **Resolved**
   - ~~don't disable import~~ Allow `cw-2`, `setup`, `solution` as exceptions
+- [x] ~~[Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)~~ **Resolved**
 
 ## Clojure
 
