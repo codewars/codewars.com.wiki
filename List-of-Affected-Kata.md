@@ -206,7 +206,7 @@ The follwoing kata are affected:
 
 ## Java
 
-- [ ] [Hack-22](https://codewars.com/kata/5510caecaacf801f820002ac)
+- [x] ~~[Hack-22](https://codewars.com/kata/5510caecaacf801f820002ac)~~ **Resolved**
   - `"/usr/lib/jvm/java-8-oracle/lib/tools.jar"` doesn't exist any more. Change to `"/usr/lib/jvm/default-jvm/lib/tools.jar"`
 
 ## JavaScript
