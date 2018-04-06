@@ -39,9 +39,7 @@ Main causes are:
   - NameError: global name 'rng' is not defined
 - [ ] [Find the missed number](https://codewars.com/kata/5a1d86dbba2a142e040000ee)
   - NameError: name '_int' is not defined
-- [ ] [First order  Chebyshev polynomials](https://codewars.com/kata/58a2ff40e7841f82b600010a)
-  - NameError: name 'np' is not defined
-  - add imports
+- [x] ~~[First order  Chebyshev polynomials](https://codewars.com/kata/58a2ff40e7841f82b600010a)~~ **Resolved**
 - [ ] [Food combinations](https://codewars.com/kata/565f448e6e0190b0a40000cc)
   - NameError: global name 'actually_really_good' is not defined
 - [ ] [Generating Numbers From Prime Factors I](https://codewars.com/kata/58f9f9f58b33d1b9cf00019d)
