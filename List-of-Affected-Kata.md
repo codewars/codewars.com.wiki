@@ -30,14 +30,12 @@ Main causes are:
 - [ ] [Did you mean ...?](https://codewars.com/kata/5259510fc76e59579e0009d4)
   - NameError: global name 'words' is not defined
   - Avoid using global name defined in fixture from solution
-- [x] ~~[Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://codewars.com/kata/58678d29dbca9a68d80000d7)~~ **Resolved**
 - [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
   - `NameError: name '__CALLS__' is not defined`
 - [ ] [Find a Bunch of Common Elements of Two Lists in a Certain Range](https://codewars.com/kata/58161c5ac7e37d17fc00002f)
   - NameError: global name 'rng' is not defined
 - [ ] [Find the missed number](https://codewars.com/kata/5a1d86dbba2a142e040000ee)
   - NameError: name '_int' is not defined
-- [x] ~~[First order  Chebyshev polynomials](https://codewars.com/kata/58a2ff40e7841f82b600010a)~~ **Resolved**
 - [ ] [Food combinations](https://codewars.com/kata/565f448e6e0190b0a40000cc)
   - NameError: global name 'actually_really_good' is not defined
 - [ ] [Generating Numbers From Prime Factors I](https://codewars.com/kata/58f9f9f58b33d1b9cf00019d)
@@ -71,7 +69,6 @@ Main causes are:
   - don't use global defined in solution/fixture from preloaded
 - [ ] [List of pairs instead of dictionary](https://codewars.com/kata/56fba2a707cff40aa800078a)
   - NameError: global name 'fill' is not defined
-- [x] ~~[Minutes to Midnight](https://codewars.com/kata/58528e9e22555d8d33000163)~~ **Resolved**
 - [ ] [Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)
   - NameError: name 'crew' is not defined
 - [ ] [Prime ant](https://codewars.com/kata/5a2c084ab6cfd7f0840000e4)
@@ -80,11 +77,8 @@ Main causes are:
   - NameError: name 'wrap_mystery' is not defined
 - [ ] [Querysets](https://codewars.com/kata/572a03a8ca1f70a005000b84)
   - NameError: global name 'ResultSet' is not defined
-- [x] ~~[Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)~~ **Resolved**
-- [x] ~~[Simple  division](https://codewars.com/kata/59ec2d112332430ce9000005)~~ **Resolved**
 - [ ] [Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)
   - NameError: name 'cake_slice' is not defined
-- [x] ~~[Simultaneous Equations - Three Variables](https://codewars.com/kata/59280c056d6c5a74ca000149)~~ **Resolved**
 - [ ] [The 'if' function](https://codewars.com/kata/54147087d5c2ebe4f1000805)
   - NameError: name '_if' is not defined
 - [ ] [Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)
@@ -149,10 +143,14 @@ Initial Solution
   - Also fixed another issue which made the kata unsolvable
 - [x] ~~[CIS 122 #9 Arrays](https://codewars.com/kata/55ee31aa0bfe247cbe000046)~~ **Resolved**
 - [x] ~~[Coin Flipper](https://codewars.com/kata/5847359784f3e66bd700000b)~~ **Retired**
+- [x] ~~[Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)~~ **Resolved**
 - [x] ~~[Convert between radians and degrees](https://codewars.com/kata/544e2c60908f2da03600022a)~~ **Resolved**
 - [x] ~~[Create a House Cleaning Rota](https://codewars.com/kata/56c89644b2f1981874000046)~~ **Resolved**
+- [x] ~~[Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://codewars.com/kata/58678d29dbca9a68d80000d7)~~ **Resolved**
+- [x] ~~[First order  Chebyshev polynomials](https://codewars.com/kata/58a2ff40e7841f82b600010a)~~ **Resolved**
 - [x] ~~[Insane Circular Limited Sums](https://codewars.com/kata/59953009d65a278783000062)~~ **Resolved**
 - [x] ~~[Insane Permutation Promenade (from AoC 2017 Day 16)](https://codewars.com/kata/5a45edc4d39ec5632000003f)~~ **Resolved**
+- [x] ~~[Largest 5 digit number in a series](https://codewars.com/kata/51675d17e0c1bed195000001)~~ **Resolved**
 - [x] ~~[Linked Lists - Alternating Split](https://codewars.com/kata/55dd5386575839a74f0000a9)~~ **Resolved**
 - [x] ~~[Linked Lists - Append](https://codewars.com/kata/55d17ddd6d7868493e000074)~~ **Resolved**
 - [x] ~~[Linked Lists - Get Nth Node](https://codewars.com/kata/55befc42bfe4d13ab1000007)~~ **Resolved**
@@ -166,11 +164,13 @@ Initial Solution
 - [x] ~~[Linked Lists - Recursive Reverse](https://codewars.com/kata/55e725b930957a038a000042)~~ **Resolved**
 - [x] ~~[Linked Lists - Remove Duplicates](https://codewars.com/kata/55d9f257d60c5fd98d00001b)~~ **Resolved**
 - [x] ~~[Linked Lists - Sorted Intersect](https://codewars.com/kata/55e67e44bf97fa66900000a0)~~ **Resolved**
+- [x] ~~[Minutes to Midnight](https://codewars.com/kata/58528e9e22555d8d33000163)~~ **Resolved**
 - [x] ~~[Quick sorting algorithm](https://codewars.com/kata/5a9fd22efd8c0610bd00019e)~~ **Resolved**
+- [x] ~~[Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)~~ **Resolved**
 - [x] ~~[Return 1, 2, 3 randomly](https://codewars.com/kata/593e84f16e836ca9a9000054)~~ **Resolved**
   - ~~don't disable import~~ Allow `cw-2`, `setup`, `solution` as exceptions
-- [x] ~~[Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)~~ **Resolved**
-- [x] ~~[Largest 5 digit number in a series](https://codewars.com/kata/51675d17e0c1bed195000001)~~ **Resolved**
+- [x] ~~[Simple  division](https://codewars.com/kata/59ec2d112332430ce9000005)~~ **Resolved**
+- [x] ~~[Simultaneous Equations - Three Variables](https://codewars.com/kata/59280c056d6c5a74ca000149)~~ **Resolved**
 - [x] ~~[Test's results](https://codewars.com/kata/599db0a227ca9f294b0000c8)~~ **Resolved**
   - added `from solution import test as _test`
 
