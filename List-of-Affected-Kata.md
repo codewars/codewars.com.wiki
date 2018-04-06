@@ -140,11 +140,6 @@ Initial Solution
 
 ---
 
-- [ ] [Test's results](https://codewars.com/kata/599db0a227ca9f294b0000c8)
-  - the name of the function is `test` and conflicts with the test framework (`test = Test = __import__('cw-2')`) causing `'module' object is not callable`
-
----
-
 - [x] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
 - [x] ~~[Array element parity](https://codewars.com/kata/5a092d9e46d843b9db000064)~~ **Resolved**
 - [x] ~~[Bin to Hex and back](https://codewars.com/kata/55d1b0782aa1152115000037)~~ **Resolved**
@@ -184,6 +179,8 @@ Initial Solution
   - ~~don't disable import~~ Allow `cw-2`, `setup`, `solution` as exceptions
 - [x] ~~[Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)~~ **Resolved**
 - [x] ~~[Largest 5 digit number in a series](https://codewars.com/kata/51675d17e0c1bed195000001)~~ **Resolved**
+- [x] ~~[Test's results](https://codewars.com/kata/599db0a227ca9f294b0000c8)~~ **Resolved**
+  - added `from solution import test as _test`
 
 ## Clojure
 
