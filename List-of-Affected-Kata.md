@@ -257,8 +257,7 @@ The following emits warnings. Should be fixed by following the warning message.
 - [x] ~~[Easy Cyclist's Training](https://codewars.com/kata/5879f95892074d769f000272)~~ **Resolved**
 - [x] ~~[Getting along with Integer Partitions](https://codewars.com/kata/55cf3b567fc0e02b0b00000b)~~ **Resolved**
 - [X] ~~[String destroyer (plus extra credit)](https://codewars.com/kata/5872637c2eefcb1216000081)~~ **Resolved**
-- [ ] [Tiny Three-Pass Compiler](https://codewars.com/kata/5265b0885fda8eac5900093b)
-  - `warning: variable does not need to be mutable`
+- [x] ~~[Tiny Three-Pass Compiler](https://codewars.com/kata/5265b0885fda8eac5900093b)~~ **Resolved**
 
 ## Haskell
 
