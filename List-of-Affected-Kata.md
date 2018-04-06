@@ -84,13 +84,11 @@ Main causes are:
   - NameError: name 'wrap_mystery' is not defined
 - [ ] [Querysets](https://codewars.com/kata/572a03a8ca1f70a005000b84)
   - NameError: global name 'ResultSet' is not defined
-- [ ] ~~[Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)~~ **Resolved**
-- [ ] [Simple  division](https://codewars.com/kata/59ec2d112332430ce9000005)
-  - NameError: name 'gcd' is not defined
+- [x] ~~[Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)~~ **Resolved**
+- [x] ~~[Simple  division](https://codewars.com/kata/59ec2d112332430ce9000005)~~ **Resolved**
 - [ ] [Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)
   - NameError: name 'cake_slice' is not defined
-- [ ] [Simultaneous Equations - Three Variables](https://codewars.com/kata/59280c056d6c5a74ca000149)
-  - NameError: name 'randint' is not defined
+- [x] ~~[Simultaneous Equations - Three Variables](https://codewars.com/kata/59280c056d6c5a74ca000149)~~ **Resolved**
 - [ ] [The 'if' function](https://codewars.com/kata/54147087d5c2ebe4f1000805)
   - NameError: name '_if' is not defined
 - [ ] [Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)
