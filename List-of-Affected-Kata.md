@@ -17,9 +17,6 @@ Main causes are:
 - [ ] [80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)
   - NameError: global name 'get_socks' is not defined (setup.py)
   - don't reference solution code from setup. make the utility function take as argument
-- [ ] [Algebraic string](https://codewars.com/kata/5759513c94aba6a30900094d)
-  - `NameError: name '__randexp__' is not defined`
-  - change to `randexp__`
 - [ ] [Count Connectivity Components](https://codewars.com/kata/5856f3ecf37aec45e6000091)
   - NameError: global name 'randrange' is not defined
   - add imports
@@ -127,6 +124,7 @@ Initial Solution
 ---
 
 - [x] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
+- [x] ~~[Algebraic string](https://codewars.com/kata/5759513c94aba6a30900094d)~~ **Resolved**
 - [x] ~~[Array element parity](https://codewars.com/kata/5a092d9e46d843b9db000064)~~ **Resolved**
 - [x] ~~[Bin to Hex and back](https://codewars.com/kata/55d1b0782aa1152115000037)~~ **Resolved**
 - [x] ~~[CIS 122  #2 Simple Input](https://codewars.com/kata/55ceadf20f7ff25be1000026)~~ **Resolved**
