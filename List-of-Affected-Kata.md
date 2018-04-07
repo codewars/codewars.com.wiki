@@ -17,9 +17,7 @@ Main causes are:
 - [ ] [80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)
   - NameError: global name 'get_socks' is not defined (setup.py)
   - don't reference solution code from setup. make the utility function take as argument
-- [ ] [Count Connectivity Components](https://codewars.com/kata/5856f3ecf37aec45e6000091)
-  - NameError: global name 'randrange' is not defined
-  - add imports
+- [x] ~~[Count Connectivity Components](https://codewars.com/kata/5856f3ecf37aec45e6000091)~~ **Resolved**
 - [ ] [Count the Domain Names](https://codewars.com/kata/595120ac5afb2e5c1d000001)
   - NameError: name '_' is not defined
 - [ ] [Data mining #2](https://codewars.com/kata/591748b3f014a2593d0000d9)
