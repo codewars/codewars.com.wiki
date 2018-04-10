@@ -33,8 +33,7 @@ Main causes are:
   - NameError: name 'guess_bot' is not defined
 - [ ] [Implement Classes by using Functions](https://codewars.com/kata/59a6f0d3589d2a112700000e)
   - NameError: name '_class' is not defined
-- [ ] [Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)
-  - NameError: name 'jumble' is not defined
+- [x] ~~[Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)~~ **Resolved**
 - [ ] [Learning Remote Control](https://codewars.com/kata/56c4a2c803a14dd036000976)
   - NameError: name 'on_start_learning_mode' is not defined
 - [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
