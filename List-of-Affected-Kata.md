@@ -42,8 +42,7 @@ Main causes are:
   - NameError: name '_class' is not defined
 - [ ] [Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)
   - NameError: name 'jumble' is not defined
-- [ ] [Keyword Cipher Helper](https://codewars.com/kata/535c1c80cdbf5011e600030f)
-  - NameError: name 'abc' is not defined
+- [x] ~~[Keyword Cipher Helper](https://codewars.com/kata/535c1c80cdbf5011e600030f)~~ **Resolved**
 - [ ] [Learning Remote Control](https://codewars.com/kata/56c4a2c803a14dd036000976)
   - NameError: name 'on_start_learning_mode' is not defined
 - [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
