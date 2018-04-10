@@ -69,7 +69,6 @@
 - flux
 - fs-extra
 - hapi
-- http-server
 - hyperscript
 - immutable
 - joi
