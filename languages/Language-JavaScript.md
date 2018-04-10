@@ -19,7 +19,7 @@
 - baconjs
 - base64-js
 - bcrypt
-- bignumber
+- bignumber.js
 - bluebird
 - body-parser
 - brfs
