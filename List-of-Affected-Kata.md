@@ -73,8 +73,7 @@ Main causes are:
   - NameError: global name 'ResultSet' is not defined
 - [ ] [Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)
   - NameError: name 'cake_slice' is not defined
-- [ ] [The 'if' function](https://codewars.com/kata/54147087d5c2ebe4f1000805)
-  - NameError: name '_if' is not defined
+- [x] ~~[The 'if' function](https://codewars.com/kata/54147087d5c2ebe4f1000805)~~ **Resolved**
 - [ ] [Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)
   - NameError: name 'quadratic_formula' is not defined
 - [ ] [To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)
