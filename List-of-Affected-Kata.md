@@ -36,8 +36,7 @@ Main causes are:
   - NameError: name 'limit' is not defined
 - [ ] [Guess the secret integer (binary search)](https://codewars.com/kata/5749b2fc8bf8b6fbd3001ff3)
   - NameError: name 'guess_bot' is not defined
-- [ ] [Guess Who?](https://codewars.com/kata/58b2c5de4cf8b90723000051)
-  - NameError: name 'GuessWho2' is not defined
+- [x] ~~[Guess Who?](https://codewars.com/kata/58b2c5de4cf8b90723000051)~~ **Resolved**
 - [ ] [Implement Classes by using Functions](https://codewars.com/kata/59a6f0d3589d2a112700000e)
   - NameError: name '_class' is not defined
 - [ ] [Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)
