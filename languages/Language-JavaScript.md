@@ -1,10 +1,11 @@
 ### Versions
-- Node 0.10.x, 0.10.x/Babel
 - Node 6.x, 6.x/Babel
 - Node 8.x
+
 ### Test Frameworks
 - [Codewars](https://github.com/Codewars/codewars.com/wiki/Codewars-JavaScript-Test-Framework)
 - Mocha _(currently only available on Kumite)_
+
 ### Timeout
 12 seconds
 
@@ -12,112 +13,42 @@
 
 > NOTE: Module versions are locked but may be updated. If an update happens, existing kata may need to be manually updated.
 
-- ansi-to-html
-- async
-- axios
-- axios-mock-adapter
-- baconjs
-- base64-js
-- bcrypt
+<!-- TODO Categorize -->
+<!-- TODO Package Versions -->
+<!-- TODO Node 8 -->
+
 - bignumber.js
 - bluebird
-- body-parser
-- brfs
-- buffer-equal
+- brain
 - canvas
 - chai
-- chai-change
-- chai-contained
-- chai-datetime
-- chai-deepmatch
-- chai-dom
-- chai-eventemitter
-- chai-factories
-- chai-flux
-- chai-fs-latest
-- chai-fuzzy
-- chai-http
-- chai-increasing
-- chai-interface
-- chai-json-equal
-- chai-like
-- chai-match
-- chai-null
-- chai-react-element
-- chai-roughly
-- chai-rx
-- chai-sorted
-- chai-spies
-- chai-stats
-- chai-string
-- chai-subset
-- chai-things
-- chai-timers
-- chance
-- compojs
-- computed-style
-- core-js
-- csv
-- deepcopy
-- escape-html
+  - chai-http
+  - chai-spies
+- cheerio
 - enzyme
-- event-stream
+- escape-html
 - expect
 - express
-- fabricant
 - faker
-- flux
-- fs-extra
-- hapi
-- hyperscript
-- immutable
-- joi
 - jsdom
-- jwt-simple
-- js-yaml
-- limdu
 - lodash
-- math3d
-- mathf
-- mkdirp
 - mocha
+- moment
 - mongodb
 - mongoose
-- mysql
 - pg
-- pg-hstore
-- quickcheck
-- quixote
 - ramda
 - react
-- react-addons-test-utils
-- react-dom
-- react-redux
+  - react-addons-test-utils
+  - react-dom
+  - react-redux
+  - react-test-renderer
 - redis
 - redux
-- redux-devtools
-- request
-- request-promise
-- restify
-- rx
-- rxjs
-- sequelize
 - should
 - sinon
-- socketio
-- sql
 - sqlite3
-- superagent
-- supertest
-- temp
 - underscore
-- url-parse
-- utf8
-- vuex
-- ws
-- xlsx
-- xml2js
-- zone.js
 
 ### Services
 - sqlite3
