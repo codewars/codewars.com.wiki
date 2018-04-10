@@ -66,8 +66,7 @@ Main causes are:
   - NameError: global name 'fill' is not defined
 - [ ] [Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)
   - NameError: name 'crew' is not defined
-- [ ] [Prime ant](https://codewars.com/kata/5a2c084ab6cfd7f0840000e4)
-  - NameError: name '_div' is not defined
+- [x] ~~[Prime ant](https://codewars.com/kata/5a2c084ab6cfd7f0840000e4)~~ **Resolved**
 - [ ] [Program hangs!](https://codewars.com/kata/55f9439929875c58a500007a)
   - NameError: name 'wrap_mystery' is not defined
 - [ ] [Querysets](https://codewars.com/kata/572a03a8ca1f70a005000b84)
