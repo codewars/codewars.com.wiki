@@ -31,8 +31,7 @@ Main causes are:
 - [ ] [Find a Bunch of Common Elements of Two Lists in a Certain Range](https://codewars.com/kata/58161c5ac7e37d17fc00002f)
   - NameError: global name 'rng' is not defined
 - [x] ~~[Find the missed number](https://codewars.com/kata/5a1d86dbba2a142e040000ee)~~ **Resolved**
-- [ ] [Food combinations](https://codewars.com/kata/565f448e6e0190b0a40000cc)
-  - NameError: global name 'actually_really_good' is not defined
+- [x] ~~[Food combinations](https://codewars.com/kata/565f448e6e0190b0a40000cc)~~ **Resolved**
 - [ ] [Generating Numbers From Prime Factors I](https://codewars.com/kata/58f9f9f58b33d1b9cf00019d)
   - NameError: name 'limit' is not defined
 - [ ] [Guess the secret integer (binary search)](https://codewars.com/kata/5749b2fc8bf8b6fbd3001ff3)
