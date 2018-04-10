@@ -22,9 +22,7 @@ Main causes are:
   - NameError: name '_' is not defined
 - [ ] [Data mining #2](https://codewars.com/kata/591748b3f014a2593d0000d9)
   - NameError: name '_polynom' is not defined
-- [ ] [Did you mean ...?](https://codewars.com/kata/5259510fc76e59579e0009d4)
-  - NameError: global name 'words' is not defined
-  - Avoid using global name defined in fixture from solution
+- [x] ~~[Did you mean ...?](https://codewars.com/kata/5259510fc76e59579e0009d4)~~ **Resolved**
 - [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
   - `NameError: name '__CALLS__' is not defined`
 - [ ] [Find a Bunch of Common Elements of Two Lists in a Certain Range](https://codewars.com/kata/58161c5ac7e37d17fc00002f)
