@@ -18,7 +18,6 @@ Main causes are:
 - [ ] [80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)
   - NameError: global name 'get_socks' is not defined (setup.py)
   - don't reference solution code from setup. make the utility function take as argument
-- [x] ~~[Count Connectivity Components](https://codewars.com/kata/5856f3ecf37aec45e6000091)~~ **Resolved**
 - [ ] [Count the Domain Names](https://codewars.com/kata/595120ac5afb2e5c1d000001)
   - NameError: name '_' is not defined
 - [ ] [Data mining #2](https://codewars.com/kata/591748b3f014a2593d0000d9)
@@ -30,18 +29,14 @@ Main causes are:
   - `NameError: name '__CALLS__' is not defined`
 - [ ] [Find a Bunch of Common Elements of Two Lists in a Certain Range](https://codewars.com/kata/58161c5ac7e37d17fc00002f)
   - NameError: global name 'rng' is not defined
-- [x] ~~[Find the missed number](https://codewars.com/kata/5a1d86dbba2a142e040000ee)~~ **Resolved**
-- [x] ~~[Food combinations](https://codewars.com/kata/565f448e6e0190b0a40000cc)~~ **Resolved**
 - [ ] [Generating Numbers From Prime Factors I](https://codewars.com/kata/58f9f9f58b33d1b9cf00019d)
   - NameError: name 'limit' is not defined
 - [ ] [Guess the secret integer (binary search)](https://codewars.com/kata/5749b2fc8bf8b6fbd3001ff3)
   - NameError: name 'guess_bot' is not defined
-- [x] ~~[Guess Who?](https://codewars.com/kata/58b2c5de4cf8b90723000051)~~ **Resolved**
 - [ ] [Implement Classes by using Functions](https://codewars.com/kata/59a6f0d3589d2a112700000e)
   - NameError: name '_class' is not defined
 - [ ] [Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)
   - NameError: name 'jumble' is not defined
-- [x] ~~[Keyword Cipher Helper](https://codewars.com/kata/535c1c80cdbf5011e600030f)~~ **Resolved**
 - [ ] [Learning Remote Control](https://codewars.com/kata/56c4a2c803a14dd036000976)
   - NameError: name 'on_start_learning_mode' is not defined
 - [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
@@ -63,14 +58,12 @@ Main causes are:
   - NameError: global name 'fill' is not defined
 - [ ] [Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)
   - NameError: name 'crew' is not defined
-- [x] ~~[Prime ant](https://codewars.com/kata/5a2c084ab6cfd7f0840000e4)~~ **Resolved**
 - [ ] [Program hangs!](https://codewars.com/kata/55f9439929875c58a500007a)
   - NameError: name 'wrap_mystery' is not defined
 - [ ] [Querysets](https://codewars.com/kata/572a03a8ca1f70a005000b84)
   - NameError: global name 'ResultSet' is not defined
 - [ ] [Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)
   - NameError: name 'cake_slice' is not defined
-- [x] ~~[The 'if' function](https://codewars.com/kata/54147087d5c2ebe4f1000805)~~ **Resolved**
 - [ ] [Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)
   - NameError: name 'quadratic_formula' is not defined
 - [ ] [To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)
@@ -136,11 +129,16 @@ Initial Solution
 - [x] ~~[Coin Flipper](https://codewars.com/kata/5847359784f3e66bd700000b)~~ **Retired**
 - [x] ~~[Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)~~ **Resolved**
 - [x] ~~[Convert between radians and degrees](https://codewars.com/kata/544e2c60908f2da03600022a)~~ **Resolved**
+- [x] ~~[Count Connectivity Components](https://codewars.com/kata/5856f3ecf37aec45e6000091)~~ **Resolved**
 - [x] ~~[Create a House Cleaning Rota](https://codewars.com/kata/56c89644b2f1981874000046)~~ **Resolved**
 - [x] ~~[Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://codewars.com/kata/58678d29dbca9a68d80000d7)~~ **Resolved**
+- [x] ~~[Find the missed number](https://codewars.com/kata/5a1d86dbba2a142e040000ee)~~ **Resolved**
 - [x] ~~[First order  Chebyshev polynomials](https://codewars.com/kata/58a2ff40e7841f82b600010a)~~ **Resolved**
+- [x] ~~[Food combinations](https://codewars.com/kata/565f448e6e0190b0a40000cc)~~ **Resolved**
+- [x] ~~[Guess Who?](https://codewars.com/kata/58b2c5de4cf8b90723000051)~~ **Resolved**
 - [x] ~~[Insane Circular Limited Sums](https://codewars.com/kata/59953009d65a278783000062)~~ **Resolved**
 - [x] ~~[Insane Permutation Promenade (from AoC 2017 Day 16)](https://codewars.com/kata/5a45edc4d39ec5632000003f)~~ **Resolved**
+- [x] ~~[Keyword Cipher Helper](https://codewars.com/kata/535c1c80cdbf5011e600030f)~~ **Resolved**
 - [x] ~~[Largest 5 digit number in a series](https://codewars.com/kata/51675d17e0c1bed195000001)~~ **Resolved**
 - [x] ~~[Linked Lists - Alternating Split](https://codewars.com/kata/55dd5386575839a74f0000a9)~~ **Resolved**
 - [x] ~~[Linked Lists - Append](https://codewars.com/kata/55d17ddd6d7868493e000074)~~ **Resolved**
@@ -156,6 +154,7 @@ Initial Solution
 - [x] ~~[Linked Lists - Remove Duplicates](https://codewars.com/kata/55d9f257d60c5fd98d00001b)~~ **Resolved**
 - [x] ~~[Linked Lists - Sorted Intersect](https://codewars.com/kata/55e67e44bf97fa66900000a0)~~ **Resolved**
 - [x] ~~[Minutes to Midnight](https://codewars.com/kata/58528e9e22555d8d33000163)~~ **Resolved**
+- [x] ~~[Prime ant](https://codewars.com/kata/5a2c084ab6cfd7f0840000e4)~~ **Resolved**
 - [x] ~~[Quick sorting algorithm](https://codewars.com/kata/5a9fd22efd8c0610bd00019e)~~ **Resolved**
 - [x] ~~[Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)~~ **Resolved**
 - [x] ~~[Return 1, 2, 3 randomly](https://codewars.com/kata/593e84f16e836ca9a9000054)~~ **Resolved**
@@ -164,6 +163,7 @@ Initial Solution
 - [x] ~~[Simultaneous Equations - Three Variables](https://codewars.com/kata/59280c056d6c5a74ca000149)~~ **Resolved**
 - [x] ~~[Test's results](https://codewars.com/kata/599db0a227ca9f294b0000c8)~~ **Resolved**
   - added `from solution import test as _test`
+- [x] ~~[The 'if' function](https://codewars.com/kata/54147087d5c2ebe4f1000805)~~ **Resolved**
 
 ## Clojure
 
