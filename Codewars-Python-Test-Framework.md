@@ -34,7 +34,7 @@ print("<COMPLETEDIN::>")
 
 1. Fixed tests first.
 1. Use all your `example tests` at the beginning of the `test cases`.
-1. Create enough fixed tests so that it would be "more boring" to store/hardcode their results than to implement the needed code.
+1. Create enough fixed tests so that it would be "more boring" to store/hardcode the results than to implement the needed code.
 1. Implement random tests
 1. Never define utility methods (such as your internal solution!) at the beginning of the test cases: this way it's easy for the warrior to find it and to use it to complete your kata without implementing anything.
 1. Even if not absolutely necessary, it's a good idea to wrap your random tests and the related methods in a function and then call to this function to execute them. This way:
@@ -43,22 +43,22 @@ print("<COMPLETEDIN::>")
 ```python
 def random_tests():
     """
-    Put here all the stuff you need and that the warrior shouldn't have access to:
+    Put here all the stuff you need which the warrior shouldn't have access to:
     import, constants, classes, functions, assertions, ... 
     ...
     """
 
 random_tests()   # This will execute your random tests
 ```
-7. Do __NEVER__ put your internal solution or objects/structures that contain critical information about it in the preloaded part! (all the things in there are completely accessible to the warriors)
+7. __NEVER__ put your internal solution or objects/structures that contain critical information about it in the preloaded part! (all the things in there are completely accessible to the warriors)
 
 ### Scope problems and usual mistakes
 
 Be aware that when the test suite is executed, all the preloaded part, the warrior's code and the test cases/sample tests are merged together before their execution. So a global scope exists, which may lead to possible troubles:
 * Check that you didn't forget the imports needed for the internal solution in the test cases: they are already in your own solution so your test suite will work even if you forget those in the test cases. 
-But if a warrior do not use the same imports, the test suite will fail.
-* Do not use too much simple names for your variables/methods that are defined in the global scope: `is_prime` as an utility method is the worst choice you could make because it has 90% chances to override the one of the warrior! => `is_prime_34s35fh3s5g42dfhg` is better. Same for simple variables of course (`x` => bad!). Using a wrapper function is especially efficient to get rid of this kind of problems.
-* Last but not least, think about the problems that could appear when a warrior is mutating your input during the random tests (if you pass lists, dictionaries,...). Two ways to avoid problems:
+But if a warrior does not use the same imports, the test suite will fail.
+* Do not use simple names for your variables/methods that are defined in the global scope: `is_prime` as an utility method is the worst choice you could make because it has 90% chances to override the one of the warrior! => `is_prime_34s35fh3s5g42dfhg` is better. Same for variables of course (`x` => bad!). Using a wrapper function is especially efficient to get rid of this kind of problems.
+* Last but not least, think about the problems that could appear if a warrior mutates your input during the random tests (if you pass lists, dictionaries,...). Two ways to avoid problems:
   - compute the expected result first, before passing the input to the warrior
   - or pass a copy of the input to the warrior (use `copy.deepcopy` if needed)
 
@@ -86,7 +86,7 @@ test.assert_equals(user_func(input), expected)
 ### `Test.describe`, `Test.it` and the `print("<COMPLETEDIN::>")` things:
 
 The `Test.describe` and `Test.it` blocks allow you to structure the display of your test suite.
-Note that the statements in `Test.it` wont show up in the console if they are not followed by an assertion test at any point.
+Note that the statements in `Test.it` won't show up in the console if they are not followed by an assertion test at any point.
 
 In Python, the `Test.describe` and `Test.it` will concatenate themselves if you do not use `print("<COMPLETEDIN::>")` to close each block. Note that the statement will not show up in the console.
 
