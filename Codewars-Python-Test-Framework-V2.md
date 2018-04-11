@@ -1,6 +1,6 @@
 # Before You Read This Page
 
-This page documents [new version of Python Test Framework (a.k.a. `cw-2.py`)](https://github.com/Codewars/codewars-runner-cli/pull/571). This version was released to Codewars in early April 2018. It extends the [v1 framework](https://github.com/Codewars/codewars.com/wiki/Codewars-Python-Test-Framework), so you are able to use both along-side each other.
+This page documents [new version of Python Test Framework (a.k.a. `cw-2.py`)](https://github.com/Codewars/codewars-runner-cli/pull/571). This version was released to Codewars in early April 2018. It extends the [v1 framework](https://github.com/Codewars/codewars.com/wiki/Codewars-Python-Test-Framework), so you are able to use both along side each other.
 
 ---
 
