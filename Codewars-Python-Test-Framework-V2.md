@@ -1,6 +1,6 @@
 # Before You Read This Page
 
-This page documents [newly proposed version of Python Test Framework (a.k.a. `cw-2.py`)](https://github.com/Codewars/codewars-runner-cli/pull/571) which is not deployed to Codewars yet. If you want to create a Kata right now, please refer to [the current Python Test Framework](https://github.com/Codewars/codewars.com/wiki/Codewars-Python-Test-Framework) instead.
+This page documents [new version of Python Test Framework (a.k.a. `cw-2.py`)](https://github.com/Codewars/codewars-runner-cli/pull/571). This version was released to Codewars in early April 2018.
 
 ---
 
