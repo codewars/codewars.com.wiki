@@ -63,8 +63,7 @@ Main causes are:
   - NameError: name 'cake_slice' is not defined
 - [ ] [Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)
   - NameError: name 'quadratic_formula' is not defined
-- [ ] [To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)
-  - `NameError: name '__BF__' is not defined`
+- [x] ~~[To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)~~ **Resolved**
 - [ ] [Triangle type](https://codewars.com/kata/53907ac3cd51b69f790006c5)
   - `NameError: name '__tt__' is not defined`
 - [ ] [What is my name score? #1](https://codewars.com/kata/576a29ab726f4bba4b000bb1)
