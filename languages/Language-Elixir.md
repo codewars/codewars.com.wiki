@@ -1,7 +1,7 @@
 ### Versions
 
 - 1.2.x
-- 1.6.0 (to be updated to 1.6.4 soon)
+- 1.6.4
 
 ### Test Frameworks
 
