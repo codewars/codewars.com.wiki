@@ -26,8 +26,8 @@ spec = do
             (add 1 1) `shouldBe` (2 :: Integer)
 
 -- main is optional
-main :: IO ()
-main = hspec spec
+-- main :: IO ()
+-- main = hspec spec
 ```
 
 Note that tests written for 7.10.3 are not compatible with 8.2.2.
