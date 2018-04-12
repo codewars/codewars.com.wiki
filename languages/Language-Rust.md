@@ -42,7 +42,19 @@ mod tests {
 12 seconds
 
 ### Packages
+
+#### 1.15
 - rand
+
+#### 1.23
+- rand
+- num
+- chrono
+- regex
+- text_io
+- serde
+- serde_json
+- serde_derive
 
 ### Services
 None
