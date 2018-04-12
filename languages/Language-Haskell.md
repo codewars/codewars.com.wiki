@@ -1,7 +1,7 @@
 ### Versions
 
 - GHC 7.10.3
-- GHC 8.2.2 (LTS Haskell 10.4)
+- GHC 8.2.2 ([LTS Haskell 10.4](https://www.stackage.org/lts-10.4))
 
 ### Test Frameworks
 
