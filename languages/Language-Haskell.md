@@ -1,14 +1,17 @@
 ### Versions
 
 - GHC 7.10.3
-- GHC 8.2.2
+- GHC 8.2.2 (LTS Haskell 10.4)
 
 ### Test Frameworks
 
 - GHC 7.10.3
   - Codewars (HUnit)
+
 - GHC 8.2.2
   - HUnit
+
+Note that tests written for 7.10.3 are not compatible with 8.2.2.
 
 ### Timeout
 
@@ -27,7 +30,16 @@
 - split
 
 #### GHC 8.2.2
-TODO
+
+> NOTE: Work in progress
+
+- split
+- lens
+- transformers
+- mtl
+- text
+- vector
+- random
 
 ### Services
 
