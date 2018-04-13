@@ -5,7 +5,7 @@
 
 ### Test Frameworks
 
-Rust
+Rust kata uses builtin `#[test]`.
 
 #### 1.15
 
