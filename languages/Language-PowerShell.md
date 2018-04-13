@@ -1,6 +1,6 @@
 ### Status
 
-Unreleased
+Beta
 
 ### Versions
 6.0.0
