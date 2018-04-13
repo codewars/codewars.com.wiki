@@ -1,6 +1,6 @@
 ### Status
 
-Unreleased
+Beta
 
 ### Versions
 2.11
