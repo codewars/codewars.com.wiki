@@ -25,9 +25,9 @@ end module
 
 ```fortran
 program TestCases
-implicit none
   use CW2
   use Solution
+implicit none
   call assertEquals(2, add(1, 1))
 end program
 ```
@@ -37,9 +37,9 @@ Module names can be anything valid. Preloaded can be used to add another module.
 Using `describe` and `it`:
 ```fortran
 program TestCases
-implicit none
   use CW2
   use Solution
+implicit none
   call describe("add")
     call it("adds integers")
       call assertEquals(2, add(1, 1))
