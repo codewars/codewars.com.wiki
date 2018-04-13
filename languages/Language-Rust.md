@@ -24,7 +24,7 @@ fn adds_i32() {
 #### 1.25
 
 ```rust
-// pub is required
+// pub is required. avoids "warning: function is never used:"
 pub fn add(x: i32, y: i32) -> i32 { x + y }
 ```
 tests will be a child module.
