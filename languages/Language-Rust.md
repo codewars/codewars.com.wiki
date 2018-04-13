@@ -1,9 +1,10 @@
 ### Versions
 
 - 1.15
-- 1.23 (might be updated to 1.25 soon)
+- 1.25
 
 ### Test Frameworks
+
 Rust
 
 #### 1.15
@@ -20,7 +21,7 @@ fn adds_i32() {
 }
 ```
 
-#### 1.23
+#### 1.25
 
 ```rust
 // pub is required
@@ -46,7 +47,7 @@ mod tests {
 #### 1.15
 - rand
 
-#### 1.23
+#### 1.25
 - rand
 - num
 - chrono
