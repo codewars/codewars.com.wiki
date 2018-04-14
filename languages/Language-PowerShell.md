@@ -21,6 +21,8 @@ Describe "Add-Numbers" {
 }
 ```
 
+Because Pester doesn't capture logs, debugging on Codewars can be difficult. `Write-Host` somewhat works by bypassing Pester. But all of the logs will be shown at the top and not inside each test cases like many of the other languages.
+
 ### Timeout
 12 seconds
 
