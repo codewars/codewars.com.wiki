@@ -24,7 +24,7 @@ add:            ; int add(int a, int b)
 #include <criterion/criterion.h>
 int add(int, int);
 Test(add_test, should_add_integers) {
-  cr_assert_eq(2, add(1, 1));
+  cr_assert_eq(add(1, 1), 2);
 }
 ```
 
