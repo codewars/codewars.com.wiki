@@ -13,6 +13,8 @@ Codewars (HUnit)
 
 [Hspec](http://hspec.github.io/)
 
+Note that tests written for 7.10.3 are not compatible with 8.2.2.
+
 ```haskell
 module ExampleSpec where
 
@@ -25,8 +27,6 @@ spec = do
         it "adds Nums" $ do
             (add 1 1) `shouldBe` (2 :: Integer)
 ```
-
-Note that tests written for 7.10.3 are not compatible with 8.2.2.
 
 ### Timeout
 
