@@ -3,9 +3,13 @@
 Beta
 
 ### Versions
+
 2.11
 
+Submitted code is assembled with `nasm -f elf64`.
+
 ### Test Frameworks
+
 [Criterion](https://criterion.readthedocs.io/en/master/)
 
 ```nasm
