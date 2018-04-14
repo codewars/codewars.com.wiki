@@ -16,9 +16,9 @@ Submitted code is assembled with `nasm -f elf64`.
 section .text
 global add
 add:            ; int add(int a, int b)
-  mov eax, esi  ; result = a
-  add eax, edi  ; result += b
-  ret
+  mov eax, edi  ; result = a
+  add eax, esi  ; result += b
+  ret           ; return result
 ```
 ```c
 #include <criterion/criterion.h>
