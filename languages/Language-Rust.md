@@ -10,7 +10,6 @@ Rust kata uses builtin `#[test]`.
 #### 1.15
 
 ```rust
-// pub is optional
 pub fn add(x: i32, y: i32) -> i32 { x + y }
 ```
 
@@ -24,7 +23,6 @@ fn adds_i32() {
 #### 1.25
 
 ```rust
-// pub is required. avoids "warning: function is never used:"
 pub fn add(x: i32, y: i32) -> i32 { x + y }
 ```
 tests will be a child module.
