@@ -59,6 +59,9 @@ Main causes are:
   - NameError: name 'wrap_mystery' is not defined
 - [ ] [Querysets](https://codewars.com/kata/572a03a8ca1f70a005000b84)
   - NameError: global name 'ResultSet' is not defined
+- [ ] [Recursive reverse string](https://www.codewars.com/kata/536a9f94021a76ef0f00052f)
+  - Allows non-recursive solution
+  - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
 - [ ] [Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)
   - NameError: name 'cake_slice' is not defined
 - [ ] [Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)
