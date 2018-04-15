@@ -41,8 +41,8 @@ facts("multiply") do
     for _ = 1:100
       a = rand(-100:100)
       b = rand(-100:100)
-      # Note that the string after the assertions is for custom error message, but
-      # used as test case name on Codewars.
+      # Note that the string after the assertions is for custom error message,
+      # but used as test case name on Codewars.
       @fact multiply(a, b) --> a*b "multiply($(a), $(b))"
     end
   end
