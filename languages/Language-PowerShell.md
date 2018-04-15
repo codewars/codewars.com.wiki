@@ -39,7 +39,8 @@ Describe "Multiply" {
     } 
   }
   Context "Random Tests" {
-    # try to generate useful test case names because inspecting the arguments is difficult
+    # try to generate useful test case names because
+    # inspecting the arguments is difficult
     $rand = New-Object System.Random
     For ($i=0; $i -lt 100; $i++) {
       $a = $rand.next(1, 100)
