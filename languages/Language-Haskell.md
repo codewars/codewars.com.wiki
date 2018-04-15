@@ -15,8 +15,6 @@ Codewars (HUnit)
 
 Note that tests written for 7.10.3 are not compatible with 8.2.2.
 
-The test module's name **must end with `Spec`**.
-
 ```haskell
 module ExampleSpec where
 
@@ -29,6 +27,9 @@ spec = do
         it "adds Nums" $ do
             (add 1 1) `shouldBe` (2 :: Integer)
 ```
+
+The test module's name **must end with `Spec`**. `Spec` by itself is not allowed.
+Examples: `ExampleSpec`, `Example.ExampleSpec` are allowed while `Spec`, `ExampleTest`, `Example.KataTest` are not.
 
 ### Timeout
 
