@@ -4,8 +4,18 @@
 
 ### Test Frameworks
 
-- JUnit4
-- ScalaTest
+- [ScalaTest](http://www.scalatest.org/)
+
+Use `@RunWith` until the switch is complete.
+```scala
+import org.junit.runner.RunWith
+import org.scalatest.junit.JUnitRunner
+@RunWith(classOf[JUnitRunner])
+class ExampleSpec extends FunSpec {
+}
+```
+
+- ~~JUnit4~~ (no longer supported, existing contents are currently being translated to ScalaTest)
 
 ### Timeout
 
