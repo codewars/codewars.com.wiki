@@ -26,6 +26,9 @@ spec = do
     describe "add" $ do
         it "adds Nums" $ do
             (add 1 1) `shouldBe` (2 :: Integer)
+
+-- Adding the following line might make this compatible with 7.10
+main = hspec spec
 ```
 
 The test module's name **must end with `Spec`**. `Spec` by itself is not allowed.
