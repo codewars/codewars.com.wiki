@@ -45,3 +45,9 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
+
+### Languages without Test Support
+
+- D
+- Perl
+- Racket
