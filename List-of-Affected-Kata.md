@@ -220,8 +220,8 @@ error Couldn't find package "web3-core-promiEvent" on the "npm" registry.
 
 So following kata won't work at the moment:
 
-- [ ] [Retrieve Ether Balance](https://codewars.com/kata/59b85549afcda2beb80000ab)
-- [ ] [Where did my Ether go?](https://codewars.com/kata/59b98874460387687a0000af)
+- [x] ~~[Retrieve Ether Balance](https://codewars.com/kata/59b85549afcda2beb80000ab)~~ **Resolved**
+- [x] ~~[Where did my Ether go?](https://codewars.com/kata/59b98874460387687a0000af)~~ **Resolved**
 
 
 ## Rust
