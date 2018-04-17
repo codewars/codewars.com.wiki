@@ -49,5 +49,6 @@ The following languages are supported. Click on one to learn more about the envi
 ### Languages without Test Support
 
 - D
+- Lisp (Common Lisp)
 - Perl
 - Racket
