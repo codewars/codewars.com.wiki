@@ -37,6 +37,7 @@
 - mongodb
 - mongoose
 - pg
+- q
 - ramda
 - react
   - react-addons-test-utils
@@ -49,6 +50,8 @@
 - sinon
 - sqlite3
 - underscore
+- web3
+  - ganache-core
 
 ### Services
 - sqlite3
