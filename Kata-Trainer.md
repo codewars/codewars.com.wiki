@@ -19,13 +19,13 @@ If you wish to give up trying to complete the kata on your own, you can unlock t
 
 ## Shortcuts
 
-When completing a kata, there are a number of shortcuts that you can use to depend on the UI less.
+When completing a kata, there are a number of shortcuts that you can use:
 
 - <kbd>Command</kbd>+<kbd>Enter</kbd> Attempt
 - <kbd>Command</kbd>+<kbd>'</kbd> Run sample tests
 - <kbd>Command</kbd>+<kbd>U</kbd> Toggle focus between editors
 - <kbd>Command</kbd>+<kbd>I</kbd> Cycle through the left side sections
 
-**Needs feedback from Windows users** if using <kbd>Control</kbd> instead of <kbd>Command</kbd> works. See [Codewars/codewars.com#212](https://github.com/Codewars/codewars.com/issues/212)
+Replace <kbd>Command</kbd> with <kbd>Ctrl</kbd> on Linux and Windows.
 
 *This page is a stub, please consider contributing to it*
