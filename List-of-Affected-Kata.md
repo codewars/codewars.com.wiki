@@ -64,7 +64,7 @@ Main causes are:
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
 - [ ] [Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)
   - NameError: name 'cake_slice' is not defined
-- [ ] [Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)
+- [x] ~~[Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)~~ **Resolved**
   - NameError: name 'quadratic_formula' is not defined
 - [x] ~~[To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)~~ **Resolved**
 - [x] ~~[Triangle type](https://codewars.com/kata/53907ac3cd51b69f790006c5)~~ **Resolved**
