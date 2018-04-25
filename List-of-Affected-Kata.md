@@ -39,21 +39,21 @@ Main causes are:
 - [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
   - NameError: name 'get_coordinates' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Front Back Split](https://codewars.com/kata/55e1d2ba1a3229674d000037)
+- [x] [Linked Lists - Front Back Split](https://codewars.com/kata/55e1d2ba1a3229674d000037)
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Shuffle Merge](https://codewars.com/kata/55e5253dcd20f821c400008e)
+- [x] [Linked Lists - Shuffle Merge](https://codewars.com/kata/55e5253dcd20f821c400008e)
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Sorted Insert](https://codewars.com/kata/55cc33e97259667a08000044)
+- [x] [Linked Lists - Sorted Insert](https://codewars.com/kata/55cc33e97259667a08000044)
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Linked Lists - Sorted Merge](https://codewars.com/kata/55e5d31bf7ca1e44980000a7)
+- [x] [Linked Lists - Sorted Merge](https://codewars.com/kata/55e5d31bf7ca1e44980000a7)
   - NameError: name 'Node' is not defined
   - don't use global defined in solution/fixture from preloaded
 - [ ] [List of pairs instead of dictionary](https://codewars.com/kata/56fba2a707cff40aa800078a)
   - NameError: global name 'fill' is not defined
-- [ ] [Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)
+- [x] [Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)
   - NameError: name 'crew' is not defined
 - [ ] [Program hangs!](https://codewars.com/kata/55f9439929875c58a500007a)
   - NameError: name 'wrap_mystery' is not defined
