@@ -14,7 +14,7 @@ Main causes are:
 
 ---
 
-- [ ] [15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)
+- [x] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
 - [ ] [80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)
   - NameError: global name 'get_socks' is not defined (setup.py)
   - don't reference solution code from setup. make the utility function take as argument
