@@ -204,11 +204,11 @@ This package requires native dependencies and need more time to be looked into.~
 The package is now installed, but the output has changed slightly. Some tests against base64 of the image data is failing.
 
 - [x] ~~[Ascii Art Generator](https://codewars.com/kata/59276216356e51478900005b)~~ **Resolved**
-- [ ] [Canvas Fun #1: Draw Lines](https://codewars.com/kata/5928da5f1fad49c34d00013a)
+- [x] ~~[Canvas Fun #1: Draw Lines](https://codewars.com/kata/5928da5f1fad49c34d00013a)~~ **Resolved**
 - [x] ~~[Canvas Fun #2: Draw Rectangles](https://codewars.com/kata/592993301fad491f26000072)~~ **Resolved**
-- [ ] [Canvas Fun #3: Draw Screen Unlock Pattern](https://codewars.com/kata/5a7baed40136a177b300001c)
+- [x] ~~[Canvas Fun #3: Draw Screen Unlock Pattern](https://codewars.com/kata/5a7baed40136a177b300001c)~~ **Resolved**
 - [x] ~~[Canvas Fun #4: Warning! Traffic Light Ahead!](https://codewars.com/kata/5a7e4e3a5084d7a75d0000b4)~~ **Resolved**
-- [ ] [Canvas Fun #5: Count The Smiling Face](https://codewars.com/kata/5a81041cfd8c06b403000099)
+- [x] ~~[Canvas Fun #5: Count The Smiling Face](https://codewars.com/kata/5a81041cfd8c06b403000099)~~ **Resolved**
 
 ### Node.js (6.x) `web3` package
 
