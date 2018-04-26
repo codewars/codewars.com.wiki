@@ -2,7 +2,6 @@ Welcome to the [codewars.com](https://www.codewars.com) wiki!
 
 This wiki is editable by the community and meant to be a resource for learning more about Codewars. 
 
-
 ## Getting Started
 
 If you are new to Codewars, you will want to checkout some of the following articles to help get you started: 
@@ -18,3 +17,7 @@ If you are looking to create kata or translate them into a new language, these r
 - [[Kata Best Practices |Kata-Best-Practices]]
 - [[Kata Creator Reference|kata-creator]]
 - [[Markdown Formatting|markdown-formatting]]
+
+---
+
+[![Join the chat at https://gitter.im/Codewars/codewars.com](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Codewars/codewars.com?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
