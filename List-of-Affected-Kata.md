@@ -17,8 +17,6 @@ Main causes are:
 - [ ] [80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)
   - NameError: global name 'get_socks' is not defined (setup.py)
   - don't reference solution code from setup. make the utility function take as argument
-- [ ] [Data mining #2](https://codewars.com/kata/591748b3f014a2593d0000d9)
-  - NameError: name '_polynom' is not defined
 - [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
   - `NameError: name '__CALLS__' is not defined`
 - [ ] [Generating Numbers From Prime Factors I](https://codewars.com/kata/58f9f9f58b33d1b9cf00019d)
@@ -102,6 +100,7 @@ Initial Solution
 - [x] ~~[Convert between radians and degrees](https://codewars.com/kata/544e2c60908f2da03600022a)~~ **Resolved**
 - [x] ~~[Count Connectivity Components](https://codewars.com/kata/5856f3ecf37aec45e6000091)~~ **Resolved**
 - [x] ~~[Create a House Cleaning Rota](https://codewars.com/kata/56c89644b2f1981874000046)~~ **Resolved**
+- [x] ~~[Data mining #2](https://codewars.com/kata/591748b3f014a2593d0000d9)~~ **Resolved**
 - [x] ~~[Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://codewars.com/kata/58678d29dbca9a68d80000d7)~~ **Resolved**
 - [x] ~~[Find the missed number](https://codewars.com/kata/5a1d86dbba2a142e040000ee)~~ **Resolved**
 - [x] ~~[First order  Chebyshev polynomials](https://codewars.com/kata/58a2ff40e7841f82b600010a)~~ **Resolved**
