@@ -14,47 +14,26 @@ Main causes are:
 
 ---
 
-- [x] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
 - [ ] [80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)
   - NameError: global name 'get_socks' is not defined (setup.py)
   - don't reference solution code from setup. make the utility function take as argument
-- [x] ~~[Count the Domain Names](https://codewars.com/kata/595120ac5afb2e5c1d000001)~~ **Resolved**
-  - NameError: name '_' is not defined
 - [ ] [Data mining #2](https://codewars.com/kata/591748b3f014a2593d0000d9)
   - NameError: name '_polynom' is not defined
-- [x] ~~[Did you mean ...?](https://codewars.com/kata/5259510fc76e59579e0009d4)~~ **Resolved**
 - [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
   - `NameError: name '__CALLS__' is not defined`
-- [x] ~~[Find a Bunch of Common Elements of Two Lists in a Certain Range](https://codewars.com/kata/58161c5ac7e37d17fc00002f)~~ **Resolved**
-  - NameError: global name 'rng' is not defined
 - [ ] [Generating Numbers From Prime Factors I](https://codewars.com/kata/58f9f9f58b33d1b9cf00019d)
   - NameError: name 'limit' is not defined
 - [ ] [Guess the secret integer (binary search)](https://codewars.com/kata/5749b2fc8bf8b6fbd3001ff3)
   - NameError: name 'guess_bot' is not defined
 - [ ] [Implement Classes by using Functions](https://codewars.com/kata/59a6f0d3589d2a112700000e)
   - NameError: name '_class' is not defined
-- [x] ~~[Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)~~ **Resolved**
 - [ ] [Learning Remote Control](https://codewars.com/kata/56c4a2c803a14dd036000976)
   - NameError: name 'on_start_learning_mode' is not defined
 - [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
   - NameError: name 'get_coordinates' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [x] ~~[Linked Lists - Front Back Split](https://codewars.com/kata/55e1d2ba1a3229674d000037)~~ **Resolved**
-  - NameError: name 'Node' is not defined
-  - don't use global defined in solution/fixture from preloaded
-- [x] ~~[Linked Lists - Shuffle Merge](https://codewars.com/kata/55e5253dcd20f821c400008e)~~ **Resolved**
-  - NameError: name 'Node' is not defined
-  - don't use global defined in solution/fixture from preloaded
-- [x] ~~[Linked Lists - Sorted Insert](https://codewars.com/kata/55cc33e97259667a08000044)~~ **Resolved**
-  - NameError: name 'Node' is not defined
-  - don't use global defined in solution/fixture from preloaded
-- [x] ~~[Linked Lists - Sorted Merge](https://codewars.com/kata/55e5d31bf7ca1e44980000a7)~~ **Resolved**
-  - NameError: name 'Node' is not defined
-  - don't use global defined in solution/fixture from preloaded
 - [ ] [List of pairs instead of dictionary](https://codewars.com/kata/56fba2a707cff40aa800078a)
   - NameError: global name 'fill' is not defined
-- [x] ~~[Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)~~ **Resolved**
-  - NameError: name 'crew' is not defined
 - [ ] [Program hangs!](https://codewars.com/kata/55f9439929875c58a500007a)
   - NameError: name 'wrap_mystery' is not defined
 - [ ] [Querysets](https://codewars.com/kata/572a03a8ca1f70a005000b84)
@@ -62,12 +41,6 @@ Main causes are:
 - [ ] [Recursive reverse string](https://www.codewars.com/kata/536a9f94021a76ef0f00052f)
   - Allows non-recursive solution
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
-- [x] ~~[Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)~~ **Resolved**
-  - NameError: name 'cake_slice' is not defined
-- [x] ~~[Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)~~ **Resolved**
-  - NameError: name 'quadratic_formula' is not defined
-- [x] ~~[To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)~~ **Resolved**
-- [x] ~~[Triangle type](https://codewars.com/kata/53907ac3cd51b69f790006c5)~~ **Resolved**
 - [ ] [What is my name score? #1](https://codewars.com/kata/576a29ab726f4bba4b000bb1)
   - `NameError: name 'alpha' is not defined`
 
@@ -162,6 +135,21 @@ Initial Solution
 - [x] ~~[Test's results](https://codewars.com/kata/599db0a227ca9f294b0000c8)~~ **Resolved**
   - added `from solution import test as _test`
 - [x] ~~[The 'if' function](https://codewars.com/kata/54147087d5c2ebe4f1000805)~~ **Resolved**
+- [x] ~~[Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)~~ **Resolved**
+- [x] ~~[Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)~~ **Resolved**
+- [x] ~~[To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)~~ **Resolved**
+- [x] ~~[Triangle type](https://codewars.com/kata/53907ac3cd51b69f790006c5)~~ **Resolved**
+- [x] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
+- [x] ~~[Count the Domain Names](https://codewars.com/kata/595120ac5afb2e5c1d000001)~~ **Resolved**
+- [x] ~~[Did you mean ...?](https://codewars.com/kata/5259510fc76e59579e0009d4)~~ **Resolved**
+- [x] ~~[Find a Bunch of Common Elements of Two Lists in a Certain Range](https://codewars.com/kata/58161c5ac7e37d17fc00002f)~~ **Resolved**
+- [x] ~~[Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)~~ **Resolved**
+- [x] ~~[Linked Lists - Front Back Split](https://codewars.com/kata/55e1d2ba1a3229674d000037)~~ **Resolved**
+- [x] ~~[Linked Lists - Shuffle Merge](https://codewars.com/kata/55e5253dcd20f821c400008e)~~ **Resolved**
+- [x] ~~[Linked Lists - Sorted Insert](https://codewars.com/kata/55cc33e97259667a08000044)~~ **Resolved**
+- [x] ~~[Linked Lists - Sorted Merge](https://codewars.com/kata/55e5d31bf7ca1e44980000a7)~~ **Resolved**
+- [x] ~~[Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)~~ **Resolved**
+
 
 ## Clojure
 
