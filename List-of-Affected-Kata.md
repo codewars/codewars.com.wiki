@@ -62,7 +62,7 @@ Main causes are:
 - [ ] [Recursive reverse string](https://www.codewars.com/kata/536a9f94021a76ef0f00052f)
   - Allows non-recursive solution
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
-- [ ] [Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)
+- [x] ~~[Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)~~ **Resolved**
   - NameError: name 'cake_slice' is not defined
 - [x] ~~[Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)~~ **Resolved**
   - NameError: name 'quadratic_formula' is not defined
