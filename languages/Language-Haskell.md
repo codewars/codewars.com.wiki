@@ -36,7 +36,7 @@ Examples: `ExampleSpec`, `Example.ExampleSpec` are allowed while `Spec`, `Exampl
 
 ### Timeout
 
-15 seconds
+12 seconds
 
 ### Packages
 
