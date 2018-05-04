@@ -1,5 +1,5 @@
 ### Versions
-1.x (1.10)
+1.10
 
 ### Test Frameworks
 [Ginkgo](http://onsi.github.io/ginkgo/)
