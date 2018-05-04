@@ -9,7 +9,7 @@
 
 ### Timeout
 
-20 seconds
+16 seconds
 
 ### Packages
 
