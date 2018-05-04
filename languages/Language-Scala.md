@@ -19,7 +19,7 @@ class ExampleSpec extends FunSpec {
 
 ### Timeout
 
-27 seconds
+12 seconds
 
 ### Packages
 
