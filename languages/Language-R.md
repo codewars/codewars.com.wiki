@@ -32,10 +32,14 @@ test_that("addition using preloaded works", {
 
 Packages in the [tidyverse](https://www.tidyverse.org/) are installed (v1.2.1).
 
-Note that some packages requires `warn.conflicts=FALSE` to avoid warnings printed to `stderr` causing failure (Codewars' limitation).
+Note that some packages requires `suppressPackageStartupMessages` or `warn.conflicts=FALSE` to avoid warnings printed to `stderr` causing failure (Codewars' limitation).
 
 Example:
 ```R
+suppressPackageStartupMessages(
+  library(dplyr)
+)
+# or
 library(dplyr, warn.conflicts=FALSE)
 ```
 
