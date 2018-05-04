@@ -4,7 +4,7 @@
 - JUnit4
 - KotlinTest
 ### Timeout
-23 seconds
+16 seconds
 ### Packages
 - kotlin.test
 - Kluent
