@@ -4,7 +4,7 @@
 - JUnit
 - Spock
 ### Timeout
-23 seconds
+16 seconds
 ### Packages
 None
 ### Services
