@@ -46,6 +46,7 @@ Examples: `ExampleSpec`, `Example.ExampleSpec` are allowed while `Spec`, `Exampl
 - haskell-src-exts
 - ifelse
 - lens
+- parsec
 - persistent-sqlite
 - persistent-template
 - split
