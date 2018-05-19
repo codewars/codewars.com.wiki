@@ -1,10 +1,14 @@
 ### Versions
-1.8.0_91
+Java 8
+
 ### Test Frameworks
 JUnit
+
 ### Timeout
 16 seconds
+
 ### Packages
-TODO 
+TODO
+
 ### Services
 None
