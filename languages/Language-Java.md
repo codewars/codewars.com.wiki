@@ -3,7 +3,7 @@
 ### Test Frameworks
 JUnit
 ### Timeout
-20 seconds
+16 seconds
 ### Packages
 TODO 
 ### Services
