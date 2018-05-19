@@ -9,7 +9,7 @@
 - Spek
 
 ### Timeout
-16 seconds
+12 seconds
 
 ### Packages
 - kotlin.test
