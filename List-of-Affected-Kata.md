@@ -41,6 +41,8 @@ Main causes are:
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
 - [ ] [What is my name score? #1](https://codewars.com/kata/576a29ab726f4bba4b000bb1)
   - `NameError: name 'alpha' is not defined`
+- [ ] [Checkered Board](http://www.codewars.com/kata/checkered-board)
+  - `SyntaxError: Non-ASCII character '\xe2' in file /home/codewarrior/solution.py on line 2, but no encoding declared; see http://python.org/dev/peps/pep-0263/ for details`
 
 ---
 
