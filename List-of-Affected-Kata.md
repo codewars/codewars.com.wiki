@@ -41,8 +41,6 @@ Main causes are:
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
 - [ ] [What is my name score? #1](https://codewars.com/kata/576a29ab726f4bba4b000bb1)
   - `NameError: name 'alpha' is not defined`
-- [ ] [Checkered Board](http://www.codewars.com/kata/checkered-board)
-  - `SyntaxError: Non-ASCII character '\xe2' in file /home/codewarrior/solution.py on line 2, but no encoding declared; see http://python.org/dev/peps/pep-0263/ for details`
 
 ---
 
@@ -84,6 +82,7 @@ Initial Solution
 - [x] ~~[Algebraic string](https://codewars.com/kata/5759513c94aba6a30900094d)~~ **Resolved**
 - [x] ~~[Array element parity](https://codewars.com/kata/5a092d9e46d843b9db000064)~~ **Resolved**
 - [x] ~~[Bin to Hex and back](https://codewars.com/kata/55d1b0782aa1152115000037)~~ **Resolved**
+- [x] ~~[Checkered Board](http://www.codewars.com/kata/checkered-board)~~ **Resolved**
 - [x] ~~[CIS 122  #2 Simple Input](https://codewars.com/kata/55ceadf20f7ff25be1000026)~~ **Resolved**
 - [x] ~~[CIS 122 #1 Simple Printing](https://codewars.com/kata/55cd156ead636caae3000099)~~ **Resolved**
 - [x] ~~[CIS 122 #10 Object Properties](https://codewars.com/kata/55f5de649371ec7f80000063)~~ **Resolved**
