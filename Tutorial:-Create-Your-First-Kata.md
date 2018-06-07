@@ -38,11 +38,11 @@ It also has a side benefit of making people think that you're clever, which will
 Naturally, when you've already solved 10 fibonacci katas, solving another one will make you very nauseous, making you naturally allergic to duplicates ;-)
 
 ### Solve more katas (again)
-While the minimum honor for creating a kata is merely 75 honor, if you try to create a kata with just 75 honor, it'll most likely inadvertently be bad.
+While the minimum honor for creating a kata is merely 300 honor, if you try to create a kata with just 300 honor, it'll most likely inadvertently be bad.
 
-Why? With just 75 honor, you haven't even get a grasp of what katas are actually like.
+Why? With just 300 honor, you haven't even get a grasp of what katas are actually like.
 
-Anyone can reach 75 honor in a very short time, from a few hours to a day or two. This is, obviously, far from enough. Thus, you need to train more.
+Anyone can reach 300 honor in a very short time, from a few hours to a day or two. This is, obviously, far from enough. Thus, you need to train more.
 
 Solving more kata with more experiences can help one very significantly on these aspects:
 
