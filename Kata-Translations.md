@@ -26,6 +26,41 @@ Often times if two translations are created around the same time, they will both
 
 Once you have fixed the description merge issues you can publish the translation. If you are not the author then you will need to have someone else verify your changes and approve the translation.
 
+## Remarks on translating
+
+### Avoid creativity
+
+A translation is essentially just a "port" of the original kata to a new language. Every aspect of the original kata should be retained. 
+
+The original kata sensei has probably invested a lot of time to make the kata in the first place.
+
+Homogeneity across all languages is key to a good kata, and a kata "satisfaction rating" can easily be impacted by the quality of a translation, so it is the responsibility of the translator to maintain every intent of the original kata sensei.
+
+Specifically
+* do not change the kata description unless absolutely necessary
+* do not change the original kata input / output / logging
+* do not change and test cases, or refactor any them to be grouped differently
+* do not add your own 'cute' comments in the code
+* do not make any of your own "improvements" without informing the kata sensei why they were required
+
+If this advice seems too restrictive then you should avoid translating, and instead consider writing your own kata where you can be as creative as you want to be.
+
+### Consider relevance
+
+Not all kata can be translated to all languages. 
+
+For example, if the kata is of a "Bugfix" type, the problem may not be applicable to other languages. If it feels like you are jamming a square peg into a round hole to create the translation then do not do it.
+
+### Language conventions
+
+The translation must use the naming, language and syntax conventions of the language it is translated to.
+
+## How to announce your translation
+
+When you publish your translation the original kata sensei will be automatically notified that your effort is pending his/her approval. But it is also good practice to write a comment in the kata "Discourse" to announce what you have done.
+
+Tip: marking that comment as a `suggestion` will also help your translation from being accidentally overlooked.
+
 ## Remarks on accepting a translation
 
 Before you accept a translation, make sure that the difficulty and quality of the translation matches the current languages. In doubt, write a comment on the translation. If the translation diverges from the original kata, ask the translator politely whether (s)he can modify the translation so that it matches your intent.
