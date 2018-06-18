@@ -39,7 +39,7 @@ Homogeneity across all languages is key to a good kata, and a kata "satisfaction
 Specifically
 * do not change the kata description unless absolutely necessary
 * do not change the original kata input / output / logging
-* do not change and test cases, or refactor any them to be grouped differently
+* do not change any test cases, or refactor any them to be grouped differently
 * do not add your own 'cute' comments in the code
 * do not make any of your own "improvements" without informing the kata sensei why they were required
 
