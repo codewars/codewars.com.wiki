@@ -72,6 +72,7 @@
 - [`sequel ~> 5.8.0`](https://rubygems.org/gems/sequel/versions/5.8.0)
 - [`sinatra ~> 2.0.1`](https://rubygems.org/gems/sinatra/versions/2.0.1)
 - [`sqlite3 ~> 1.3.13`](https://rubygems.org/gems/sqlite3/versions/1.3.13)
+- [`webmock ~> 3.4.2`](https://rubygems.org/gems/webmock/versions/3.4.2)
 
 ### Services
 
