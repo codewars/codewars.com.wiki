@@ -19,8 +19,6 @@ Main causes are:
   - don't reference solution code from setup. make the utility function take as argument
 - [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
   - `NameError: name '__CALLS__' is not defined`
-- [ ] [Generating Numbers From Prime Factors I](https://codewars.com/kata/58f9f9f58b33d1b9cf00019d)
-  - NameError: name 'limit' is not defined
 - [ ] [Guess the secret integer (binary search)](https://codewars.com/kata/5749b2fc8bf8b6fbd3001ff3)
   - NameError: name 'guess_bot' is not defined
 - [ ] [Implement Classes by using Functions](https://codewars.com/kata/59a6f0d3589d2a112700000e)
@@ -115,7 +113,7 @@ Main causes are:
 - [x] ~~[Linked Lists - Sorted Insert](https://codewars.com/kata/55cc33e97259667a08000044)~~ **Resolved**
 - [x] ~~[Linked Lists - Sorted Merge](https://codewars.com/kata/55e5d31bf7ca1e44980000a7)~~ **Resolved**
 - [x] ~~[Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)~~ **Resolved**
-
+- [x] ~~[Generating Numbers From Prime Factors I](https://codewars.com/kata/58f9f9f58b33d1b9cf00019d)~~ **Resolved**
 
 ## Clojure
 
