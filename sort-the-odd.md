@@ -1,3 +1,4 @@
+```
 def sort_array(source_array):
     # Return a sorted array.
     arr = []
@@ -15,3 +16,4 @@ def sort_array(source_array):
         return arr
     else:
         return source_array
+```
