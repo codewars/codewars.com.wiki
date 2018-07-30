@@ -42,6 +42,7 @@ Main causes are:
 
 ---
 
+- [x] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
 - [x] ~~[Algebraic Lists](https://codewars.com/kata/529a92d9aba78c356b000353)~~ **Resolved**
 - [x] ~~[Algebraic string](https://codewars.com/kata/5759513c94aba6a30900094d)~~ **Resolved**
 - [x] ~~[Array element parity](https://codewars.com/kata/5a092d9e46d843b9db000064)~~ **Resolved**
@@ -64,19 +65,25 @@ Main causes are:
 - [x] ~~[Computing the complex logarithm function](https://codewars.com/kata/590ba2baf06c49595f0000a0)~~ **Resolved**
 - [x] ~~[Convert between radians and degrees](https://codewars.com/kata/544e2c60908f2da03600022a)~~ **Resolved**
 - [x] ~~[Count Connectivity Components](https://codewars.com/kata/5856f3ecf37aec45e6000091)~~ **Resolved**
+- [x] ~~[Count the Domain Names](https://codewars.com/kata/595120ac5afb2e5c1d000001)~~ **Resolved**
 - [x] ~~[Create a House Cleaning Rota](https://codewars.com/kata/56c89644b2f1981874000046)~~ **Resolved**
 - [x] ~~[Data mining #2](https://codewars.com/kata/591748b3f014a2593d0000d9)~~ **Resolved**
+- [x] ~~[Did you mean ...?](https://codewars.com/kata/5259510fc76e59579e0009d4)~~ **Resolved**
 - [x] ~~[Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://codewars.com/kata/58678d29dbca9a68d80000d7)~~ **Resolved**
+- [x] ~~[Find a Bunch of Common Elements of Two Lists in a Certain Range](https://codewars.com/kata/58161c5ac7e37d17fc00002f)~~ **Resolved**
 - [x] ~~[Find the missed number](https://codewars.com/kata/5a1d86dbba2a142e040000ee)~~ **Resolved**
 - [x] ~~[First order  Chebyshev polynomials](https://codewars.com/kata/58a2ff40e7841f82b600010a)~~ **Resolved**
 - [x] ~~[Food combinations](https://codewars.com/kata/565f448e6e0190b0a40000cc)~~ **Resolved**
+- [x] ~~[Generating Numbers From Prime Factors I](https://codewars.com/kata/58f9f9f58b33d1b9cf00019d)~~ **Resolved**
 - [x] ~~[Guess Who?](https://codewars.com/kata/58b2c5de4cf8b90723000051)~~ **Resolved**
 - [x] ~~[Insane Circular Limited Sums](https://codewars.com/kata/59953009d65a278783000062)~~ **Resolved**
 - [x] ~~[Insane Permutation Promenade (from AoC 2017 Day 16)](https://codewars.com/kata/5a45edc4d39ec5632000003f)~~ **Resolved**
+- [x] ~~[Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)~~ **Resolved**
 - [x] ~~[Keyword Cipher Helper](https://codewars.com/kata/535c1c80cdbf5011e600030f)~~ **Resolved**
 - [x] ~~[Largest 5 digit number in a series](https://codewars.com/kata/51675d17e0c1bed195000001)~~ **Resolved**
 - [x] ~~[Linked Lists - Alternating Split](https://codewars.com/kata/55dd5386575839a74f0000a9)~~ **Resolved**
 - [x] ~~[Linked Lists - Append](https://codewars.com/kata/55d17ddd6d7868493e000074)~~ **Resolved**
+- [x] ~~[Linked Lists - Front Back Split](https://codewars.com/kata/55e1d2ba1a3229674d000037)~~ **Resolved**
 - [x] ~~[Linked Lists - Get Nth Node](https://codewars.com/kata/55befc42bfe4d13ab1000007)~~ **Resolved**
 - [x] ~~[Linked Lists - Insert Nth Node](https://codewars.com/kata/55cacc3039607536c6000081)~~ **Resolved**
 - [x] ~~[Linked Lists - Insert Sort](https://codewars.com/kata/55d0c7ee7c0d30a12b000045)~~ **Resolved**
@@ -88,7 +95,11 @@ Main causes are:
 - [x] ~~[Linked Lists - Recursive Reverse](https://codewars.com/kata/55e725b930957a038a000042)~~ **Resolved**
 - [x] ~~[Linked Lists - Remove Duplicates](https://codewars.com/kata/55d9f257d60c5fd98d00001b)~~ **Resolved**
 - [x] ~~[Linked Lists - Sorted Intersect](https://codewars.com/kata/55e67e44bf97fa66900000a0)~~ **Resolved**
+- [x] ~~[Linked Lists - Sorted Insert](https://codewars.com/kata/55cc33e97259667a08000044)~~ **Resolved**
+- [x] ~~[Linked Lists - Sorted Merge](https://codewars.com/kata/55e5d31bf7ca1e44980000a7)~~ **Resolved**
+- [x] ~~[Linked Lists - Shuffle Merge](https://codewars.com/kata/55e5253dcd20f821c400008e)~~ **Resolved**
 - [x] ~~[Minutes to Midnight](https://codewars.com/kata/58528e9e22555d8d33000163)~~ **Resolved**
+- [x] ~~[Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)~~ **Resolved**
 - [x] ~~[Prime ant](https://codewars.com/kata/5a2c084ab6cfd7f0840000e4)~~ **Resolved**
 - [x] ~~[Quick sorting algorithm](https://codewars.com/kata/5a9fd22efd8c0610bd00019e)~~ **Resolved**
 - [x] ~~[Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)~~ **Resolved**
@@ -103,17 +114,6 @@ Main causes are:
 - [x] ~~[Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)~~ **Resolved**
 - [x] ~~[To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)~~ **Resolved**
 - [x] ~~[Triangle type](https://codewars.com/kata/53907ac3cd51b69f790006c5)~~ **Resolved**
-- [x] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
-- [x] ~~[Count the Domain Names](https://codewars.com/kata/595120ac5afb2e5c1d000001)~~ **Resolved**
-- [x] ~~[Did you mean ...?](https://codewars.com/kata/5259510fc76e59579e0009d4)~~ **Resolved**
-- [x] ~~[Find a Bunch of Common Elements of Two Lists in a Certain Range](https://codewars.com/kata/58161c5ac7e37d17fc00002f)~~ **Resolved**
-- [x] ~~[Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)~~ **Resolved**
-- [x] ~~[Linked Lists - Front Back Split](https://codewars.com/kata/55e1d2ba1a3229674d000037)~~ **Resolved**
-- [x] ~~[Linked Lists - Shuffle Merge](https://codewars.com/kata/55e5253dcd20f821c400008e)~~ **Resolved**
-- [x] ~~[Linked Lists - Sorted Insert](https://codewars.com/kata/55cc33e97259667a08000044)~~ **Resolved**
-- [x] ~~[Linked Lists - Sorted Merge](https://codewars.com/kata/55e5d31bf7ca1e44980000a7)~~ **Resolved**
-- [x] ~~[Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)~~ **Resolved**
-- [x] ~~[Generating Numbers From Prime Factors I](https://codewars.com/kata/58f9f9f58b33d1b9cf00019d)~~ **Resolved**
 
 ## Clojure
 
