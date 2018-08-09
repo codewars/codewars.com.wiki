@@ -1,10 +1,17 @@
 ### Versions
-Mono 4.8
+
+- 6.0 (Mono 4.8)
+- 7.3 (.Net Core 2.1)
+
 ### Test Frameworks
+
 [NUnit](http://www.nunit.org/)
+
 ### Timeout
 12 seconds
+
 ### Packages
 None
+
 ### Services
 None
