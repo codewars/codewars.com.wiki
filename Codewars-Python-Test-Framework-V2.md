@@ -98,6 +98,27 @@ def some_function():
 
 Runs the function within the time limit. Generates a failed assertion when the function fails to complete in time, and its execution is terminated immediately. The time limit (in seconds) can be a float.
 
+### Important note:
+
+When using the `timeout` feature you have to only put a call to one or several functions that are defined outside of the wrapper. To be more precise, to execute the code of the warrior directly within the body of the `timeout` decorated function doesn't guaranty that the execution went well: the `timeout` decorator will "eat" any exception raised directly in the body of the decorated function (actually raised in another thread). So to guaranty the correct check of the warriors' code, put only in that function calls to other functions that are defined outside of it.
+
+```python
+@test.timeout(sec)
+def some_function():
+    raise Exception()      # This will lead to a successful test
+
+"-------------------------------------------"
+
+@test.it('actual testing')
+def call_user():
+    raise Exception()      # On the opposite this will be catch in the current thread
+
+@test.timeout(sec)
+def some_function():
+    call_user()
+```
+
+
 # Test Suite Best Practices
 
 ## Example Test Fixture
