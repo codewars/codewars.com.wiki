@@ -109,8 +109,8 @@ def some_function():
 
 "-------------------------------------------"
 
-@test.it('actual testing')
-def call_user():
+
+def call_user():           # WITHOUT decorator for this one
     raise Exception()      # On the opposite this will be catch in the current thread
 
 @test.timeout(sec)
