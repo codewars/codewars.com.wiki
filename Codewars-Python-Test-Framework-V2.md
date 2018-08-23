@@ -100,7 +100,7 @@ Runs the function within the time limit. Generates a failed assertion when the f
 
 ### Important note:
 
-When using the `timeout` feature you have to only put a call to one or several functions that are defined outside of the wrapper. To be more precise, the `timeout` decorator can "eat" any exception raised directly in the body of the decorated function (actually raised in another thread). So to guaranty the correct check of the warrior's code, you have to only put in the decorated function calls to other functions that are defined outside of it, those running actually the code of the user.
+When using the `timeout` feature you have to put inside only a call to one or several functions that are defined outside of the wrapper. To be more precise, the `timeout` decorator can "eat" any exception raised directly in the body of the decorated function (actually raised in another thread). So to guaranty the correct check of the warrior's code, you have to only put in the decorated function calls to other functions that are defined outside of it, those running actually the code of the user.
 
 ```python
 @test.timeout(sec)
