@@ -38,6 +38,7 @@ Main causes are:
   - Allows non-recursive solution
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
 - [ ] [Secret knock](https://www.codewars.com/kata/secret-knock/python)
+  - seems that a global variable is declared in the test suite, that isn't accessible anymore to the user.
 - [ ] [What is my name score? #1](https://codewars.com/kata/576a29ab726f4bba4b000bb1)
   - `NameError: name 'alpha' is not defined`
 
