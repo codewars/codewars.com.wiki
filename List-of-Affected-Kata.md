@@ -1,4 +1,24 @@
 This page lists kata affected by [the changes in the new runner](https://github.com/Codewars/codewars.com/issues/1336).
+## Clojure
+
+Preloaded code for Clojure requires namespace now.
+
+- [x] ~~[Batman Quotes](https://codewars.com/kata/551614eb77dd9ee37100003e)~~ **Resolved**
+- [x] ~~[Parse HTML/CSS Colors](https://codewars.com/kata/58b57ae2724e3c63df000006)~~ **Resolved**
+- [x] ~~[Square into Squares. Protect trees!](https://codewars.com/kata/54eb33e5bc1a25440d000891)~~ **Resolved**
+- [x] ~~[Two fighters, one winner.](https://codewars.com/kata/577bd8d4ae2807c64b00045b)~~ **Resolved**
+
+### Packages
+
+The following packages are not installed at the moment.
+
+- https://github.com/clojure/core.match
+- https://github.com/clojure/math.combinatorics
+
+The follwoing kata are affected:
+
+- [ ] [Function Composition](https://codewars.com/kata/5421c6a2dda52688f6000af8)
+- [x] ~~[Phonewords](https://codewars.com/kata/584219caa87f764712000016)~~ **WONTFIX** because the Clojure version is not even half-finished
 
 ## Python
 
@@ -117,27 +137,6 @@ Main causes are:
 - [x] ~~[To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)~~ **Resolved**
 - [x] ~~[Triangle type](https://codewars.com/kata/53907ac3cd51b69f790006c5)~~ **Resolved**
 
-## Clojure
-
-Preloaded code for Clojure requires namespace now.
-The following 4 kata needs to be updated.
-
-- [x] ~~[Batman Quotes](https://codewars.com/kata/551614eb77dd9ee37100003e)~~ **Resolved**
-- [x] ~~[Parse HTML/CSS Colors](https://codewars.com/kata/58b57ae2724e3c63df000006)~~ **Resolved**
-- [x] ~~[Square into Squares. Protect trees!](https://codewars.com/kata/54eb33e5bc1a25440d000891)~~ **Resolved**
-- [x] ~~[Two fighters, one winner.](https://codewars.com/kata/577bd8d4ae2807c64b00045b)~~ **Resolved**
-
-### Packages
-
-The following packages are not installed at the moment.
-
-- https://github.com/clojure/core.match
-- https://github.com/clojure/math.combinatorics
-
-The follwoing kata are affected:
-
-- [ ] [Function Composition](https://codewars.com/kata/5421c6a2dda52688f6000af8)
-- [x] ~~[Phonewords](https://codewars.com/kata/584219caa87f764712000016)~~ **WONTFIX** because the Clojure version is not even half-finished
 
 ## Java
 
