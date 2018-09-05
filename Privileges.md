@@ -6,6 +6,7 @@ Warriors earn new privileges as they use the site more. Privileges are earned by
 |------------------------------------|-------------:|-------------------------------------------------|
 |Vote Kata                           | 25           | Vote on how satisfied you were with a kata|
 |Mark comment as spoiler             | 50           | Mark another's comment as a spoiler |
+|Estimate ranking of own beta kata   | 75           | Estimate on what rank you think your beta kata should be|
 |Assess Rank	                     | 100          | Vote on what rank you think a beta kata should be|
 |Create Kata       	             | 300          | Contribute your own kata to the community|
 |Unmark comment as spoiler 	     | 500          | Unmark another's comment as being a spoiler|
