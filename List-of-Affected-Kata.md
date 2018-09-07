@@ -39,6 +39,8 @@ Main causes are:
   - don't reference solution code from setup. make the utility function take as argument
 - [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
   - `NameError: name '__CALLS__' is not defined`
+- [ ] [Find the name of the lucky variable](https://www.codewars.com/kata/find-the-name-of-the-lucky-variable/discuss)
+  - `globals()` doesn't contain anymore the needed variables
 - [ ] [Guess the secret integer (binary search)](https://codewars.com/kata/5749b2fc8bf8b6fbd3001ff3)
   - NameError: name 'guess_bot' is not defined
 - [ ] [Implement Classes by using Functions](https://codewars.com/kata/59a6f0d3589d2a112700000e)
