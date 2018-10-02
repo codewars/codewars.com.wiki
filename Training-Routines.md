@@ -6,7 +6,7 @@ To set your routine, visit the dashboard.
 
 ![Trainer](https://www.evernote.com/l/AAVPux_lB7VGQYLilZD5TA8W2icd8h7qISIB/image.png)
 
-In the above screenshot, "Rank Up" is the selected training routine. "JavaScript" is the selected language. You will always have one active language and one active training routine at a giving time. The only way to update your training routine is to visit the dashboard.
+In the above screenshot, "Rank Up" is the selected training routine. "JavaScript" is the selected language. You will always have one active language and one active training routine at a given time. The only way to update your training routine is to visit the dashboard.
 
 ## Training Routine Types
 
@@ -16,9 +16,9 @@ This is the default training routine assigned to warriors who have some previous
 
 ### Fundamentals
 
-This is the default training routine assigned to warriors who are new to programming. The goal with this routine is to continue to practice on kata that focus on language and programming fundamentals. Not every kata selected may be easy enough for you to complete, but it may be depending on where you are in your training development. 
+This is the default training routine assigned to warriors who are new to programming. The goal with this routine is to continue to practice on the kata that focuses on language and programming fundamentals. Not every kata selected may be easy enough for you to complete, but it may be depending on where you are in your training development. 
 
-> Sometimes kata can be miscategorized as being fundamental to programming when they are not. We are a crowdsourced platform so these things will happen. If you choose to, you can leave a comment and a moderator or the kata author will eventually address the issue.
+> Sometimes kata can be miscategorized as being fundamental to programming when they are not. We are a crowdsourced platform so that these things will happen. If you choose to, you can leave a comment, and a moderator or the kata author will eventually address the issue.
 
 ### Practice and Repeat
 
