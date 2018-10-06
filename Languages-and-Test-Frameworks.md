@@ -46,6 +46,7 @@ The following languages are supported. Click on one to learn more about the envi
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
+- [PureScript](https://github.com/Codewars/codewars.com/wiki/Language-PureScript)
 
 ### Languages without Test Support
 
