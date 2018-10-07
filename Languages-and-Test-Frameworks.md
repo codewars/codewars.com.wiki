@@ -45,6 +45,7 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
+- [Elm](https://github.com/Codewars/codewars.com/wiki/Language-Elm)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
 - [PureScript](https://github.com/Codewars/codewars.com/wiki/Language-PureScript)
 
