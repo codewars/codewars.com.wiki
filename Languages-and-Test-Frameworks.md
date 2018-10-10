@@ -38,6 +38,7 @@ The following languages are supported. Click on one to learn more about the envi
 - [Objective-C](https://github.com/Codewars/codewars.com/wiki/Language-Objective-C)
 - [OCaml](https://github.com/Codewars/codewars.com/wiki/Language-OCaml)
 - [PowerShell](https://github.com/Codewars/codewars.com/wiki/Language-PowerShell)
+- [PureScript](https://github.com/Codewars/codewars.com/wiki/Language-PureScript)
 - [R](https://github.com/Codewars/codewars.com/wiki/Language-R)
 - [Scala](https://github.com/Codewars/codewars.com/wiki/Language-Scala)
 - [Solidity](https://github.com/Codewars/codewars.com/wiki/Language-Solidity)
@@ -47,7 +48,6 @@ The following languages are supported. Click on one to learn more about the envi
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
 - [Elm](https://github.com/Codewars/codewars.com/wiki/Language-Elm)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
-- [PureScript](https://github.com/Codewars/codewars.com/wiki/Language-PureScript)
 
 ### Languages without Test Support
 
