@@ -22,7 +22,7 @@ Harassment includes offensive verbal comments related to gender, age, sexual ori
 
 Participants asked to stop any harassing behavior are expected to comply immediately. If any content is found with inappropriate content it will be taken down. 
 
-If a participant engages in harassing behavior, the community admins may take any action they deem appropriate, including warning the offender or being banned from the site.
+If a participant engages in harassing behavior, the community admins may take any action they deem appropriate, including warning or banning the offender from the site.
 
 If you are being harassed, notice that someone else is being harassed, or have any other concerns, please bring it to our attention by emailing us at info@codewars.com.
 
