@@ -7,7 +7,7 @@
 
 #### GHC 7.10.3
 
-Codewars (HUnit)
+Codewars (wraps Hspec)
 
 #### GHC 8.2.2
 
