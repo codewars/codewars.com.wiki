@@ -1,7 +1,3 @@
-### Status
-
-Unreleased
-
 ### Versions
 
 0.19
