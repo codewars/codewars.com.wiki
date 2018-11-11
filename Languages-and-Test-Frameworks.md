@@ -27,6 +27,7 @@ The following languages are supported. Click on one to learn more about the envi
 ### Beta
 
 - [BF](https://github.com/Codewars/codewars.com/wiki/Language-BF)
+- [Elm](https://github.com/Codewars/codewars.com/wiki/Language-Elm)
 - [Erlang](https://github.com/Codewars/codewars.com/wiki/Language-Erlang)
 - [Fortran](https://github.com/Codewars/codewars.com/wiki/Language-Fortran)
 - [Groovy](https://github.com/Codewars/codewars.com/wiki/Language-Groovy)
@@ -46,7 +47,6 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
-- [Elm](https://github.com/Codewars/codewars.com/wiki/Language-Elm)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
 
 ### Languages without Test Support
