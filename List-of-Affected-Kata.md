@@ -61,8 +61,8 @@ Main causes are:
 
 ---
 
-- [x] ~~[80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)~~ **Resolved**
 - [x] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
+- [x] ~~[80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)~~ **Resolved**
 - [x] ~~[Algebraic Lists](https://codewars.com/kata/529a92d9aba78c356b000353)~~ **Resolved**
 - [x] ~~[Algebraic string](https://codewars.com/kata/5759513c94aba6a30900094d)~~ **Resolved**
 - [x] ~~[Array element parity](https://codewars.com/kata/5a092d9e46d843b9db000064)~~ **Resolved**
