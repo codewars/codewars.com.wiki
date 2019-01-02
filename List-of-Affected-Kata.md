@@ -34,9 +34,6 @@ Main causes are:
 
 ---
 
-- [ ] [80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)
-  - NameError: global name 'get_socks' is not defined (setup.py)
-  - don't reference solution code from setup. make the utility function take as argument
 - [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
   - `NameError: name '__CALLS__' is not defined`
 - [ ] [Guess the secret integer (binary search)](https://codewars.com/kata/5749b2fc8bf8b6fbd3001ff3)
@@ -64,6 +61,7 @@ Main causes are:
 
 ---
 
+- [x] ~~[80's Kids #3: Punky Brewster's Socks](https://codewars.com/kata/5662292ee7e2da24e900012f)~~ **Resolved**
 - [x] ~~[15x15 Nonogram Solver](https://codewars.com/kata/5a5072a6145c46568800004d)~~ **Resolved**
 - [x] ~~[Algebraic Lists](https://codewars.com/kata/529a92d9aba78c356b000353)~~ **Resolved**
 - [x] ~~[Algebraic string](https://codewars.com/kata/5759513c94aba6a30900094d)~~ **Resolved**
