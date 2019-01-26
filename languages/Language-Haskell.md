@@ -53,8 +53,6 @@ Examples: `ExampleSpec`, `Example.ExampleSpec` are allowed while `Spec`, `Exampl
 
 #### GHC 8.2.2
 
-> NOTE: Work in progress
-
 - split
 - lens
 - transformers
@@ -62,6 +60,15 @@ Examples: `ExampleSpec`, `Example.ExampleSpec` are allowed while `Spec`, `Exampl
 - text
 - vector
 - random
+- parsec
+- megaparsec
+  - hspec-megaparsec
+- attoparsec
+  - hspec-attoparsec
+- regex-pcre
+- regex-tdfa
+- regex-posix
+- HUnit-approx
 
 ### Services
 
