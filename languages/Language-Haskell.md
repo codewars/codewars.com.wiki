@@ -68,6 +68,8 @@ Examples: `ExampleSpec`, `Example.ExampleSpec` are allowed while `Spec`, `Exampl
 - regex-pcre
 - regex-tdfa
 - regex-posix
+- hspec
+- hspec-contrib
 - HUnit-approx
 
 ### Services
