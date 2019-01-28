@@ -226,12 +226,6 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] https://www.codewars.com/kata/goldbachs-conjecture-prime-numbers
 - [ ] https://www.codewars.com/kata/goldbachs-conjecture
 
-## Divisibility Check with Regular Expression
-
-- [ ] https://www.codewars.com/kata/regular-expression-for-binary-numbers-divisible-by-5
-- [ ] https://www.codewars.com/kata/regular-expression-check-if-divisible-by-0b101-5
-
-
 ## Happy Numbers
 
 - [ ] https://www.codewars.com/kata/happy-numbers-5
@@ -256,3 +250,12 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 - [ ] https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c
 - [ ] https://www.codewars.com/kata/52f4261c95d6bff39a003096
+
+---
+
+Resolved:
+
+## Divisibility Check with Regular Expression
+
+- [ ] https://www.codewars.com/kata/regular-expression-for-binary-numbers-divisible-by-5
+- [x] https://www.codewars.com/kata/regular-expression-check-if-divisible-by-0b101-5
