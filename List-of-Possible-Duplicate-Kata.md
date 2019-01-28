@@ -169,9 +169,9 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] https://www.codewars.com/kata/is-a-number-prime
 - [ ] https://www.codewars.com/kata/check-if-number-is-prime-without-loops
 - [ ] https://www.codewars.com/kata/is-a-prime
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/is-it-prime
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/is-prime-number
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/check-if-a-number-is-prime
+- [x] :small_orange_diamond: https://www.codewars.com/kata/is-it-prime
+- [x] :small_orange_diamond: https://www.codewars.com/kata/is-prime-number
+- [x] :small_orange_diamond: https://www.codewars.com/kata/check-if-a-number-is-prime
 
 ## Prime Counting
 
