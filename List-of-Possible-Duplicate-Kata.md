@@ -109,6 +109,8 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] https://www.codewars.com/kata/fast-fibonacci
 - [ ] https://www.codewars.com/kata/recursion-number-2-fibonacci
 - [ ] https://www.codewars.com/kata/big-fibonacci-numbers-1
+- [ ] https://www.codewars.com/kata/fibonaccis-fizzbuzz
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/all-star-code-challenge-number-10
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-number
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/the-fibonacci-sequence
 - [x] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-numberd
@@ -121,6 +123,8 @@ Information like "this has X but not Y", what makes this different, etc will be 
     - Basically, "write the recursive solution without space characters"
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-sequence-with-linq
     - *Maybe* a good challenge due to the requirements, but very bad implementation
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/fool-me-once-jokes-on-you-fool-me-twice-jokes-on-me-fool-me-thrice-fibonacci
+    - Asks to write 3 different algorithms
 - [ ] https://www.codewars.com/kata/reverse-fibonacci-series
     - reverse Fibonacci numbers
 - [ ] https://www.codewars.com/kata/the-iccanobif-sequence
@@ -151,9 +155,12 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] https://www.codewars.com/kata/factorial
 - [ ] https://www.codewars.com/kata/factorial-factory
 - [ ] https://www.codewars.com/kata/big-factorial
+- [ ] https://www.codewars.com/kata/reverse-factorials
 - [x] :small_orange_diamond: https://www.codewars.com/kata/factorializing-a-number
 - [x] :small_orange_diamond: https://www.codewars.com/kata/factorial-fun
 - [x] :small_orange_diamond: https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-factorialize-a-number
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/factorial-2
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/all-star-code-challenge-number-27
 
 ## Factorial: Trailing Zeros
 
@@ -254,6 +261,8 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 - [ ] https://www.codewars.com/kata/sum-strings-as-numbers
 - [ ] https://www.codewars.com/kata/adding-big-numbers
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/a-huge-number
+  - C-only, all numbers are of fixed length
 
 ## Maximum Subarray Sum
 
