@@ -89,16 +89,38 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 ## Sudoku Solver
 
-- [ ] https://www.codewars.com/kata/hard-sudoku-solver
-- [ ] https://www.codewars.com/kata/hard-sudoku-solver-1
-- [ ] https://www.codewars.com/kata/sudoku-solver
-- [ ] https://www.codewars.com/kata/finish-this-mini-sudoku
+- [ ] https://www.codewars.com/kata/hard-sudoku-solver (3 kyus)
+    - performances requirement (_added by B4B_)
+    - random tests in all versions (_added by B4B_)
+    - needs guessing
+- [ ] https://www.codewars.com/kata/hard-sudoku-solver-1 (2 kyus)
+    - input validation
+    - hard performances requirement (_added by B4B_)
+    - random tests in all versions (_added by B4B_)
+    - needs guessing
+    - need to identify multiple possible solutions
+- [ ] https://www.codewars.com/kata/sudoku-solver (3 kyu)
+    - random tests missing in most languages
+    - no guessing
+    - really bad implementations will be filtered out, but no more
+- [ ] https://www.codewars.com/kata/finish-this-mini-sudoku (4 kyus)
+    - _LOTS_ of issues pending and the smallness of the grid doesn't give any advantage, imo (_B4B talking_)
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/easy-sudoku
-- [ ] https://www.codewars.com/kata/sudoku-solver-number-1
+- [ ] https://www.codewars.com/kata/sudoku-solver-number-1 (6 kyus)
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-2
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-3
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-4
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-5
+
+Suggestions:
+    - retire all the `sudoku-solver-number-N` ("duplicates of themselves", according to Voile)
+    - retire the mini-sudoku one (too much issues and no interest about reducing the size)
+    - retire the easy sudoku one (issues/straight duplicate of the "not hard" 3 kyus
+    - Keep the 2 kyus
+    - Keep one of the published 3 kyus, but here is the trick:
+        * the "hard one" is too close to the 2 kyus, but has homogeneous versions
+        * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each others and have generally not the random tests.
+    So...?
 
 ## Fibonacci Numbers
 
