@@ -39,10 +39,10 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [x] :small_orange_diamond: https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-caesars-cipher
 - [x] :small_orange_diamond: https://www.codewars.com/kata/cryptography-caesar-cipher
 - [x] :small_orange_diamond: https://www.codewars.com/kata/caesars-cipher
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/caesars-cipher-1
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/caesar-cipher
+- [x] :small_orange_diamond: https://www.codewars.com/kata/caesars-cipher-1
+- [x] :small_orange_diamond: https://www.codewars.com/kata/caesar-cipher
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/casear-cypher
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/caesar-cipher-1
+- [x] :small_orange_diamond: https://www.codewars.com/kata/caesar-cipher-1
 
 ## Fizzbuzz
 
