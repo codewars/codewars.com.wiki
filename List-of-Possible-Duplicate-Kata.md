@@ -12,7 +12,7 @@ This page currently have the following format:
 - [ ] link to kata
     - any notes on this specific kata
 - [ ] :small_orange_diamond: link to beta kata
-- [x] :small_orange_diamond: link to beta kata, retired
+- [x] :small_orange_diamond: ~~link to beta kata~~, retired
 
 Overall notes on this topic
 ```
@@ -26,7 +26,7 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 - [ ] https://www.codewars.com/kata/rot13/
 - [ ] https://www.codewars.com/kata/rot13-1/
-- [x] https://www.codewars.com/kata/rot13-2/
+- [x]  ~~https://www.codewars.com/kata/rot13-2/~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/hail-caesar
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/caesars-cypher-2
 
@@ -35,25 +35,25 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] https://www.codewars.com/kata/caeser-encryption
 - [ ] https://www.codewars.com/kata/dbftbs-djqifs
 - [ ] https://www.codewars.com/kata/caesar-cipher-helper
-- [x] :small_orange_diamond: https://www.codewars.com/kata/caesar-cipher-1
-- [x] :small_orange_diamond: https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-caesars-cipher
-- [x] :small_orange_diamond: https://www.codewars.com/kata/cryptography-caesar-cipher
-- [x] :small_orange_diamond: https://www.codewars.com/kata/caesars-cipher
-- [x] :small_orange_diamond: https://www.codewars.com/kata/caesars-cipher-1
-- [x] :small_orange_diamond: https://www.codewars.com/kata/caesar-cipher
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher-1~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-caesars-cipher~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/cryptography-caesar-cipher~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesars-cipher~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesars-cipher-1~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/casear-cypher
-- [x] :small_orange_diamond: https://www.codewars.com/kata/caesar-cipher-1
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher-1~~
 
 ## Fizzbuzz
 
 - [ ] https://www.codewars.com/kata/fizz-buzz
 - [ ] https://www.codewars.com/kata/pre-fizzbuzz-workout-number-1
 - [ ] https://www.codewars.com/kata/tiy-fizzbuzz
-- [x] :small_orange_diamond: https://www.codewars.com/kata/if-less-fizzbuzz-1
-- [x] :small_orange_diamond: https://www.codewars.com/kata/fizzbuzz-4
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/if-less-fizzbuzz-1~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizzbuzz-4~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/pre-fizzbuzz-workout-number-2
-- [x] :small_orange_diamond: https://www.codewars.com/kata/fizz-buzz-2
-- [x] :small_orange_diamond: https://www.codewars.com/kata/fizz-buzz-1
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-2~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-1~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/your-basic-fizzbuzz-kata
 
 ## Church Numerals
@@ -134,7 +134,7 @@ Suggestions:
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/all-star-code-challenge-number-10
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-number
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/the-fibonacci-sequence
-- [x] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-numberd
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fibonacci-numberd~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/efficient-recursive-fibonacci
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/the-fibonacci-code
     - Fibonacci with custom `f(0)` and `f(1)` cases
@@ -177,9 +177,9 @@ Suggestions:
 - [ ] https://www.codewars.com/kata/factorial-factory
 - [ ] https://www.codewars.com/kata/big-factorial
 - [ ] https://www.codewars.com/kata/reverse-factorials
-- [x] :small_orange_diamond: https://www.codewars.com/kata/factorializing-a-number
-- [x] :small_orange_diamond: https://www.codewars.com/kata/factorial-fun
-- [x] :small_orange_diamond: https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-factorialize-a-number
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/factorializing-a-number~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/factorial-fun~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-factorialize-a-number~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/factorial-2
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/all-star-code-challenge-number-27
 
@@ -205,9 +205,9 @@ Suggestions:
 - [ ] https://www.codewars.com/kata/is-a-number-prime
 - [ ] https://www.codewars.com/kata/check-if-number-is-prime-without-loops
 - [ ] https://www.codewars.com/kata/is-a-prime
-- [x] :small_orange_diamond: https://www.codewars.com/kata/is-it-prime
-- [x] :small_orange_diamond: https://www.codewars.com/kata/is-prime-number
-- [x] :small_orange_diamond: https://www.codewars.com/kata/check-if-a-number-is-prime
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/is-it-prime~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/is-prime-number~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/check-if-a-number-is-prime~~
 
 ## Prime Counting
 
@@ -233,7 +233,7 @@ Suggestions:
 - [ ] https://www.codewars.com/kata/prime-number-generator-simple-version
 - [ ] https://www.codewars.com/kata/array-of-primes
 - [ ] https://www.codewars.com/kata/first-n-prime-numbers
-- [x] :small_orange_diamond: https://www.codewars.com/kata/prime-finder
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/prime-finder~~
 
 ## Sum of Primes
 
@@ -268,8 +268,8 @@ Suggestions:
   - JS only
 - [ ] https://codewars.com/kata/happy-numbers-6
   - Haskell, Python
-- [x] :small_orange_diamond: https://www.codewars.com/kata/happy-numbers-3
-- [x] :small_orange_diamond: https://www.codewars.com/kata/happy-numbers-4
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/happy-numbers-3~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/happy-numbers-4~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/testing-the-porges-hypothesis
 
 ## Data Types à la Carte
@@ -297,4 +297,4 @@ Resolved:
 ## Divisibility Check with Regular Expression
 
 - [ ] https://www.codewars.com/kata/regular-expression-for-binary-numbers-divisible-by-5
-- [x] https://www.codewars.com/kata/regular-expression-check-if-divisible-by-0b101-5
+- [x] ~~https://www.codewars.com/kata/regular-expression-check-if-divisible-by-0b101-5~~
