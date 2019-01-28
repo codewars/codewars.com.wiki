@@ -111,7 +111,7 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] https://www.codewars.com/kata/big-fibonacci-numbers-1
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-number
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/the-fibonacci-sequence
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-numberd
+- [x] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-numberd
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/efficient-recursive-fibonacci
 - [ ] https://www.codewars.com/kata/reverse-fibonacci-series
     - reverse Fibonacci numbers
