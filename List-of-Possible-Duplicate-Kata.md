@@ -48,12 +48,12 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 - [ ] https://www.codewars.com/kata/fizz-buzz
 - [ ] https://www.codewars.com/kata/pre-fizzbuzz-workout-number-1
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/tiy-fizzbuzz
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/if-less-fizzbuzz-1
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/fizzbuzz-4
+- [ ] https://www.codewars.com/kata/tiy-fizzbuzz
+- [x] :small_orange_diamond: https://www.codewars.com/kata/if-less-fizzbuzz-1
+- [x] :small_orange_diamond: https://www.codewars.com/kata/fizzbuzz-4
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/pre-fizzbuzz-workout-number-2
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/fizz-buzz-2
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/fizz-buzz-1
+- [x] :small_orange_diamond: https://www.codewars.com/kata/fizz-buzz-2
+- [x] :small_orange_diamond: https://www.codewars.com/kata/fizz-buzz-1
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/your-basic-fizzbuzz-kata
 
 ## Church Numerals
