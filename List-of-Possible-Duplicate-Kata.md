@@ -113,14 +113,13 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-5
 
 Suggestions:
-    - retire all the `sudoku-solver-number-N` ("duplicates of themselves", according to Voile)
-    - retire the mini-sudoku one (too much issues and no interest about reducing the size)
-    - retire the easy sudoku one (issues/straight duplicate of the "not hard" 3 kyus
-    - Keep the 2 kyus
-    - Keep one of the published 3 kyus, but here is the trick:
-        * the "hard one" is too close to the 2 kyus, but has homogeneous versions
-        * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each others and have generally not the random tests.
-    So...?
+- retire all the `sudoku-solver-number-N` ("duplicates of themselves", according to Voile)
+- retire the mini-sudoku one (too much issues and no interest about reducing the size)
+- retire the easy sudoku one (issues/straight duplicate of the "not hard" 3 kyus
+- Keep the 2 kyus
+- Keep one of the published 3 kyus, but here is the trick:
+    * the "hard one" is too close to the 2 kyus, but has homogeneous versions
+    * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each others and have generally not the random tests.
 
 ## Fibonacci Numbers
 
