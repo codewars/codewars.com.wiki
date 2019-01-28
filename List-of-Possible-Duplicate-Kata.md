@@ -242,6 +242,7 @@ Information like "this has X but not Y", what makes this different, etc will be 
   - Haskell, Python
 - [x] :small_orange_diamond: https://www.codewars.com/kata/happy-numbers-3
 - [x] :small_orange_diamond: https://www.codewars.com/kata/happy-numbers-4
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/testing-the-porges-hypothesis
 
 ## Data Types à la Carte
 
