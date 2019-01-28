@@ -113,6 +113,14 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/the-fibonacci-sequence
 - [x] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-numberd
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/efficient-recursive-fibonacci
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/the-fibonacci-code
+    - Fibonacci with custom `f(0)` and `f(1)` cases
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/check-if-integer-is-part-of-fibonacci-sequence-or-not
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-number-1
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/javascript-codegolf-fibonacci-sequence
+    - Basically, "write the recursive solution without space characters"
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/fibonacci-sequence-with-linq
+    - *Maybe* a good challenge due to the requirements, but very bad implementation
 - [ ] https://www.codewars.com/kata/reverse-fibonacci-series
     - reverse Fibonacci numbers
 - [ ] https://www.codewars.com/kata/the-iccanobif-sequence
