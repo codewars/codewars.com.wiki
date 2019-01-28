@@ -80,7 +80,7 @@ The following table lists the requirements for a beta kata to be able to be appr
 Low quality kata are automatically retired. Current rules are:
 
 1. If 4 or more votes and satisfaction percent is `0` (4+ consecutive "Not Satisfied")
-2. If `n` or more votes and satisfaction percent is `<= 20` where `n` is the same as the number of votes needed to be approved (see above).
+2. If `n` or more votes and satisfaction percent is less than or equal to the half of the required satisfaction (see above). `n` is the same as the number of votes needed to be approved (see above).
 
 This feature needs improvement and any feedback is appreciated. Please comment on [#1672](https://github.com/Codewars/codewars.com/issues/1672).
 
