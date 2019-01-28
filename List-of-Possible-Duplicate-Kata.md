@@ -145,7 +145,7 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] https://www.codewars.com/kata/big-factorial
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/factorializing-a-number
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/factorial-fun
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-factorialize-a-number
+- [x] :small_orange_diamond: https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-factorialize-a-number
 
 ## Factorial: Trailing Zeros
 
