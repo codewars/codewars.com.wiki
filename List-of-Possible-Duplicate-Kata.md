@@ -197,7 +197,7 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] https://www.codewars.com/kata/prime-number-generator-simple-version
 - [ ] https://www.codewars.com/kata/array-of-primes
 - [ ] https://www.codewars.com/kata/first-n-prime-numbers
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-finder
+- [x] :small_orange_diamond: https://www.codewars.com/kata/prime-finder
 
 ## Sum of Primes
 
