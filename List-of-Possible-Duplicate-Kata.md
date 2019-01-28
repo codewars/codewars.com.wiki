@@ -26,7 +26,7 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 - [ ] https://www.codewars.com/kata/rot13/
 - [ ] https://www.codewars.com/kata/rot13-1/
-- [ ] https://www.codewars.com/kata/rot13-2/
+- [x] https://www.codewars.com/kata/rot13-2/
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/hail-caesar
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/caesars-cypher-2
 
