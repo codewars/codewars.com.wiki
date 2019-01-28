@@ -94,7 +94,7 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] https://www.codewars.com/kata/sudoku-solver
 - [ ] https://www.codewars.com/kata/finish-this-mini-sudoku
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/easy-sudoku
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-1
+- [ ] https://www.codewars.com/kata/sudoku-solver-number-1
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-2
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-3
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-4
