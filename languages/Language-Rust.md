@@ -49,6 +49,8 @@ mod tests {
 - rand
 - num
 - chrono
+- itertools
+- lazy_static
 - regex
 - text_io
 - serde
