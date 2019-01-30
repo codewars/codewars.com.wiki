@@ -76,7 +76,9 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] https://www.codewars.com/kata/no-math-expression-evaluator
 - [ ] https://www.codewars.com/kata/route-calculator
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/advanced-calculator
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/my-bedmas-approved-calculator
+    - Assessed rank 2 kyu. Only Java
+- [ ] https://www.codewars.com/kata/my-bedmas-approved-calculator
+    - 3 kyu. Only C#
 
 ## Sudoku Board Validation
 
