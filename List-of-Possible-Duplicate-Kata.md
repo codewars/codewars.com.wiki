@@ -80,6 +80,8 @@ Information like "this has X but not Y", what makes this different, etc will be 
 - [ ] https://www.codewars.com/kata/my-bedmas-approved-calculator
     - 3 kyu. Only C#
 
+related: [Idea: Deduplicate "evaluate math expression" katas. #1563](https://github.com/Codewars/codewars.com/issues/1563)
+
 ## Sudoku Board Validation
 
 - [ ] https://www.codewars.com/kata/did-i-finish-my-sudoku
