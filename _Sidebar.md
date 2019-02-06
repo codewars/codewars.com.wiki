@@ -34,3 +34,4 @@
 
 - [List of Possible Duplicate Kata](https://github.com/Codewars/codewars.com/wiki/List-of-Possible-Duplicate-Kata)
 - [List of Kata Affected by Runner Update](https://github.com/Codewars/codewars.com/wiki/List-of-Affected-Kata)
+- [List of Rust 1.15 Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Rust-1.15-Kata-To-Update)
