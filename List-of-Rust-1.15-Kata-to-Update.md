@@ -1,4 +1,4 @@
-Rust 1.15 and 1.25 on Codewars are not compatible for [historical reasons](https://github.com/Codewars/codewars-runner-cli/issues/690).
+Rust 1.15 and 1.25 on Codewars are not compatible for [historical reasons](https://github.com/Codewars/codewars-runner-cli/issues/690#issuecomment-461211363).
 
 This page lists Rust kata 1.15 that needs to be updated to be [compatible with 1.25](https://github.com/Codewars/codewars.com/wiki/Language-Rust#test-frameworks).
 
