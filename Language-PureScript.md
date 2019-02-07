@@ -8,7 +8,7 @@ Beta
 
 ### Test Frameworks
 
-[spec](https://github.com/owickstrom/purescript-spec)
+[spec](https://purescript-spec.github.io/purescript-spec)
 
 #### Example
 
