@@ -71,6 +71,7 @@ Examples: `ExampleSpec`, `Example.ExampleSpec` are allowed while `Spec`, `Exampl
 - hspec
 - hspec-contrib
 - HUnit-approx
+- haskell-src-exts
 
 ### Services
 
