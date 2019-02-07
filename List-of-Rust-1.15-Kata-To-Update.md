@@ -2,10 +2,9 @@ Rust 1.15 and 1.25 on Codewars are not compatible for [historical reasons](https
 
 This page lists Rust kata 1.15 that needs to be updated to be [compatible with 1.25](https://github.com/Codewars/codewars.com/wiki/Language-Rust#test-frameworks).
 
-We have the following 95 kata. Any help will be appreciated.
+We have the following 84 kata. Any help will be appreciated.
 
 - [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/rust)
-- [2 + 2 * 2 problem](https://www.codewars.com/kata/537922daa79ca02290000d18/rust)
 - [8kyu interpreters: HQ9+](https://www.codewars.com/kata/591588d49f4056e13f000001/rust)
 - [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/rust)
 - [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/rust)
@@ -36,7 +35,6 @@ We have the following 95 kata. Any help will be appreciated.
 - [Even numbers in an array](https://www.codewars.com/kata/5a431c0de1ce0ec33a00000c/rust)
 - [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe/rust)
 - [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/rust)
-- [First duplicate letter in sequence](https://www.codewars.com/kata/5a460cc9145c4638a10000a3/rust)
 - [Get Nth Even Number](https://www.codewars.com/kata/5933a1f8552bc2750a0000ed/rust)
 - [Getting along with Integer Partitions](https://www.codewars.com/kata/55cf3b567fc0e02b0b00000b/rust)
 - [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/rust)
@@ -44,7 +42,6 @@ We have the following 95 kata. Any help will be appreciated.
 - [Grasshopper - Terminal game combat function](https://www.codewars.com/kata/586c1cf4b98de0399300001d/rust)
 - [Grasshopper - Terminal game move function](https://www.codewars.com/kata/563a631f7cbbc236cf0000c2/rust)
 - [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
-- [henninglive's Kata #3](https://www.codewars.com/kata/590a433b33f6f14898000046/rust)
 - [How many lightsabers do you own?](https://www.codewars.com/kata/51f9d93b4095e0a7200001b8/rust)
 - [If you can't sleep, just count sheep!!](https://www.codewars.com/kata/5b077ebdaf15be5c7f000077/rust)
 - [Isomorphism](https://www.codewars.com/kata/5922543bf9c15705d0000020/rust)
@@ -60,7 +57,6 @@ We have the following 95 kata. Any help will be appreciated.
 - [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/rust)
 - [N Linear](https://www.codewars.com/kata/5aa417aa4a6b344e2200009d/rust)
 - [Number of integer partitions](https://www.codewars.com/kata/546d5028ddbcbd4b8d001254/rust)
-- [Ones' complement addition](https://www.codewars.com/kata/5a42478eb6486a98c800000d/rust)
 - [Operations with sequence](https://www.codewars.com/kata/596ddaccdd42c1cf0e00005c/rust)
 - [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/rust)
 - [PI approximation ](https://www.codewars.com/kata/550527b108b86f700000073f/rust)
@@ -75,13 +71,6 @@ We have the following 95 kata. Any help will be appreciated.
 - [Reversed Strings](https://www.codewars.com/kata/5168bb5dfe9a00b126000018/rust)
 - [Reversed Words](https://www.codewars.com/kata/51c8991dee245d7ddf00000e/rust)
 - [Round by 0.5 steps](https://www.codewars.com/kata/51f1342c76b586046800002a/rust)
-- [Rustlings:  Functions invocation](https://www.codewars.com/kata/581d349dfafc85cfd9000051/rust)
-- [Rustlings:  Functions parameters](https://www.codewars.com/kata/581d32d92f485aadff00004c/rust)
-- [Rustlings:  Variables assignment](https://www.codewars.com/kata/581be61e9ad9ff2e2a000008/rust)
-- [Rustlings:  Variables declaration](https://www.codewars.com/kata/581be171c8ee9521e3000a2f/rust)
-- [Rustlings:  Variables valued](https://www.codewars.com/kata/581cc1b0c221fba4620001b5/rust)
-- [Rustlings: Gotchas - Println](https://www.codewars.com/kata/581a4d836fdeaa19c50000d7/rust)
-- [Rustlings: Gotchas - Returning strings](https://www.codewars.com/kata/581a1a57586eb3483c000b4f/rust)
 - [Safen User Input Part I - htmlspecialchars](https://www.codewars.com/kata/56bcaedfcf6b7f2125001118/rust)
 - [Scheduling (Shortest Job First or SJF)](https://www.codewars.com/kata/550cc572b9e7b563be00054f/rust)
 - [SequenceSum](https://www.codewars.com/kata/5436f26c4e3d6c40e5000282/rust)
