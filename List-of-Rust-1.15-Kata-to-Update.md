@@ -1,6 +1,6 @@
 Rust 1.15 and 1.25 on Codewars are not compatible for [historical reasons](https://github.com/Codewars/codewars-runner-cli/issues/690#issuecomment-461211363).
 
-This page lists Rust kata 1.15 that needs to be updated to be [compatible with 1.25](https://github.com/Codewars/codewars.com/wiki/Language-Rust#test-frameworks).
+This page lists Rust kata 1.15 that needs to be updated to be [compatible with 1.25](https://github.com/Codewars/codewars.com/wiki/Language-Rust#test-frameworks). See [this comment](https://github.com/Codewars/codewars-runner-cli/issues/690#issuecomment-461599685) for step by step example of updating a kata.
 
 We have the following 84 kata. Any help will be appreciated.
 
@@ -28,7 +28,7 @@ We have the following 84 kata. Any help will be appreciated.
 - [Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/rust)
 - [Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/rust)
 - [DNA to RNA Conversion](https://www.codewars.com/kata/5556282156230d0e5e000089/rust)
-- [Don't give me five!](https://www.codewars.com/kata/5813d19765d81c592200001a/rust)
+- ~~[Don't give me five!](https://www.codewars.com/kata/5813d19765d81c592200001a/rust)~~ Updated
 - [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/rust)
 - [Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/rust)
 - [Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/rust)
