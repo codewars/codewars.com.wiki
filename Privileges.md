@@ -13,8 +13,10 @@ Warriors earn new privileges as they use the site more. Privileges are earned by
 |Vote 2X power	                     | 1,000        | Your vote counts 2x towards getting a kata out of beta|
 |Vote 3X power	                     | 2,000        | Your vote counts 3x towards getting a kata out of beta|
 |Vote 4X power	                     | 3,000        | Your vote counts 4x towards getting a kata out of beta|
-|Coauthor Kata / Approve Translation | 4,000        | Ability to edit other author's kata and approve translations|
+|Coauthor Kata † / Approve Translation | 4,000        | Ability to edit other author's kata and approve translations|
 |Resolve comment	             | 5,000        | Ability to resolve other's comments |
 |Approve Kata    	             | 6,000        | Ability to approve a beta kata and assign its rank|
 
-> NOTE: This page is a stub, please consider contributing useful details.
+> † For **approved** kata, you can edit if:
+> * You have coauthored the kata in the past, or
+> * You have enough honor points to be a coauthor and there's unresolved issue/suggestion for over a week
