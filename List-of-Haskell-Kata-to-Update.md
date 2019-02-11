@@ -49,19 +49,9 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell)
 - [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
 - [8-ball setup validation](https://www.codewars.com/kata/58fa711d9fd13e2da9000f8a/haskell)
-- [A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/haskell)
-- [A simple English to Japanese transliterator](https://www.codewars.com/kata/54c3ff09f3883230ac000689/haskell)
 - [A Simple Postfix Language](https://www.codewars.com/kata/55a4de202949dca9bd000088/haskell)
-- [A small difference](https://www.codewars.com/kata/580b746830f829e46400001e/haskell)
 - [A*B=B*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
 - [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
-- [Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/haskell)
-- [Ackermann Function ](https://www.codewars.com/kata/53ad69892a27079b34000bd9/haskell)
-- [Adding ordinal indicator suffixes to numbers](https://www.codewars.com/kata/52dca71390c32d8fb900002b/haskell)
-- [Adjacent pairs in a string](https://www.codewars.com/kata/5245a9138ca049e9a10007b8/haskell)
-- [Alan Partridge I - Partridge Watch](https://www.codewars.com/kata/5808c8eff0ed4210de000008/haskell)
-- [Alan Partridge II - Apple Turnover](https://www.codewars.com/kata/580a094553bd9ec5d800007d/haskell)
-- [Alan Partridge III - London](https://www.codewars.com/kata/580a41b6d6df740d6100030c/haskell)
 - [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
 - [All Balanced Parentheses](https://www.codewars.com/kata/5426d7a2c2c7784365000783/haskell)
 - [All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/haskell)
@@ -1067,6 +1057,9 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 - [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/haskell)
 - [A man, a plan, a canal, Panama!](https://www.codewars.com/kata/54b478163b3d7632d10001c6/haskell)
+- [A simple English to Japanese transliterator](https://www.codewars.com/kata/54c3ff09f3883230ac000689/haskell)
+- [Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/haskell)
+- [Alan Partridge III - London](https://www.codewars.com/kata/580a41b6d6df740d6100030c/haskell)
 
 ---
 
@@ -1074,6 +1067,7 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 - [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/haskell)
 - [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/haskell)
+- [A small difference](https://www.codewars.com/kata/580b746830f829e46400001e/haskell)
 
 ---
 
@@ -1085,3 +1079,9 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [X] ~~[A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/haskell)~~
 - [X] ~~[A function within a function](https://www.codewars.com/kata/53844152aa6fc137d8000589/haskell)~~
 - [X] ~~[A Gift Well Spent](https://www.codewars.com/kata/54554846126a002d5b000854/haskell)~~
+- [X] ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/haskell)~~
+- [X] ~~[Ackermann Function ](https://www.codewars.com/kata/53ad69892a27079b34000bd9/haskell)~~
+- [X] ~~[Adding ordinal indicator suffixes to numbers](https://www.codewars.com/kata/52dca71390c32d8fb900002b/haskell)~~
+- [X] ~~[Adjacent pairs in a string](https://www.codewars.com/kata/5245a9138ca049e9a10007b8/haskell)~~
+- [X] ~~[Alan Partridge I - Partridge Watch](https://www.codewars.com/kata/5808c8eff0ed4210de000008/haskell)~~
+- [X] ~~[Alan Partridge II - Apple Turnover](https://www.codewars.com/kata/580a094553bd9ec5d800007d/haskell)~~
