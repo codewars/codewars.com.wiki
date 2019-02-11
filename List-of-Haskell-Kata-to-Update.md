@@ -47,7 +47,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 - [ Calculate Fibonacci  return count of digit occurrences](https://www.codewars.com/kata/5779f894ec8832493f00002d/haskell)
 - [(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell)
-- [(Ready for) Prime Time](https://www.codewars.com/kata/521ef596c106a935c0000519/haskell)
 - [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/haskell)
 - [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/haskell)
 - [254 shades of grey](https://www.codewars.com/kata/54d22119beeaaaf663000024/haskell)
@@ -1070,3 +1069,9 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [You're a square!](https://www.codewars.com/kata/54c27a33fb7da0db0100040e/haskell)
 - [Your order,  please](https://www.codewars.com/kata/55c45be3b2079eccff00010f/haskell)
 - [Your Ride Is Here](https://www.codewars.com/kata/55491e9e50f2fc92f3000074/haskell)
+
+---
+
+### Resolved
+
+- [X] ~~[(Ready for) Prime Time](https://www.codewars.com/kata/521ef596c106a935c0000519/haskell)~~
