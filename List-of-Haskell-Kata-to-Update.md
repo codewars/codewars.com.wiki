@@ -47,9 +47,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 - [ Calculate Fibonacci  return count of digit occurrences](https://www.codewars.com/kata/5779f894ec8832493f00002d/haskell)
 - [(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell)
-- [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/haskell)
-- [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/haskell)
-- [254 shades of grey](https://www.codewars.com/kata/54d22119beeaaaf663000024/haskell)
 - [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
 - [8 towers](https://www.codewars.com/kata/535bea76cdbf50281a00004c/haskell)
 - [8-ball setup validation](https://www.codewars.com/kata/58fa711d9fd13e2da9000f8a/haskell)
@@ -1072,6 +1069,14 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 ---
 
+### Unlocking needed
+
+- [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/haskell)
+- [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/haskell)
+
+---
+
 ### Resolved
 
 - [X] ~~[(Ready for) Prime Time](https://www.codewars.com/kata/521ef596c106a935c0000519/haskell)~~
+- [X] ~~[254 shades of grey](https://www.codewars.com/kata/54d22119beeaaaf663000024/haskell)~~
