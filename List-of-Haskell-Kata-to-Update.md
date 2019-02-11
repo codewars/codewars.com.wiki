@@ -48,13 +48,7 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [ Calculate Fibonacci  return count of digit occurrences](https://www.codewars.com/kata/5779f894ec8832493f00002d/haskell)
 - [(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell)
 - [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
-- [8 towers](https://www.codewars.com/kata/535bea76cdbf50281a00004c/haskell)
 - [8-ball setup validation](https://www.codewars.com/kata/58fa711d9fd13e2da9000f8a/haskell)
-- [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/haskell)
-- [A function within a function](https://www.codewars.com/kata/53844152aa6fc137d8000589/haskell)
-- [A Gift Well Spent](https://www.codewars.com/kata/54554846126a002d5b000854/haskell)
-- [A man, a plan, a canal, Panama!](https://www.codewars.com/kata/54b478163b3d7632d10001c6/haskell)
-- [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/haskell)
 - [A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/haskell)
 - [A simple English to Japanese transliterator](https://www.codewars.com/kata/54c3ff09f3883230ac000689/haskell)
 - [A Simple Postfix Language](https://www.codewars.com/kata/55a4de202949dca9bd000088/haskell)
@@ -1072,7 +1066,14 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 ### Unlocking needed
 
 - [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/haskell)
+- [A man, a plan, a canal, Panama!](https://www.codewars.com/kata/54b478163b3d7632d10001c6/haskell)
+
+---
+
+### Translation submitted
+
 - [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/haskell)
+- [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/haskell)
 
 ---
 
@@ -1080,3 +1081,7 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 - [X] ~~[(Ready for) Prime Time](https://www.codewars.com/kata/521ef596c106a935c0000519/haskell)~~
 - [X] ~~[254 shades of grey](https://www.codewars.com/kata/54d22119beeaaaf663000024/haskell)~~
+- [X] ~~[8 towers](https://www.codewars.com/kata/535bea76cdbf50281a00004c/haskell)~~
+- [X] ~~[A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/haskell)~~
+- [X] ~~[A function within a function](https://www.codewars.com/kata/53844152aa6fc137d8000589/haskell)~~
+- [X] ~~[A Gift Well Spent](https://www.codewars.com/kata/54554846126a002d5b000854/haskell)~~
