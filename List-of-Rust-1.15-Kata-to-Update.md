@@ -70,7 +70,7 @@ We have the following 84 kata. Any help will be appreciated.
 - [Reversed sequence ](https://www.codewars.com/kata/5a00e05cc374cb34d100000d/rust)
 - [Reversed Strings](https://www.codewars.com/kata/5168bb5dfe9a00b126000018/rust)
 - [Reversed Words](https://www.codewars.com/kata/51c8991dee245d7ddf00000e/rust)
-- [Round by 0.5 steps](https://www.codewars.com/kata/51f1342c76b586046800002a/rust)
+- ~~[Round by 0.5 steps](https://www.codewars.com/kata/51f1342c76b586046800002a/rust)~~ Updated
 - [Safen User Input Part I - htmlspecialchars](https://www.codewars.com/kata/56bcaedfcf6b7f2125001118/rust)
 - [Scheduling (Shortest Job First or SJF)](https://www.codewars.com/kata/550cc572b9e7b563be00054f/rust)
 - [SequenceSum](https://www.codewars.com/kata/5436f26c4e3d6c40e5000282/rust)
