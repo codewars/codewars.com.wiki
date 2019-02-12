@@ -53,11 +53,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [A*B=B*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
 - [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
 - [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
-- [Are arrow functions odd?](https://www.codewars.com/kata/559f80b87fa8512e3e0000f5/haskell)
-- [Are the brackets balanced?](https://www.codewars.com/kata/554e6241d665537588000079/haskell)
-- [Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/haskell)
-- [Are there doubles?](https://www.codewars.com/kata/56a24b4d9f3671584d000039/haskell)
-- [Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/haskell)
 - [Are we alternate?](https://www.codewars.com/kata/59325dc15dbb44b2440000af/haskell)
 - [Are You Playing Banjo?](https://www.codewars.com/kata/53af2b8861023f1d88000832/haskell)
 - [Area of a Circle](https://www.codewars.com/kata/537baa6f8f4b300b5900106c/haskell)
@@ -1033,6 +1028,12 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 ---
 
+### Superpower (10K honor?) needed
+
+- [Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/haskell)
+
+---
+
 ### Unlocking needed
 
 - [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/haskell)
@@ -1047,6 +1048,7 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/haskell)
 - [Are all elements equal?](https://www.codewars.com/kata/5963caa2cb97be79630000c0/haskell)
 - [Are all elements equal? (Infinity version)](https://www.codewars.com/kata/59dce15af703c42af6000035/haskell)
+- [Are arrow functions odd?](https://www.codewars.com/kata/559f80b87fa8512e3e0000f5/haskell)
 
 ---
 
@@ -1085,3 +1087,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [X] ~~[Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255/haskell)~~
 - [X] ~~[Anagram or not](https://www.codewars.com/kata/546274b0eaa31f79c9000d5d/haskell)~~
 - [X] ~~[Another one down—the Survival of the Fittest!](https://www.codewars.com/kata/563ce9b8b91d25a5750000b6/haskell)~~
+- [X] ~~[Are the brackets balanced?](https://www.codewars.com/kata/554e6241d665537588000079/haskell)~~
+- [X] ~~[Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/haskell)~~
+- [X] ~~[Are there doubles?](https://www.codewars.com/kata/56a24b4d9f3671584d000039/haskell)~~
