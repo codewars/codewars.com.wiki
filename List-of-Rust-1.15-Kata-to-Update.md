@@ -86,5 +86,5 @@ We have the following 84 kata. Any help will be appreciated.
 - [Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/rust)
 - [Validate Sudoku with size `NxN`](https://www.codewars.com/kata/540afbe2dc9f615d5e000425/rust)
 - [What's up next?](https://www.codewars.com/kata/542ebbdb494db239f8000046/rust)
-- [Will you make it?](https://www.codewars.com/kata/5861d28f124b35723e00005e/rust)
+- ~~[Will you make it?](https://www.codewars.com/kata/5861d28f124b35723e00005e/rust)~~ Updated
 - [Your order,  please](https://www.codewars.com/kata/55c45be3b2079eccff00010f/rust)
