@@ -53,13 +53,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [A*B=B*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
 - [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
 - [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
-- [All Balanced Parentheses](https://www.codewars.com/kata/5426d7a2c2c7784365000783/haskell)
-- [All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/haskell)
-- [All Star Code Challenge #1](https://www.codewars.com/kata/5863f97fb3a675d9a700003f/haskell)
-- [All Star Code Challenge #16](https://www.codewars.com/kata/586566b773bd9cbe2b000013/haskell)
-- [All unique](https://www.codewars.com/kata/553e8b195b853c6db4000048/haskell)
-- [All, None & Any](https://www.codewars.com/kata/54589f3b52756d34d6000158/haskell)
-- [Almost Even](https://www.codewars.com/kata/529e2e1f16cb0fcccb000a6b/haskell)
 - [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/haskell)
 - [Alphabetic Anagrams](https://www.codewars.com/kata/53e57dada0cb0400ba000688/haskell)
 - [Alphabetize a list by the nth character ](https://www.codewars.com/kata/54eea36b7f914221eb000e2f/haskell)
@@ -1053,6 +1046,11 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 ---
 
+### `Test.Hspec.Codewars` needed
+
+
+---
+
 ### Unlocking needed
 
 - [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/haskell)
@@ -1060,6 +1058,8 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [A simple English to Japanese transliterator](https://www.codewars.com/kata/54c3ff09f3883230ac000689/haskell)
 - [Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/haskell)
 - [Alan Partridge III - London](https://www.codewars.com/kata/580a41b6d6df740d6100030c/haskell)
+- [All Balanced Parentheses](https://www.codewars.com/kata/5426d7a2c2c7784365000783/haskell)
+- [All Star Code Challenge #16](https://www.codewars.com/kata/586566b773bd9cbe2b000013/haskell)
 
 ---
 
@@ -1085,3 +1085,8 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [X] ~~[Adjacent pairs in a string](https://www.codewars.com/kata/5245a9138ca049e9a10007b8/haskell)~~
 - [X] ~~[Alan Partridge I - Partridge Watch](https://www.codewars.com/kata/5808c8eff0ed4210de000008/haskell)~~
 - [X] ~~[Alan Partridge II - Apple Turnover](https://www.codewars.com/kata/580a094553bd9ec5d800007d/haskell)~~
+- [X] ~~[All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/haskell)~~
+- [X] ~~[All Star Code Challenge #1](https://www.codewars.com/kata/5863f97fb3a675d9a700003f/haskell)~~
+- [X] ~~[All unique](https://www.codewars.com/kata/553e8b195b853c6db4000048/haskell)~~
+- [X] ~~[Almost Even](https://www.codewars.com/kata/529e2e1f16cb0fcccb000a6b/haskell)~~
+- [X] ~~[All, None & Any](https://www.codewars.com/kata/54589f3b52756d34d6000158/haskell)~~
