@@ -83,7 +83,7 @@ We have the following 84 kata. Any help will be appreciated.
 - [Summy](https://www.codewars.com/kata/599c20626bd8795ce900001d/rust)
 - [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/rust)
 - [Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/rust)
-- [Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/rust)
+- ~~[Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/rust)~~ Updated
 - [Validate Sudoku with size `NxN`](https://www.codewars.com/kata/540afbe2dc9f615d5e000425/rust)
 - [What's up next?](https://www.codewars.com/kata/542ebbdb494db239f8000046/rust)
 - ~~[Will you make it?](https://www.codewars.com/kata/5861d28f124b35723e00005e/rust)~~ Updated
