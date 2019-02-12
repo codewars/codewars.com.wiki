@@ -18,7 +18,7 @@ We have the following 84 kata. Any help will be appreciated.
 - [Chess Fun #1: Chess Board Cell Color](https://www.codewars.com/kata/5894134c8afa3618c9000146/rust)
 - [Chess Fun #2: Bishop And Pawn](https://www.codewars.com/kata/589425c2561a35dd1a0000a2/rust)
 - [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/rust)
-- [Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/rust)
+- ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/rust)~~ Updated
 - [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/rust)
 - [Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/rust)
 - [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79/rust)
