@@ -53,12 +53,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [A*B=B*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
 - [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
 - [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
-- [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/haskell)
-- [Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255/haskell)
-- [Anagram or not](https://www.codewars.com/kata/546274b0eaa31f79c9000d5d/haskell)
-- [Another one down—the Survival of the Fittest!](https://www.codewars.com/kata/563ce9b8b91d25a5750000b6/haskell)
-- [Are all elements equal?](https://www.codewars.com/kata/5963caa2cb97be79630000c0/haskell)
-- [Are all elements equal? (Infinity version)](https://www.codewars.com/kata/59dce15af703c42af6000035/haskell)
 - [Are arrow functions odd?](https://www.codewars.com/kata/559f80b87fa8512e3e0000f5/haskell)
 - [Are the brackets balanced?](https://www.codewars.com/kata/554e6241d665537588000079/haskell)
 - [Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/haskell)
@@ -1039,11 +1033,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 ---
 
-### `Test.Hspec.Codewars` needed
-
-
----
-
 ### Unlocking needed
 
 - [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/haskell)
@@ -1055,6 +1044,9 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [All Star Code Challenge #16](https://www.codewars.com/kata/586566b773bd9cbe2b000013/haskell)
 - [Alphabetic Anagrams](https://www.codewars.com/kata/53e57dada0cb0400ba000688/haskell)
 - [Alternate Square Sum](https://www.codewars.com/kata/559d7951ce5e0da654000073/haskell)
+- [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/haskell)
+- [Are all elements equal?](https://www.codewars.com/kata/5963caa2cb97be79630000c0/haskell)
+- [Are all elements equal? (Infinity version)](https://www.codewars.com/kata/59dce15af703c42af6000035/haskell)
 
 ---
 
@@ -1090,3 +1082,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [X] ~~[Alternate capitalization](https://www.codewars.com/kata/59cfc000aeb2844d16000075/haskell)~~
 - [X] ~~[Alternate case](https://www.codewars.com/kata/57a62154cf1fa5b25200031e/haskell)~~
 - [X] ~~[altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557/haskell)~~
+- [X] ~~[Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255/haskell)~~
+- [X] ~~[Anagram or not](https://www.codewars.com/kata/546274b0eaa31f79c9000d5d/haskell)~~
+- [X] ~~[Another one down—the Survival of the Fittest!](https://www.codewars.com/kata/563ce9b8b91d25a5750000b6/haskell)~~
