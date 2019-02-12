@@ -39,7 +39,7 @@ main = hspec spec
 
 More work might be necessary if it depends on GHC 7.10 environment somehow.
 
-If a kata uses functions added by Codewars wrapper (e.g., `hidden`), it cannot be updated at the moment. We're going to add a separate package to handle this. See [Codewars/codewars-runner-cli#691](https://github.com/Codewars/codewars-runner-cli/issues/691).
+If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [`solutionShouldHide`](https://github.com/Codewars/hspec-codewars#solutionshouldhide) from [Test.Hspec.Codewars](https://github.com/Codewars/hspec-codewars). This needs to be imported explicitly in the test file.
 
 ### List of Kata
 
