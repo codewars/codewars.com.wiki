@@ -92,7 +92,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [Burrows-Wheeler-Transformation](https://www.codewars.com/kata/54ce4c6804fcc440a1000ecb/haskell)
 - [Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/haskell)
 - [By the Power Set of Castle Grayskull](https://www.codewars.com/kata/53d3173cf4eb7605c10001a8/haskell)
-- [Caesar Cipher Sorting](https://www.codewars.com/kata/5483b69b48cf540cfc000119/haskell)
 - [Caffeine Script](https://www.codewars.com/kata/5434283682b0fdb0420000e6/haskell)
 - [Calculate average ](https://www.codewars.com/kata/57a2013acf1fa5bfc4000921/haskell)
 - [Calculate BMI](https://www.codewars.com/kata/57a429e253ba3381850000fb/haskell)
@@ -1090,3 +1089,4 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [X] ~~[Are all elements equal? (Infinity version)](https://www.codewars.com/kata/59dce15af703c42af6000035/haskell)~~
 - [X] ~~[Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070/haskell)~~
 - [X] ~~[Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/haskell)~~
+- [X] ~~[Caesar Cipher Sorting](https://www.codewars.com/kata/5483b69b48cf540cfc000119/haskell)~~
