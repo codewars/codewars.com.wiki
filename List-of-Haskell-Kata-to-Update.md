@@ -782,7 +782,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [Simple repeated words](https://www.codewars.com/kata/5a942c461a60f677730032df/haskell)
 - [Simple reversed parenthesis](https://www.codewars.com/kata/5a3f2925b6cfd78fb0000040/haskell)
 - [Simple rotated palindromes](https://www.codewars.com/kata/5a8fbe73373c2e904700008c/haskell)
-- [Simple SQL Engine](https://www.codewars.com/kata/5451712ea8a825a74f000863/haskell)
 - [Simple string characters](https://www.codewars.com/kata/5a29a0898f27f2d9c9000058/haskell)
 - [Simple string indices](https://www.codewars.com/kata/5a24254fe1ce0ec2eb000078/haskell)
 - [Simple string reversal](https://www.codewars.com/kata/5a71939d373c2e634200008e/haskell)
@@ -1092,3 +1091,4 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 - [X] ~~[Contamination #1 -String-](https://www.codewars.com/kata/596fba44963025c878000039/haskell)~~
 - [X] ~~[Simple Fun #341: Minimum Bonus](https://www.codewars.com/kata/595ef0c7458ad5facc000019/haskell)~~
 - [X] ~~[Brace expansion](https://www.codewars.com/kata/597f11f61fe82a80c200002c/haskell)~~
+- [X] ~~[Simple SQL Engine](https://www.codewars.com/kata/5451712ea8a825a74f000863/haskell)~~
