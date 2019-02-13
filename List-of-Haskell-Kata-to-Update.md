@@ -191,7 +191,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [Credit Card Mask](https://www.codewars.com/kata/5412509bd436bd33920011bc/haskell)
 - [Curing Arachnophobia](https://www.codewars.com/kata/5bc73331797b005d18000255/haskell)
 - [Custom sort function](https://www.codewars.com/kata/52105fab0bd0ce9dd00000fe/haskell)
-- [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/haskell)
 - [Cycle a list of values](https://www.codewars.com/kata/5456812629ccbf311b000078/haskell)
 - [Daggerlang](https://www.codewars.com/kata/543adc5dc921a46f3e000029/haskell)
 - [Data compression using run-length encoding](https://www.codewars.com/kata/578bf2d8daa01a4ee8000046/haskell)
@@ -1092,3 +1091,4 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 - [X] ~~[Simple Fun #341: Minimum Bonus](https://www.codewars.com/kata/595ef0c7458ad5facc000019/haskell)~~
 - [X] ~~[Brace expansion](https://www.codewars.com/kata/597f11f61fe82a80c200002c/haskell)~~
 - [X] ~~[Simple SQL Engine](https://www.codewars.com/kata/5451712ea8a825a74f000863/haskell)~~
+- [X] ~~[Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/haskell)~~
