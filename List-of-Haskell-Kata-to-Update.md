@@ -55,21 +55,7 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
 - [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)
 - [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
-- [Averages of numbers](https://www.codewars.com/kata/57d2807295497e652b000139/haskell)
-- [Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3/haskell)
-- [Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/haskell)
-- [Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/haskell)
-- [Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/haskell)
-- [Base Conversion](https://www.codewars.com/kata/526a569ca578d7e6e300034e/haskell)
-- [Base64 Numeric Translator](https://www.codewars.com/kata/5632e12703e2037fa7000061/haskell)
-- [Basic variable assignment](https://www.codewars.com/kata/50ee6b0bdeab583673000025/haskell)
 - [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-- [Begin your day with a challenge, but an easy one.](https://www.codewars.com/kata/5873b2010565844b9100026d/haskell)
-- [Beginner - Lost Without a Map](https://www.codewars.com/kata/57f781872e3d8ca2a000007e/haskell)
-- [Beginner Series #4 Cockroach](https://www.codewars.com/kata/55fab1ffda3e2e44f00000c6/haskell)
-- [Beginner Series #5 Triangular Numbers](https://www.codewars.com/kata/56d0a591c6c8b466ca00118b/haskell)
-- [Best Parking Spot](https://www.codewars.com/kata/5859aaf04facfeb0d4002051/haskell)
-- [Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/haskell)
 - [Bin to Decimal](https://www.codewars.com/kata/57a5c31ce298a7e6b7000334/haskell)
 - [Binary multiplication.](https://www.codewars.com/kata/596a81352240711f3b00006e/haskell)
 - [Binary scORe](https://www.codewars.com/kata/56cafdabc8cfcc3ad4000a2b/haskell)
@@ -1035,6 +1021,10 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 - [Arithmetic List!](https://www.codewars.com/kata/541da001259d9ca85d000688/haskell)
 - [Array element parity](https://www.codewars.com/kata/5a092d9e46d843b9db000064/haskell)
 - [Array reduction](https://www.codewars.com/kata/5a6761be145c4691ee000090/haskell)
+- [Averages of numbers](https://www.codewars.com/kata/57d2807295497e652b000139/haskell)
+- [Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/haskell)
+- [Base64 Numeric Translator](https://www.codewars.com/kata/5632e12703e2037fa7000061/haskell)
+- [Beginner Series #5 Triangular Numbers](https://www.codewars.com/kata/56d0a591c6c8b466ca00118b/haskell)
 
 ---
 
@@ -1092,3 +1082,13 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 - [X] ~~[Brace expansion](https://www.codewars.com/kata/597f11f61fe82a80c200002c/haskell)~~
 - [X] ~~[Simple SQL Engine](https://www.codewars.com/kata/5451712ea8a825a74f000863/haskell)~~
 - [X] ~~[Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/haskell)~~
+- [X] ~~[Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3/haskell)~~
+- [X] ~~[Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/haskell)~~
+- [X] ~~[Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/haskell)~~
+- [X] ~~[Base Conversion](https://www.codewars.com/kata/526a569ca578d7e6e300034e/haskell)~~
+- [X] ~~[Basic variable assignment](https://www.codewars.com/kata/50ee6b0bdeab583673000025/haskell)~~
+- [X] ~~[Begin your day with a challenge, but an easy one.](https://www.codewars.com/kata/5873b2010565844b9100026d/haskell)~~
+- [X] ~~[Beginner - Lost Without a Map](https://www.codewars.com/kata/57f781872e3d8ca2a000007e/haskell)~~
+- [X] ~~[Beginner Series #4 Cockroach](https://www.codewars.com/kata/55fab1ffda3e2e44f00000c6/haskell)~~
+- [X] ~~[Best Parking Spot](https://www.codewars.com/kata/5859aaf04facfeb0d4002051/haskell)~~
+- [X] ~~[Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/haskell)~~
