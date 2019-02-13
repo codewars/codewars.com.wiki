@@ -517,7 +517,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [List of Presents](https://www.codewars.com/kata/5a84d485742ba347b90006b7/haskell)
 - [Localize The Barycenter of a Triangle](https://www.codewars.com/kata/5601c5f6ba804403c7000004/haskell)
 - [Longest Common Subsequence](https://www.codewars.com/kata/52756e5ad454534f220001ef/haskell)
-- [Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070/haskell)
 - [Longest Consecutive Sequence of Squares](https://www.codewars.com/kata/5aa69e68ba1bb5ecdf000557/haskell)
 - [Longest vowel chain](https://www.codewars.com/kata/59c5f4e9d751df43cf000035/haskell)
 - [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/haskell)
@@ -1046,8 +1045,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [Alphabetic Anagrams](https://www.codewars.com/kata/53e57dada0cb0400ba000688/haskell)
 - [Alternate Square Sum](https://www.codewars.com/kata/559d7951ce5e0da654000073/haskell)
 - [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/haskell)
-- [Are all elements equal?](https://www.codewars.com/kata/5963caa2cb97be79630000c0/haskell)
-- [Are all elements equal? (Infinity version)](https://www.codewars.com/kata/59dce15af703c42af6000035/haskell)
 - [Are arrow functions odd?](https://www.codewars.com/kata/559f80b87fa8512e3e0000f5/haskell)
 
 ---
@@ -1090,3 +1087,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [X] ~~[Are the brackets balanced?](https://www.codewars.com/kata/554e6241d665537588000079/haskell)~~
 - [X] ~~[Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/haskell)~~
 - [X] ~~[Are there doubles?](https://www.codewars.com/kata/56a24b4d9f3671584d000039/haskell)~~
+- [X] ~~[Are all elements equal?](https://www.codewars.com/kata/5963caa2cb97be79630000c0/haskell)
+- [X] ~~[Are all elements equal? (Infinity version)](https://www.codewars.com/kata/59dce15af703c42af6000035/haskell)
+- [X] ~~[Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070/haskell)
