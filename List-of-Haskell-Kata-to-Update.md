@@ -518,7 +518,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [Make a spiral](https://www.codewars.com/kata/534e01fbbb17187c7e0000c6/haskell)
 - [Make acronym](https://www.codewars.com/kata/57a60bad72292d3e93000a5a/haskell)
 - [Make all numbers negative](https://www.codewars.com/kata/57a20510cf1fa5bfc400095f/haskell)
-- [Make the Deadfish swim.](https://www.codewars.com/kata/51e0007c1f9378fa810002a9/haskell)
 - [makeBackronym](https://www.codewars.com/kata/55805ab490c73741b7000064/haskell)
 - [MakeLowerCase](https://www.codewars.com/kata/57a059d753ba33229500001a/haskell)
 - [MakeUpperCase](https://www.codewars.com/kata/57a0556c7cb1f31ab3000ad7/haskell)
@@ -1090,3 +1089,4 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [X] ~~[Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070/haskell)~~
 - [X] ~~[Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/haskell)~~
 - [X] ~~[Caesar Cipher Sorting](https://www.codewars.com/kata/5483b69b48cf540cfc000119/haskell)~~
+- [X] ~~[Make the Deadfish swim.](https://www.codewars.com/kata/51e0007c1f9378fa810002a9/haskell)~~
