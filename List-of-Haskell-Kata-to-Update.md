@@ -81,7 +81,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/haskell)
 - [Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/haskell)
 - [Bowling score calculator](https://www.codewars.com/kata/5427db696f30afd74b0006a3/haskell)
-- [Brace expansion](https://www.codewars.com/kata/597f11f61fe82a80c200002c/haskell)
 - [Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/haskell)
 - [Break camelCase](https://www.codewars.com/kata/5208f99aee097e6552000148/haskell)
 - [Breaking chocolate problem](https://www.codewars.com/kata/534ea96ebb17181947000ada/haskell)
@@ -1092,3 +1091,4 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 - [X] ~~[Make the Deadfish swim.](https://www.codewars.com/kata/51e0007c1f9378fa810002a9/haskell)~~
 - [X] ~~[Contamination #1 -String-](https://www.codewars.com/kata/596fba44963025c878000039/haskell)~~
 - [X] ~~[Simple Fun #341: Minimum Bonus](https://www.codewars.com/kata/595ef0c7458ad5facc000019/haskell)~~
+- [X] ~~[Brace expansion](https://www.codewars.com/kata/597f11f61fe82a80c200002c/haskell)~~
