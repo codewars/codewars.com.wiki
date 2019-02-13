@@ -161,7 +161,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [Consonant value](https://www.codewars.com/kata/59c633e7dcc4053512000073/haskell)
 - [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/haskell)
 - [Constructing finite fields using binary polynoms](https://www.codewars.com/kata/54f1b7b3f58ba8ee720005a8/haskell)
-- [Contamination #1 -String-](https://www.codewars.com/kata/596fba44963025c878000039/haskell)
 - [Convert a linked list to a string](https://www.codewars.com/kata/582c297e56373f0426000098/haskell)
 - [Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/haskell)
 - [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79/haskell)
@@ -1090,3 +1089,4 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [X] ~~[Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/haskell)~~
 - [X] ~~[Caesar Cipher Sorting](https://www.codewars.com/kata/5483b69b48cf540cfc000119/haskell)~~
 - [X] ~~[Make the Deadfish swim.](https://www.codewars.com/kata/51e0007c1f9378fa810002a9/haskell)~~
+- [X] ~~[Contamination #1 -String-](https://www.codewars.com/kata/596fba44963025c878000039/haskell)~~
