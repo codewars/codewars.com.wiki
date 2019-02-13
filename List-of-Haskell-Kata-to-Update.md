@@ -53,17 +53,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [A\*B=B\*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
 - [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
 - [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
-- [Are we alternate?](https://www.codewars.com/kata/59325dc15dbb44b2440000af/haskell)
-- [Are You Playing Banjo?](https://www.codewars.com/kata/53af2b8861023f1d88000832/haskell)
-- [Area of a Circle](https://www.codewars.com/kata/537baa6f8f4b300b5900106c/haskell)
-- [Arithmetic List!](https://www.codewars.com/kata/541da001259d9ca85d000688/haskell)
-- [Arithmetic Sequence!](https://www.codewars.com/kata/540f8a19a7d43d24ac001018/haskell)
-- [Array  combinations](https://www.codewars.com/kata/59e66e48fc3c499ec5000103/haskell)
-- [Array element parity](https://www.codewars.com/kata/5a092d9e46d843b9db000064/haskell)
-- [Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/haskell)
-- [Array reduction](https://www.codewars.com/kata/5a6761be145c4691ee000090/haskell)
-- [Array.diff](https://www.codewars.com/kata/523f5d21c841566fde000009/haskell)
-- [Arrays of Lists of Sets ](https://www.codewars.com/kata/5a296b571f7f70b0b3000100/haskell)
 - [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)
 - [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 - [Averages of numbers](https://www.codewars.com/kata/57d2807295497e652b000139/haskell)
@@ -1029,6 +1018,9 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 ### Superpower (10K honor?) needed
 
+- [Are You Playing Banjo?](https://www.codewars.com/kata/53af2b8861023f1d88000832/haskell)
+- [Arithmetic Sequence!](https://www.codewars.com/kata/540f8a19a7d43d24ac001018/haskell)
+- [Array.diff](https://www.codewars.com/kata/523f5d21c841566fde000009/haskell)
 
 ---
 
@@ -1045,6 +1037,9 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [Alternate Square Sum](https://www.codewars.com/kata/559d7951ce5e0da654000073/haskell)
 - [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/haskell)
 - [Are arrow functions odd?](https://www.codewars.com/kata/559f80b87fa8512e3e0000f5/haskell)
+- [Arithmetic List!](https://www.codewars.com/kata/541da001259d9ca85d000688/haskell)
+- [Array element parity](https://www.codewars.com/kata/5a092d9e46d843b9db000064/haskell)
+- [Array reduction](https://www.codewars.com/kata/5a6761be145c4691ee000090/haskell)
 
 ---
 
@@ -1086,6 +1081,11 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [X] ~~[Are the brackets balanced?](https://www.codewars.com/kata/554e6241d665537588000079/haskell)~~
 - [X] ~~[Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/haskell)~~
 - [X] ~~[Are there doubles?](https://www.codewars.com/kata/56a24b4d9f3671584d000039/haskell)~~
+- [X] ~~[Are we alternate?](https://www.codewars.com/kata/59325dc15dbb44b2440000af/haskell)~~
+- [X] ~~[Area of a Circle](https://www.codewars.com/kata/537baa6f8f4b300b5900106c/haskell)~~
+- [X] ~~[Array  combinations](https://www.codewars.com/kata/59e66e48fc3c499ec5000103/haskell)~~
+- [X] ~~[Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/haskell)~~
+- [X] ~~[Arrays of Lists of Sets ](https://www.codewars.com/kata/5a296b571f7f70b0b3000100/haskell)~~
 - [X] ~~[Are all elements equal?](https://www.codewars.com/kata/5963caa2cb97be79630000c0/haskell)~~
 - [X] ~~[Are all elements equal? (Infinity version)](https://www.codewars.com/kata/59dce15af703c42af6000035/haskell)~~
 - [X] ~~[Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070/haskell)~~
