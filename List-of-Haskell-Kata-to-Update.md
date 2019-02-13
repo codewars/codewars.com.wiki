@@ -50,7 +50,7 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
 - [8-ball setup validation](https://www.codewars.com/kata/58fa711d9fd13e2da9000f8a/haskell)
 - [A Simple Postfix Language](https://www.codewars.com/kata/55a4de202949dca9bd000088/haskell)
-- [A*B=B*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
+- [A\*B=B\*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
 - [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
 - [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
 - [Are we alternate?](https://www.codewars.com/kata/59325dc15dbb44b2440000af/haskell)
