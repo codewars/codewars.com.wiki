@@ -1022,6 +1022,8 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 ### Unlocking needed
 
+Even if "allow contributors" is enabled in the kata, being a *new* contributor on an approved kata requires an open issue or suggestion for a week. This is so-called "unlocking". The katas in this section have a suggestion already raised, and are expected to be unlocked after a week (168 hours).
+
 - [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/haskell)
 - [A man, a plan, a canal, Panama!](https://www.codewars.com/kata/54b478163b3d7632d10001c6/haskell)
 - [A simple English to Japanese transliterator](https://www.codewars.com/kata/54c3ff09f3883230ac000689/haskell)
