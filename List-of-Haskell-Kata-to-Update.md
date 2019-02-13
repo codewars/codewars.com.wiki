@@ -765,7 +765,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [Simple Fun #27: Rectangle Rotation](https://www.codewars.com/kata/5886e082a836a691340000c3/haskell)
 - [Simple Fun #299: Look And Say And Sum](https://www.codewars.com/kata/5922828c80a27c049c000078/haskell)
 - [Simple Fun #329: Best Score](https://www.codewars.com/kata/5951ce09add2b6d9b8000017/haskell)
-- [Simple Fun #341: Minimum Bonus](https://www.codewars.com/kata/595ef0c7458ad5facc000019/haskell)
 - [Simple Fun #343: Add Spaces Between 1 To n](https://www.codewars.com/kata/596c942361c22e6ae2000450/haskell)
 - [Simple Fun #344: Children And Apples](https://www.codewars.com/kata/596f1bdeda9b3b0297000018/haskell)
 - [Simple Fun #354: Lonely Frog III](https://www.codewars.com/kata/59c9e82ea25c8c05860001aa/haskell)
@@ -1090,3 +1089,4 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [X] ~~[Caesar Cipher Sorting](https://www.codewars.com/kata/5483b69b48cf540cfc000119/haskell)~~
 - [X] ~~[Make the Deadfish swim.](https://www.codewars.com/kata/51e0007c1f9378fa810002a9/haskell)~~
 - [X] ~~[Contamination #1 -String-](https://www.codewars.com/kata/596fba44963025c878000039/haskell)~~
+- [X] ~~[Simple Fun #341: Minimum Bonus](https://www.codewars.com/kata/595ef0c7458ad5facc000019/haskell)~~
