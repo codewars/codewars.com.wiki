@@ -1087,6 +1087,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 - [X] ~~[Are the brackets balanced?](https://www.codewars.com/kata/554e6241d665537588000079/haskell)~~
 - [X] ~~[Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/haskell)~~
 - [X] ~~[Are there doubles?](https://www.codewars.com/kata/56a24b4d9f3671584d000039/haskell)~~
-- [X] ~~[Are all elements equal?](https://www.codewars.com/kata/5963caa2cb97be79630000c0/haskell)
-- [X] ~~[Are all elements equal? (Infinity version)](https://www.codewars.com/kata/59dce15af703c42af6000035/haskell)
-- [X] ~~[Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070/haskell)
+- [X] ~~[Are all elements equal?](https://www.codewars.com/kata/5963caa2cb97be79630000c0/haskell)~~
+- [X] ~~[Are all elements equal? (Infinity version)](https://www.codewars.com/kata/59dce15af703c42af6000035/haskell)~~
+- [X] ~~[Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070/haskell)~~
