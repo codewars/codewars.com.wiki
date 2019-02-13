@@ -1029,7 +1029,7 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 ### Superpower (10K honor?) needed
 
-- [Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/haskell)
+- [Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/haskell) -- can edit, but publishing times out -- JohanWiltink
 
 ---
 
