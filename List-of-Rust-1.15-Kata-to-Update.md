@@ -20,8 +20,8 @@ We have the following 84 kata. Any help will be appreciated.
 - [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/rust)
 - ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/rust)~~ Updated
 - [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/rust)
-- [Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/rust)
-- [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79/rust)
+- ~~[Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/rust)~~ Updated
+- ~~[Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79/rust)~~ Updated
 - [Decode the Morse code ](https://www.codewars.com/kata/54b724efac3d5402db00065e/rust)
 - [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d/rust)
 - [Diophantine Equation](https://www.codewars.com/kata/554f76dca89983cc400000bb/rust)
