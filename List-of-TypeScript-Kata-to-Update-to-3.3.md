@@ -6,7 +6,8 @@ After running a script to automatically update existing kata, we found that most
 
 ## How to Enable 3.3
 
-To enable `3.3`, the errors need to be fixed. Solutions shouldn't be invalidated if it's written properly.
+To enable `3.3`, the errors need to be fixed by editing kata. See [Privileges](https://github.com/Codewars/codewars.com/wiki/Privileges) for what you need to be able to edit kata.
+For most errors, solutions shouldn't be invalidated if it's written properly.
 
 If a kata uses preloaded code, it needs to be imported explicitly (`import { foo } from "./setup"`) to enable `3.3`. This might invalidate solutions depending on the usage.
 
