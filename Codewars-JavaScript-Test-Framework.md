@@ -10,8 +10,6 @@ describe("Example Tests", function() {
 
 ### Assertions
 
-**TODO Improve descriptions while keeping them simple.**
-
 #### `Test.assertEquals(actual, expected[, msg])`
 
 Checks that the actual value equals (`===`) the expected value.
