@@ -1,12 +1,77 @@
 ### Versions
+
 - Node 6.x, 6.x/Babel
 - Node 8.x
+- Node 10.x
 
 ### Test Frameworks
+
 - [Codewars](https://github.com/Codewars/codewars.com/wiki/Codewars-JavaScript-Test-Framework)
-- Mocha _(currently only available on Kumite)_
+
+Starting from Node 10.x, [Mocha][mocha] is used instead of our custom test framework.
+[Codewars' assertion methods](https://github.com/Codewars/codewars.com/wiki/Codewars-JavaScript-Test-Framework) are still available for now.
+
+For new tests, using [Chai](https://chaijs.com/) is recommended.
+
+You can use it by requiring "chai":
+
+```javascript
+const chai = require("chai");
+// const assert = chai.assert;
+// const expect = chai.expect;
+```
+
+If the failure output for deep equality is truncated, `chai.config.truncateThreshold` can be adjusted. Setting this to `0` will disable the truncation.
+
+#### Example for Node v10.x
+
+```javascript
+const chai = require("chai");
+const assert = chai.assert;
+describe("Example", function() {
+  it("should test", function() {
+    assert.strictEqual(1 + 1, 2);
+  });
+});
+```
+
+Each `it` represents a test case and stops at the first assertion failure.
+
+If you want to have a test case for each input, you can write tests like the following:
+
+```javascript
+// [input, expected]
+const tests = [
+  ["foo", "Foo"],
+  ["bar", "Bar"],
+];
+describe("Example", function() {
+  for (const [input, expected] of tests) {
+    it(`input: ${JSON.stringify(input)}`, function() {
+      assert.strictEqual(example(input), expected);
+    });
+  }
+});
+```
+
+When the input is too much for a test case name, you can output it inside a test case:
+
+```javascript
+describe("Example", function() {
+  for (let i = 0; i < tests.length; ++i) {
+    it(`example test ${i + 1}`, function() {
+      const [input, expected] = tests[i];
+      console.log(`<LOG::-input>${JSON.stringify(input)}`);
+      assert.strictEqual(example(input), expected);
+    });
+  }
+});
+```
+
+Prefixing with `<LOG::-LABEL>` will put the massage inside a container with `LABEL`. The `-` makes it collapsed by default.
 
 ### Timeout
+
 12 seconds
 
 ### Node Modules
@@ -57,3 +122,6 @@
 - sqlite3
 - redis
 - mongodb
+
+
+[mocha]: https://mochajs.org/
