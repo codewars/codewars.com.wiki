@@ -824,7 +824,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [Sum of integer combinations](https://www.codewars.com/kata/59f3178e3640cef6d90000d5/haskell)
 1. [Sum of integers in string](https://www.codewars.com/kata/598f76a44f613e0e0b000026/haskell)
 1. [Sum of list of Integer Just's](https://www.codewars.com/kata/57da7ca63150b02e6400026b/haskell)
-1. [Sum of list of Integer Just's and Nothing's](https://www.codewars.com/kata/57da7f901b5ff148ad00030d/haskell)
 1. [Sum of list values](https://www.codewars.com/kata/57a0515f53ba33ac5e000245/haskell)
 1. [Sum of many ints](https://www.codewars.com/kata/54c2fc0552791928c9000517/haskell)
 1. [Sum of Multiples](https://www.codewars.com/kata/57241e0f440cd279b5000829/haskell)
@@ -1092,3 +1091,4 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Burrows-Wheeler-Transformation](https://www.codewars.com/kata/54ce4c6804fcc440a1000ecb/haskell)~~
 1. ~~[Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/haskell)~~
 1. ~~[By the Power Set of Castle Grayskull](https://www.codewars.com/kata/53d3173cf4eb7605c10001a8/haskell)~~
+1. ~~[Sum of list of Integer Just's and Nothing's](https://www.codewars.com/kata/57da7f901b5ff148ad00030d/haskell)~~
