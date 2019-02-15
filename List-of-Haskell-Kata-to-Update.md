@@ -56,17 +56,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-1. [Bowling score calculator](https://www.codewars.com/kata/5427db696f30afd74b0006a3/haskell)
-1. [Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/haskell)
-1. [Break camelCase](https://www.codewars.com/kata/5208f99aee097e6552000148/haskell)
-1. [Breaking chocolate problem](https://www.codewars.com/kata/534ea96ebb17181947000ada/haskell)
-1. [Breaking into words](https://www.codewars.com/kata/552fd698ac49561baf00006e/haskell)
-1. [Build a pile of Cubes](https://www.codewars.com/kata/5592e3bd57b64d00f3000047/haskell)
-1. [Build Tower](https://www.codewars.com/kata/576757b1df89ecf5bd00073b/haskell)
-1. [Building blocks](https://www.codewars.com/kata/55b75fcf67e558d3750000a3/haskell)
-1. [Burrows-Wheeler-Transformation](https://www.codewars.com/kata/54ce4c6804fcc440a1000ecb/haskell)
-1. [Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/haskell)
-1. [By the Power Set of Castle Grayskull](https://www.codewars.com/kata/53d3173cf4eb7605c10001a8/haskell)
 1. [Caffeine Script](https://www.codewars.com/kata/5434283682b0fdb0420000e6/haskell)
 1. [Calculate average ](https://www.codewars.com/kata/57a2013acf1fa5bfc4000921/haskell)
 1. [Calculate BMI](https://www.codewars.com/kata/57a429e253ba3381850000fb/haskell)
@@ -1019,6 +1008,7 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Binary Tree Top Line](https://www.codewars.com/kata/5acf6061307eb22aff000162/haskell)
 1. [Bingo ( Or Not )](https://www.codewars.com/kata/5a1ee4dfffe75f0fcb000145/haskell)
 1. [Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/haskell)
+1. [Bowling score calculator](https://www.codewars.com/kata/5427db696f30afd74b0006a3/haskell)
 
 ---
 
@@ -1092,3 +1082,13 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Binary sXORe](https://www.codewars.com/kata/56d3e702fc231fdf72001779/haskell)~~
 1. ~~[Binary Tree Traversal](https://www.codewars.com/kata/5268956c10342831a8000135/haskell)~~
 1. ~~[Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/haskell)~~
+1. ~~[Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/haskell)~~
+1. ~~[Break camelCase](https://www.codewars.com/kata/5208f99aee097e6552000148/haskell)~~
+1. ~~[Breaking chocolate problem](https://www.codewars.com/kata/534ea96ebb17181947000ada/haskell)~~
+1. ~~[Breaking into words](https://www.codewars.com/kata/552fd698ac49561baf00006e/haskell)~~
+1. ~~[Build a pile of Cubes](https://www.codewars.com/kata/5592e3bd57b64d00f3000047/haskell)~~
+1. ~~[Build Tower](https://www.codewars.com/kata/576757b1df89ecf5bd00073b/haskell)~~
+1. ~~[Building blocks](https://www.codewars.com/kata/55b75fcf67e558d3750000a3/haskell)~~
+1. ~~[Burrows-Wheeler-Transformation](https://www.codewars.com/kata/54ce4c6804fcc440a1000ecb/haskell)~~
+1. ~~[Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/haskell)~~
+1. ~~[By the Power Set of Castle Grayskull](https://www.codewars.com/kata/53d3173cf4eb7605c10001a8/haskell)~~
