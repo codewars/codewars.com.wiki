@@ -56,16 +56,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-1. [Bin to Decimal](https://www.codewars.com/kata/57a5c31ce298a7e6b7000334/haskell)
-1. [Binary multiplication.](https://www.codewars.com/kata/596a81352240711f3b00006e/haskell)
-1. [Binary scORe](https://www.codewars.com/kata/56cafdabc8cfcc3ad4000a2b/haskell)
-1. [Binary sXORe](https://www.codewars.com/kata/56d3e702fc231fdf72001779/haskell)
-1. [Binary Tree Search (not BST)](https://www.codewars.com/kata/5acc79efc6fde7838a0000a0/haskell)
-1. [Binary Tree Top Line](https://www.codewars.com/kata/5acf6061307eb22aff000162/haskell)
-1. [Binary Tree Traversal](https://www.codewars.com/kata/5268956c10342831a8000135/haskell)
-1. [Bingo ( Or Not )](https://www.codewars.com/kata/5a1ee4dfffe75f0fcb000145/haskell)
-1. [Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/haskell)
-1. [Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/haskell)
 1. [Bowling score calculator](https://www.codewars.com/kata/5427db696f30afd74b0006a3/haskell)
 1. [Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/haskell)
 1. [Break camelCase](https://www.codewars.com/kata/5208f99aee097e6552000148/haskell)
@@ -1025,6 +1015,10 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/haskell)
 1. [Base64 Numeric Translator](https://www.codewars.com/kata/5632e12703e2037fa7000061/haskell)
 1. [Beginner Series #5 Triangular Numbers](https://www.codewars.com/kata/56d0a591c6c8b466ca00118b/haskell)
+1. [Binary Tree Search (not BST)](https://www.codewars.com/kata/5acc79efc6fde7838a0000a0/haskell)
+1. [Binary Tree Top Line](https://www.codewars.com/kata/5acf6061307eb22aff000162/haskell)
+1. [Bingo ( Or Not )](https://www.codewars.com/kata/5a1ee4dfffe75f0fcb000145/haskell)
+1. [Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/haskell)
 
 ---
 
@@ -1043,52 +1037,58 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[8 towers](https://www.codewars.com/kata/535bea76cdbf50281a00004c/haskell)~~
 1. ~~[A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/haskell)~~
 1. ~~[A function within a function](https://www.codewars.com/kata/53844152aa6fc137d8000589/haskell)~~
-1.  ~~[A Gift Well Spent](https://www.codewars.com/kata/54554846126a002d5b000854/haskell)~~
-1.  ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/haskell)~~
-1.  ~~[Ackermann Function ](https://www.codewars.com/kata/53ad69892a27079b34000bd9/haskell)~~
-1.  ~~[Adding ordinal indicator suffixes to numbers](https://www.codewars.com/kata/52dca71390c32d8fb900002b/haskell)~~
-1.  ~~[Adjacent pairs in a string](https://www.codewars.com/kata/5245a9138ca049e9a10007b8/haskell)~~
-1.  ~~[Alan Partridge I - Partridge Watch](https://www.codewars.com/kata/5808c8eff0ed4210de000008/haskell)~~
-1.  ~~[Alan Partridge II - Apple Turnover](https://www.codewars.com/kata/580a094553bd9ec5d800007d/haskell)~~
-1.  ~~[All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/haskell)~~
-1.  ~~[All Star Code Challenge #1](https://www.codewars.com/kata/5863f97fb3a675d9a700003f/haskell)~~
-1.  ~~[All unique](https://www.codewars.com/kata/553e8b195b853c6db4000048/haskell)~~
-1.  ~~[Almost Even](https://www.codewars.com/kata/529e2e1f16cb0fcccb000a6b/haskell)~~
-1.  ~~[All, None & Any](https://www.codewars.com/kata/54589f3b52756d34d6000158/haskell)~~
-1.  ~~[Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/haskell)~~
-1.  ~~[Alphabetize a list by the nth character ](https://www.codewars.com/kata/54eea36b7f914221eb000e2f/haskell)~~
-1.  ~~[Alternate capitalization](https://www.codewars.com/kata/59cfc000aeb2844d16000075/haskell)~~
-1.  ~~[Alternate case](https://www.codewars.com/kata/57a62154cf1fa5b25200031e/haskell)~~
-1.  ~~[altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557/haskell)~~
-1.  ~~[Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255/haskell)~~
-1.  ~~[Anagram or not](https://www.codewars.com/kata/546274b0eaa31f79c9000d5d/haskell)~~
-1.  ~~[Another one down—the Survival of the Fittest!](https://www.codewars.com/kata/563ce9b8b91d25a5750000b6/haskell)~~
-1.  ~~[Are the brackets balanced?](https://www.codewars.com/kata/554e6241d665537588000079/haskell)~~
-1.  ~~[Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/haskell)~~
-1.  ~~[Are there doubles?](https://www.codewars.com/kata/56a24b4d9f3671584d000039/haskell)~~
-1.  ~~[Are we alternate?](https://www.codewars.com/kata/59325dc15dbb44b2440000af/haskell)~~
-1.  ~~[Area of a Circle](https://www.codewars.com/kata/537baa6f8f4b300b5900106c/haskell)~~
-1.  ~~[Array  combinations](https://www.codewars.com/kata/59e66e48fc3c499ec5000103/haskell)~~
-1.  ~~[Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/haskell)~~
-1.  ~~[Arrays of Lists of Sets ](https://www.codewars.com/kata/5a296b571f7f70b0b3000100/haskell)~~
-1.  ~~[Are all elements equal?](https://www.codewars.com/kata/5963caa2cb97be79630000c0/haskell)~~
-1.  ~~[Are all elements equal? (Infinity version)](https://www.codewars.com/kata/59dce15af703c42af6000035/haskell)~~
-1.  ~~[Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070/haskell)~~
-1.  ~~[Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/haskell)~~
-1.  ~~[Caesar Cipher Sorting](https://www.codewars.com/kata/5483b69b48cf540cfc000119/haskell)~~
-1.  ~~[Make the Deadfish swim.](https://www.codewars.com/kata/51e0007c1f9378fa810002a9/haskell)~~
-1.  ~~[Contamination #1 -String-](https://www.codewars.com/kata/596fba44963025c878000039/haskell)~~
-1.  ~~[Simple Fun #341: Minimum Bonus](https://www.codewars.com/kata/595ef0c7458ad5facc000019/haskell)~~
-1.  ~~[Brace expansion](https://www.codewars.com/kata/597f11f61fe82a80c200002c/haskell)~~
-1.  ~~[Simple SQL Engine](https://www.codewars.com/kata/5451712ea8a825a74f000863/haskell)~~
-1.  ~~[Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/haskell)~~
-1.  ~~[Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3/haskell)~~
-1.  ~~[Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/haskell)~~
-1.  ~~[Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/haskell)~~
-1.  ~~[Base Conversion](https://www.codewars.com/kata/526a569ca578d7e6e300034e/haskell)~~
-1.  ~~[Basic variable assignment](https://www.codewars.com/kata/50ee6b0bdeab583673000025/haskell)~~
-1.  ~~[Begin your day with a challenge, but an easy one.](https://www.codewars.com/kata/5873b2010565844b9100026d/haskell)~~
-1.  ~~[Beginner - Lost Without a Map](https://www.codewars.com/kata/57f781872e3d8ca2a000007e/haskell)~~
-1.  ~~[Beginner Series #4 Cockroach](https://www.codewars.com/kata/55fab1ffda3e2e44f00000c6/haskell)~~
-1.  ~~[Best Parking Spot](https://www.codewars.com/kata/5859aaf04facfeb0d4002051/haskell)~~
-1.  ~~[Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/haskell)~~
+1. ~~[A Gift Well Spent](https://www.codewars.com/kata/54554846126a002d5b000854/haskell)~~
+1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/haskell)~~
+1. ~~[Ackermann Function ](https://www.codewars.com/kata/53ad69892a27079b34000bd9/haskell)~~
+1. ~~[Adding ordinal indicator suffixes to numbers](https://www.codewars.com/kata/52dca71390c32d8fb900002b/haskell)~~
+1. ~~[Adjacent pairs in a string](https://www.codewars.com/kata/5245a9138ca049e9a10007b8/haskell)~~
+1. ~~[Alan Partridge I - Partridge Watch](https://www.codewars.com/kata/5808c8eff0ed4210de000008/haskell)~~
+1. ~~[Alan Partridge II - Apple Turnover](https://www.codewars.com/kata/580a094553bd9ec5d800007d/haskell)~~
+1. ~~[All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/haskell)~~
+1. ~~[All Star Code Challenge #1](https://www.codewars.com/kata/5863f97fb3a675d9a700003f/haskell)~~
+1. ~~[All unique](https://www.codewars.com/kata/553e8b195b853c6db4000048/haskell)~~
+1. ~~[Almost Even](https://www.codewars.com/kata/529e2e1f16cb0fcccb000a6b/haskell)~~
+1. ~~[All, None & Any](https://www.codewars.com/kata/54589f3b52756d34d6000158/haskell)~~
+1. ~~[Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/haskell)~~
+1. ~~[Alphabetize a list by the nth character ](https://www.codewars.com/kata/54eea36b7f914221eb000e2f/haskell)~~
+1. ~~[Alternate capitalization](https://www.codewars.com/kata/59cfc000aeb2844d16000075/haskell)~~
+1. ~~[Alternate case](https://www.codewars.com/kata/57a62154cf1fa5b25200031e/haskell)~~
+1. ~~[altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557/haskell)~~
+1. ~~[Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255/haskell)~~
+1. ~~[Anagram or not](https://www.codewars.com/kata/546274b0eaa31f79c9000d5d/haskell)~~
+1. ~~[Another one down—the Survival of the Fittest!](https://www.codewars.com/kata/563ce9b8b91d25a5750000b6/haskell)~~
+1. ~~[Are the brackets balanced?](https://www.codewars.com/kata/554e6241d665537588000079/haskell)~~
+1. ~~[Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/haskell)~~
+1. ~~[Are there doubles?](https://www.codewars.com/kata/56a24b4d9f3671584d000039/haskell)~~
+1. ~~[Are we alternate?](https://www.codewars.com/kata/59325dc15dbb44b2440000af/haskell)~~
+1. ~~[Area of a Circle](https://www.codewars.com/kata/537baa6f8f4b300b5900106c/haskell)~~
+1. ~~[Array  combinations](https://www.codewars.com/kata/59e66e48fc3c499ec5000103/haskell)~~
+1. ~~[Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/haskell)~~
+1. ~~[Arrays of Lists of Sets ](https://www.codewars.com/kata/5a296b571f7f70b0b3000100/haskell)~~
+1. ~~[Are all elements equal?](https://www.codewars.com/kata/5963caa2cb97be79630000c0/haskell)~~
+1. ~~[Are all elements equal? (Infinity version)](https://www.codewars.com/kata/59dce15af703c42af6000035/haskell)~~
+1. ~~[Longest Common Subsequence (Performance version)](https://www.codewars.com/kata/593ff8b39e1cc4bae9000070/haskell)~~
+1. ~~[Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/haskell)~~
+1. ~~[Caesar Cipher Sorting](https://www.codewars.com/kata/5483b69b48cf540cfc000119/haskell)~~
+1. ~~[Make the Deadfish swim.](https://www.codewars.com/kata/51e0007c1f9378fa810002a9/haskell)~~
+1. ~~[Contamination #1 -String-](https://www.codewars.com/kata/596fba44963025c878000039/haskell)~~
+1. ~~[Simple Fun #341: Minimum Bonus](https://www.codewars.com/kata/595ef0c7458ad5facc000019/haskell)~~
+1. ~~[Brace expansion](https://www.codewars.com/kata/597f11f61fe82a80c200002c/haskell)~~
+1. ~~[Simple SQL Engine](https://www.codewars.com/kata/5451712ea8a825a74f000863/haskell)~~
+1. ~~[Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/haskell)~~
+1. ~~[Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3/haskell)~~
+1. ~~[Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/haskell)~~
+1. ~~[Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/haskell)~~
+1. ~~[Base Conversion](https://www.codewars.com/kata/526a569ca578d7e6e300034e/haskell)~~
+1. ~~[Basic variable assignment](https://www.codewars.com/kata/50ee6b0bdeab583673000025/haskell)~~
+1. ~~[Begin your day with a challenge, but an easy one.](https://www.codewars.com/kata/5873b2010565844b9100026d/haskell)~~
+1. ~~[Beginner - Lost Without a Map](https://www.codewars.com/kata/57f781872e3d8ca2a000007e/haskell)~~
+1. ~~[Beginner Series #4 Cockroach](https://www.codewars.com/kata/55fab1ffda3e2e44f00000c6/haskell)~~
+1. ~~[Best Parking Spot](https://www.codewars.com/kata/5859aaf04facfeb0d4002051/haskell)~~
+1. ~~[Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/haskell)~~
+1. ~~[Bin to Decimal](https://www.codewars.com/kata/57a5c31ce298a7e6b7000334/haskell)~~
+1. ~~[Binary multiplication.](https://www.codewars.com/kata/596a81352240711f3b00006e/haskell)~~
+1. ~~[Binary scORe](https://www.codewars.com/kata/56cafdabc8cfcc3ad4000a2b/haskell)~~
+1. ~~[Binary sXORe](https://www.codewars.com/kata/56d3e702fc231fdf72001779/haskell)~~
+1. ~~[Binary Tree Traversal](https://www.codewars.com/kata/5268956c10342831a8000135/haskell)~~
+1. ~~[Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/haskell)~~
