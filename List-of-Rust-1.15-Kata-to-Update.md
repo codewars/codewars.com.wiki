@@ -40,7 +40,7 @@ We have the following 84 kata. Any help will be appreciated.
 - [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/rust)
 - [Gradually Adding Parameters](https://www.codewars.com/kata/555b73a81a6285b6ce000047/rust)
 - ~~[Grasshopper - Terminal game combat function](https://www.codewars.com/kata/586c1cf4b98de0399300001d/rust)~~ Updated
-- [Grasshopper - Terminal game move function](https://www.codewars.com/kata/563a631f7cbbc236cf0000c2/rust)
+- ~~[Grasshopper - Terminal game move function](https://www.codewars.com/kata/563a631f7cbbc236cf0000c2/rust)~~ Updated
 - [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/rust)
 - [How many lightsabers do you own?](https://www.codewars.com/kata/51f9d93b4095e0a7200001b8/rust)
 - [If you can't sleep, just count sheep!!](https://www.codewars.com/kata/5b077ebdaf15be5c7f000077/rust)
