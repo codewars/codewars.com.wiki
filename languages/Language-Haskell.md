@@ -69,6 +69,7 @@ Examples: `ExampleSpec`, `Example.ExampleSpec` are allowed while `Spec`, `Exampl
 - regex-tdfa
 - regex-posix
 - hspec
+- [hspec-codewars](https://github.com/Codewars/hspec-codewars)
 - hspec-contrib
 - HUnit-approx
 - haskell-src-exts
