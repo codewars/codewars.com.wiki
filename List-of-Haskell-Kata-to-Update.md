@@ -56,15 +56,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-1. [Caffeine Script](https://www.codewars.com/kata/5434283682b0fdb0420000e6/haskell)
-1. [Calculate average ](https://www.codewars.com/kata/57a2013acf1fa5bfc4000921/haskell)
-1. [Calculate BMI](https://www.codewars.com/kata/57a429e253ba3381850000fb/haskell)
-1. [Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/haskell)
-1. [Calculate number of inversions in array](https://www.codewars.com/kata/537529f42993de0e0b00181f/haskell)
-1. [Calculate String Rotation](https://www.codewars.com/kata/5596f6e9529e9ab6fb000014/haskell)
-1. [Calculate the function f(x) for a simple linear sequence (Easy)](https://www.codewars.com/kata/5476f4ca03810c0fc0000098/haskell)
-1. [Calculate the Harmonic Conjugated Point of a Triplet  of Aligned Points](https://www.codewars.com/kata/5600e00e42bcb7b9dc00014e/haskell)
-1. [Calculator](https://www.codewars.com/kata/5235c913397cbf2508000048/haskell)
 1. [CamelCase Method](https://www.codewars.com/kata/587731fda577b3d1b0001196/haskell)
 1. [Can you get the loop ?](https://www.codewars.com/kata/52a89c2ea8ddc5547a000863/haskell)
 1. [Candy problem](https://www.codewars.com/kata/55466644b5d240d1d70000ba/haskell)
@@ -1092,3 +1083,12 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/haskell)~~
 1. ~~[By the Power Set of Castle Grayskull](https://www.codewars.com/kata/53d3173cf4eb7605c10001a8/haskell)~~
 1. ~~[Sum of list of Integer Just's and Nothing's](https://www.codewars.com/kata/57da7f901b5ff148ad00030d/haskell)~~
+1. ~~[Caffeine Script](https://www.codewars.com/kata/5434283682b0fdb0420000e6/haskell)~~
+1. ~~[Calculate average ](https://www.codewars.com/kata/57a2013acf1fa5bfc4000921/haskell)~~
+1. ~~[Calculate BMI](https://www.codewars.com/kata/57a429e253ba3381850000fb/haskell)~~
+1. ~~[Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/haskell)~~
+1. ~~[Calculate number of inversions in array](https://www.codewars.com/kata/537529f42993de0e0b00181f/haskell)~~
+1. ~~[Calculate String Rotation](https://www.codewars.com/kata/5596f6e9529e9ab6fb000014/haskell)~~
+1. ~~[Calculate the function f(x) for a simple linear sequence (Easy)](https://www.codewars.com/kata/5476f4ca03810c0fc0000098/haskell)~~
+1. ~~[Calculate the Harmonic Conjugated Point of a Triplet  of Aligned Points](https://www.codewars.com/kata/5600e00e42bcb7b9dc00014e/haskell)~~
+1. ~~[Calculator](https://www.codewars.com/kata/5235c913397cbf2508000048/haskell)~~
