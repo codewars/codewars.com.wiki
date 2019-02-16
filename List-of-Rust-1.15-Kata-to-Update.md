@@ -27,7 +27,7 @@ We have the following 84 kata. Any help will be appreciated.
 - [Diophantine Equation](https://www.codewars.com/kata/554f76dca89983cc400000bb/rust)
 - [Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/rust)
 - [Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/rust)
-- [DNA to RNA Conversion](https://www.codewars.com/kata/5556282156230d0e5e000089/rust)
+- ~~[DNA to RNA Conversion](https://www.codewars.com/kata/5556282156230d0e5e000089/rust)~~ Updated
 - ~~[Don't give me five!](https://www.codewars.com/kata/5813d19765d81c592200001a/rust)~~ Updated
 - [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/rust)
 - [Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/rust)
