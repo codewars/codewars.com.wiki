@@ -14,7 +14,7 @@ We have the following 84 kata. Any help will be appreciated.
 - [Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/rust)
 - [Bleatrix Trotter (The Counting Sheep)](https://www.codewars.com/kata/59245b3c794d54b06600002a/rust)
 - [Cafeteria](https://www.codewars.com/kata/59f6a855bee845d3cd000046/rust)
-- [Character frequency](https://www.codewars.com/kata/53e895e28f9e66a56900011a/rust)
+- ~~[Character frequency](https://www.codewars.com/kata/53e895e28f9e66a56900011a/rust)~~ Updated
 - [Chess Fun #1: Chess Board Cell Color](https://www.codewars.com/kata/5894134c8afa3618c9000146/rust)
 - [Chess Fun #2: Bishop And Pawn](https://www.codewars.com/kata/589425c2561a35dd1a0000a2/rust)
 - [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/rust)
