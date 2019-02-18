@@ -56,9 +56,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-1. [CamelCase Method](https://www.codewars.com/kata/587731fda577b3d1b0001196/haskell)
-1. [Can you get the loop ?](https://www.codewars.com/kata/52a89c2ea8ddc5547a000863/haskell)
-1. [Candy problem](https://www.codewars.com/kata/55466644b5d240d1d70000ba/haskell)
 1. [Car Depreciation](https://www.codewars.com/kata/55521d28f790f6d92d0001ab/haskell)
 1. [Cartesian coordinates from degree angle](https://www.codewars.com/kata/555f43d8140a6df1dd00012b/haskell)
 1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/haskell)
@@ -999,6 +996,7 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Bingo ( Or Not )](https://www.codewars.com/kata/5a1ee4dfffe75f0fcb000145/haskell)
 1. [Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/haskell)
 1. [Bowling score calculator](https://www.codewars.com/kata/5427db696f30afd74b0006a3/haskell)
+1. [Candy problem](https://www.codewars.com/kata/55466644b5d240d1d70000ba/haskell)
 
 ---
 
@@ -1092,3 +1090,5 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Calculate the function f(x) for a simple linear sequence (Easy)](https://www.codewars.com/kata/5476f4ca03810c0fc0000098/haskell)~~
 1. ~~[Calculate the Harmonic Conjugated Point of a Triplet  of Aligned Points](https://www.codewars.com/kata/5600e00e42bcb7b9dc00014e/haskell)~~
 1. ~~[Calculator](https://www.codewars.com/kata/5235c913397cbf2508000048/haskell)~~
+1. ~~[CamelCase Method](https://www.codewars.com/kata/587731fda577b3d1b0001196/haskell)~~
+1. ~~[Can you get the loop ?](https://www.codewars.com/kata/52a89c2ea8ddc5547a000863/haskell)~~
