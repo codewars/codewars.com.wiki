@@ -1,6 +1,6 @@
 # Before You Read This Page
 
-This page documents [new version of Python Test Framework (a.k.a. `cw-2.py`)](https://github.com/Codewars/codewars-runner-cli/pull/571). This version was released to Codewars in early April 2018. It extends the [V1 framework](https://github.com/Codewars/codewars.com/wiki/Codewars-Python-Test-Framework), so you are able to use both along side each other.
+This page documents [new version of Python Test Framework (a.k.a. `cw-2.py`)](https://github.com/Codewars/python-test-framework). This version was released to Codewars in early April 2018, and moved to its own repository in Feb 2019. It extends the [V1 framework](https://github.com/Codewars/codewars.com/wiki/Codewars-Python-Test-Framework), so you are able to use both along side each other.
 
 ---
 
@@ -13,6 +13,17 @@ def example_tests():
     def example_test_case():
         test.assert_equals(add(1, 1), 2, 'Optional Message on Failure')
 ```
+
+## Test Grouping
+
+```python
+@test.describe(test_name)
+@test.it(test_case_name)
+```
+
+Creates a `describe` or `it` block respectively. The decorators are designed so that the inner functions are run immediately without having to call them yourself. Both print elapsed time of the block at the end, and `describe`s can be nested.
+
+There was an important design decision behind choosing decorators over `with` blocks. In Python, the functions are the only thing that has its own scope, and in order to support random tests, the only foolproof way was to put the reference solution inside a function scope (you can see related code blocks under "Best Practices" at the bottom of this page).
 
 # Available Assertions
 
@@ -85,6 +96,17 @@ test.expect_error(msg, f, OSError) # Fail
 test.expect_error(msg, f, (LookupError, OSError)) # Pass
 ```
 
+## No-error Test
+
+```python
+test.expect_no_error(message, function, exception=BaseException)
+```
+
+Checks that invoking `function` does not throw an exception of type `exception`.
+
+* As in `expect_error`, `exception` parameter can be a tuple of multiple exception types.
+* If an exception *not* of type `exception` is thrown, it is silently caught and the test is considered a pass.
+
 # Utilities
 
 ## Timeout Utility
@@ -98,26 +120,7 @@ def some_function():
 
 Runs the function within the time limit. Generates a failed assertion when the function fails to complete in time, and its execution is terminated immediately. The time limit (in seconds) can be a float.
 
-### Important note:
-
-When using the `timeout` feature you have to put inside only a call to one or several functions that are defined outside of the wrapper. To be more precise, the `timeout` decorator can "eat" any exception raised directly in the body of the decorated function (actually raised in another thread). So to guaranty the correct check of the warrior's code, you have to only put in the decorated function calls to other functions that are defined outside of it, those running actually the code of the user.
-
-```python
-@test.timeout(sec)
-def some_function():
-    raise Exception()      # This will lead to a successful test
-
-"-------------------------------------------"
-
-
-def call_user():           # WITHOUT decorator for this one
-    raise Exception()      # On the opposite this will be catch in the current thread
-
-@test.timeout(sec)
-def some_function():
-    call_user()
-```
-
+Due to the issue of being impossible to catch exceptions thrown from a child process, [the patch (Feb 2019)](https://github.com/Codewars/python-test-framework/pull/1) enforces that **the function does not throw *any* exceptions.** This is done by wrapping the inner function with `expect_no_error`; as a side effect, you get one extra "test passed" for a collection of tests run inside a timeout wrapper.
 
 # Test Suite Best Practices
 
