@@ -6,15 +6,15 @@
 
 #### If a string contains all repeating characters, it should return an empty string ("") or None -- see sample tests.
 
-# This is my solution for the question 
+### This is my solution for the question 
 
 def first_non_repeating_letter(string):
     
-# if string is empty return "empty string
+### if string is empty return "empty string
     if string == '':
         return ''
 
-# create a dictionary  to count how manny times letter is in the string  
+### create a dictionary  to count how manny times letter is in the string  
     ds = {}
     
     for letter in string:
@@ -23,7 +23,7 @@ def first_non_repeating_letter(string):
         else:
             ds[letter] = 1
 
-#gets the minimum value form the "dict"  
+### gets the minimum value form the "dict"  
     if min(ds.values()) > 1:
         return ''
     
