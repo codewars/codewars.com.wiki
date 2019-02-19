@@ -978,7 +978,6 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Challenge Fun #15: Number Of Decodings](https://www.codewars.com/kata/58afab67a9c97af7e8000071/haskell)
 1. [Challenge Fun #4: Maximum Sum](https://www.codewars.com/kata/589584c0f780ed726b0000c8/haskell)
 1. [Char Code Calculation](https://www.codewars.com/kata/57f75cc397d62fc93d000059/haskell)
-1. [Character with longest consecutive repetition](https://www.codewars.com/kata/586d6cefbcc21eed7a001155/haskell)
 
 ---
 
@@ -1092,3 +1091,4 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Are arrow functions odd?](https://www.codewars.com/kata/559f80b87fa8512e3e0000f5/haskell)~~
 1. ~~[Character Concatenation](https://www.codewars.com/kata/55147ff29cd40b43c600058b/haskell)~~
 1. ~~[Character Counter](https://www.codewars.com/kata/56786a687e9a88d1cf00005d/haskell)~~
+1. ~~[Character with longest consecutive repetition](https://www.codewars.com/kata/586d6cefbcc21eed7a001155/haskell)~~
