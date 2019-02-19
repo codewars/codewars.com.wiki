@@ -55,10 +55,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-1. [Challenge Fun #12: Visible Points](https://www.codewars.com/kata/58a6b5f28c08b1e9c40001e7/haskell)
-1. [Challenge Fun #14: Target Game](https://www.codewars.com/kata/58acf858154165363c00004e/haskell)
-1. [Challenge Fun #15: Number Of Decodings](https://www.codewars.com/kata/58afab67a9c97af7e8000071/haskell)
-1. [Challenge Fun #4: Maximum Sum](https://www.codewars.com/kata/589584c0f780ed726b0000c8/haskell)
 1. [Char Code Calculation](https://www.codewars.com/kata/57f75cc397d62fc93d000059/haskell)
 1. [Character Concatenation](https://www.codewars.com/kata/55147ff29cd40b43c600058b/haskell)
 1. [Character Counter](https://www.codewars.com/kata/56786a687e9a88d1cf00005d/haskell)
@@ -992,6 +988,10 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Candy problem](https://www.codewars.com/kata/55466644b5d240d1d70000ba/haskell)
 1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/haskell)
 1. [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
+1. [Challenge Fun #12: Visible Points](https://www.codewars.com/kata/58a6b5f28c08b1e9c40001e7/haskell)
+1. [Challenge Fun #14: Target Game](https://www.codewars.com/kata/58acf858154165363c00004e/haskell)
+1. [Challenge Fun #15: Number Of Decodings](https://www.codewars.com/kata/58afab67a9c97af7e8000071/haskell)
+1. [Challenge Fun #4: Maximum Sum](https://www.codewars.com/kata/589584c0f780ed726b0000c8/haskell)
 
 ---
 
