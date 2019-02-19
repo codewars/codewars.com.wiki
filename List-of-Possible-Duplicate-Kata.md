@@ -22,50 +22,6 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 :small_orange_diamond: denotes Beta kata
 
-## Rot-13:
-
-- [ ] https://www.codewars.com/kata/rot13/
-- [ ] https://www.codewars.com/kata/rot13-1/
-- [x]  ~~https://www.codewars.com/kata/rot13-2/~~
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/hail-caesar
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/caesars-cypher-2
-
-## Ceasar Cipher
-
-- [ ] https://www.codewars.com/kata/caeser-encryption
-- [ ] https://www.codewars.com/kata/dbftbs-djqifs
-- [ ] https://www.codewars.com/kata/caesar-cipher-helper
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher-1~~
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-caesars-cipher~~
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/cryptography-caesar-cipher~~
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesars-cipher~~
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesars-cipher-1~~
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher~~
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/casear-cypher
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher-1~~
-
-## Fizzbuzz
-
-- [ ] https://www.codewars.com/kata/fizz-buzz
-- [ ] https://www.codewars.com/kata/pre-fizzbuzz-workout-number-1
-- [ ] https://www.codewars.com/kata/tiy-fizzbuzz
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/if-less-fizzbuzz-1~~
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizzbuzz-4~~
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/pre-fizzbuzz-workout-number-2
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-2~~
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-1~~
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/your-basic-fizzbuzz-kata
-
-## Church Numerals
-
-- [ ] https://www.codewars.com/kata/church-numbers-1
-- [ ] https://www.codewars.com/kata/church-numbers-ii
-    - most comprehensive but only in JS
-- [ ] https://www.codewars.com/kata/church-numbers
-- [ ] https://www.codewars.com/kata/church-numbers-add-multiply-exponents
-- [ ] https://www.codewars.com/kata/church-numbers-find-the-predecessor-and-subtract
-
-
 ## Arithmetic Expression Parser
 
 - [ ] https://www.codewars.com/kata/arithmetic-expressions-evaluator
@@ -82,48 +38,69 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 related: [Idea: Deduplicate "evaluate math expression" katas. #1563](https://github.com/Codewars/codewars.com/issues/1563)
 
-## Sudoku Board Validation
+## Befunge Interpreter
 
-- [ ] https://www.codewars.com/kata/did-i-finish-my-sudoku
-    - have weak tests
-- [ ] https://www.codewars.com/kata/sudoku-solution-validator
-    - have weak tests
-- [ ] https://www.codewars.com/kata/validate-sudoku-with-size-nxn
-    - needs better tests and random tests
+- [ ] https://www.codewars.com/kata/befunge-interpreter (4 kyus)
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/rubyfunge-interpreter/
 
-## Sudoku Solver
+_Suggestion: retire the beta (ruby only) version._
 
-- [ ] https://www.codewars.com/kata/hard-sudoku-solver (3 kyus)
-    - performances requirement (_added by B4B_)
-    - random tests in all versions (_added by B4B_)
-    - needs guessing
-- [ ] https://www.codewars.com/kata/hard-sudoku-solver-1 (2 kyus)
-    - input validation
-    - hard performances requirement (_added by B4B_)
-    - random tests in all versions (_added by B4B_)
-    - needs guessing
-    - need to identify multiple possible solutions
-- [ ] https://www.codewars.com/kata/sudoku-solver (3 kyu)
-    - random tests missing in most languages
-    - no guessing
-    - really bad implementations will be filtered out, but no more
-- [ ] https://www.codewars.com/kata/finish-this-mini-sudoku (4 kyus)
-    - _LOTS_ of issues pending and the smallness of the grid doesn't give any advantage, imo (_B4B talking_)
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/easy-sudoku
-- [ ] https://www.codewars.com/kata/sudoku-solver-number-1 (6 kyus)
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-2
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-3
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-4
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-5
+## Big Integer: Sum
 
-Suggestions:
-- retire all the `sudoku-solver-number-N` ("duplicates of themselves", according to Voile)
-- retire the mini-sudoku one (too much issues and no interest about reducing the size)
-- retire the easy sudoku one (issues/straight duplicate of the "not hard" 3 kyus
-- Keep the 2 kyus
-- Keep one of the published 3 kyus, but here is the trick:
-    * the "hard one" is too close to the 2 kyus, but has homogeneous versions
-    * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each others and have generally not the random tests.
+- [ ] https://www.codewars.com/kata/sum-strings-as-numbers
+- [ ] https://www.codewars.com/kata/adding-big-numbers
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/a-huge-number
+  - C-only, all numbers are of fixed length
+
+## Ceasar Cipher
+
+- [ ] https://www.codewars.com/kata/caeser-encryption
+- [ ] https://www.codewars.com/kata/dbftbs-djqifs
+- [ ] https://www.codewars.com/kata/caesar-cipher-helper
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher-1~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-caesars-cipher~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/cryptography-caesar-cipher~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesars-cipher~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesars-cipher-1~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher~~
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/casear-cypher
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher-1~~
+
+## Church Numerals
+
+- [ ] https://www.codewars.com/kata/church-numbers-1
+- [ ] https://www.codewars.com/kata/church-numbers-ii
+    - most comprehensive but only in JS
+- [ ] https://www.codewars.com/kata/church-numbers
+- [ ] https://www.codewars.com/kata/church-numbers-add-multiply-exponents
+- [ ] https://www.codewars.com/kata/church-numbers-find-the-predecessor-and-subtract
+
+## Data Types à la Carte
+
+- [ ] https://www.codewars.com/kata/data-types-a-la-carte
+- [ ] https://www.codewars.com/kata/data-types-a-la-carte-fork
+  - Forked because it was impossible to fix the original at the time
+
+## Factorial
+
+- [ ] https://www.codewars.com/kata/recursion-number-1-factorial
+- [ ] https://www.codewars.com/kata/factorial-1
+- [ ] https://www.codewars.com/kata/factorial
+- [ ] https://www.codewars.com/kata/factorial-factory
+- [ ] https://www.codewars.com/kata/big-factorial
+- [ ] https://www.codewars.com/kata/reverse-factorials
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/factorializing-a-number~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/factorial-fun~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-factorialize-a-number~~
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/factorial-2
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/all-star-code-challenge-number-27
+
+## Factorial: Trailing Zeros
+
+- [ ] https://www.codewars.com/kata/number-of-trailing-zeros-of-n
+- [ ] https://www.codewars.com/kata/factorial-tail
+    - same as the third one, less performance heavy
+- [ ] https://www.codewars.com/kata/trailing-zeros-in-factorials-in-any-given-integer-base
 
 ## Fibonacci Numbers
 
@@ -167,32 +144,54 @@ Suggestions:
 - [ ] https://www.codewars.com/kata/perimeter-of-squares-in-a-rectangle
 - [ ] https://www.codewars.com/kata/perimeter-of-fibonacci-rectangle
 
-## Sum of Even Fibonacci Numbers
+## Fibonacci Numbers: (Sum of Even Numbers)
 
 - [ ] https://www.codewars.com/kata/sum-even-fibonacci-numbers
 - [ ] https://www.codewars.com/kata/even-fibonacci-sum
 - [ ] https://www.codewars.com/kata/sumfibs
 
-## Factorial
+## Fizzbuzz
 
-- [ ] https://www.codewars.com/kata/recursion-number-1-factorial
-- [ ] https://www.codewars.com/kata/factorial-1
-- [ ] https://www.codewars.com/kata/factorial
-- [ ] https://www.codewars.com/kata/factorial-factory
-- [ ] https://www.codewars.com/kata/big-factorial
-- [ ] https://www.codewars.com/kata/reverse-factorials
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/factorializing-a-number~~
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/factorial-fun~~
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-factorialize-a-number~~
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/factorial-2
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/all-star-code-challenge-number-27
+- [ ] https://www.codewars.com/kata/fizz-buzz
+- [ ] https://www.codewars.com/kata/pre-fizzbuzz-workout-number-1
+- [ ] https://www.codewars.com/kata/tiy-fizzbuzz
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/if-less-fizzbuzz-1~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizzbuzz-4~~
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/pre-fizzbuzz-workout-number-2
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-2~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-1~~
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/your-basic-fizzbuzz-kata
 
-## Factorial: Trailing Zeros
+## Goldbach Conjecture
 
-- [ ] https://www.codewars.com/kata/number-of-trailing-zeros-of-n
-- [ ] https://www.codewars.com/kata/factorial-tail
-    - same as the third one, less performance heavy
-- [ ] https://www.codewars.com/kata/trailing-zeros-in-factorials-in-any-given-integer-base
+- [ ] https://www.codewars.com/kata/goldbachs-conjecture-1
+- [ ] https://www.codewars.com/kata/goldbachs-conjecture-prime-numbers
+- [ ] https://www.codewars.com/kata/goldbachs-conjecture
+
+## Happy Numbers
+
+- [ ] https://www.codewars.com/kata/happy-numbers-5
+  - JS only
+- [ ] https://codewars.com/kata/happy-numbers-6
+  - Haskell, Python
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/happy-numbers-3~~
+- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/happy-numbers-4~~
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/testing-the-porges-hypothesis
+
+## Integer Factorization
+
+- [ ] https://www.codewars.com/kata/prime-factorization
+- [ ] https://www.codewars.com/kata/prime-factors
+- [ ] https://www.codewars.com/kata/primes-in-numbers
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factors-1
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factorisation-in-index-notation
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factorisation
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/factorization-1
+
+## Maximum Subarray Sum
+
+- [ ] https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c
+- [ ] https://www.codewars.com/kata/52f4261c95d6bff39a003096
 
 ## Pascal Triangle
 
@@ -239,10 +238,18 @@ Suggestions:
 - [ ] https://www.codewars.com/kata/first-n-prime-numbers
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/prime-finder~~
 
-## Sum of Primes
+## Primes (Sum of )
 
 - [ ] https://www.codewars.com/kata/sum-of-primes-1
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/sum-of-primes
+
+## Rot-13:
+
+- [ ] https://www.codewars.com/kata/rot13/
+- [ ] https://www.codewars.com/kata/rot13-1/
+- [x]  ~~https://www.codewars.com/kata/rot13-2/~~
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/hail-caesar
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/caesars-cypher-2
 
 ## Sieve
 
@@ -250,49 +257,49 @@ Suggestions:
 - [ ] https://www.codewars.com/kata/sieve-of-eratosthenes
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/sieve-of-eratosthenes-1
 
-## Integer Factorization
+## Sudoku Board Validation
 
-- [ ] https://www.codewars.com/kata/prime-factorization
-- [ ] https://www.codewars.com/kata/prime-factors
-- [ ] https://www.codewars.com/kata/primes-in-numbers
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factors-1
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factorisation-in-index-notation
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factorisation
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/factorization-1
+- [ ] https://www.codewars.com/kata/did-i-finish-my-sudoku
+    - have weak tests
+- [ ] https://www.codewars.com/kata/sudoku-solution-validator
+    - have weak tests
+- [ ] https://www.codewars.com/kata/validate-sudoku-with-size-nxn
+    - needs better tests and random tests
 
-## Goldbach Conjecture
+## Sudoku Solver
 
-- [ ] https://www.codewars.com/kata/goldbachs-conjecture-1
-- [ ] https://www.codewars.com/kata/goldbachs-conjecture-prime-numbers
-- [ ] https://www.codewars.com/kata/goldbachs-conjecture
+- [ ] https://www.codewars.com/kata/hard-sudoku-solver (3 kyus)
+    - performances requirement (_added by B4B_)
+    - random tests in all versions (_added by B4B_)
+    - needs guessing
+- [ ] https://www.codewars.com/kata/hard-sudoku-solver-1 (2 kyus)
+    - input validation
+    - hard performances requirement (_added by B4B_)
+    - random tests in all versions (_added by B4B_)
+    - needs guessing
+    - need to identify multiple possible solutions
+- [ ] https://www.codewars.com/kata/sudoku-solver (3 kyu)
+    - random tests missing in most languages
+    - no guessing
+    - really bad implementations will be filtered out, but no more
+- [ ] https://www.codewars.com/kata/finish-this-mini-sudoku (4 kyus)
+    - _LOTS_ of issues pending and the smallness of the grid doesn't give any advantage, imo (_B4B talking_)
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/easy-sudoku
+- [ ] https://www.codewars.com/kata/sudoku-solver-number-1 (6 kyus)
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-2
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-3
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-4
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/sudoku-solver-number-5
 
-## Happy Numbers
+_Suggestions:_
+- retire all the `sudoku-solver-number-N` ("duplicates of themselves", according to Voile)
+- retire the mini-sudoku one (too much issues and no interest about reducing the size)
+- retire the easy sudoku one (issues/straight duplicate of the "not hard" 3 kyus
+- Keep the 2 kyus
+- Keep one of the published 3 kyus, but here is the trick:
+    * the "hard one" is too close to the 2 kyus, but has homogeneous versions
+    * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each others and have generally not the random tests.
 
-- [ ] https://www.codewars.com/kata/happy-numbers-5
-  - JS only
-- [ ] https://codewars.com/kata/happy-numbers-6
-  - Haskell, Python
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/happy-numbers-3~~
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/happy-numbers-4~~
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/testing-the-porges-hypothesis
-
-## Data Types à la Carte
-
-- [ ] https://www.codewars.com/kata/data-types-a-la-carte
-- [ ] https://www.codewars.com/kata/data-types-a-la-carte-fork
-  - Forked because it was impossible to fix the original at the time
-
-## Big Integer: Sum
-
-- [ ] https://www.codewars.com/kata/sum-strings-as-numbers
-- [ ] https://www.codewars.com/kata/adding-big-numbers
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/a-huge-number
-  - C-only, all numbers are of fixed length
-
-## Maximum Subarray Sum
-
-- [ ] https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c
-- [ ] https://www.codewars.com/kata/52f4261c95d6bff39a003096
 
 ---
 
@@ -302,3 +309,5 @@ Resolved:
 
 - [ ] https://www.codewars.com/kata/regular-expression-for-binary-numbers-divisible-by-5
 - [x] ~~https://www.codewars.com/kata/regular-expression-check-if-divisible-by-0b101-5~~
+    
+    
