@@ -51,7 +51,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [8-ball setup validation](https://www.codewars.com/kata/58fa711d9fd13e2da9000f8a/haskell)
 1. [A Simple Postfix Language](https://www.codewars.com/kata/55a4de202949dca9bd000088/haskell)
 1. [A\*B=B\*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
-1. [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
 1. [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
@@ -992,6 +991,7 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Bowling score calculator](https://www.codewars.com/kata/5427db696f30afd74b0006a3/haskell)
 1. [Candy problem](https://www.codewars.com/kata/55466644b5d240d1d70000ba/haskell)
 1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/haskell)
+1. [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
 
 ---
 
