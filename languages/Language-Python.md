@@ -4,8 +4,9 @@
 - 3.6
 
 ### Test Frameworks
-- [Codewars](https://github.com/Codewars/codewars.com/wiki/Codewars-Python-Test-Framework)
+- ~~[Codewars V1](https://github.com/Codewars/codewars.com/wiki/Codewars-Python-Test-Framework)~~
 - [Codewars V2](https://github.com/Codewars/codewars.com/wiki/Codewars-Python-Test-Framework-V2) (Extension of the V1 framework)
+  - It is strongly encouraged to write any new contents in V2 style.
 - unittest
 
 ### Timeout
