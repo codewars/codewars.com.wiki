@@ -962,17 +962,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 Even if "allow contributors" is enabled in the kata, being a *new* contributor on an approved kata requires an open issue or suggestion for a week. This is so-called "unlocking". The katas in this section have a suggestion already raised, and are expected to be unlocked after a week (168 hours).
 
-1. [1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/haskell)
-1. [A man, a plan, a canal, Panama!](https://www.codewars.com/kata/54b478163b3d7632d10001c6/haskell)
-1. [A simple English to Japanese transliterator](https://www.codewars.com/kata/54c3ff09f3883230ac000689/haskell)
-1. [Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/haskell)
-1. [Alan Partridge III - London](https://www.codewars.com/kata/580a41b6d6df740d6100030c/haskell)
-1. [All Balanced Parentheses](https://www.codewars.com/kata/5426d7a2c2c7784365000783/haskell)
-1. [All Star Code Challenge #16](https://www.codewars.com/kata/586566b773bd9cbe2b000013/haskell)
-1. [Alphabetic Anagrams](https://www.codewars.com/kata/53e57dada0cb0400ba000688/haskell)
-1. [Alternate Square Sum](https://www.codewars.com/kata/559d7951ce5e0da654000073/haskell)
-1. [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/haskell)
-1. [Are arrow functions odd?](https://www.codewars.com/kata/559f80b87fa8512e3e0000f5/haskell)
 1. [Arithmetic List!](https://www.codewars.com/kata/541da001259d9ca85d000688/haskell)
 1. [Array element parity](https://www.codewars.com/kata/5a092d9e46d843b9db000064/haskell)
 1. [Array reduction](https://www.codewars.com/kata/5a6761be145c4691ee000090/haskell)
@@ -1092,3 +1081,14 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Case swapping](https://www.codewars.com/kata/5590961e6620c0825000008f/haskell)~~
 1. ~~[Catching Car Mileage Numbers](https://www.codewars.com/kata/52c4dd683bfd3b434c000292/haskell)~~
 1. ~~[Century From Year](https://www.codewars.com/kata/5a3fe3dde1ce0e8ed6000097/haskell)~~
+1. ~~[1's, 0's and wildcards](https://www.codewars.com/kata/588f3e0dfa74475a2600002a/haskell)~~
+1. ~~[A man, a plan, a canal, Panama!](https://www.codewars.com/kata/54b478163b3d7632d10001c6/haskell)~~
+1. ~~[A simple English to Japanese transliterator](https://www.codewars.com/kata/54c3ff09f3883230ac000689/haskell)~~
+1. ~~[Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/haskell)~~
+1. ~~[Alan Partridge III - London](https://www.codewars.com/kata/580a41b6d6df740d6100030c/haskell)~~
+1. ~~[All Balanced Parentheses](https://www.codewars.com/kata/5426d7a2c2c7784365000783/haskell)~~
+1. ~~[All Star Code Challenge #16](https://www.codewars.com/kata/586566b773bd9cbe2b000013/haskell)~~
+1. ~~[Alphabetic Anagrams](https://www.codewars.com/kata/53e57dada0cb0400ba000688/haskell)~~
+1. ~~[Alternate Square Sum](https://www.codewars.com/kata/559d7951ce5e0da654000073/haskell)~~
+1. ~~[Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/haskell)~~
+1. ~~[Are arrow functions odd?](https://www.codewars.com/kata/559f80b87fa8512e3e0000f5/haskell)~~
