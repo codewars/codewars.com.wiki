@@ -55,13 +55,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-1. [Check digit](https://www.codewars.com/kata/5a2e8c0955519e54bf0000bd/haskell)
-1. [Checkerboard Generation](https://www.codewars.com/kata/53dc08fa8a0c93229400023b/haskell)
-1. [Checkered Board](https://www.codewars.com/kata/5650f1a6075b3284120000c0/haskell)
-1. [Checking Groups](https://www.codewars.com/kata/54b80308488cb6cd31000161/haskell)
-1. [Christmas mission: Distribute gifts #1](https://www.codewars.com/kata/584ed874bbf24eb9490001e5/haskell)
-1. [Christmas mission: Distribute gifts #2](https://www.codewars.com/kata/584f6da5ddf34867fc000048/haskell)
-1. [Christmas mission: Distribute gifts #3](https://www.codewars.com/kata/584e4cfee82520410f000001/haskell)
 1. [Christmas mission: Distribute gifts #4](https://www.codewars.com/kata/5850bff5b76e6599aa00011a/haskell)
 1. [Christmas mission: Distribute gifts #5](https://www.codewars.com/kata/584f7b27d8912ab46e0000d5/haskell)
 1. [Church numbers](https://www.codewars.com/kata/546dbd81018e956b51000077/haskell)
@@ -972,6 +965,9 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Challenge Fun #15: Number Of Decodings](https://www.codewars.com/kata/58afab67a9c97af7e8000071/haskell)
 1. [Challenge Fun #4: Maximum Sum](https://www.codewars.com/kata/589584c0f780ed726b0000c8/haskell)
 1. [Char Code Calculation](https://www.codewars.com/kata/57f75cc397d62fc93d000059/haskell)
+1. [Check digit](https://www.codewars.com/kata/5a2e8c0955519e54bf0000bd/haskell)
+1. [Christmas mission: Distribute gifts #2](https://www.codewars.com/kata/584f6da5ddf34867fc000048/haskell)
+1. [Christmas mission: Distribute gifts #3](https://www.codewars.com/kata/584e4cfee82520410f000001/haskell)
 
 ---
 
@@ -1092,3 +1088,7 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/haskell)~~
 1. ~~[Base64 Numeric Translator](https://www.codewars.com/kata/5632e12703e2037fa7000061/haskell)~~
 1. ~~[Beginner Series #5 Triangular Numbers](https://www.codewars.com/kata/56d0a591c6c8b466ca00118b/haskell)~~
+1. ~~[Checkerboard Generation](https://www.codewars.com/kata/53dc08fa8a0c93229400023b/haskell)~~
+1. ~~[Checkered Board](https://www.codewars.com/kata/5650f1a6075b3284120000c0/haskell)~~
+1. ~~[Checking Groups](https://www.codewars.com/kata/54b80308488cb6cd31000161/haskell)~~
+1. ~~[Christmas mission: Distribute gifts #1](https://www.codewars.com/kata/584ed874bbf24eb9490001e5/haskell)~~
