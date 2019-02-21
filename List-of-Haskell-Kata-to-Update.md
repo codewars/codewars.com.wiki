@@ -951,6 +951,7 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [Arithmetic Sequence!](https://www.codewars.com/kata/540f8a19a7d43d24ac001018/haskell)
 1. [Array.diff](https://www.codewars.com/kata/523f5d21c841566fde000009/haskell)
 1. [Categorize New Member](https://www.codewars.com/kata/5502c9e7b3216ec63c0001aa/haskell)
+1. [Arithmetic List!](https://www.codewars.com/kata/541da001259d9ca85d000688/haskell)
 
 ---
 
@@ -958,13 +959,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 Even if "allow contributors" is enabled in the kata, being a *new* contributor on an approved kata requires an open issue or suggestion for a week. This is so-called "unlocking". The katas in this section have a suggestion already raised, and are expected to be unlocked after a week (168 hours).
 
-1. [Arithmetic List!](https://www.codewars.com/kata/541da001259d9ca85d000688/haskell)
-1. [Array element parity](https://www.codewars.com/kata/5a092d9e46d843b9db000064/haskell)
-1. [Array reduction](https://www.codewars.com/kata/5a6761be145c4691ee000090/haskell)
-1. [Averages of numbers](https://www.codewars.com/kata/57d2807295497e652b000139/haskell)
-1. [Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/haskell)
-1. [Base64 Numeric Translator](https://www.codewars.com/kata/5632e12703e2037fa7000061/haskell)
-1. [Beginner Series #5 Triangular Numbers](https://www.codewars.com/kata/56d0a591c6c8b466ca00118b/haskell)
 1. [Binary Tree Search (not BST)](https://www.codewars.com/kata/5acc79efc6fde7838a0000a0/haskell)
 1. [Binary Tree Top Line](https://www.codewars.com/kata/5acf6061307eb22aff000162/haskell)
 1. [Bingo ( Or Not )](https://www.codewars.com/kata/5a1ee4dfffe75f0fcb000145/haskell)
@@ -1092,3 +1086,9 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Character Concatenation](https://www.codewars.com/kata/55147ff29cd40b43c600058b/haskell)~~
 1. ~~[Character Counter](https://www.codewars.com/kata/56786a687e9a88d1cf00005d/haskell)~~
 1. ~~[Character with longest consecutive repetition](https://www.codewars.com/kata/586d6cefbcc21eed7a001155/haskell)~~
+1. ~~[Array element parity](https://www.codewars.com/kata/5a092d9e46d843b9db000064/haskell)~~
+1. ~~[Array reduction](https://www.codewars.com/kata/5a6761be145c4691ee000090/haskell)~~
+1. ~~[Averages of numbers](https://www.codewars.com/kata/57d2807295497e652b000139/haskell)~~
+1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/haskell)~~
+1. ~~[Base64 Numeric Translator](https://www.codewars.com/kata/5632e12703e2037fa7000061/haskell)~~
+1. ~~[Beginner Series #5 Triangular Numbers](https://www.codewars.com/kata/56d0a591c6c8b466ca00118b/haskell)~~
