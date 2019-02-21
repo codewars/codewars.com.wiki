@@ -55,14 +55,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-1. [Christmas mission: Distribute gifts #4](https://www.codewars.com/kata/5850bff5b76e6599aa00011a/haskell)
-1. [Christmas mission: Distribute gifts #5](https://www.codewars.com/kata/584f7b27d8912ab46e0000d5/haskell)
-1. [Church numbers](https://www.codewars.com/kata/546dbd81018e956b51000077/haskell)
-1. [Church Numbers - Add, Multiply, Exponents](https://www.codewars.com/kata/55c0c452de0056d7d800004d/haskell)
-1. [Church numbers: find the predecessor and subtract](https://www.codewars.com/kata/546ed19635a6610900000aa1/haskell)
-1. [Circumference Pathing](https://www.codewars.com/kata/54c26ee86fd2903443001394/haskell)
-1. [Clocky Mc Clock-Face](https://www.codewars.com/kata/59752e1f064d1261cb0000ec/haskell)
-1. [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119/haskell)
 1. [Codewars style ranking system](https://www.codewars.com/kata/51fda2d95d6efda45e00004e/haskell)
 1. [Coding 3min : Count animals](https://www.codewars.com/kata/571249a0159cde165f00088a/haskell)
 1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/haskell)
@@ -968,6 +960,10 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Check digit](https://www.codewars.com/kata/5a2e8c0955519e54bf0000bd/haskell)
 1. [Christmas mission: Distribute gifts #2](https://www.codewars.com/kata/584f6da5ddf34867fc000048/haskell)
 1. [Christmas mission: Distribute gifts #3](https://www.codewars.com/kata/584e4cfee82520410f000001/haskell)
+1. [Christmas mission: Distribute gifts #4](https://www.codewars.com/kata/5850bff5b76e6599aa00011a/haskell)
+1. [Christmas mission: Distribute gifts #5](https://www.codewars.com/kata/584f7b27d8912ab46e0000d5/haskell)
+1. [Clocky Mc Clock-Face](https://www.codewars.com/kata/59752e1f064d1261cb0000ec/haskell)
+1. [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119/haskell)
 
 ---
 
@@ -1092,3 +1088,7 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Checkered Board](https://www.codewars.com/kata/5650f1a6075b3284120000c0/haskell)~~
 1. ~~[Checking Groups](https://www.codewars.com/kata/54b80308488cb6cd31000161/haskell)~~
 1. ~~[Christmas mission: Distribute gifts #1](https://www.codewars.com/kata/584ed874bbf24eb9490001e5/haskell)~~
+1. ~~[Church numbers](https://www.codewars.com/kata/546dbd81018e956b51000077/haskell)~~
+1. ~~[Church Numbers - Add, Multiply, Exponents](https://www.codewars.com/kata/55c0c452de0056d7d800004d/haskell)~~
+1. ~~[Church numbers: find the predecessor and subtract](https://www.codewars.com/kata/546ed19635a6610900000aa1/haskell)~~
+1. ~~[Circumference Pathing](https://www.codewars.com/kata/54c26ee86fd2903443001394/haskell)~~
