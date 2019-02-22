@@ -1,5 +1,7 @@
 ### Versions
-2.4.15
+
+- 2.4
+- 2.5
 
 ### Test Frameworks
 - JUnit
