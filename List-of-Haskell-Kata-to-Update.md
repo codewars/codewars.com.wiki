@@ -56,12 +56,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
 1. [Codewars style ranking system](https://www.codewars.com/kata/51fda2d95d6efda45e00004e/haskell)
-1. [Coding 3min : Count animals](https://www.codewars.com/kata/571249a0159cde165f00088a/haskell)
-1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/haskell)
-1. [Collatz](https://www.codewars.com/kata/5286b2e162056fd0cb000c20/haskell)
-1. [Collatz Conjecture Length](https://www.codewars.com/kata/54fb963d3fe32351f2000102/haskell)
-1. [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/haskell)
-1. [Combinations](https://www.codewars.com/kata/54492291ec342c4a440008c5/haskell)
 1. [Common array elements](https://www.codewars.com/kata/5a6225e5d8e145b540000127/haskell)
 1. [Common Bit Twiddles](https://www.codewars.com/kata/542332c8c2cf7ccbbb000005/haskell)
 1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/haskell)
@@ -206,7 +200,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [Failed Filter - Bug Fixing #3](https://www.codewars.com/kata/55c606e6babfc5b2c500007c/haskell)
 1. [Fake Binary](https://www.codewars.com/kata/57eae65a4321032ce000002d/haskell)
 1. [False coin](https://www.codewars.com/kata/576461331643f4a8b2001274/haskell)
-1. [Fastest Code : Count animals](https://www.codewars.com/kata/57121e6fcdbf63eb94000e51/haskell)
 1. [Feynman's square question](https://www.codewars.com/kata/551186edce486caa61000f5c/haskell)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/haskell)
 1. [Fibonacci](https://www.codewars.com/kata/57a1d5ef7cb1f3db590002af/haskell)
@@ -964,6 +957,10 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Christmas mission: Distribute gifts #5](https://www.codewars.com/kata/584f7b27d8912ab46e0000d5/haskell)
 1. [Clocky Mc Clock-Face](https://www.codewars.com/kata/59752e1f064d1261cb0000ec/haskell)
 1. [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119/haskell)
+1. [Coding 3min : Count animals](https://www.codewars.com/kata/571249a0159cde165f00088a/haskell)
+1. [Fastest Code : Count animals](https://www.codewars.com/kata/57121e6fcdbf63eb94000e51/haskell)
+1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/haskell)
+1. [Collatz](https://www.codewars.com/kata/5286b2e162056fd0cb000c20/haskell)
 
 ---
 
@@ -1092,3 +1089,6 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Church Numbers - Add, Multiply, Exponents](https://www.codewars.com/kata/55c0c452de0056d7d800004d/haskell)~~
 1. ~~[Church numbers: find the predecessor and subtract](https://www.codewars.com/kata/546ed19635a6610900000aa1/haskell)~~
 1. ~~[Circumference Pathing](https://www.codewars.com/kata/54c26ee86fd2903443001394/haskell)~~
+1. ~~[Collatz Conjecture Length](https://www.codewars.com/kata/54fb963d3fe32351f2000102/haskell)~~
+1. ~~[Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/haskell)~~
+1. ~~[Combinations](https://www.codewars.com/kata/54492291ec342c4a440008c5/haskell)~~
