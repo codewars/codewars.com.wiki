@@ -1,5 +1,7 @@
 ### Versions
-Java 8
+
+- Java 8
+- Java 11
 
 ### Test Frameworks
 JUnit
