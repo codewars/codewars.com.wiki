@@ -52,7 +52,7 @@ If you want to show the name of a variable, you just have to put it in between t
 > `var i` should equal 0
 
 #### Block Code Formatting
-If you want to highlight your code like it's done when your coding Javascript, Python, C# or something else, you have to write it like this. Watch closely!
+If you want to highlight your code like it's done when you're coding Javascript, Python, C# or something else, you have to write it like this. Watch closely!
 
 ~~~
 ```javascript
