@@ -937,12 +937,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 Even if "allow contributors" is enabled in the kata, being a *new* contributor on an approved kata requires an open issue or suggestion for a week. This is so-called "unlocking". The katas in this section have a suggestion already raised, and are expected to be unlocked after a week (168 hours).
 
-1. [Binary Tree Search (not BST)](https://www.codewars.com/kata/5acc79efc6fde7838a0000a0/haskell)
-1. [Binary Tree Top Line](https://www.codewars.com/kata/5acf6061307eb22aff000162/haskell)
-1. [Bingo ( Or Not )](https://www.codewars.com/kata/5a1ee4dfffe75f0fcb000145/haskell)
-1. [Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/haskell)
-1. [Bowling score calculator](https://www.codewars.com/kata/5427db696f30afd74b0006a3/haskell)
-1. [Candy problem](https://www.codewars.com/kata/55466644b5d240d1d70000ba/haskell)
 1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/haskell)
 1. [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
 1. [Challenge Fun #12: Visible Points](https://www.codewars.com/kata/58a6b5f28c08b1e9c40001e7/haskell)
@@ -1092,3 +1086,9 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Collatz Conjecture Length](https://www.codewars.com/kata/54fb963d3fe32351f2000102/haskell)~~
 1. ~~[Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/haskell)~~
 1. ~~[Combinations](https://www.codewars.com/kata/54492291ec342c4a440008c5/haskell)~~
+1. ~~[Binary Tree Search (not BST)](https://www.codewars.com/kata/5acc79efc6fde7838a0000a0/haskell)~~
+1. ~~[Binary Tree Top Line](https://www.codewars.com/kata/5acf6061307eb22aff000162/haskell)~~
+1. ~~[Bingo ( Or Not )](https://www.codewars.com/kata/5a1ee4dfffe75f0fcb000145/haskell)~~
+1. ~~[Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/haskell)~~
+1. ~~[Bowling score calculator](https://www.codewars.com/kata/5427db696f30afd74b0006a3/haskell)~~
+1. ~~[Candy problem](https://www.codewars.com/kata/55466644b5d240d1d70000ba/haskell)~~
