@@ -916,7 +916,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 
 Even if "allow contributors" is enabled in the kata, being a *new* contributor on an approved kata requires an open issue or suggestion for a week. This is so-called "unlocking". The katas in this section have a suggestion already raised, and are expected to be unlocked after a week (168 hours).
 
-1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/haskell)
 1. [A+B=B+A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f/haskell)
 1. [Challenge Fun #12: Visible Points](https://www.codewars.com/kata/58a6b5f28c08b1e9c40001e7/haskell)
 1. [Challenge Fun #14: Target Game](https://www.codewars.com/kata/58acf858154165363c00004e/haskell)
@@ -1092,3 +1091,4 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[CompoundArray](https://www.codewars.com/kata/56044de2aa75e28875000017/haskell)~~
 1. ~~[Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/haskell)~~
 1. ~~[Convert a linked list to a string](https://www.codewars.com/kata/582c297e56373f0426000098/haskell)~~
+1. ~~[Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/haskell)~~
