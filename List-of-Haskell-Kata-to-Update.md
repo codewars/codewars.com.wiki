@@ -56,25 +56,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
 1. [Codewars style ranking system](https://www.codewars.com/kata/51fda2d95d6efda45e00004e/haskell)
-1. [Compare powers](https://www.codewars.com/kata/55b2549a781b5336c0000103/haskell)
-1. [Compare Strings by Sum of Chars](https://www.codewars.com/kata/576bb3c4b1abc497ec000065/haskell)
-1. [Compare Versions](https://www.codewars.com/kata/53b138b3b987275b46000115/haskell)
-1. [Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/haskell)
-1. [Complete The Pattern #2](https://www.codewars.com/kata/55733d3ef7c43f8b0700007c/haskell)
-1. [Complete The Pattern #3 (Horizontal Image of #2)](https://www.codewars.com/kata/557341907fbf439911000022/haskell)
-1. [Complete The Pattern #4](https://www.codewars.com/kata/55736129f78b30311300010f/haskell)
-1. [Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/haskell)
-1. [CompoundArray](https://www.codewars.com/kata/56044de2aa75e28875000017/haskell)
-1. [Concatenate two list](https://www.codewars.com/kata/56a2d27f8af7384815000037/haskell)
-1. [Conference Traveller](https://www.codewars.com/kata/56f5594a575d7d3c0e000ea0/haskell)
-1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/haskell)
-1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/haskell)
-1. [Consonant value](https://www.codewars.com/kata/59c633e7dcc4053512000073/haskell)
-1. [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/haskell)
-1. [Constructing finite fields using binary polynoms](https://www.codewars.com/kata/54f1b7b3f58ba8ee720005a8/haskell)
-1. [Convert a linked list to a string](https://www.codewars.com/kata/582c297e56373f0426000098/haskell)
-1. [Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/haskell)
-1. [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79/haskell)
 1. [Convert all the cases!](https://www.codewars.com/kata/59be8c08bf10a49a240000b1/haskell)
 1. [Convert boolean values to strings 'Yes' or 'No'.](https://www.codewars.com/kata/53369039d7ab3ac506000467/haskell)
 1. [Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/haskell)
@@ -926,6 +907,8 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [Array.diff](https://www.codewars.com/kata/523f5d21c841566fde000009/haskell)
 1. [Categorize New Member](https://www.codewars.com/kata/5502c9e7b3216ec63c0001aa/haskell)
 1. [Arithmetic List!](https://www.codewars.com/kata/541da001259d9ca85d000688/haskell)
+1. [Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/haskell)
+1. [Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/haskell)
 
 ---
 
@@ -952,6 +935,14 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/haskell)
 1. [Collatz](https://www.codewars.com/kata/5286b2e162056fd0cb000c20/haskell)
 1. [Common array elements](https://www.codewars.com/kata/5a6225e5d8e145b540000127/haskell)
+1. [Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/haskell)
+1. [Concatenate two list](https://www.codewars.com/kata/56a2d27f8af7384815000037/haskell)
+1. [Conference Traveller](https://www.codewars.com/kata/56f5594a575d7d3c0e000ea0/haskell)
+1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/haskell)
+1. [Consonant value](https://www.codewars.com/kata/59c633e7dcc4053512000073/haskell)
+1. [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/haskell)
+1. [Constructing finite fields using binary polynoms](https://www.codewars.com/kata/54f1b7b3f58ba8ee720005a8/haskell)
+1. [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79/haskell)
 
 ---
 
@@ -1092,3 +1083,12 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Common Bit Twiddles](https://www.codewars.com/kata/542332c8c2cf7ccbbb000005/haskell)~~
 1. ~~[Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/haskell)~~
 1. ~~[Common Substrings](https://www.codewars.com/kata/5669a5113c8ebf16ed00004c/haskell)~~
+1. ~~[Compare powers](https://www.codewars.com/kata/55b2549a781b5336c0000103/haskell)~~
+1. ~~[Compare Strings by Sum of Chars](https://www.codewars.com/kata/576bb3c4b1abc497ec000065/haskell)~~
+1. ~~[Compare Versions](https://www.codewars.com/kata/53b138b3b987275b46000115/haskell)~~
+1. ~~[Complete The Pattern #2](https://www.codewars.com/kata/55733d3ef7c43f8b0700007c/haskell)~~
+1. ~~[Complete The Pattern #3 (Horizontal Image of #2)](https://www.codewars.com/kata/557341907fbf439911000022/haskell)~~
+1. ~~[Complete The Pattern #4](https://www.codewars.com/kata/55736129f78b30311300010f/haskell)~~
+1. ~~[CompoundArray](https://www.codewars.com/kata/56044de2aa75e28875000017/haskell)~~
+1. ~~[Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/haskell)~~
+1. ~~[Convert a linked list to a string](https://www.codewars.com/kata/582c297e56373f0426000098/haskell)~~
