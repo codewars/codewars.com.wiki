@@ -56,8 +56,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
 1. [Codewars style ranking system](https://www.codewars.com/kata/51fda2d95d6efda45e00004e/haskell)
-1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/haskell)
-1. [Common Substrings](https://www.codewars.com/kata/5669a5113c8ebf16ed00004c/haskell)
 1. [Compare powers](https://www.codewars.com/kata/55b2549a781b5336c0000103/haskell)
 1. [Compare Strings by Sum of Chars](https://www.codewars.com/kata/576bb3c4b1abc497ec000065/haskell)
 1. [Compare Versions](https://www.codewars.com/kata/53b138b3b987275b46000115/haskell)
@@ -1092,3 +1090,5 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Bowling score calculator](https://www.codewars.com/kata/5427db696f30afd74b0006a3/haskell)~~
 1. ~~[Candy problem](https://www.codewars.com/kata/55466644b5d240d1d70000ba/haskell)~~
 1. ~~[Common Bit Twiddles](https://www.codewars.com/kata/542332c8c2cf7ccbbb000005/haskell)~~
+1. ~~[Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/haskell)~~
+1. ~~[Common Substrings](https://www.codewars.com/kata/5669a5113c8ebf16ed00004c/haskell)~~
