@@ -2,6 +2,7 @@
 
 - 1.15
 - 1.25
+- 1.33
 
 ### Test Frameworks
 
@@ -16,11 +17,11 @@ pub fn add(x: i32, y: i32) -> i32 { x + y }
 ```rust
 #[test]
 fn adds_i32() {
-  assert_eq!(add(1, 1), 2);
+    assert_eq!(add(1, 1), 2);
 }
 ```
 
-#### 1.25
+#### 1.25/1.33
 
 ```rust
 pub fn add(x: i32, y: i32) -> i32 { x + y }
@@ -29,11 +30,11 @@ tests will be a child module.
 ```rust
 #[cfg(test)]
 mod tests {
-  use add; // or use super::*;
-  #[test]
-  fn adds_i32() {
-    assert_eq!(add(1, 1), 2);
-  }
+    use super::*;
+    #[test]
+    fn adds_i32() {
+        assert_eq!(add(1, 1), 2);
+    }
 }
 ```
 
@@ -45,7 +46,7 @@ mod tests {
 #### 1.15
 - rand
 
-#### 1.25
+#### 1.25/1.33
 - rand
 - num
 - chrono
