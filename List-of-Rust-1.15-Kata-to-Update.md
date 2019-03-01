@@ -39,7 +39,10 @@ Any help updating these will be appreciated!
 1. [Reversed sequence ](https://www.codewars.com/kata/5a00e05cc374cb34d100000d/rust)
 1. [Reversed Strings](https://www.codewars.com/kata/5168bb5dfe9a00b126000018/rust)
 1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d/rust)
-1. [Sort Numbers](https://www.codewars.com/kata/5174a4c0f2769dd8b1000003/rust)
 1. [Steps in k-primes](https://www.codewars.com/kata/5a48948e145c46820b00002f/rust)
 1. [Summy](https://www.codewars.com/kata/599c20626bd8795ce900001d/rust)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/rust)
+
+### Updated
+
+1. ~~[Sort Numbers](https://www.codewars.com/kata/5174a4c0f2769dd8b1000003/rust)~~
