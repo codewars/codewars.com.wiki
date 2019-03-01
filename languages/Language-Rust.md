@@ -47,7 +47,7 @@ mod tests {
 - rand
 
 #### 1.25/1.33
-- rand
+- rand (1.25 has `0.4`, 1.33 has `0.6`)
 - num
 - chrono
 - itertools
