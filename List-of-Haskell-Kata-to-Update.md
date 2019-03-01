@@ -935,7 +935,6 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Collatz](https://www.codewars.com/kata/5286b2e162056fd0cb000c20/haskell)
 1. [Common array elements](https://www.codewars.com/kata/5a6225e5d8e145b540000127/haskell)
 1. [Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/haskell)
-1. [Concatenate two list](https://www.codewars.com/kata/56a2d27f8af7384815000037/haskell)
 1. [Conference Traveller](https://www.codewars.com/kata/56f5594a575d7d3c0e000ea0/haskell)
 1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/haskell)
 1. [Consonant value](https://www.codewars.com/kata/59c633e7dcc4053512000073/haskell)
@@ -1092,3 +1091,4 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/haskell)~~
 1. ~~[Convert a linked list to a string](https://www.codewars.com/kata/582c297e56373f0426000098/haskell)~~
 1. ~~[Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/haskell)~~
+1. ~~[Concatenate two list](https://www.codewars.com/kata/56a2d27f8af7384815000037/haskell)~~
