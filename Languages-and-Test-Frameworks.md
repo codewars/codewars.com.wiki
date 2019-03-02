@@ -49,6 +49,7 @@ The following languages are supported. Click on one to learn more about the envi
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
+- [Idris](https://github.com/Codewars/codewars.com/wiki/Language-Idris)
 
 ### Languages without Test Support
 
