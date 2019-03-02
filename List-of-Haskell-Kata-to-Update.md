@@ -56,13 +56,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
 1. [Codewars style ranking system](https://www.codewars.com/kata/51fda2d95d6efda45e00004e/haskell)
-1. [Convert all the cases!](https://www.codewars.com/kata/59be8c08bf10a49a240000b1/haskell)
-1. [Convert boolean values to strings 'Yes' or 'No'.](https://www.codewars.com/kata/53369039d7ab3ac506000467/haskell)
-1. [Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/haskell)
-1. [Convert string to camel case](https://www.codewars.com/kata/517abf86da9663f1d2000003/haskell)
-1. [Converting integer to currency format](https://www.codewars.com/kata/54e9554c92ad5650fe00022b/haskell)
-1. [Convexity of a polygon](https://www.codewars.com/kata/59d513169f0cbce39b0000c8/haskell)
-1. [Conway's Game of Life  - Unlimited Edition](https://www.codewars.com/kata/52423db9add6f6fc39000354/haskell)
 1. [Conway's Look and Say - Generalized](https://www.codewars.com/kata/530045e3c7c0f4d3420001af/haskell)
 1. [Coroutines](https://www.codewars.com/kata/547a77a6b84a1fb8bf000211/haskell)
 1. [Correct movie title](https://www.codewars.com/kata/57a34e2b53ba33994d000668/haskell)
@@ -909,6 +902,7 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [Arithmetic List!](https://www.codewars.com/kata/541da001259d9ca85d000688/haskell)
 1. [Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/haskell)
 1. [Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/haskell)
+1. [Convert boolean values to strings 'Yes' or 'No'.](https://www.codewars.com/kata/53369039d7ab3ac506000467/haskell)
 
 ---
 
@@ -941,6 +935,7 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/haskell)
 1. [Constructing finite fields using binary polynoms](https://www.codewars.com/kata/54f1b7b3f58ba8ee720005a8/haskell)
 1. [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79/haskell)
+1. [Convert all the cases!](https://www.codewars.com/kata/59be8c08bf10a49a240000b1/haskell)
 
 ---
 
@@ -1092,3 +1087,8 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Convert a linked list to a string](https://www.codewars.com/kata/582c297e56373f0426000098/haskell)~~
 1. ~~[Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/haskell)~~
 1. ~~[Concatenate two list](https://www.codewars.com/kata/56a2d27f8af7384815000037/haskell)~~
+1. ~~[Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/haskell)~~
+1. ~~[Convert string to camel case](https://www.codewars.com/kata/517abf86da9663f1d2000003/haskell)~~
+1. ~~[Converting integer to currency format](https://www.codewars.com/kata/54e9554c92ad5650fe00022b/haskell)~~
+1. ~~[Convexity of a polygon](https://www.codewars.com/kata/59d513169f0cbce39b0000c8/haskell)~~
+1. ~~[Conway's Game of Life  - Unlimited Edition](https://www.codewars.com/kata/52423db9add6f6fc39000354/haskell)~~
