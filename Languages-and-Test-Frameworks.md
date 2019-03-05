@@ -31,6 +31,7 @@ The following languages are supported. Click on one to learn more about the envi
 - [Erlang](https://github.com/Codewars/codewars.com/wiki/Language-Erlang)
 - [Fortran](https://github.com/Codewars/codewars.com/wiki/Language-Fortran)
 - [Groovy](https://github.com/Codewars/codewars.com/wiki/Language-Groovy)
+- [Idris](https://github.com/Codewars/codewars.com/wiki/Language-Idris)
 - [Julia](https://github.com/Codewars/codewars.com/wiki/Language-Julia)
 - [Kotlin](https://github.com/Codewars/codewars.com/wiki/Language-Kotlin)
 - [Lua](https://github.com/Codewars/codewars.com/wiki/Language-Lua)
@@ -49,7 +50,6 @@ The following languages are supported. Click on one to learn more about the envi
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
-- [Idris](https://github.com/Codewars/codewars.com/wiki/Language-Idris)
 
 ### Languages without Test Support
 
