@@ -26,6 +26,7 @@ The following languages are supported. Click on one to learn more about the envi
 
 ### Beta
 
+- [Agda](https://github.com/Codewars/codewars.com/wiki/Language-Agda)
 - [BF](https://github.com/Codewars/codewars.com/wiki/Language-BF)
 - [Elm](https://github.com/Codewars/codewars.com/wiki/Language-Elm)
 - [Erlang](https://github.com/Codewars/codewars.com/wiki/Language-Erlang)
@@ -48,7 +49,6 @@ The following languages are supported. Click on one to learn more about the envi
 
 ### Upcoming
 
-- [Agda](https://github.com/Codewars/codewars.com/wiki/Language-Agda)
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
 
