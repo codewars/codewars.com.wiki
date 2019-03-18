@@ -51,13 +51,13 @@ The following languages are supported. Click on one to learn more about the envi
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
+- [Racket](https://github.com/Codewars/codewars.com/wiki/Language-Racket)
 
 ### Languages without Test Support
 
 - D
 - Lisp (Common Lisp)
 - Perl
-- Racket
 
 ---
 
