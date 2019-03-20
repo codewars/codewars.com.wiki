@@ -10,6 +10,29 @@ Unreleased
 
 [RackUnit](https://docs.racket-lang.org/rackunit/)
 
+#### Example
+
+```racket
+#lang racket
+(provide add)
+(define (add a b) (+ a b))
+```
+```racket
+#lang racket
+(require "solution.rkt")
+(require rackunit
+         codewars/rackunit)
+
+(run-tests
+  (test-suite
+   "example"
+   (test-case
+    "add"
+    (check-equal? (add 1 1) 2))))
+```
+Import `"solution.rkt"`, `rackunit` and [`codewars/rack-unit`](https://github.com/Codewars/codewars-rackunit).
+Optional preloaded code will be written to `"preloaded.rkt"`.
+
 ### Timeout
 
 12 seconds
