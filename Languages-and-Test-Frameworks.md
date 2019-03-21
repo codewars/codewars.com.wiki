@@ -43,6 +43,7 @@ The following languages are supported. Click on one to learn more about the envi
 - [PowerShell](https://github.com/Codewars/codewars.com/wiki/Language-PowerShell)
 - [PureScript](https://github.com/Codewars/codewars.com/wiki/Language-PureScript)
 - [R](https://github.com/Codewars/codewars.com/wiki/Language-R)
+- [Racket](https://github.com/Codewars/codewars.com/wiki/Language-Racket)
 - [Reason](https://github.com/Codewars/codewars.com/wiki/Language-Reason)
 - [Scala](https://github.com/Codewars/codewars.com/wiki/Language-Scala)
 - [Solidity](https://github.com/Codewars/codewars.com/wiki/Language-Solidity)
@@ -51,7 +52,6 @@ The following languages are supported. Click on one to learn more about the envi
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
-- [Racket](https://github.com/Codewars/codewars.com/wiki/Language-Racket)
 
 ### Languages without Test Support
 
