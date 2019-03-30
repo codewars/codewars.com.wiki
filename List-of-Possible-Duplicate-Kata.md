@@ -161,6 +161,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-2~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-1~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/your-basic-fizzbuzz-kata
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/multiples2/
 
 ## Goldbach Conjecture
 
