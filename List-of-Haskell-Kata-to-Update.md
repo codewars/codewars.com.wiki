@@ -932,7 +932,6 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/haskell)
 1. [Consonant value](https://www.codewars.com/kata/59c633e7dcc4053512000073/haskell)
 1. [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/haskell)
-1. [Constructing finite fields using binary polynoms](https://www.codewars.com/kata/54f1b7b3f58ba8ee720005a8/haskell)
 1. [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79/haskell)
 1. [Convert all the cases!](https://www.codewars.com/kata/59be8c08bf10a49a240000b1/haskell)
 
@@ -1086,6 +1085,7 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Convert a linked list to a string](https://www.codewars.com/kata/582c297e56373f0426000098/haskell)~~
 1. ~~[Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/haskell)~~
 1. ~~[Concatenate two list](https://www.codewars.com/kata/56a2d27f8af7384815000037/haskell)~~
+1. ~~[Constructing finite fields using binary polynoms](https://www.codewars.com/kata/54f1b7b3f58ba8ee720005a8/haskell)~~
 1. ~~[Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/haskell)~~
 1. ~~[Convert string to camel case](https://www.codewars.com/kata/517abf86da9663f1d2000003/haskell)~~
 1. ~~[Converting integer to currency format](https://www.codewars.com/kata/54e9554c92ad5650fe00022b/haskell)~~
