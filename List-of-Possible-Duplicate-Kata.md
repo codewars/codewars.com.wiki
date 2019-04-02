@@ -41,6 +41,38 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 related: [Idea: Deduplicate "evaluate math expression" katas. #1563](https://github.com/Codewars/codewars.com/issues/1563)
 
+## Base Conversion
+
+#### General
+- [ ] https://www.codewars.com/kata/base-conversion/
+  - many languages; multiple bases -- **should be kept**
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/yet-another-base-conversion-kata/
+  - Python, Ruby; general converter to/from bases 2-62
+- [ ] https://www.codewars.com/kata/number-of-digit-d-in-m-based-number-converted-to-base-n/
+  - many languages; slightly different task
+- [ ] https://www.codewars.com/kata/convert-a-string-to-an-integer-with-any-specified-base/
+  - C# only
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/any-base-number-to-decimal/
+  - Ruby only; no random tests; low quality
+
+#### Hex/bin only
+- [ ] https://www.codewars.com/kata/converting-from-base-10-to-16-dare-you/
+  - Java only
+- [ ] https://www.codewars.com/kata/convert-to-binary/
+  - many languages
+- [ ] https://www.codewars.com/kata/convert-integer-to-binary/
+  - many languages
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/convert-integer-to-binary-1/
+  - Ruby only; bin only
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/convert-natural-number-to-its-binary-representation/
+  - many languages
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/decimal-to-binary-converter/
+  - JS only
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/hexadecimal-conversion/
+  - JS, Python; many issues
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/decimal-to-binary-converter/
+  - JS only
+
 ## Befunge Interpreter
 
 - [ ] https://www.codewars.com/kata/befunge-interpreter (4 kyus)
@@ -325,7 +357,6 @@ _Suggestions:_
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges/
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/any-base-number-to-decimal/
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/narcissistic-numbers-1
   - duplicate to (at least) https://www.codewars.com/kata/narcissistic-numbers
 
