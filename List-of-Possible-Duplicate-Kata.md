@@ -45,13 +45,15 @@ related: [Idea: Deduplicate "evaluate math expression" katas. #1563](https://git
 
 #### General
 - [ ] https://www.codewars.com/kata/base-conversion
-  - many languages; multiple bases -- **should be kept**
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/yet-another-base-conversion-kata
-  - Python, Ruby; general converter to/from bases 2-62
+  - many languages; multiple bases
 - [ ] https://www.codewars.com/kata/number-of-digit-d-in-m-based-number-converted-to-base-n
   - many languages; slightly different task
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/yet-another-base-conversion-kata
+  - Python, Ruby; general converter to/from bases 2-62
 - [ ] https://www.codewars.com/kata/convert-a-string-to-an-integer-with-any-specified-base
   - C# only
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/base-10-to-any-base
+  - JS, Ruby; one way only
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/any-base-number-to-decimal
   - Ruby only; no random tests; low quality
 
