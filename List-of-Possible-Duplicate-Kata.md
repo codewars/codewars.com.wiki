@@ -3,7 +3,7 @@
 Note that "duplicate" is not defined yet.<br>
 Please help collecting information to understand the problem better.
 
-### Usage
+#### Usage
 This page currently uses the following format:
 
 ```
@@ -44,39 +44,39 @@ related: [Idea: Deduplicate "evaluate math expression" katas. #1563](https://git
 ## Base Conversion
 
 #### General
-- [ ] https://www.codewars.com/kata/base-conversion/
+- [ ] https://www.codewars.com/kata/base-conversion
   - many languages; multiple bases -- **should be kept**
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/yet-another-base-conversion-kata/
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/yet-another-base-conversion-kata
   - Python, Ruby; general converter to/from bases 2-62
-- [ ] https://www.codewars.com/kata/number-of-digit-d-in-m-based-number-converted-to-base-n/
+- [ ] https://www.codewars.com/kata/number-of-digit-d-in-m-based-number-converted-to-base-n
   - many languages; slightly different task
-- [ ] https://www.codewars.com/kata/convert-a-string-to-an-integer-with-any-specified-base/
+- [ ] https://www.codewars.com/kata/convert-a-string-to-an-integer-with-any-specified-base
   - C# only
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/any-base-number-to-decimal/
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/any-base-number-to-decimal
   - Ruby only; no random tests; low quality
 
 #### Hex/bin only
-- [ ] https://www.codewars.com/kata/converting-from-base-10-to-16-dare-you/
+- [ ] https://www.codewars.com/kata/converting-from-base-10-to-16-dare-you
   - Java only
-- [ ] https://www.codewars.com/kata/convert-to-binary/
+- [ ] https://www.codewars.com/kata/convert-to-binary
   - many languages
-- [ ] https://www.codewars.com/kata/convert-integer-to-binary/
+- [ ] https://www.codewars.com/kata/convert-integer-to-binary
   - many languages
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/convert-integer-to-binary-1/
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/convert-integer-to-binary-1
   - Ruby only; bin only
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/convert-natural-number-to-its-binary-representation/
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/convert-natural-number-to-its-binary-representation
   - many languages
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/decimal-to-binary-converter/
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/decimal-to-binary-converter
   - JS only
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/hexadecimal-conversion/
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/hexadecimal-conversion
   - JS, Python; many issues
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/decimal-to-binary-converter/
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/decimal-to-binary-converter
   - JS only
 
 ## Befunge Interpreter
 
 - [ ] https://www.codewars.com/kata/befunge-interpreter (4 kyus)
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/rubyfunge-interpreter/
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/rubyfunge-interpreter
 
 _Suggestion: retire the beta (ruby only) version._
 
@@ -207,9 +207,9 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-2~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-1~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/your-basic-fizzbuzz-kata
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/multiples2/
-- [ ] https://www.codewars.com/kata/multiples/
-  - python only; "cleverly" uses "BangBoom" instead of "FizzBuzz"
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/multiples2
+- [ ] https://www.codewars.com/kata/multiples
+  - Python only; "cleverly" uses "BangBoom" instead of "FizzBuzz"
 
 ## Goldbach Conjecture
 
@@ -240,7 +240,8 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factorisation-in-index-notation
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factorisation
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/factorization-1
-- [ ] :small_orange_diamond: https://www.codewars.com/kata/factorization/
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/factorization
+  - Python only;  many issues
 
 ## Maximum Subarray Sum
 
@@ -299,9 +300,9 @@ _Suggestion: retire the beta (ruby only) version._
 
 ## Rot-13:
 
-- [ ] https://www.codewars.com/kata/rot13/
-- [ ] https://www.codewars.com/kata/rot13-1/
-- [x]  ~~https://www.codewars.com/kata/rot13-2/~~
+- [ ] https://www.codewars.com/kata/rot13
+- [ ] https://www.codewars.com/kata/rot13-1
+- [x]  ~~https://www.codewars.com/kata/rot13-2~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/hail-caesar
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/caesars-cypher-2
 
@@ -355,10 +356,12 @@ _Suggestions:_
     * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each others and have generally not the random tests.
 
 ## Other
-- [ ] https://www.codewars.com/kata/summarize-ranges/
+- [ ] https://www.codewars.com/kata/summarize-ranges
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/narcissistic-numbers-1
   - duplicate to (at least) https://www.codewars.com/kata/narcissistic-numbers
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/switch
+  - JS, Ruby; low quality
 
 ---
 
