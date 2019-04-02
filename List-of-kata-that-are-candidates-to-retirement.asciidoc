@@ -1,4 +1,5 @@
-## Derived from [the list of duplicates](https://github.com/Codewars/codewars.com/wiki/List-of-Possible-Duplicate-Kata)
+## Derived from __the list of duplicates__
+https://github.com/Codewars/codewars.com/wiki/List-of-Possible-Duplicate-Kata
 
 The current page lists the katas that can mostly be considered "beyond repair", like matching most of the following points:
 - stuck in beta for years
