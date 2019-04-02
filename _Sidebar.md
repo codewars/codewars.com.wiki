@@ -33,6 +33,7 @@
 ### Kata QA
 
 - [List of Possible Duplicate Kata](https://github.com/Codewars/codewars.com/wiki/List-of-Possible-Duplicate-Kata)
+- [List of kata that are candidates to retirement](https://github.com/Codewars/codewars.com/wiki/List-of-kata-that-are-candidates-to-retirement)
 - [List of Kata Affected by Runner Update](https://github.com/Codewars/codewars.com/wiki/List-of-Affected-Kata)
 - [List of Rust 1.15 Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Rust-1.15-Kata-to-Update)
 - [List of Haskell Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Haskell-Kata-to-Update)
