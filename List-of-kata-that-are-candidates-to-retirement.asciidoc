@@ -6,7 +6,7 @@ The current page lists the katas that can mostly be considered "beyond repair", 
   - stuck in beta for years
   - author inactive
   - very bad design and/or test suite
-  - topic with very low interest (like an n(th fizzbuzz variation...) that doesn't worth the work of being updated
+  - topic with very low interest (like an n<sup>th</sup> fizzbuzz variation...) that doesn't worth the work of being updated
   - ...
 
 Currently, nothigng can be done with them, but building a list of those you cross path with may help one day. Of course, a lot of the katas that are in the list of duplicates could belong to both so, to avoid duplicated information, let's say those will stay in the list of duplciates and the present page will only list "stand alone" (bad...) katas.
