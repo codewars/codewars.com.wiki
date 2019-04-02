@@ -6,19 +6,22 @@ Please help collecting information to understand the problem better.
 ### Usage
 This page currently uses the following format:
 
-## Topic
 ```
+## Topic/kata category
+
 - [ ] link to kata
     - any notes on this specific kata
 - [ ] :small_orange_diamond: link to beta kata
 - [x] :small_orange_diamond: ~~link to beta kata~~, retired
-```
-Overall notes on this topic
 
-Notes will help later when we take action. Please try to keep them objective.<br>
+Overall notes/summary on this topic, suggestions, ...
+```
+
+
+* Notes will help later when we take action. Please try to keep them objective.<br>
 Information like "this has X but not Y", what makes this different, etc will be useful.
 
-:small_orange_diamond: denotes Beta kata
+* the :small_orange_diamond: denotes Beta kata
 
 ---
 
