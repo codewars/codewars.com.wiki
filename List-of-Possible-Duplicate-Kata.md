@@ -77,6 +77,17 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/church-numbers-add-multiply-exponents
 - [ ] https://www.codewars.com/kata/church-numbers-find-the-predecessor-and-subtract
 
+## Count Words
+
+- [ ] https://www.codewars.com/kata/count-words
+  - 6 kyu(!); Python only; some words need to be excluded
+- [ ] https://www.codewars.com/kata/word-count
+  - JS only
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/word-count-1
+  - PHP, Ruby
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/count-the-number-of-words-in-a-sentence
+  - JS, Python
+
 ## Data Types à la Carte
 
 - [ ] https://www.codewars.com/kata/data-types-a-la-carte
@@ -315,6 +326,7 @@ _Suggestions:_
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/any-base-number-to-decimal/
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/narcissistic-numbers-1
+  - duplicate to (at least) https://www.codewars.com/kata/narcissistic-numbers
 
 ---
 
