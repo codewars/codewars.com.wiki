@@ -301,6 +301,9 @@ _Suggestions:_
     * the "hard one" is too close to the 2 kyus, but has homogeneous versions
     * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each others and have generally not the random tests.
 
+## Other
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/any-base-number-to-decimal/
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/narcissistic-numbers-1
 
 ---
 
