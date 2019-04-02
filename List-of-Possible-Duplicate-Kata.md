@@ -1,10 +1,10 @@
-Derived from [#1315](https://github.com/Codewars/codewars.com/issues/1315). 
-This page is for possible duplicates.
+## Derived from [#1315](https://github.com/Codewars/codewars.com/issues/1315). This page is for possible duplicates.
 
 Note that "duplicate" is not defined yet.<br>
 Please help collecting information to understand the problem better.
 
-This page currently have the following format:
+### Usage
+This page currently uses the following format:
 
 ```
 ## Topic
@@ -21,6 +21,8 @@ Notes will help later when we take action. Please try to keep them objective.<br
 Information like "this has X but not Y", what makes this different, etc will be useful.
 
 :small_orange_diamond: denotes Beta kata
+
+---
 
 ## Arithmetic Expression Parser
 
@@ -162,6 +164,8 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/fizz-buzz-1~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/your-basic-fizzbuzz-kata
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/multiples2/
+- [ ] https://www.codewars.com/kata/multiples/
+  - python only; "cleverly" uses "BangBoom" instead of "FizzBuzz"
 
 ## Goldbach Conjecture
 
@@ -172,12 +176,16 @@ _Suggestion: retire the beta (ruby only) version._
 ## Happy Numbers
 
 - [ ] https://www.codewars.com/kata/happy-numbers-5
-  - JS only
+  - JS, Python
 - [ ] https://codewars.com/kata/happy-numbers-6
-  - Haskell, Python
+  - Haskell, JS, Python, Ruby
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/happy-numbers-3~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/happy-numbers-4~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/testing-the-porges-hypothesis
+- [ ] :small_red_triangle: https://www.codewars.com/kata/happy-numbers
+  - draft
+- [ ] :small_red_triangle: https://www.codewars.com/kata/happy-numbers-1
+  - draft
 
 ## Integer Factorization
 
@@ -188,6 +196,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factorisation-in-index-notation
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/prime-factorisation
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/factorization-1
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/factorization/
 
 ## Maximum Subarray Sum
 
@@ -302,6 +311,8 @@ _Suggestions:_
     * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each others and have generally not the random tests.
 
 ## Other
+- [ ] https://www.codewars.com/kata/summarize-ranges/
+  - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/any-base-number-to-decimal/
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/narcissistic-numbers-1
 
@@ -313,5 +324,3 @@ Resolved:
 
 - [ ] https://www.codewars.com/kata/regular-expression-for-binary-numbers-divisible-by-5
 - [x] ~~https://www.codewars.com/kata/regular-expression-check-if-divisible-by-0b101-5~~
-    
-    
