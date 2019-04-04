@@ -101,7 +101,6 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesars-cipher-1~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/casear-cypher
-- [x] :small_orange_diamond: ~~https://www.codewars.com/kata/caesar-cipher-1~~
 
 ## Church Numerals
 
