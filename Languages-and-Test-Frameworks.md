@@ -51,6 +51,7 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
+- [Coq](https://github.com/Codewars/codewars.com/wiki/Language-Coq)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
 
 ### Languages without Test Support
