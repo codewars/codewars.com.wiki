@@ -12,7 +12,7 @@ None. Make the program type check.
 
 ### Timeout
 
-12 seconds
+16 seconds
 
 ### Packages
 
