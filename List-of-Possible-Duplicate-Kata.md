@@ -88,6 +88,14 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/adding-big-numbers
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/a-huge-number
   - C-only, all numbers are of fixed length
+- [ ] https://www.codewars.com/kata/adding-binary-numbers
+  - Same thing but with binary numbers
+
+## Big Integer: Multiply
+
+- [ ] https://www.codewars.com/kata/multiplying-numbers-as-strings
+- [ ] https://www.codewars.com/kata/large-factorials
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/exponentiation-of-numbers
 
 ## Ceasar Cipher
 
