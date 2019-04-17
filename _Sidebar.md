@@ -38,3 +38,4 @@
 - [List of Rust 1.15 Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Rust-1.15-Kata-to-Update)
 - [List of Haskell Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Haskell-Kata-to-Update)
 - [List of TypeScript Kata to Update to 3.3](https://github.com/Codewars/codewars.com/wiki/List-of-TypeScript-Kata-to-Update-to-3.3)
+- [List of Julia Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Julia-Kata-to-Update)
