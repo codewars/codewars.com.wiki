@@ -15,16 +15,16 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 ### 7~8 kyu
 
-> 8kyu, 2/9 Kata
+> 8kyu, 9/9 Kata (All waiting to be approved)
 1. ~~[Beginner - Reduce but Grow](https://www.codewars.com/kata/57f780909f7e8e3183000078/julia)~~
-2. [Convert boolean values to strings 'Yes' or 'No'.](https://www.codewars.com/kata/53369039d7ab3ac506000467/julia)
-3. [Count Odd Numbers below n](https://www.codewars.com/kata/59342039eb450e39970000a6/julia)
-4. [Function 1 - hello world](https://www.codewars.com/kata/523b4ff7adca849afe000035/julia)
+2. ~~[Convert boolean values to strings 'Yes' or 'No'.](https://www.codewars.com/kata/53369039d7ab3ac506000467/julia)~~
+3. ~~[Count Odd Numbers below n](https://www.codewars.com/kata/59342039eb450e39970000a6/julia)~~
+4. ~~[Function 1 - hello world](https://www.codewars.com/kata/523b4ff7adca849afe000035/julia)~~
 5. ~~[Multiply](https://www.codewars.com/kata/50654ddff44f800200000004/julia)~~
-6. [Opposites Attract](https://www.codewars.com/kata/555086d53eac039a2a000083/julia)
-7. [Simple Fun #1: Seats in Theater](https://www.codewars.com/kata/588417e576933b0ec9000045/julia)
-8. [String repeat](https://www.codewars.com/kata/57a0e5c372292dd76d000d7e/julia)
-9. [Transportation on vacation](https://www.codewars.com/kata/568d0dd208ee69389d000016/julia)
+6. ~~[Opposites Attract](https://www.codewars.com/kata/555086d53eac039a2a000083/julia)~~
+7. ~~[Simple Fun #1: Seats in Theater](https://www.codewars.com/kata/588417e576933b0ec9000045/julia)~~
+8. ~~[String repeat](https://www.codewars.com/kata/57a0e5c372292dd76d000d7e/julia)~~
+9. ~~[Transportation on vacation](https://www.codewars.com/kata/568d0dd208ee69389d000016/julia)~~
 
 
 > 7kyu, 0/28 Kata
