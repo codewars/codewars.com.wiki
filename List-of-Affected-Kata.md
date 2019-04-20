@@ -56,8 +56,6 @@ Main causes are:
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
 - [ ] [Secret knock](https://www.codewars.com/kata/secret-knock/python)
   - seems that a global variable is declared in the test suite, that isn't accessible anymore to the user.
-- [ ] [What is my name score? #1](https://codewars.com/kata/576a29ab726f4bba4b000bb1)
-  - `NameError: name 'alpha' is not defined`
 
 ---
 
@@ -135,6 +133,8 @@ Main causes are:
 - [x] ~~[Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)~~ **Resolved**
 - [x] ~~[To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)~~ **Resolved**
 - [x] ~~[Triangle type](https://codewars.com/kata/53907ac3cd51b69f790006c5)~~ **Resolved**
+- [x] ~~[What is my name score? #1](https://codewars.com/kata/576a29ab726f4bba4b000bb1)~~ **Resolved**
+
 
 
 ## Java
