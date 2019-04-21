@@ -73,7 +73,7 @@ The following 368 kata needs to be updated. Any help will be appreciated.
 - [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/typescript)
 - [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/typescript)
 - [Compare Strings by Sum of Chars](https://www.codewars.com/kata/576bb3c4b1abc497ec000065/typescript)
-- [Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)
+- ~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~
 - [Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/typescript)
 - [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/typescript)
 - [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/typescript)
@@ -247,7 +247,7 @@ The following 368 kata needs to be updated. Any help will be appreciated.
 - [Number of People in the Bus](https://www.codewars.com/kata/5648b12ce68d9daa6b000099/typescript)
 - [Numbers with this digit inside](https://www.codewars.com/kata/57ad85bb7cb1f3ae7c000039/typescript)
 - [Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c/typescript)
-- [Opposite number](https://www.codewars.com/kata/56dec885c54a926dcd001095/typescript)
+- ~[Opposite number](https://www.codewars.com/kata/56dec885c54a926dcd001095/typescript)~
 - [Pagination control - Showing page numbers](https://www.codewars.com/kata/57a7cb5f53ba3350c60000e7/typescript)
 - [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/typescript)
 - [Parse float](https://www.codewars.com/kata/57a386117cb1f31890000039/typescript)
@@ -281,7 +281,7 @@ The following 368 kata needs to be updated. Any help will be appreciated.
 - [Recursion #1 - Factorial](https://www.codewars.com/kata/5694cb0ec554589633000036/typescript)
 - [Reducing by rules to get the result](https://www.codewars.com/kata/585ba6dff59b3cef3f000132/typescript)
 - [Reducing by steps](https://www.codewars.com/kata/56efab15740d301ab40002ee/typescript)
-- [Regex validate PIN code](https://www.codewars.com/kata/55f8a9c06c018a0d6e000132/typescript)
+- ~[Regex validate PIN code](https://www.codewars.com/kata/55f8a9c06c018a0d6e000132/typescript)~
 - [Regexp Basics - is it a digit?](https://www.codewars.com/kata/567bf4f7ee34510f69000032/typescript)
 - [Regular expression for binary numbers divisible by 5](https://www.codewars.com/kata/5647c3858d4acbbe550000ad/typescript)
 - [Remove duplicate words](https://www.codewars.com/kata/5b39e3772ae7545f650000fc/typescript)
