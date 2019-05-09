@@ -257,6 +257,16 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c
 - [ ] https://www.codewars.com/kata/52f4261c95d6bff39a003096
 
+## N queens problem
+
+- [ ] :small_orange_diamond: [N queen problem](https://www.codewars.com/kata/52cdc1b015db27c484000031)
+    - the easiest one, no additional constraints, 0 < size < 20, overranked as 4 kyu. Available only in JS. Since only one valid solution is requested, it can be easily generated and/or hardcoded. Candidate to retire or to make N much higher.
+- [ ] :small_orange_diamond: [Eight Queens Puzzle](https://www.codewars.com/kata/561bed6a31daa8df7400000e)
+    - size=8, one mandatory position. Nice intermediate problem, although no random tests. JS only.
+- [ ] :small_orange_diamond: [n Queens Problem](https://www.codewars.com/kata/5985ea20695be6079e000003)
+    - Like above, but meant to be difficult. 0 < size < 50, one mandatory position. Requires efficient approach (but see further note). Nice, advanced-ish level problem. C++ only, but I am going to translate it. It could have more tests or larger N, however the https://github.com/Codewars/codewars-runner-cli/issues/714 is a problem here, because without `-O2` code just **crawls** while it runs much, much, *much* faster when optimizations are enabled. Without `-O2`, it's difficult to estimate good range for size and amount of tests.
+
+
 ## Pascal Triangle
 
 - [ ] https://www.codewars.com/kata/pascals-triangle-number-2
