@@ -266,6 +266,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] :small_orange_diamond: [n Queens Problem](https://www.codewars.com/kata/5985ea20695be6079e000003)
     - Like above, but meant to be difficult. 0 < size < 50, one mandatory position. Requires efficient approach (but see further note). Nice, advanced-ish level problem. C++ only, but I am going to translate it. It could have more tests or larger N, however the https://github.com/Codewars/codewars-runner-cli/issues/714 is a problem here, because without `-O2` code just **crawls** while it runs much, much, *much* faster when optimizations are enabled. Without `-O2`, it's difficult to estimate good range for size and amount of tests.
 
+Some ideas and discussion [here](https://github.com/Codewars/codewars.com/issues/1817).
 
 ## Pascal Triangle
 
