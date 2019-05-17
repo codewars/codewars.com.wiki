@@ -16,19 +16,23 @@ You earn honor when you accomplish certain goals on Codewars.
 
 |           Name                | Honor |       Description       |
 | :---------------------------- | ----: | :---------------------- |
-| Reached 7 kyu                 |    20 | you leveled up!         |
-| Reached 6 kyu                 |    30 | you leveled up!         |
-| Reached 5 kyu                 |    45 | you leveled up!         |
-| Reached 4 kyu                 |    70 | you leveled up!         |
-| Reached 3 kyu                 |   100 | you leveled up!         |
-| Reached 2 kyu                 |   150 | you leveled up!         |
-| Reached 1 kyu                 |   225 | you leveled up!         |
-| Reached 1 dan                 |   450 | you leveled up!         |
-| Completed Kata (White)        |     2 |                         |
-| Completed Kata (Yellow)       |     8 |                         |
-| Completed Kata (Blue)         |    32 |                         |
-| Completed Kata (Purple)       |   128 |                         |
-| Completed Kata (Beta)         |     2 | (when the kata is approved, you get the points missing according to its actual approved rank) |
+| Reached 7 kyu                 |    20 | you have reached 7kyu (beginner)! |
+| Reached 6 kyu                 |    30 | you have reached 6kyu (novice)! |
+| Reached 5 kyu                 |    45 | you have reached 5kyu (novice)! |
+| Reached 4 kyu                 |    70 | you have reached 4kyu (competent)! |
+| Reached 3 kyu                 |   100 | you have reached 3kyu (competent)! |
+| Reached 2 kyu                 |   150 | you have reached 2kyu (proficient)! |
+| Reached 1 kyu                 |   225 | you have reached 1kyu (proficient)! |
+| Reached 1 dan                 |   450 | you have reached 1dan (master)! |
+| Reached 2 dan                 |   900 | you have reached 2dan (master)! |
+| Reached 3 dan                 |  1800 | you have reached 3dan (master)! |
+| Reached 4 dan                 |  3600 | you have reached 4dan (master)! |
+| Completed Kata (White)        |     2 | completion of a "beginner" level kata (8kyu and 7kyu) |
+| Completed Kata (Yellow)       |     8 | completion of a "novice" level kata (6kyu and 5kyu) |
+| Completed Kata (Blue)         |    32 | completion of a "competent" level kata (4kyu and 3kyu) |
+| Completed Kata (Purple)       |   128 | completion of a "proficient" level kata (2kyu and 1 kyu) |
+| Completed Kata (Black)        |   512 | there are currently no black-level kata, but this is the amount they would award |
+| Completed Kata (Beta)         |     2 | when the kata is approved, you get the points missing according to its actual approved rank |
 | Assessed Beta Kata Rank       |     1 | after a beta kata completion |
 | Assessed Kata Satisfaction    |     1 | after a kata completion |
 | Published Kumite or Fork      |     2 | fork a solution of yours or another warrior's one, or create a new kumite |
