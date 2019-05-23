@@ -16,7 +16,7 @@ None. Make the program type check.
 
 ### Packages
 
-None
+- [Equations](http://mattam82.github.io/Coq-Equations/)
 
 ### Services
 
