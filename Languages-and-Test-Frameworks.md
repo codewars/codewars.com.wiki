@@ -7,7 +7,6 @@ The following languages are supported. Click on one to learn more about the envi
 - [C++](https://github.com/Codewars/codewars.com/wiki/Language-Cpp)
 - [Clojure](https://github.com/Codewars/codewars.com/wiki/Language-Clojure)
 - [CoffeeScript](https://github.com/Codewars/codewars.com/wiki/Language-CoffeeScript)
-- [Coq](https://github.com/Codewars/codewars.com/wiki/Language-Coq)
 - [Crystal](https://github.com/Codewars/codewars.com/wiki/Language-Crystal)
 - [Dart](https://github.com/Codewars/codewars.com/wiki/Language-Dart)
 - [Elixir](https://github.com/Codewars/codewars.com/wiki/Language-Elixir)
