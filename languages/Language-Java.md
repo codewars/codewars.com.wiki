@@ -10,7 +10,24 @@ JUnit
 16 seconds
 
 ### Packages
-TODO
+
+#### Java 11
+
+- `junit:junit`
+- `org.junit.jupiter:junit-jupiter-api`
+- `org.junit.jupiter:junit-jupiter-engine`
+- `org.junit.platform:junit-platform-launcher`
+- `org.junit.vintage:junit-vintage-engine`
+- `net.jqwik:jqwik`
+- `org.mockito:mockito-core`
+- `org.assertj:assertj-core`
+- `org.assertj:assertj-guava`
+- `org.apache.commons:commons-lang3`
+- `org.apache.commons:commons-math3`
+- `com.google.guava:guava`
+- `org.jsoup:jsoup`
+- `org.dom4j:dom4j`
+
 
 ### Services
 None
