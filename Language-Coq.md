@@ -8,7 +8,7 @@ Beta
 
 ### Test Frameworks
 
-None - the solution passes the Kata as long as it successfully compiles and all `Print Assumption` commands in the Submit tests output `Closed under the global context`. Note that you are *not* allowed to assume any axioms, even commonly used ones such as "excluded middle" or "functional extensionality". This is a compromise that the Codewars community has agreed on in order to facilitate fully automated testing of Kata solutions.
+None - the solution passes the Kata as long as it successfully compiles and all `Print Assumptions` commands in the Submit tests output `Closed under the global context`. Note that you are *not* allowed to assume any axioms, even commonly used ones such as "excluded middle" or "functional extensionality". This is a compromise that the Codewars community has agreed on in order to facilitate fully automated testing of Kata solutions.
 
 #### Kata Example - [A + B = B + A? Prove it!](https://www.codewars.com/kata/59db393bc1596bd2b700007f)
 
