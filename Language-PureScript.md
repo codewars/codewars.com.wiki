@@ -66,6 +66,7 @@ spec =
 - `effect`
 - `bigints`
 - `rationals`
+- `profunctor-lenses`
 - `spec`
   - `spec-discovery`
   - `spec-quickcheck`
