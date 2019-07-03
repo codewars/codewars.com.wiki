@@ -72,6 +72,7 @@ To test your solution locally, solvers may wish to copy the testing code into a 
 ### Packages
 
 - [Equations](http://mattam82.github.io/Coq-Equations/)
+- [TLC](https://www.chargueraud.org/softs/tlc/)
 
 ### Services
 
