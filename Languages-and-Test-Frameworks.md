@@ -48,12 +48,12 @@ The following languages are supported. Click on one to learn more about the envi
 - [Reason](https://github.com/Codewars/codewars.com/wiki/Language-Reason)
 - [Scala](https://github.com/Codewars/codewars.com/wiki/Language-Scala)
 - [Solidity](https://github.com/Codewars/codewars.com/wiki/Language-Solidity)
+- [VB.NET](https://github.com/Codewars/codewars.com/wiki/Language-VB)
 
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
-- [VB.NET](https://github.com/Codewars/codewars.com/wiki/Language-VB)
 
 ### Languages without Test Support
 
