@@ -17,6 +17,11 @@ Warriors earn new privileges as they use the site more. Privileges are earned by
 |Resolve comment	             | 5,000        | Ability to resolve other's comments |
 |Approve Kata    	             | 6,000        | Ability to approve a beta kata and assign its rank|
 
-> † For **approved** kata, you can edit if:
-> * You have coauthored the kata in the past, or
-> * You have enough honor points to be a coauthor and there's unresolved issue/suggestion for over a week
+> † You can edit a kata created by others if:
+> * You have contributed to the kata in the past **OR**
+> * You have enough honor points to become a coauthor **and** at least one of the following are true:
+>   * The kata is in beta and waiting for approval
+>   * The kata is in beta and the author have allowed contribution
+>   * The kata is approved and unresolved issue/suggestion created over a week ago exists
+>
+> Note that the privilege to coauthor is only required for the latter.
