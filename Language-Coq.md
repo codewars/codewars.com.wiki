@@ -32,6 +32,7 @@ Unfortunately, the Codewars environment does not support the interactive develop
 
 - [Equations](http://mattam82.github.io/Coq-Equations/)
 - [TLC](https://www.chargueraud.org/softs/tlc/)
+- [mathcomp](https://github.com/math-comp/math-comp)
 
 ### Services
 
