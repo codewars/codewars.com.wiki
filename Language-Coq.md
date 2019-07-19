@@ -18,8 +18,6 @@ Goal True.
 Abort.
 ```
 
-Furthermore, if the user solution (e.g. `Solution.my_theorem`) is expected to be `Closed under the global context` then `Print Assumptions Solution.my_theorem.` may be used in place of the assertions provided by `coq_codewars`.
-
 ### Interactive Proof Editing Support
 
 Unfortunately, the Codewars environment does not support the interactive development of Coq proofs. The current recommended method of solving a Kata is by copying the relevant code snippets onto your local machine and developing your solution locally: preloaded code should go into `Preloaded.v`, your solution into `Solution.v` and the Sample/Submit tests into `Tests.v`.
