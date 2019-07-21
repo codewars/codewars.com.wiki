@@ -51,7 +51,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [A Simple Postfix Language](https://www.codewars.com/kata/55a4de202949dca9bd000088/haskell)
 1. [A\*B=B\*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
 1. [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
-1. [Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
 1. [Codewars style ranking system](https://www.codewars.com/kata/51fda2d95d6efda45e00004e/haskell)
 1. [Coroutines](https://www.codewars.com/kata/547a77a6b84a1fb8bf000211/haskell)
@@ -1092,3 +1091,4 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[Conway's Look and Say - Generalized](https://www.codewars.com/kata/530045e3c7c0f4d3420001af/haskell)~~
 1. ~~[8-ball setup validation](https://www.codewars.com/kata/58fa711d9fd13e2da9000f8a/haskell)~~
 1. ~~[ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)~~
+1. ~~[Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)~~
