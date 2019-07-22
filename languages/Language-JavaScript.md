@@ -68,7 +68,7 @@ describe("Example", function() {
 });
 ```
 
-Prefixing with `<LOG::-LABEL>` will put the massage inside a container with `LABEL`. The `-` makes it collapsed by default.
+Prefixing with `<LOG::-LABEL>` will put the message inside a container with `LABEL`. The `-` makes it collapsed by default.
 
 ### Timeout
 
