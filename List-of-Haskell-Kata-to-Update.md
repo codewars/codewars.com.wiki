@@ -583,7 +583,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [Reversed Words](https://www.codewars.com/kata/51c8991dee245d7ddf00000e/haskell)
 1. [Reversing Fun](https://www.codewars.com/kata/566efcfbf521a3cfd2000056/haskell)
 1. [Rock Paper Scissors!](https://www.codewars.com/kata/5672a98bdbdd995fad00000f/haskell)
-1. [Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/haskell)
 1. [Roman Numerals Encoder](https://www.codewars.com/kata/51b62bf6a9c58071c600001b/haskell)
 1. [Rot13](https://www.codewars.com/kata/530e15517bc88ac656000716/haskell)
 1. [Rotate Array (JS)](https://www.codewars.com/kata/54f8b0c7a58bce9db6000dc4/haskell)
@@ -1092,3 +1091,4 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[8-ball setup validation](https://www.codewars.com/kata/58fa711d9fd13e2da9000f8a/haskell)~~
 1. ~~[ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)~~
 1. ~~[Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)~~
+1. ~~[Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/haskell)~~
