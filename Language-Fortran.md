@@ -6,7 +6,7 @@ Fortran 95
 
 ### Test Frameworks
 
-[CW2](https://github.com/DonaldKellett/fortran-kata/blob/master/documentation/fortran.md)
+[Codewars Test Framework (CW2)](https://github.com/Codewars/fortran-test-framework)
 
 **NOTE:** Unlike other Codewars test frameworks, assertions take expected value first.
 
