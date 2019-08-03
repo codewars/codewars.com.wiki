@@ -5,5 +5,5 @@ Elixir 1.9 was added and most of the kata was able to update without any changes
 1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/elixir)
 1. [Largest 5 digit number in a series](https://www.codewars.com/kata/51675d17e0c1bed195000001/elixir)
 1. [Price of Mangoes](https://www.codewars.com/kata/57a77726bb9944d000000b06/elixir)
-1. [Rigged Dice](https://www.codewars.com/kata/573acc8cffc3d13f61000533/elixir)
+1. ~~[Rigged Dice](https://www.codewars.com/kata/573acc8cffc3d13f61000533/elixir)~~
 1. [Speed Control](https://www.codewars.com/kata/56484848ba95170a8000004d/elixir)
