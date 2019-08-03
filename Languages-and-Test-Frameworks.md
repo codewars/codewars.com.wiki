@@ -60,6 +60,7 @@ The following languages are supported. Click on one to learn more about the envi
 - D
 - Lisp (Common Lisp)
 - Perl
+- Perl6
 
 ---
 
