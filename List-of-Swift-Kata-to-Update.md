@@ -25,7 +25,7 @@ These are still using Swift 3 which will be deprecated soon.
 1. [Weird prime generator](https://www.codewars.com/kata/562b384167350ac93b00010c/swift)
 1. [Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58/swift)
 
-## Kata with Swift 4
+## Swift 4
 
 1. [Air-Gapped Hacker: Sending Passwords](https://www.codewars.com/kata/5bf23f95e50d1b31000000fc/swift)
 1. [Algorithms: Interesting times in Digital Clock display](https://www.codewars.com/kata/58432307cbd22701e3000095/swift)
