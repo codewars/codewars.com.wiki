@@ -1,6 +1,8 @@
 ### Versions
+
 - 3.1
 - 4.0
+- 5.0
 
 ### Test Frameworks
 XCTest
