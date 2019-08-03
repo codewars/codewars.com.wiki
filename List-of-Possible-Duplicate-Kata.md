@@ -144,6 +144,7 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/factorial-factory
 - [ ] https://www.codewars.com/kata/big-factorial
 - [ ] https://www.codewars.com/kata/reverse-factorials
+- [ ] https://www.codewars.com/kata/the-non-discriminate-factorial
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/factorializing-a-number~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/factorial-fun~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-factorialize-a-number~~
