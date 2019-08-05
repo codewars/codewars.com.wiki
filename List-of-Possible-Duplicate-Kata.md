@@ -383,7 +383,9 @@ _Suggestions:_
   - duplicate to (at least) https://www.codewars.com/kata/narcissistic-numbers
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/switch
   - JS, Ruby; low quality
-
+- [ ] :small_orange_diamond: https://www.codewars.com/kata/hello-world
+  - JS, Python, Rust, exact duplicate of https://www.codewars.com/kata/thinkful-string-drills-hello-world
+  - Close duplicate of https://www.codewars.com/kata/grasshopper-debug-sayhello
 ---
 
 Resolved:
