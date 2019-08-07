@@ -1,27 +1,11 @@
 ### Versions
 
-- 1.15
 - 1.25
 - 1.33
 
 ### Test Frameworks
 
 Rust kata uses builtin `#[test]`.
-
-#### 1.15
-
-```rust
-pub fn add(x: i32, y: i32) -> i32 { x + y }
-```
-
-```rust
-#[test]
-fn adds_i32() {
-    assert_eq!(add(1, 1), 2);
-}
-```
-
-#### 1.25/1.33
 
 ```rust
 pub fn add(x: i32, y: i32) -> i32 { x + y }
@@ -42,10 +26,6 @@ mod tests {
 12 seconds
 
 ### Packages
-
-#### 1.15
-
-- `rand`: `0.3`
 
 #### 1.25
 
