@@ -379,6 +379,8 @@ _Suggestions:_
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
+- [ ] https://www.codewars.com/kata/unofficial-fcc-challenge-basic-algorithm-scripting-reverse-a-string
+  - available only in Clojure; duplicate of https://www.codewars.com/kata/reversed-strings
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/narcissistic-numbers-1
   - duplicate to (at least) https://www.codewars.com/kata/narcissistic-numbers
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/switch
