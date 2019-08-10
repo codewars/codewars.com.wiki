@@ -1,6 +1,5 @@
 ### Versions
 
-- 1.25
 - 1.33
 
 ### Test Frameworks
@@ -27,21 +26,6 @@ mod tests {
 
 ### Packages
 
-#### 1.25
-
-- `rand`: `0.4.2`
-- `num`: `0.1.42`
-- `chrono`: `0.4`
-- `itertools`: `0.8.0`
-- `lazy_static`: `1.2.0`
-- `regex`: `0.2.6`
-- `text_io`: `0.1.7`
-- `serde`: `1.0.27`
-- `serde_json`: `1.0.9`
-- `serde_derive`: `1.0.27`
-
-
-#### 1.33
 - `rand`: `0.6.5`
 - `num`: `0.2.0`
 - `chrono`: `0.4.6`
