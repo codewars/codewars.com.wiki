@@ -13,5 +13,5 @@ Rust 1.36 with Rust 2018 edition was added. The following kata are not currently
 1. ~~[Grasshopper - Terminal game move function](https://www.codewars.com/kata/563a631f7cbbc236cf0000c2/rust)~~
 1. ~~[Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/rust)~~
 1. ~~[Safen User Input Part I - htmlspecialchars](https://www.codewars.com/kata/56bcaedfcf6b7f2125001118/rust)~~
-1. [Sums of Parts](https://www.codewars.com/kata/5ce399e0047a45001c853c2b/rust)
+1. ~~[Sums of Parts](https://www.codewars.com/kata/5ce399e0047a45001c853c2b/rust)~~
 1. ~~[Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/rust)~~
