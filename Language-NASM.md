@@ -16,8 +16,8 @@ Submitted code is assembled with `nasm -f elf64`.
 section .text
 global add
 add:            ; int add(int a, int b)
-  mov eax, edi  ; result = a
-  add eax, esi  ; result += b
+  mov rax, rdi  ; result = a
+  add rax, rsi  ; result += b
   ret           ; return result
 ```
 ```c
