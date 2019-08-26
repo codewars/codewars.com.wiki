@@ -15,9 +15,9 @@ Submitted code is assembled with `nasm -f elf64`.
 ```nasm
 section .text
 global add
-add:            ; int add(int a, int b)
-  mov rax, rdi  ; result = a
-  add rax, rsi  ; result += b
+add:            ; int add(int a, int b) using 32-bit registers for ints
+  mov eax, edi  ; result = a
+  add eax, esi  ; result += b
   ret           ; return result
 ```
 ```c
