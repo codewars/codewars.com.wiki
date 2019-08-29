@@ -1,6 +1,7 @@
 ### Versions
 
-2.12.3
+- 2.12.3
+- 2.13
 
 ### Test Frameworks
 
@@ -12,7 +13,10 @@
 
 ### Packages
 
-None
+#### 2.13
+
+- `cats-core` `2.0.0-RC1`
+- `cats-effect` `2.0.0-RC1`
 
 ### Services
 
