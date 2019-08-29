@@ -42,7 +42,7 @@ The following table lists the requirements for a beta kata to be able to be appr
 <tbody>
 <tr>
 <td>White</td>
-<td>90+</td>
+<td>80+</td>
 <td>12</td>
 <td>10</td>
 <td>8</td>
@@ -50,7 +50,7 @@ The following table lists the requirements for a beta kata to be able to be appr
 </tr>
 <tr>
 <td>Yellow</td>
-<td>85+</td>
+<td>80+</td>
 <td>10</td>
 <td>8</td>
 <td>7</td>
