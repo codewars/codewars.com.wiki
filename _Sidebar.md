@@ -39,3 +39,4 @@
 - [List of TypeScript Kata to Update to 3.3](https://github.com/Codewars/codewars.com/wiki/List-of-TypeScript-Kata-to-Update-to-3.3)
 - [List of Julia Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Julia-Kata-to-Update)
 - [List of Swift Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Swift-Kata-to-Update)
+- [List of Scala 2.12 Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Scala-2.12-Kata-to-Update)
