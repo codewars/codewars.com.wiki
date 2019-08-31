@@ -54,6 +54,7 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
+- [Factor](https://github.com/Codewars/codewars.com/wiki/Language-Factor)
 
 ### Languages without Test Support
 
