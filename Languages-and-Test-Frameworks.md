@@ -31,6 +31,7 @@ The following languages are supported. Click on one to learn more about the envi
 - [Coq](https://github.com/Codewars/codewars.com/wiki/Language-Coq)
 - [Elm](https://github.com/Codewars/codewars.com/wiki/Language-Elm)
 - [Erlang](https://github.com/Codewars/codewars.com/wiki/Language-Erlang)
+- [Factor](https://github.com/Codewars/codewars.com/wiki/Language-Factor)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
 - [Fortran](https://github.com/Codewars/codewars.com/wiki/Language-Fortran)
 - [Groovy](https://github.com/Codewars/codewars.com/wiki/Language-Groovy)
@@ -54,7 +55,6 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
-- [Factor](https://github.com/Codewars/codewars.com/wiki/Language-Factor)
 
 ### Languages without Test Support
 
