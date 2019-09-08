@@ -9,21 +9,21 @@ These are still using Swift 3 which will be deprecated soon.
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/swift)
 1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/swift)
 1. ~~[Basic Encryption](https://www.codewars.com/kata/5862fb364f7ab46270000078/swift)~~
-1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/swift)
-1. [Convert A Hex String To RGB](https://www.codewars.com/kata/5282b48bb70058e4c4000fa7/swift)
-1. [Find the missing term in an Arithmetic Progression](https://www.codewars.com/kata/52de553ebb55d1fca3000371/swift)
-1. [Hidden "Cubic" numbers](https://www.codewars.com/kata/55031bba8cba40ada90011c4/swift)
-1. [Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/swift)
-1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/swift)
-1. [Prize Draw](https://www.codewars.com/kata/5616868c81a0f281e500005c/swift)
-1. [Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006/swift)
-1. [Resistor Color Codes](https://www.codewars.com/kata/57cf3dad05c186ba22000348/swift)
-1. [Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/swift)
-1. [Salesman's Travel](https://www.codewars.com/kata/56af1a20509ce5b9b000001e/swift)
-1. [Splitting the Workload (part I)](https://www.codewars.com/kata/587387d169b6fddc16000002/swift)
-1. [Splitting the Workload (part II)](https://www.codewars.com/kata/586e6b54c66d18ff6c0015cd/swift)
+1. ~~[Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/swift)~~
+1. ~~[Convert A Hex String To RGB](https://www.codewars.com/kata/5282b48bb70058e4c4000fa7/swift)~~
+1. ~~[Find the missing term in an Arithmetic Progression](https://www.codewars.com/kata/52de553ebb55d1fca3000371/swift)~~
+1. ~~[Hidden "Cubic" numbers](https://www.codewars.com/kata/55031bba8cba40ada90011c4/swift)~~
+1. ~~[Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/swift)~~
+1. ~~[Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/swift)~~
+1. ~~[Prize Draw](https://www.codewars.com/kata/5616868c81a0f281e500005c/swift)~~
+1. ~~[Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006/swift)~~
+1. ~~[Resistor Color Codes](https://www.codewars.com/kata/57cf3dad05c186ba22000348/swift)~~
+1. ~~[Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/swift)~~
+1. ~~[Salesman's Travel](https://www.codewars.com/kata/56af1a20509ce5b9b000001e/swift)~~
+1. ~~[Splitting the Workload (part I)](https://www.codewars.com/kata/587387d169b6fddc16000002/swift)~~
+1. ~~[Splitting the Workload (part II)](https://www.codewars.com/kata/586e6b54c66d18ff6c0015cd/swift)~~
 1. [Weird prime generator](https://www.codewars.com/kata/562b384167350ac93b00010c/swift)
-1. [Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58/swift)
+1. ~~[Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58/swift)~~
 
 ## Swift 4
 
