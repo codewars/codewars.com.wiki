@@ -27,34 +27,34 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 9. ~~[Transportation on vacation](https://www.codewars.com/kata/568d0dd208ee69389d000016/julia)~~
 
 
-> 7kyu, 3/28 Kata
-1. [A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/julia)
-2. [All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/julia)
+> 7kyu, 22/28 Kata
+1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/julia)~~
+2. ~~[All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/julia)~~
 3. ~~[Coloured Triangles](https://www.codewars.com/kata/5a25ac6ac5e284cfbe000111/julia)~~
-4. [Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/julia)
-5. [Count the Digit](https://www.codewars.com/kata/566fc12495810954b1000030/julia)
-6. [Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/julia)
-7. [Drying Potatoes](https://www.codewars.com/kata/58ce8725c835848ad6000007/julia)
-8. [Easy wallpaper](https://www.codewars.com/kata/567501aec64b81e252000003/julia)
-9. [Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e/julia)
-10. [Functions of Integers on Cartesian Plane](https://www.codewars.com/kata/559e3224324a2b6e66000046/julia)
-11. [Going to the cinema](https://www.codewars.com/kata/562f91ff6a8b77dfe900006e/julia)
-12. [Growth of a Population](https://www.codewars.com/kata/563b662a59afc2b5120000c6/julia)
+4. ~~[Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/julia)~~
+5. ~~[Count the Digit](https://www.codewars.com/kata/566fc12495810954b1000030/julia)~~
+6. ~~[Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/julia)~~
+7. ~~[Drying Potatoes](https://www.codewars.com/kata/58ce8725c835848ad6000007/julia)~~
+8. ~~[Easy wallpaper](https://www.codewars.com/kata/567501aec64b81e252000003/julia)~~
+9. ~~[Floating-point Approximation (III)](https://www.codewars.com/kata/5b0c0ec907756ffcff00006e/julia)~~
+10. ~~[Functions of Integers on Cartesian Plane](https://www.codewars.com/kata/559e3224324a2b6e66000046/julia)~~
+11. ~~[Going to the cinema](https://www.codewars.com/kata/562f91ff6a8b77dfe900006e/julia)~~
+12. ~~[Growth of a Population](https://www.codewars.com/kata/563b662a59afc2b5120000c6/julia)~~
 13. [Hero's root](https://www.codewars.com/kata/55efecb8680f47654c000095/julia)
-14. [How Green Is My Valley?](https://www.codewars.com/kata/56e3cd1d93c3d940e50006a4/julia)
+14. ~~[How Green Is My Valley?](https://www.codewars.com/kata/56e3cd1d93c3d940e50006a4/julia)~~
 15. [Keep the Order](https://www.codewars.com/kata/582aafca2d44a4a4560000e7/julia)
 16. [Looking for a benefactor](https://www.codewars.com/kata/569b5cec755dd3534d00000f/julia)
-17. [Maximum Length Difference](https://www.codewars.com/kata/5663f5305102699bad000056/julia)
-18. [Moves in squared strings (I)](https://www.codewars.com/kata/56dbe0e313c2f63be4000b25/julia)
-19. [Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/julia)
-20. [Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/julia)
+17. ~~[Maximum Length Difference](https://www.codewars.com/kata/5663f5305102699bad000056/julia)~~
+18. ~~[Moves in squared strings (I)](https://www.codewars.com/kata/56dbe0e313c2f63be4000b25/julia)~~
+19. ~~[Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/julia)~~
+20. ~~[Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/julia)~~
 21. [Printer Errors](https://www.codewars.com/kata/56541980fa08ab47a0000040/julia)
-22. [Rotate for a Max](https://www.codewars.com/kata/56a4872cbb65f3a610000026/julia)
+22. ~~[Rotate for a Max](https://www.codewars.com/kata/56a4872cbb65f3a610000026/julia)~~
 23. [Scaling Squared Strings](https://www.codewars.com/kata/56ed20a2c4e5d69155000301/julia)
-24. [Speed Control](https://www.codewars.com/kata/56484848ba95170a8000004d/julia)
+24. ~~[Speed Control](https://www.codewars.com/kata/56484848ba95170a8000004d/julia)~~
 25. ~~[Switcheroo](https://www.codewars.com/kata/57f759bb664021a30300007d/julia)~~
 26. [Target Date](https://www.codewars.com/kata/569218bc919ccba77000000b/julia)
-27. [Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/julia)
+27. ~~[Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/julia)~~
 28. ~~[Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3/julia)~~
 
 
