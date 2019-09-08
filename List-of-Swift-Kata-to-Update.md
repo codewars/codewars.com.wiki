@@ -6,12 +6,11 @@ The remaining kata needs some changes.
 
 These are still using Swift 3 which will be deprecated soon.
 
-1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/swift)
-1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/swift)
 1. [Weird prime generator](https://www.codewars.com/kata/562b384167350ac93b00010c/swift)
 
 ### Updated
 
+1. ~~[ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/swift)~~
 1. ~~[Basic Encryption](https://www.codewars.com/kata/5862fb364f7ab46270000078/swift)~~
 1. ~~[Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/swift)~~
 1. ~~[Convert A Hex String To RGB](https://www.codewars.com/kata/5282b48bb70058e4c4000fa7/swift)~~
@@ -34,6 +33,7 @@ These are still using Swift 3 which will be deprecated soon.
 1. [Algorithms: Interesting times in Digital Clock display](https://www.codewars.com/kata/58432307cbd22701e3000095/swift)
 1. [Assembler interpreter (part II)](https://www.codewars.com/kata/58e61f3d8ff24f774400002c/swift)
 1. [Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/swift)
+1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/swift)
 1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/swift)
 1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/swift)
 1. [Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/swift)
