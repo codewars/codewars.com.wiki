@@ -8,7 +8,7 @@ These are still using Swift 3 which will be deprecated soon.
 
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/swift)
 1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/swift)
-1. [Basic Encryption](https://www.codewars.com/kata/5862fb364f7ab46270000078/swift)
+1. ~~[Basic Encryption](https://www.codewars.com/kata/5862fb364f7ab46270000078/swift)~~
 1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/swift)
 1. [Convert A Hex String To RGB](https://www.codewars.com/kata/5282b48bb70058e4c4000fa7/swift)
 1. [Find the missing term in an Arithmetic Progression](https://www.codewars.com/kata/52de553ebb55d1fca3000371/swift)
