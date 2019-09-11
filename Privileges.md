@@ -16,6 +16,7 @@ Warriors earn new privileges as they use the site more. Privileges are earned by
 |Coauthor Kata **†** / Approve Translation | 4,000        | Ability to edit other author's kata and approve translations|
 |Resolve comment	             | 5,000        | Ability to resolve other's comments |
 |Approve Kata    	             | 6,000        | Ability to approve a beta kata and assign its rank|
+|Edit locked test cases              | 10,000       | Ability to edit test cases when they're locked
 
 ---
 
