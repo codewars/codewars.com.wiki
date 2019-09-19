@@ -54,8 +54,6 @@ Main causes are:
 - [ ] [Recursive reverse string](https://www.codewars.com/kata/536a9f94021a76ef0f00052f)
   - Allows non-recursive solution
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
-- [ ] [Secret knock](https://www.codewars.com/kata/secret-knock/python)
-  - seems that a global variable is declared in the test suite, that isn't accessible anymore to the user.
 
 ---
 
@@ -129,6 +127,7 @@ Main causes are:
 - [x] ~~[Test's results](https://codewars.com/kata/599db0a227ca9f294b0000c8)~~ **Resolved**
   - added `from solution import test as _test`
 - [x] ~~[The 'if' function](https://codewars.com/kata/54147087d5c2ebe4f1000805)~~ **Resolved**
+- [x] ~~[Secret knock](https://www.codewars.com/kata/secret-knock/python)~~ **Resolved**
 - [x] ~~[Simple Fun #198: Cake Slice](https://codewars.com/kata/58c8a41bedb423240a000007)~~ **Resolved**
 - [x] ~~[Thinkful - Number Drills: Quadratic formula](https://codewars.com/kata/58635f1b2489549be50003f1)~~ **Resolved**
 - [x] ~~[To BrainFuck Transpiler](https://codewars.com/kata/59f9cad032b8b91e12000035)~~ **Resolved**
