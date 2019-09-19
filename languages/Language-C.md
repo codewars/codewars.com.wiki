@@ -10,7 +10,8 @@
 12 seconds
 
 ### Packages
-None 
+
+`-lm -lcrypto -ldl -pthread`
 
 ### Services
 None
