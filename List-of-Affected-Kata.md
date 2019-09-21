@@ -39,8 +39,7 @@ Main causes are:
 - [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
   - NameError: name 'get_coordinates' is not defined
   - don't use global defined in solution/fixture from preloaded
-- [ ] [Program hangs!](https://codewars.com/kata/55f9439929875c58a500007a)
-  - NameError: name 'wrap_mystery' is not defined
+  - Only 3 solutions
 - [ ] [Recursive reverse string](https://www.codewars.com/kata/536a9f94021a76ef0f00052f)
   - Allows non-recursive solution
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
@@ -121,6 +120,7 @@ Main causes are:
 - [x] ~~[Minutes to Midnight](https://codewars.com/kata/58528e9e22555d8d33000163)~~ **Resolved**
 - [x] ~~[Pirates!! Time to Plunder -  Don't spoil the  Spoils](https://codewars.com/kata/57e2d5f473aa6a476b0000fe)~~ **Resolved**
 - [x] ~~[Prime ant](https://codewars.com/kata/5a2c084ab6cfd7f0840000e4)~~ **Resolved**
+- [x] ~~[Program hangs!](https://codewars.com/kata/55f9439929875c58a500007a)~~ **Resolved**
 - [x] ~~[Quick sorting algorithm](https://codewars.com/kata/5a9fd22efd8c0610bd00019e)~~ **Resolved**
 - [x] ~~[Replace With Alphabet Position](https://codewars.com/kata/546f922b54af40e1e90001da)~~ **Resolved**
 - [x] ~~[Return 1, 2, 3 randomly](https://codewars.com/kata/593e84f16e836ca9a9000054)~~ **Resolved**
