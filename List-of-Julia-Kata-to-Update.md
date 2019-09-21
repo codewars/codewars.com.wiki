@@ -173,6 +173,6 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 ### Beta
 
-> beta, 0/2 Kata
-1. [Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3/julia)
+> beta, 1/2 Kata
+1. ~~[Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3/julia)~~
 2. [Nth Fibonacci number [code-golf]](https://www.codewars.com/kata/5b6c0d0e51f0b3ae050000e8/julia)
