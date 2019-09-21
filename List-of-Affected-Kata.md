@@ -36,24 +36,25 @@ Main causes are:
 
 - [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
   - `NameError: name '__CALLS__' is not defined`
-- [ ] [Guess the secret integer (binary search)](https://codewars.com/kata/5749b2fc8bf8b6fbd3001ff3)
-  - NameError: name 'guess_bot' is not defined
+- [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
+  - NameError: name 'get_coordinates' is not defined
+  - don't use global defined in solution/fixture from preloaded
+- [ ] [Program hangs!](https://codewars.com/kata/55f9439929875c58a500007a)
+  - NameError: name 'wrap_mystery' is not defined
+- [ ] [Recursive reverse string](https://www.codewars.com/kata/536a9f94021a76ef0f00052f)
+  - Allows non-recursive solution
+  - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
+
+#### In Beta
+
 - [ ] [Implement Classes by using Functions](https://codewars.com/kata/59a6f0d3589d2a112700000e)
   - NameError: name '_class' is not defined
 - [ ] [Learning Remote Control](https://codewars.com/kata/56c4a2c803a14dd036000976)
   - NameError: name 'on_start_learning_mode' is not defined
-- [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
-  - NameError: name 'get_coordinates' is not defined
-  - don't use global defined in solution/fixture from preloaded
 - [ ] [List of pairs instead of dictionary](https://codewars.com/kata/56fba2a707cff40aa800078a)
   - NameError: global name 'fill' is not defined
-- [ ] [Program hangs!](https://codewars.com/kata/55f9439929875c58a500007a)
-  - NameError: name 'wrap_mystery' is not defined
 - [ ] [Querysets](https://codewars.com/kata/572a03a8ca1f70a005000b84)
   - NameError: global name 'ResultSet' is not defined
-- [ ] [Recursive reverse string](https://www.codewars.com/kata/536a9f94021a76ef0f00052f)
-  - Allows non-recursive solution
-  - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
 
 ---
 
@@ -93,6 +94,8 @@ Main causes are:
 - [x] ~~[Food combinations](https://codewars.com/kata/565f448e6e0190b0a40000cc)~~ **Resolved**
 - [x] ~~[Generating Numbers From Prime Factors I](https://codewars.com/kata/58f9f9f58b33d1b9cf00019d)~~ **Resolved**
 - [x] ~~[Guess Who?](https://codewars.com/kata/58b2c5de4cf8b90723000051)~~ **Resolved**
+- [x] ~~[Guess the secret integer (binary search)](https://codewars.com/kata/5749b2fc8bf8b6fbd3001ff3)~~ **Resolved**
+  - Fixed by passing `guess_bot` as third argument
 - [x] ~~[Insane Circular Limited Sums](https://codewars.com/kata/59953009d65a278783000062)~~ **Resolved**
 - [x] ~~[Insane Permutation Promenade (from AoC 2017 Day 16)](https://codewars.com/kata/5a45edc4d39ec5632000003f)~~ **Resolved**
 - [x] ~~[Jumble words](https://codewars.com/kata/589b30ddcf7d024850000089)~~ **Resolved**
