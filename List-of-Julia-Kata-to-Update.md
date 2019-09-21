@@ -48,7 +48,7 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 18. ~~[Moves in squared strings (I)](https://www.codewars.com/kata/56dbe0e313c2f63be4000b25/julia)~~
 19. ~~[Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/julia)~~
 20. ~~[Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/julia)~~
-21. [Printer Errors](https://www.codewars.com/kata/56541980fa08ab47a0000040/julia)
+21. ~~[Printer Errors](https://www.codewars.com/kata/56541980fa08ab47a0000040/julia)~~
 22. ~~[Rotate for a Max](https://www.codewars.com/kata/56a4872cbb65f3a610000026/julia)~~
 23. [Scaling Squared Strings](https://www.codewars.com/kata/56ed20a2c4e5d69155000301/julia)
 24. ~~[Speed Control](https://www.codewars.com/kata/56484848ba95170a8000004d/julia)~~
