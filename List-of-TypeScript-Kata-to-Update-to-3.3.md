@@ -120,8 +120,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Even numbers in an array](https://www.codewars.com/kata/5a431c0de1ce0ec33a00000c/typescript)
 1. [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe/typescript)
 1. [Evens and Odds](https://www.codewars.com/kata/583ade15666df5a64e000058/typescript)
-1. [Exclamation marks series #1: Remove a exclamation mark from the end of string](https://www.codewars.com/kata/57fae964d80daa229d000126/typescript)
-1. [Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string](https://www.codewars.com/kata/57faf12b21c84b5ba30001b0/typescript)
 1. [Exclusive "or" (xor) Logical Operator](https://www.codewars.com/kata/56fa3c5ce4d45d2a52001b3c/typescript)
 1. [Exes and Ohs](https://www.codewars.com/kata/55908aad6620c066bc00002a/typescript)
 1. [Factorial tail](https://www.codewars.com/kata/55c4eb777e07c13528000021/typescript)
@@ -371,6 +369,8 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~~
 1. ~~[Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/typescript)~~
 1. ~~[Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/typescript)~~
+1. ~~[Exclamation marks series #1: Remove a exclamation mark from the end of string](https://www.codewars.com/kata/57fae964d80daa229d000126/typescript)~~
+1. ~~[Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string](https://www.codewars.com/kata/57faf12b21c84b5ba30001b0/typescript)~~
 1. ~~[Learning TypeScript. Advanced Types. Intersection Types](https://www.codewars.com/kata/5916c87540ef95d8e1000007/typescript)~~
 1. ~~[Learning TypeScript. Advanced Types. Union Types](https://www.codewars.com/kata/59182a2f40ef95046400003c/typescript)~~
 1. ~~[Learning TypeScript. Basic Types](https://www.codewars.com/kata/5914c6ee51f1d39b5600001c/typescript)~~
