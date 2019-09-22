@@ -238,7 +238,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Number of People in the Bus](https://www.codewars.com/kata/5648b12ce68d9daa6b000099/typescript)
 1. [Numbers with this digit inside](https://www.codewars.com/kata/57ad85bb7cb1f3ae7c000039/typescript)
 1. [Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c/typescript)
-1. ~[Opposite number](https://www.codewars.com/kata/56dec885c54a926dcd001095/typescript)~
 1. [Pagination control - Showing page numbers](https://www.codewars.com/kata/57a7cb5f53ba3350c60000e7/typescript)
 1. [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/typescript)
 1. [Parse float](https://www.codewars.com/kata/57a386117cb1f31890000039/typescript)
@@ -389,3 +388,4 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~~
 1. ~~[Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/typescript)~~
 1. ~~[Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/typescript)~~
+1. ~~[Opposite number](https://www.codewars.com/kata/56dec885c54a926dcd001095/typescript)~~
