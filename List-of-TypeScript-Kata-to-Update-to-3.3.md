@@ -265,9 +265,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Short Long Short](https://www.codewars.com/kata/50654ddff44f800200000007/typescript)
 1. [Shortest Word](https://www.codewars.com/kata/57cebe1dc6fdc20c57000ac9/typescript)
 1. [Simple beads count](https://www.codewars.com/kata/58712dfa5c538b6fc7000569/typescript)
-1. [Simple Encryption #2 - Index-Difference](https://www.codewars.com/kata/5782b5ad202c0ef42f0012cb/typescript)
-1. [Simple Encryption #3 - Turn The Bits Around](https://www.codewars.com/kata/57d0329442e44e65e8000bb5/typescript)
-1. [Simple Encryption #4 - Qwerty](https://www.codewars.com/kata/57f14afa5f2f226d7d0000f4/typescript)
 1. [Simple Fun #23: Square Digits Sequence](https://www.codewars.com/kata/5886d65e427c27afeb0000c1/typescript)
 1. [Simple Fun #87: Shuffled Array](https://www.codewars.com/kata/589573e3f0902e8919000109/typescript)
 1. [Simple Fun #88: Sort By Height](https://www.codewars.com/kata/589577f0d1b93ae32a000001/typescript)
@@ -387,5 +384,8 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/typescript)~~
 1. ~~[Opposite number](https://www.codewars.com/kata/56dec885c54a926dcd001095/typescript)~~
 1. ~~[Regex validate PIN code](https://www.codewars.com/kata/55f8a9c06c018a0d6e000132/typescript)~~
+1. ~~[Simple Encryption #2 - Index-Difference](https://www.codewars.com/kata/5782b5ad202c0ef42f0012cb/typescript)~~
+1. ~~[Simple Encryption #3 - Turn The Bits Around](https://www.codewars.com/kata/57d0329442e44e65e8000bb5/typescript)~~
+1. ~~[Simple Encryption #4 - Qwerty](https://www.codewars.com/kata/57f14afa5f2f226d7d0000f4/typescript)~~
 1. ~~[Training JS #29: methods of arrayObject---concat() and join()](https://www.codewars.com/kata/5731861d05d14d6f50000626/typescript)~~
 1. ~~[Training JS #7: if..else and ternary operator](https://www.codewars.com/kata/57202aefe8d6c514300001fd/typescript)~~
