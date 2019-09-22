@@ -123,16 +123,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/typescript)
 1. [File Path Operations](https://www.codewars.com/kata/5844e0890d3bedc5c5000e54/typescript)
 1. [Financing Plan on Planet XY140Z-n](https://www.codewars.com/kata/559ce00b70041bc7b600013d/typescript)
-1. [Find duplicates in array by properties keys in another array](https://www.codewars.com/kata/58cc070abd22e324b300002a/typescript)
-1. [Find Maximum and Minimum Values of a List](https://www.codewars.com/kata/577a98a6ae28071780000989/typescript)
-1. [Find the missing letter](https://www.codewars.com/kata/5839edaa6754d6fec10000a2/typescript)
-1. [Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/typescript)
-1. [Find the position!](https://www.codewars.com/kata/5808e2006b65bff35500008f/typescript)
-1. [Find the smallest](https://www.codewars.com/kata/573992c724fc289553000e95/typescript)
-1. [Find the smallest integer in the array](https://www.codewars.com/kata/55a2d7ebe362935a210000b2/typescript)
-1. [Find the unique number](https://www.codewars.com/kata/585d7d5adb20cf33cb000235/typescript)
-1. [Find the unique string](https://www.codewars.com/kata/585d8c8a28bc7403ea0000c3/typescript)
-1. [Find unique in array by properties keys in another array](https://www.codewars.com/kata/58cc0705bd22e324b3000028/typescript)
 1. [First Variation on Caesar Cipher](https://www.codewars.com/kata/5508249a98b3234f420000fb/typescript)
 1. [Floating-point Approximation (I)](https://www.codewars.com/kata/58184387d14fc32f2b0012b2/typescript)
 1. [Floating-point Approximation (II)](https://www.codewars.com/kata/581ee0db1bbdd04e010002fd/typescript)
@@ -371,6 +361,16 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/typescript)~~
 1. ~~[Exclamation marks series #1: Remove a exclamation mark from the end of string](https://www.codewars.com/kata/57fae964d80daa229d000126/typescript)~~
 1. ~~[Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string](https://www.codewars.com/kata/57faf12b21c84b5ba30001b0/typescript)~~
+1. ~~[Find duplicates in array by properties keys in another array](https://www.codewars.com/kata/58cc070abd22e324b300002a/typescript)~~
+1. ~~[Find Maximum and Minimum Values of a List](https://www.codewars.com/kata/577a98a6ae28071780000989/typescript)~~
+1. ~~[Find the missing letter](https://www.codewars.com/kata/5839edaa6754d6fec10000a2/typescript)~~
+1. ~~[Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/typescript)~~
+1. ~~[Find the position!](https://www.codewars.com/kata/5808e2006b65bff35500008f/typescript)~~
+1. ~~[Find the smallest](https://www.codewars.com/kata/573992c724fc289553000e95/typescript)~~
+1. ~~[Find the smallest integer in the array](https://www.codewars.com/kata/55a2d7ebe362935a210000b2/typescript)~~
+1. ~~[Find the unique number](https://www.codewars.com/kata/585d7d5adb20cf33cb000235/typescript)~~
+1. ~~[Find the unique string](https://www.codewars.com/kata/585d8c8a28bc7403ea0000c3/typescript)~~
+1. ~~[Find unique in array by properties keys in another array](https://www.codewars.com/kata/58cc0705bd22e324b3000028/typescript)~~
 1. ~~[Learning TypeScript. Advanced Types. Intersection Types](https://www.codewars.com/kata/5916c87540ef95d8e1000007/typescript)~~
 1. ~~[Learning TypeScript. Advanced Types. Union Types](https://www.codewars.com/kata/59182a2f40ef95046400003c/typescript)~~
 1. ~~[Learning TypeScript. Basic Types](https://www.codewars.com/kata/5914c6ee51f1d39b5600001c/typescript)~~
