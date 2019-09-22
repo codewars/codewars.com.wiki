@@ -35,8 +35,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Average Scores](https://www.codewars.com/kata/57b68bc7b69bfc8209000307/typescript)
 1. [Averages of numbers](https://www.codewars.com/kata/57d2807295497e652b000139/typescript)
 1. [Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/typescript)
-1. [Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/typescript)
-1. [Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/typescript)
 1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/typescript)
 1. [Basic Mathematical Operations](https://www.codewars.com/kata/57356c55867b9b7a60000bd7/typescript)
 1. [Basic subclasses - Adam and Eve](https://www.codewars.com/kata/547274e24481cfc469000416/typescript)
@@ -46,8 +44,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/typescript)
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/typescript)
 1. [Bleatrix Trotter (The Counting Sheep)](https://www.codewars.com/kata/59245b3c794d54b06600002a/typescript)
-1. [Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/typescript)
-1. [Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/typescript)
 1. [Build a pile of Cubes](https://www.codewars.com/kata/5592e3bd57b64d00f3000047/typescript)
 1. [Build a square](https://www.codewars.com/kata/59a96d71dbe3b06c0200009c/typescript)
 1. [Bundesliga 1. Spieltag - First Match Day](https://www.codewars.com/kata/57c178e16662d0d932000120/typescript)
@@ -386,6 +382,10 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/typescript)~~
 1. ~~[A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/typescript)~~
 1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/typescript)~~
+1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/typescript)~~
+1. ~~[Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/typescript)~~
+1. ~~[Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/typescript)~~
+1. ~~[Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/typescript)~~
 1. ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~~
 1. ~~[Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/typescript)~~
 1. ~~[Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/typescript)~~
