@@ -70,10 +70,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/typescript)
 1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/typescript)
 1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/typescript)
-1. [Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/typescript)
-1. [Convert a string to an array](https://www.codewars.com/kata/57e76bc428d6fbc2d500036d/typescript)
-1. [Convert boolean values to strings 'Yes' or 'No'.](https://www.codewars.com/kata/53369039d7ab3ac506000467/typescript)
-1. [Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/typescript)
 1. [Coordinates Validator](https://www.codewars.com/kata/5269452810342858ec000951/typescript)
 1. [Correct the time-string](https://www.codewars.com/kata/57873ab5e55533a2890000c7/typescript)
 1. [Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044/typescript)
@@ -367,6 +363,10 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/typescript)~~
 1. ~~[Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/typescript)~~
 1. ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~~
+1. ~~[Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/typescript)~~
+1. ~~[Convert a string to an array](https://www.codewars.com/kata/57e76bc428d6fbc2d500036d/typescript)~~
+1. ~~[Convert boolean values to strings 'Yes' or 'No'.](https://www.codewars.com/kata/53369039d7ab3ac506000467/typescript)~~
+1. ~~[Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/typescript)~~
 1. ~~[Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/typescript)~~
 1. ~~[Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/typescript)~~
 1. ~~[Exclamation marks series #1: Remove a exclamation mark from the end of string](https://www.codewars.com/kata/57fae964d80daa229d000126/typescript)~~
