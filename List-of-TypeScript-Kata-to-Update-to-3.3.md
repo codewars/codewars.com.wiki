@@ -71,7 +71,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/typescript)
 1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/typescript)
 1. [Compare Strings by Sum of Chars](https://www.codewars.com/kata/576bb3c4b1abc497ec000065/typescript)
-1. ~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~
 1. [Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/typescript)
 1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/typescript)
 1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/typescript)
@@ -93,7 +92,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Decipher this! ](https://www.codewars.com/kata/581e014b55f2c52bb00000f8/typescript)
 1. [Decode the Morse code ](https://www.codewars.com/kata/54b724efac3d5402db00065e/typescript)
 1. [Decode the Morse code, advanced](https://www.codewars.com/kata/54b72c16cd7f5154e9000457/typescript)
-1. [Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/typescript)
 1. [Descending Order](https://www.codewars.com/kata/5467e4d82edf8bbf40000155/typescript)
 1. [Devil's Sequence](https://www.codewars.com/kata/582110dc2fd420bf7f00117b/typescript)
 1. [DevOps legacy roasting ->  disco inferno -> burn baby burn](https://www.codewars.com/kata/58ade79f3c97367977000274/typescript)
@@ -104,7 +102,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Directions Reduction](https://www.codewars.com/kata/550f22f4d758534c1100025a/typescript)
 1. [Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/typescript)
 1. [Disemvowel Trolls](https://www.codewars.com/kata/52fba66badcd10859f00097e/typescript)
-1. [Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/typescript)
 1. [DNA to RNA Conversion](https://www.codewars.com/kata/5556282156230d0e5e000089/typescript)
 1. [Do I get a bonus?](https://www.codewars.com/kata/56f6ad906b88de513f000d96/typescript)
 1. [Do you know how to make Query String?](https://www.codewars.com/kata/595249fc10b69f4f7a000003/typescript)
@@ -389,3 +386,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/typescript)~~
 1. ~~[A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/typescript)~~
 1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/typescript)~~
+1. ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~~
+1. ~~[Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/typescript)~~
+1. ~~[Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/typescript)~~
