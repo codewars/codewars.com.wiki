@@ -212,10 +212,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Moduli number system](https://www.codewars.com/kata/54db15b003e88a6a480000b9/typescript)
 1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/typescript)
 1. [Most digits](https://www.codewars.com/kata/58daa7617332e59593000006/typescript)
-1. [Moves in squared strings (I)](https://www.codewars.com/kata/56dbe0e313c2f63be4000b25/typescript)
-1. [Moves in squared strings (II)](https://www.codewars.com/kata/56dbe7f113c2f63570000b86/typescript)
-1. [Moves in squared strings (III)](https://www.codewars.com/kata/56dbeec613c2f63be4000be6/typescript)
-1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/typescript)
 1. [Multiples of 3 or 5](https://www.codewars.com/kata/514b92a657cdc65150000006/typescript)
 1. [Multiply](https://www.codewars.com/kata/50654ddff44f800200000004/typescript)
 1. [Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/typescript)
@@ -261,7 +257,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Recursion #1 - Factorial](https://www.codewars.com/kata/5694cb0ec554589633000036/typescript)
 1. [Reducing by rules to get the result](https://www.codewars.com/kata/585ba6dff59b3cef3f000132/typescript)
 1. [Reducing by steps](https://www.codewars.com/kata/56efab15740d301ab40002ee/typescript)
-1. ~[Regex validate PIN code](https://www.codewars.com/kata/55f8a9c06c018a0d6e000132/typescript)~
 1. [Regexp Basics - is it a digit?](https://www.codewars.com/kata/567bf4f7ee34510f69000032/typescript)
 1. [Regular expression for binary numbers divisible by 5](https://www.codewars.com/kata/5647c3858d4acbbe550000ad/typescript)
 1. [Remove duplicate words](https://www.codewars.com/kata/5b39e3772ae7545f650000fc/typescript)
@@ -388,4 +383,9 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Learning TypeScript. Classes & Interfaces. Inheritance](https://www.codewars.com/kata/59138d93eefeaecdbe000031/typescript)~~
 1. ~~[Learning TypeScript. Classes & Interfaces. Singletons](https://www.codewars.com/kata/591445324670baed3200008d/typescript)~~
 1. ~~[Learning TypeScript. Mixins](https://www.codewars.com/kata/597277844998c50c9a000051/typescript)~~
+1. ~~[Moves in squared strings (I)](https://www.codewars.com/kata/56dbe0e313c2f63be4000b25/typescript)~~
+1. ~~[Moves in squared strings (II)](https://www.codewars.com/kata/56dbe7f113c2f63570000b86/typescript)~~
+1. ~~[Moves in squared strings (III)](https://www.codewars.com/kata/56dbeec613c2f63be4000be6/typescript)~~
+1. ~~[Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/typescript)~~
 1. ~~[Opposite number](https://www.codewars.com/kata/56dec885c54a926dcd001095/typescript)~~
+1. ~~[Regex validate PIN code](https://www.codewars.com/kata/55f8a9c06c018a0d6e000132/typescript)~~
