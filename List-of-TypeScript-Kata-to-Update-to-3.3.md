@@ -11,16 +11,14 @@ For most errors, solutions shouldn't be invalidated if it's written properly.
 
 If a kata uses preloaded code, it needs to be imported explicitly (`import { foo } from "./setup"`) to enable `3.3`. This might invalidate solutions depending on the usage.
 
+Also, consider fixing unidiomatic TypeScript like using static methods in unnecessary class instead of simple function.
+
 ## List of Kata
 
-The following 368 kata needs to be updated. Any help will be appreciated.
+The following kata needs to be updated. Any help will be appreciated.
 
-1. [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/typescript)
 1. [A Chain adding function](https://www.codewars.com/kata/539a0e4d85e3425cb0000a88/typescript)
-1. [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/typescript)
 1. [A Needle in the Haystack](https://www.codewars.com/kata/56676e8fabd2d1ff3000000c/typescript)
-1. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/typescript)
-1. [A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/typescript)
 1. [A Simple Music Decoder](https://www.codewars.com/kata/58de42bab4b74c214d0000e2/typescript)
 1. [A Simple Music Encoder](https://www.codewars.com/kata/58db9545facc51e3db00000a/typescript)
 1. [Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/typescript)
@@ -383,3 +381,11 @@ The following 368 kata needs to be updated. Any help will be appreciated.
 1. [Will you make it?](https://www.codewars.com/kata/5861d28f124b35723e00005e/typescript)
 1. [You're a square!](https://www.codewars.com/kata/54c27a33fb7da0db0100040e/typescript)
 1. [Your order,  please](https://www.codewars.com/kata/55c45be3b2079eccff00010f/typescript)
+
+
+## Updated
+
+1. ~~[1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/typescript)~~
+1. ~~[A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/typescript)~~
+1. ~~[A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/typescript)~~
+1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/typescript)~~
