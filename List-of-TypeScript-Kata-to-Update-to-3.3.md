@@ -332,8 +332,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Third Angle of a Triangle](https://www.codewars.com/kata/5a023c426975981341000014/typescript)
 1. [To square(root) or not to square(root)](https://www.codewars.com/kata/57f6ad55cca6e045d2000627/typescript)
 1. [Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/typescript)
-1. [Training JS #29: methods of arrayObject---concat() and join()](https://www.codewars.com/kata/5731861d05d14d6f50000626/typescript)
-1. [Training JS #7: if..else and ternary operator](https://www.codewars.com/kata/57202aefe8d6c514300001fd/typescript)
 1. [Transpose two strings in an array](https://www.codewars.com/kata/581f4ac139dc423f04000b99/typescript)
 1. [Truthy and Falsy](https://www.codewars.com/kata/595c2988d946a13298000157/typescript)
 1. [Turn the Mars rover to take pictures](https://www.codewars.com/kata/588e68aed4cff457d300002e/typescript)
@@ -389,3 +387,5 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/typescript)~~
 1. ~~[Opposite number](https://www.codewars.com/kata/56dec885c54a926dcd001095/typescript)~~
 1. ~~[Regex validate PIN code](https://www.codewars.com/kata/55f8a9c06c018a0d6e000132/typescript)~~
+1. ~~[Training JS #29: methods of arrayObject---concat() and join()](https://www.codewars.com/kata/5731861d05d14d6f50000626/typescript)~~
+1. ~~[Training JS #7: if..else and ternary operator](https://www.codewars.com/kata/57202aefe8d6c514300001fd/typescript)~~
