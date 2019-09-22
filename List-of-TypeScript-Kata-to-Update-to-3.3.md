@@ -199,16 +199,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Killer Garage Door](https://www.codewars.com/kata/58b1ae711fcffa34090000ea/typescript)
 1. [L1: Bartender, drinks!](https://www.codewars.com/kata/568dc014440f03b13900001d/typescript)
 1. [Largest integer exponent](https://www.codewars.com/kata/59b139d69c56e8939700009d/typescript)
-1. [Learning TypeScript. Advanced Types. Intersection Types](https://www.codewars.com/kata/5916c87540ef95d8e1000007/typescript)
-1. [Learning TypeScript. Advanced Types. Union Types](https://www.codewars.com/kata/59182a2f40ef95046400003c/typescript)
-1. [Learning TypeScript. Basic Types](https://www.codewars.com/kata/5914c6ee51f1d39b5600001c/typescript)
-1. [Learning TypeScript. Basic Types. Type Assertions](https://www.codewars.com/kata/5916b952e76dc9cbcb000066/typescript)
-1. [Learning TypeScript. Classes & Interfaces.  Setters](https://www.codewars.com/kata/590b85b745eaa415e10000b1/typescript)
-1. [Learning TypeScript. Classes & Interfaces. Abstract classes](https://www.codewars.com/kata/590cb67bc69e3a31d0000042/typescript)
-1. [Learning TypeScript. Classes & Interfaces. Implement interface methods](https://www.codewars.com/kata/591305520c6f9f5c93000052/typescript)
-1. [Learning TypeScript. Classes & Interfaces. Inheritance](https://www.codewars.com/kata/59138d93eefeaecdbe000031/typescript)
-1. [Learning TypeScript. Classes & Interfaces. Singletons](https://www.codewars.com/kata/591445324670baed3200008d/typescript)
-1. [Learning TypeScript. Mixins](https://www.codewars.com/kata/597277844998c50c9a000051/typescript)
 1. [Length of missing array](https://www.codewars.com/kata/57b6f5aadb5b3d0ae3000611/typescript)
 1. [Looking for a benefactor](https://www.codewars.com/kata/569b5cec755dd3534d00000f/typescript)
 1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/typescript)
@@ -388,4 +378,14 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~~
 1. ~~[Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/typescript)~~
 1. ~~[Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/typescript)~~
+1. ~~[Learning TypeScript. Advanced Types. Intersection Types](https://www.codewars.com/kata/5916c87540ef95d8e1000007/typescript)~~
+1. ~~[Learning TypeScript. Advanced Types. Union Types](https://www.codewars.com/kata/59182a2f40ef95046400003c/typescript)~~
+1. ~~[Learning TypeScript. Basic Types](https://www.codewars.com/kata/5914c6ee51f1d39b5600001c/typescript)~~
+1. ~~[Learning TypeScript. Basic Types. Type Assertions](https://www.codewars.com/kata/5916b952e76dc9cbcb000066/typescript)~~
+1. ~~[Learning TypeScript. Classes & Interfaces.  Setters](https://www.codewars.com/kata/590b85b745eaa415e10000b1/typescript)~~
+1. ~~[Learning TypeScript. Classes & Interfaces. Abstract classes](https://www.codewars.com/kata/590cb67bc69e3a31d0000042/typescript)~~
+1. ~~[Learning TypeScript. Classes & Interfaces. Implement interface methods](https://www.codewars.com/kata/591305520c6f9f5c93000052/typescript)~~
+1. ~~[Learning TypeScript. Classes & Interfaces. Inheritance](https://www.codewars.com/kata/59138d93eefeaecdbe000031/typescript)~~
+1. ~~[Learning TypeScript. Classes & Interfaces. Singletons](https://www.codewars.com/kata/591445324670baed3200008d/typescript)~~
+1. ~~[Learning TypeScript. Mixins](https://www.codewars.com/kata/597277844998c50c9a000051/typescript)~~
 1. ~~[Opposite number](https://www.codewars.com/kata/56dec885c54a926dcd001095/typescript)~~
