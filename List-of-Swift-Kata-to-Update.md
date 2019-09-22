@@ -59,7 +59,7 @@ The remaining kata needs some changes.
 1. [Nth Prime Number](https://www.codewars.com/kata/594f90f7a100d709060000a1/swift)
 1. [Number abbreviation](https://www.codewars.com/kata/581baf45de29fe25a30000e9/swift)
 1. [Persistent Bugger.](https://www.codewars.com/kata/55bf01e5a717a0d57e0000ec/swift)
-1. [Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050/swift)
+1. ~~[Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050/swift)~~
 1. [Playing with passphrases](https://www.codewars.com/kata/559536379512a64472000053/swift)
 1. [Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/swift)
 1. [Run-length Encoding](https://www.codewars.com/kata/594e7c888e78718cc700020a/swift)
