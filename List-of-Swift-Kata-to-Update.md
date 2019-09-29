@@ -6,11 +6,7 @@ The following kata needs manual changes to enable Swift 5. Any help is appreciat
 1. [Algorithms: Interesting times in Digital Clock display](https://www.codewars.com/kata/58432307cbd22701e3000095/swift)
 1. [Assembler interpreter (part II)](https://www.codewars.com/kata/58e61f3d8ff24f774400002c/swift)
 1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/swift)
-1. [Dashatize it](https://www.codewars.com/kata/58223370aef9fc03fd000071/swift)
-1. [Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/swift)
-1. [Descending Order](https://www.codewars.com/kata/5467e4d82edf8bbf40000155/swift)
-1. [Disemvowel Trolls](https://www.codewars.com/kata/52fba66badcd10859f00097e/swift)
-1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/swift)
+
 
 
 ### Updated
@@ -19,6 +15,11 @@ The following kata needs manual changes to enable Swift 5. Any help is appreciat
 1. ~~[Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/swift)~~
 1. ~~[Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/swift)~~
 1. ~~[Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/swift)~~
+1. ~~[Dashatize it](https://www.codewars.com/kata/58223370aef9fc03fd000071/swift)~~
+1. ~~[Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/swift)~~
+1. ~~[Descending Order](https://www.codewars.com/kata/5467e4d82edf8bbf40000155/swift)~~
+1. ~~[Disemvowel Trolls](https://www.codewars.com/kata/52fba66badcd10859f00097e/swift)~~
+1. ~~[Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/swift)~~
 1. ~~[Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/swift)~~
 1. ~~[Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7/swift)~~
 1. ~~[Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/swift)~~
