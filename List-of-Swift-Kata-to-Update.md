@@ -23,21 +23,14 @@ The following kata needs manual changes to enable Swift 5. Any help is appreciat
 1. [First Variation on Caesar Cipher](https://www.codewars.com/kata/5508249a98b3234f420000fb/swift)
 1. [Generic numeric template formatter](https://www.codewars.com/kata/59901fb5917839fe41000029/swift)
 1. [Great Total Additions of All Possible Arrays from a List.](https://www.codewars.com/kata/568f2d5762282da21d000011/swift)
-1. ~~[Help the bookseller !](https://www.codewars.com/kata/54dc6f5a224c26032800005c/swift)~~
 1. [If you can read this...](https://www.codewars.com/kata/586538146b56991861000293/swift)
 1. [Jaden Casing Strings](https://www.codewars.com/kata/5390bac347d09b7da40006f6/swift)
 1. [Make  a Bow Tie](https://www.codewars.com/kata/5981e71322118b47e100001e/swift)
-1. [Moves in squared strings (I)](https://www.codewars.com/kata/56dbe0e313c2f63be4000b25/swift)
-1. [Moves in squared strings (II)](https://www.codewars.com/kata/56dbe7f113c2f63570000b86/swift)
-1. [Moves in squared strings (III)](https://www.codewars.com/kata/56dbeec613c2f63be4000be6/swift)
-1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/swift)
 1. [My smallest code interpreter (aka Brainf**k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/swift)
 1. [Nth Prime Number](https://www.codewars.com/kata/594f90f7a100d709060000a1/swift)
 1. [Number abbreviation](https://www.codewars.com/kata/581baf45de29fe25a30000e9/swift)
 1. [Persistent Bugger.](https://www.codewars.com/kata/55bf01e5a717a0d57e0000ec/swift)
-1. ~~[Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050/swift)~~
 1. [Playing with passphrases](https://www.codewars.com/kata/559536379512a64472000053/swift)
-1. ~~[Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/swift)~~
 1. [Run-length Encoding](https://www.codewars.com/kata/594e7c888e78718cc700020a/swift)
 1. [Second Variation on Caesar Cipher](https://www.codewars.com/kata/55084d3898b323f0aa000546/swift)
 1. [Simple Numbers Conversion](https://www.codewars.com/kata/583c0c2dc233419af0000029/swift)
@@ -49,6 +42,15 @@ The following kata needs manual changes to enable Swift 5. Any help is appreciat
 1. [up AND down](https://www.codewars.com/kata/56cac350145912e68b0006f0/swift)
 1. [Weight for weight](https://www.codewars.com/kata/55c6126177c9441a570000cc/swift)
 
+### Updated
+
+1. ~~[Help the bookseller !](https://www.codewars.com/kata/54dc6f5a224c26032800005c/swift)~~
+1. ~~[Moves in squared strings (I)](https://www.codewars.com/kata/56dbe0e313c2f63be4000b25/swift)~~
+1. ~~[Moves in squared strings (II)](https://www.codewars.com/kata/56dbe7f113c2f63570000b86/swift)~~
+1. ~~[Moves in squared strings (III)](https://www.codewars.com/kata/56dbeec613c2f63be4000be6/swift)~~
+1. ~~[Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/swift)~~
+1. ~~[Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050/swift)~~
+1. ~~[Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/swift)~~
 
 ## ~~Swift 3~~
 
