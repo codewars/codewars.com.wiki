@@ -37,7 +37,7 @@ The following kata needs manual changes to enable Swift 5. Any help is appreciat
 1. [Persistent Bugger.](https://www.codewars.com/kata/55bf01e5a717a0d57e0000ec/swift)
 1. ~~[Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050/swift)~~
 1. [Playing with passphrases](https://www.codewars.com/kata/559536379512a64472000053/swift)
-1. [Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/swift)
+1. ~~[Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/swift)~~
 1. [Run-length Encoding](https://www.codewars.com/kata/594e7c888e78718cc700020a/swift)
 1. [Second Variation on Caesar Cipher](https://www.codewars.com/kata/55084d3898b323f0aa000546/swift)
 1. [Simple Numbers Conversion](https://www.codewars.com/kata/583c0c2dc233419af0000029/swift)
