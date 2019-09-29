@@ -22,11 +22,8 @@ The following kata needs manual changes to enable Swift 5. Any help is appreciat
 1. [Persistent Bugger.](https://www.codewars.com/kata/55bf01e5a717a0d57e0000ec/swift)
 1. [Playing with passphrases](https://www.codewars.com/kata/559536379512a64472000053/swift)
 1. [Run-length Encoding](https://www.codewars.com/kata/594e7c888e78718cc700020a/swift)
-1. [Second Variation on Caesar Cipher](https://www.codewars.com/kata/55084d3898b323f0aa000546/swift)
 1. [Simple Numbers Conversion](https://www.codewars.com/kata/583c0c2dc233419af0000029/swift)
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/swift)
-1. [Strings Mix](https://www.codewars.com/kata/5629db57620258aa9d000014/swift)
-1. [Sum of integers in string](https://www.codewars.com/kata/598f76a44f613e0e0b000026/swift)
 1. [The Look and Say sequence](https://www.codewars.com/kata/5263c5d011f4233c9d000561/swift)
 1. [ToLeetSpeak](https://www.codewars.com/kata/57c1ab3949324c321600013f/swift)
 1. [up AND down](https://www.codewars.com/kata/56cac350145912e68b0006f0/swift)
@@ -49,6 +46,9 @@ The following kata needs manual changes to enable Swift 5. Any help is appreciat
 1. ~~[Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/swift)~~
 1. ~~[Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050/swift)~~
 1. ~~[Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/swift)~~
+1. ~~[Second Variation on Caesar Cipher](https://www.codewars.com/kata/55084d3898b323f0aa000546/swift)~~
+1. ~~[Strings Mix](https://www.codewars.com/kata/5629db57620258aa9d000014/swift)~~
+1. ~~[Sum of integers in string](https://www.codewars.com/kata/598f76a44f613e0e0b000026/swift)~~
 1. ~~[Weight for weight](https://www.codewars.com/kata/55c6126177c9441a570000cc/swift)~~
 
 ## ~~Swift 3~~
