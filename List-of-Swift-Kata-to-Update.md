@@ -2,15 +2,13 @@ The following kata needs manual changes to enable Swift 5. Any help is appreciat
 
 ## Swift 4
 
-1. [Air-Gapped Hacker: Sending Passwords](https://www.codewars.com/kata/5bf23f95e50d1b31000000fc/swift)
-1. [Algorithms: Interesting times in Digital Clock display](https://www.codewars.com/kata/58432307cbd22701e3000095/swift)
+1. [Air-Gapped Hacker: Sending Passwords](https://www.codewars.com/kata/5bf23f95e50d1b31000000fc/swift) (Timeouts)
 1. [Assembler interpreter (part II)](https://www.codewars.com/kata/58e61f3d8ff24f774400002c/swift)
 1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/swift)
 
-
-
 ### Updated
 
+1. ~~[Algorithms: Interesting times in Digital Clock display](https://www.codewars.com/kata/58432307cbd22701e3000095/swift)~~
 1. ~~[Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/swift)~~
 1. ~~[Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/swift)~~
 1. ~~[Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/swift)~~
