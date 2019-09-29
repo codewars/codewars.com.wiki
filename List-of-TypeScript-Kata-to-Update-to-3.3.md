@@ -21,11 +21,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/typescript)
 1. [Basic Training: Add item to an Array](https://www.codewars.com/kata/511f0fe64ae8683297000001/typescript)
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/typescript)
-1. [Calculate average ](https://www.codewars.com/kata/57a2013acf1fa5bfc4000921/typescript)
-1. [Calculate BMI](https://www.codewars.com/kata/57a429e253ba3381850000fb/typescript)
-1. [Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/typescript)
-1. [Calculate the area of a regular n sides polygon inside a circle of radius r](https://www.codewars.com/kata/5a58ca28e626c55ae000018a/typescript)
-1. [CamelCase Method](https://www.codewars.com/kata/587731fda577b3d1b0001196/typescript)
 1. [Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014/typescript)
 1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/typescript)
 1. [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c/typescript)
@@ -349,6 +344,11 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/typescript)~~
 1. ~~[Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/typescript)~~
 1. ~~[Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/typescript)~~
+1. ~~[Calculate average ](https://www.codewars.com/kata/57a2013acf1fa5bfc4000921/typescript)~~
+1. ~~[Calculate BMI](https://www.codewars.com/kata/57a429e253ba3381850000fb/typescript)~~
+1. ~~[Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/typescript)~~
+1. ~~[Calculate the area of a regular n sides polygon inside a circle of radius r](https://www.codewars.com/kata/5a58ca28e626c55ae000018a/typescript)~~
+1. ~~[CamelCase Method](https://www.codewars.com/kata/587731fda577b3d1b0001196/typescript)~~
 1. ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~~
 1. ~~[Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/typescript)~~
 1. ~~[Convert a string to an array](https://www.codewars.com/kata/57e76bc428d6fbc2d500036d/typescript)~~
