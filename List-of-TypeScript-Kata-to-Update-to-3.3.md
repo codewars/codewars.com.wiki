@@ -20,13 +20,7 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/typescript)
 1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/typescript)
 1. [Basic Training: Add item to an Array](https://www.codewars.com/kata/511f0fe64ae8683297000001/typescript)
-1. [Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/typescript)
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/typescript)
-1. [Bleatrix Trotter (The Counting Sheep)](https://www.codewars.com/kata/59245b3c794d54b06600002a/typescript)
-1. [Build a pile of Cubes](https://www.codewars.com/kata/5592e3bd57b64d00f3000047/typescript)
-1. [Build a square](https://www.codewars.com/kata/59a96d71dbe3b06c0200009c/typescript)
-1. [Bundesliga 1. Spieltag - First Match Day](https://www.codewars.com/kata/57c178e16662d0d932000120/typescript)
-1. [Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/typescript)
 1. [Calculate average ](https://www.codewars.com/kata/57a2013acf1fa5bfc4000921/typescript)
 1. [Calculate BMI](https://www.codewars.com/kata/57a429e253ba3381850000fb/typescript)
 1. [Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/typescript)
@@ -347,6 +341,12 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Beginner Series #3 Sum of Numbers](https://www.codewars.com/kata/55f2b110f61eb01779000053/typescript)~~
 1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/typescript)~~
 1. ~~[Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/typescript)~~
+1. ~~[Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/typescript)~~
+1. ~~[Bleatrix Trotter (The Counting Sheep)](https://www.codewars.com/kata/59245b3c794d54b06600002a/typescript)~~
+1. ~~[Build a pile of Cubes](https://www.codewars.com/kata/5592e3bd57b64d00f3000047/typescript)~~
+1. ~~[Build a square](https://www.codewars.com/kata/59a96d71dbe3b06c0200009c/typescript)~~
+1. ~~[Bundesliga 1. Spieltag - First Match Day](https://www.codewars.com/kata/57c178e16662d0d932000120/typescript)~~
+1. ~~[Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/typescript)~~
 1. ~~[Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/typescript)~~
 1. ~~[Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/typescript)~~
 1. ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~~
