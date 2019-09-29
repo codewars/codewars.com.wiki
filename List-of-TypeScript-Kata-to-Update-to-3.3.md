@@ -17,11 +17,6 @@ Also, consider fixing unidiomatic TypeScript like using static methods in unnece
 
 The following kata needs to be updated. Any help will be appreciated.
 
-1. [Adding values of arrays in a shifted way](https://www.codewars.com/kata/57c7231c484cf9e6ac000090/typescript)
-1. [All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/typescript)
-1. [Anchorize me! ](https://www.codewars.com/kata/5722aeda785220c84900109b/typescript)
-1. [Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/typescript)
-1. [Arguments to Binary addition](https://www.codewars.com/kata/57642a90dee2da8dd3000161/typescript)
 1. [ASCII Fighter Jet HUD](https://www.codewars.com/kata/5aba671b95e0218212000020/typescript)
 1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/typescript)
 1. [Authenticate a list of usernames](https://www.codewars.com/kata/5819ba1e73b986d4160004f7/typescript)
@@ -345,6 +340,11 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/typescript)~~
 1. ~~[AD2070: Help Lorimar troubleshoot his robots-  ultrasonic distance analysis](https://www.codewars.com/kata/57102bbfd860a3369300089c/typescript)~~
 1. ~~[AD2070:Help Lorimar troubleshoot his robots-Search and Disable](https://www.codewars.com/kata/57dc0ffed8f92982af0000f6/typescript)~~
+1. ~~[Adding values of arrays in a shifted way](https://www.codewars.com/kata/57c7231c484cf9e6ac000090/typescript)~~
+1. ~~[All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/typescript)~~
+1. ~~[Anchorize me! ](https://www.codewars.com/kata/5722aeda785220c84900109b/typescript)~~
+1. ~~[Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/typescript)~~
+1. ~~[Arguments to Binary addition](https://www.codewars.com/kata/57642a90dee2da8dd3000161/typescript)~~
 1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/typescript)~~
 1. ~~[Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/typescript)~~
 1. ~~[Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/typescript)~~
