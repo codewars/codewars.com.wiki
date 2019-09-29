@@ -17,13 +17,6 @@ Also, consider fixing unidiomatic TypeScript like using static methods in unnece
 
 The following kata needs to be updated. Any help will be appreciated.
 
-1. [A Chain adding function](https://www.codewars.com/kata/539a0e4d85e3425cb0000a88/typescript)
-1. [A Needle in the Haystack](https://www.codewars.com/kata/56676e8fabd2d1ff3000000c/typescript)
-1. [A Simple Music Decoder](https://www.codewars.com/kata/58de42bab4b74c214d0000e2/typescript)
-1. [A Simple Music Encoder](https://www.codewars.com/kata/58db9545facc51e3db00000a/typescript)
-1. [Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/typescript)
-1. [AD2070: Help Lorimar troubleshoot his robots-  ultrasonic distance analysis](https://www.codewars.com/kata/57102bbfd860a3369300089c/typescript)
-1. [AD2070:Help Lorimar troubleshoot his robots-Search and Disable](https://www.codewars.com/kata/57dc0ffed8f92982af0000f6/typescript)
 1. [Adding values of arrays in a shifted way](https://www.codewars.com/kata/57c7231c484cf9e6ac000090/typescript)
 1. [All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/typescript)
 1. [Anchorize me! ](https://www.codewars.com/kata/5722aeda785220c84900109b/typescript)
@@ -342,9 +335,16 @@ The following kata needs to be updated. Any help will be appreciated.
 ## Updated
 
 1. ~~[1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/typescript)~~
+1. ~~[A Chain adding function](https://www.codewars.com/kata/539a0e4d85e3425cb0000a88/typescript)~~
+1. ~~[A Needle in the Haystack](https://www.codewars.com/kata/56676e8fabd2d1ff3000000c/typescript)~~
+1. ~~[A Simple Music Decoder](https://www.codewars.com/kata/58de42bab4b74c214d0000e2/typescript)~~
+1. ~~[A Simple Music Encoder](https://www.codewars.com/kata/58db9545facc51e3db00000a/typescript)~~
 1. ~~[A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/typescript)~~
 1. ~~[A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/typescript)~~
 1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/typescript)~~
+1. ~~[Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/typescript)~~
+1. ~~[AD2070: Help Lorimar troubleshoot his robots-  ultrasonic distance analysis](https://www.codewars.com/kata/57102bbfd860a3369300089c/typescript)~~
+1. ~~[AD2070:Help Lorimar troubleshoot his robots-Search and Disable](https://www.codewars.com/kata/57dc0ffed8f92982af0000f6/typescript)~~
 1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/typescript)~~
 1. ~~[Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/typescript)~~
 1. ~~[Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/typescript)~~
