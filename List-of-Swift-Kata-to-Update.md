@@ -11,10 +11,6 @@ The following kata needs manual changes to enable Swift 5. Any help is appreciat
 1. [Descending Order](https://www.codewars.com/kata/5467e4d82edf8bbf40000155/swift)
 1. [Disemvowel Trolls](https://www.codewars.com/kata/52fba66badcd10859f00097e/swift)
 1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/swift)
-1. [Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/swift)
-1. [Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7/swift)
-1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/swift)
-1. [Esolang: Tick](https://www.codewars.com/kata/587edac2bdf76ea23500011a/swift)
 1. [First Variation on Caesar Cipher](https://www.codewars.com/kata/5508249a98b3234f420000fb/swift)
 1. [Generic numeric template formatter](https://www.codewars.com/kata/59901fb5917839fe41000029/swift)
 1. [Great Total Additions of All Possible Arrays from a List.](https://www.codewars.com/kata/568f2d5762282da21d000011/swift)
@@ -41,6 +37,10 @@ The following kata needs manual changes to enable Swift 5. Any help is appreciat
 1. ~~[Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/swift)~~
 1. ~~[Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/swift)~~
 1. ~~[Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/swift)~~
+1. ~~[Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/swift)~~
+1. ~~[Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7/swift)~~
+1. ~~[Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/swift)~~
+1. ~~[Esolang: Tick](https://www.codewars.com/kata/587edac2bdf76ea23500011a/swift)~~
 1. ~~[Find the smallest](https://www.codewars.com/kata/573992c724fc289553000e95/swift)~~
 1. ~~[Help the bookseller !](https://www.codewars.com/kata/54dc6f5a224c26032800005c/swift)~~
 1. ~~[Moves in squared strings (I)](https://www.codewars.com/kata/56dbe0e313c2f63be4000b25/swift)~~
