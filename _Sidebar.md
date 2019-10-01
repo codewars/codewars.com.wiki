@@ -41,3 +41,4 @@
 - [List of Julia Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Julia-Kata-to-Update)
 - [List of Swift Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Swift-Kata-to-Update)
 - [List of Scala 2.12 Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Scala-2.12-Kata-to-Update)
+- [List of Nim Kata to Update to 1.0](https://github.com/Codewars/codewars.com/wiki/List-of-Nim-Kata-to-Update-to-1.0)
