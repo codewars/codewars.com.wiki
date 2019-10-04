@@ -106,9 +106,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f/typescript)
 1. [Gap in Primes](https://www.codewars.com/kata/561e9c843a2ef5a40c0000a4/typescript)
 1. [Gematria for all](https://www.codewars.com/kata/573c91c5eaffa3bd350000b0/typescript)
-1. [Genetic Algorithm Series - #1 Generate](https://www.codewars.com/kata/567d609f1c16d7369c000008/typescript)
-1. [Genetic Algorithm Series - #2 Mutation](https://www.codewars.com/kata/567b39b27d0a4606a5000057/typescript)
-1. [Genetic Algorithm Series - #3 Crossover](https://www.codewars.com/kata/567d71b93f8a50f461000019/typescript)
 1. [Get the mean of an array](https://www.codewars.com/kata/563e320cee5dddcf77000158/typescript)
 1. [Get the Middle Character](https://www.codewars.com/kata/56747fd5cb988479af000028/typescript)
 1. [Getting along with Integer Partitions](https://www.codewars.com/kata/55cf3b567fc0e02b0b00000b/typescript)
@@ -368,6 +365,9 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Find the unique number](https://www.codewars.com/kata/585d7d5adb20cf33cb000235/typescript)~~
 1. ~~[Find the unique string](https://www.codewars.com/kata/585d8c8a28bc7403ea0000c3/typescript)~~
 1. ~~[Find unique in array by properties keys in another array](https://www.codewars.com/kata/58cc0705bd22e324b3000028/typescript)~~
+1. ~~[Genetic Algorithm Series - #1 Generate](https://www.codewars.com/kata/567d609f1c16d7369c000008/typescript)~~
+1. ~~[Genetic Algorithm Series - #2 Mutation](https://www.codewars.com/kata/567b39b27d0a4606a5000057/typescript)~~
+1. ~~[Genetic Algorithm Series - #3 Crossover](https://www.codewars.com/kata/567d71b93f8a50f461000019/typescript)~~
 1. ~~[Learning TypeScript. Advanced Types. Intersection Types](https://www.codewars.com/kata/5916c87540ef95d8e1000007/typescript)~~
 1. ~~[Learning TypeScript. Advanced Types. Union Types](https://www.codewars.com/kata/59182a2f40ef95046400003c/typescript)~~
 1. ~~[Learning TypeScript. Basic Types](https://www.codewars.com/kata/5914c6ee51f1d39b5600001c/typescript)~~
