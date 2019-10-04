@@ -11,7 +11,9 @@ For most errors, solutions shouldn't be invalidated if it's written properly.
 
 If a kata uses preloaded code, it needs to be imported explicitly (`import { foo } from "./setup"`) to enable `3.3`. This might invalidate solutions depending on the usage.
 
-Also, consider fixing unidiomatic TypeScript like using static methods in unnecessary class instead of simple function.
+Also, consider fixing unidiomatic TypeScript:
+- Using static methods in unnecessary class instead of simple function.
+- Extending prototypes of builtins
 
 ## List of Kata
 
