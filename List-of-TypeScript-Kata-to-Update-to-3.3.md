@@ -17,8 +17,6 @@ Also, consider fixing unidiomatic TypeScript like using static methods in unnece
 
 The following kata needs to be updated. Any help will be appreciated.
 
-1. [ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/typescript)
-1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/typescript)
 1. [Basic Training: Add item to an Array](https://www.codewars.com/kata/511f0fe64ae8683297000001/typescript)
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/typescript)
 1. [Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014/typescript)
@@ -326,6 +324,8 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Authenticate a list of usernames](https://www.codewars.com/kata/5819ba1e73b986d4160004f7/typescript)~~
 1. ~~[Average Scores](https://www.codewars.com/kata/57b68bc7b69bfc8209000307/typescript)~~
 1. ~~[Averages of numbers](https://www.codewars.com/kata/57d2807295497e652b000139/typescript)~~
+1. ~~[ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/typescript)~~
+1. ~~[Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/typescript)~~
 1. ~~[Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/typescript)~~
 1. ~~[Basic Mathematical Operations](https://www.codewars.com/kata/57356c55867b9b7a60000bd7/typescript)~~
 1. ~~[Basic subclasses - Adam and Eve](https://www.codewars.com/kata/547274e24481cfc469000416/typescript)~~
