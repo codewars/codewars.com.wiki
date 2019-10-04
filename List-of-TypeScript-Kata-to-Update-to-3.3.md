@@ -35,9 +35,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/typescript)
 1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/typescript)
 1. [Compare Strings by Sum of Chars](https://www.codewars.com/kata/576bb3c4b1abc497ec000065/typescript)
-1. [Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/typescript)
-1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/typescript)
-1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/typescript)
 1. [Coordinates Validator](https://www.codewars.com/kata/5269452810342858ec000951/typescript)
 1. [Correct the time-string](https://www.codewars.com/kata/57873ab5e55533a2890000c7/typescript)
 1. [Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044/typescript)
@@ -58,9 +55,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [DevOps New Kids On The Block VS Homie The  Clown](https://www.codewars.com/kata/58b497914c5d0af407000049/typescript)
 1. [Digital cypher](https://www.codewars.com/kata/592e830e043b99888600002d/typescript)
 1. [Digital cypher vol 2](https://www.codewars.com/kata/592edfda5be407b9640000b2/typescript)
-1. [Diophantine Equation](https://www.codewars.com/kata/554f76dca89983cc400000bb/typescript)
-1. [Directions Reduction](https://www.codewars.com/kata/550f22f4d758534c1100025a/typescript)
-1. [Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/typescript)
 1. [Disemvowel Trolls](https://www.codewars.com/kata/52fba66badcd10859f00097e/typescript)
 1. [DNA to RNA Conversion](https://www.codewars.com/kata/5556282156230d0e5e000089/typescript)
 1. [Do I get a bonus?](https://www.codewars.com/kata/56f6ad906b88de513f000d96/typescript)
@@ -68,7 +62,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Domino Reaction](https://www.codewars.com/kata/584cfac5bd160694640000ae/typescript)
 1. [Don't give me five!](https://www.codewars.com/kata/5813d19765d81c592200001a/typescript)
 1. [Driving Licence](https://www.codewars.com/kata/586a1af1c66d18ad81000134/typescript)
-1. [Drying Potatoes](https://www.codewars.com/kata/58ce8725c835848ad6000007/typescript)
 1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/typescript)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/typescript)
 1. [Equalize the array!](https://www.codewars.com/kata/580a1a4af195dbc9ed00006c/typescript)
@@ -344,12 +337,19 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Calculate the area of a regular n sides polygon inside a circle of radius r](https://www.codewars.com/kata/5a58ca28e626c55ae000018a/typescript)~~
 1. ~~[CamelCase Method](https://www.codewars.com/kata/587731fda577b3d1b0001196/typescript)~~
 1. ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~~
+1. ~~[Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/typescript)~~
+1. ~~[Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/typescript)~~
+1. ~~[Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/typescript)~~
 1. ~~[Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/typescript)~~
 1. ~~[Convert a string to an array](https://www.codewars.com/kata/57e76bc428d6fbc2d500036d/typescript)~~
 1. ~~[Convert boolean values to strings 'Yes' or 'No'.](https://www.codewars.com/kata/53369039d7ab3ac506000467/typescript)~~
 1. ~~[Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/typescript)~~
 1. ~~[Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/typescript)~~
+1. ~~[Diophantine Equation](https://www.codewars.com/kata/554f76dca89983cc400000bb/typescript)~~
+1. ~~[Directions Reduction](https://www.codewars.com/kata/550f22f4d758534c1100025a/typescript)~~
+1. ~~[Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/typescript)~~
 1. ~~[Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/typescript)~~
+1. ~~[Drying Potatoes](https://www.codewars.com/kata/58ce8725c835848ad6000007/typescript)~~
 1. ~~[Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/typescript)~~
 1. ~~[Easy Line](https://www.codewars.com/kata/56e7d40129035aed6c000632/typescript)~~
 1. ~~[Easy wallpaper](https://www.codewars.com/kata/567501aec64b81e252000003/typescript)~~
