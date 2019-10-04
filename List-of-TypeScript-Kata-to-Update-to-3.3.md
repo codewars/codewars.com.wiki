@@ -71,9 +71,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Drying Potatoes](https://www.codewars.com/kata/58ce8725c835848ad6000007/typescript)
 1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/typescript)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/typescript)
-1. [Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/typescript)
-1. [Easy Line](https://www.codewars.com/kata/56e7d40129035aed6c000632/typescript)
-1. [Easy wallpaper](https://www.codewars.com/kata/567501aec64b81e252000003/typescript)
 1. [Equalize the array!](https://www.codewars.com/kata/580a1a4af195dbc9ed00006c/typescript)
 1. [Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/typescript)
 1. [Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7/typescript)
@@ -162,8 +159,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Molecule to atoms](https://www.codewars.com/kata/52f831fa9d332c6591000511/typescript)
 1. [Most digits](https://www.codewars.com/kata/58daa7617332e59593000006/typescript)
 1. [Multiples of 3 or 5](https://www.codewars.com/kata/514b92a657cdc65150000006/typescript)
-1. [Multiply](https://www.codewars.com/kata/50654ddff44f800200000004/typescript)
-1. [Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/typescript)
 1. [Mutual Recursion](https://www.codewars.com/kata/53a1eac7e0afd3ad3300008b/typescript)
 1. [My smallest code interpreter (aka Brainf**k)](https://www.codewars.com/kata/526156943dfe7ce06200063e/typescript)
 1. [New £5 notes collectors!](https://www.codewars.com/kata/58029cc9af749f80e3001e34/typescript)
@@ -309,42 +304,42 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/typescript)~~
 1. ~~[A Chain adding function](https://www.codewars.com/kata/539a0e4d85e3425cb0000a88/typescript)~~
 1. ~~[A Needle in the Haystack](https://www.codewars.com/kata/56676e8fabd2d1ff3000000c/typescript)~~
+1. ~~[A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/typescript)~~
+1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/typescript)~~
 1. ~~[A Simple Music Decoder](https://www.codewars.com/kata/58de42bab4b74c214d0000e2/typescript)~~
 1. ~~[A Simple Music Encoder](https://www.codewars.com/kata/58db9545facc51e3db00000a/typescript)~~
 1. ~~[A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/typescript)~~
-1. ~~[A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/typescript)~~
-1. ~~[A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/typescript)~~
-1. ~~[Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/typescript)~~
 1. ~~[AD2070: Help Lorimar troubleshoot his robots-  ultrasonic distance analysis](https://www.codewars.com/kata/57102bbfd860a3369300089c/typescript)~~
 1. ~~[AD2070:Help Lorimar troubleshoot his robots-Search and Disable](https://www.codewars.com/kata/57dc0ffed8f92982af0000f6/typescript)~~
+1. ~~[ASCII Fighter Jet HUD](https://www.codewars.com/kata/5aba671b95e0218212000020/typescript)~~
+1. ~~[ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/typescript)~~
+1. ~~[Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/typescript)~~
 1. ~~[Adding values of arrays in a shifted way](https://www.codewars.com/kata/57c7231c484cf9e6ac000090/typescript)~~
 1. ~~[All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/typescript)~~
 1. ~~[Anchorize me! ](https://www.codewars.com/kata/5722aeda785220c84900109b/typescript)~~
 1. ~~[Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/typescript)~~
 1. ~~[Arguments to Binary addition](https://www.codewars.com/kata/57642a90dee2da8dd3000161/typescript)~~
-1. ~~[ASCII Fighter Jet HUD](https://www.codewars.com/kata/5aba671b95e0218212000020/typescript)~~
 1. ~~[Authenticate a list of usernames](https://www.codewars.com/kata/5819ba1e73b986d4160004f7/typescript)~~
 1. ~~[Average Scores](https://www.codewars.com/kata/57b68bc7b69bfc8209000307/typescript)~~
 1. ~~[Averages of numbers](https://www.codewars.com/kata/57d2807295497e652b000139/typescript)~~
-1. ~~[ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/typescript)~~
-1. ~~[Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/typescript)~~
-1. ~~[Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/typescript)~~
-1. ~~[Basic Mathematical Operations](https://www.codewars.com/kata/57356c55867b9b7a60000bd7/typescript)~~
-1. ~~[Basic subclasses - Adam and Eve](https://www.codewars.com/kata/547274e24481cfc469000416/typescript)~~
 1. ~~[BASIC: Making Six Toast.](https://www.codewars.com/kata/5834fec22fb0ba7d080000e8/typescript)~~
-1. ~~[Beginner Series #3 Sum of Numbers](https://www.codewars.com/kata/55f2b110f61eb01779000053/typescript)~~
+1. ~~[Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/typescript)~~
 1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/typescript)~~
 1. ~~[Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/typescript)~~
+1. ~~[Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/typescript)~~
+1. ~~[Basic Mathematical Operations](https://www.codewars.com/kata/57356c55867b9b7a60000bd7/typescript)~~
+1. ~~[Basic subclasses - Adam and Eve](https://www.codewars.com/kata/547274e24481cfc469000416/typescript)~~
+1. ~~[Beginner Series #3 Sum of Numbers](https://www.codewars.com/kata/55f2b110f61eb01779000053/typescript)~~
 1. ~~[Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/typescript)~~
 1. ~~[Bleatrix Trotter (The Counting Sheep)](https://www.codewars.com/kata/59245b3c794d54b06600002a/typescript)~~
+1. ~~[Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/typescript)~~
+1. ~~[Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/typescript)~~
 1. ~~[Build a pile of Cubes](https://www.codewars.com/kata/5592e3bd57b64d00f3000047/typescript)~~
 1. ~~[Build a square](https://www.codewars.com/kata/59a96d71dbe3b06c0200009c/typescript)~~
 1. ~~[Bundesliga 1. Spieltag - First Match Day](https://www.codewars.com/kata/57c178e16662d0d932000120/typescript)~~
 1. ~~[Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/typescript)~~
-1. ~~[Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/typescript)~~
-1. ~~[Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/typescript)~~
-1. ~~[Calculate average ](https://www.codewars.com/kata/57a2013acf1fa5bfc4000921/typescript)~~
 1. ~~[Calculate BMI](https://www.codewars.com/kata/57a429e253ba3381850000fb/typescript)~~
+1. ~~[Calculate average ](https://www.codewars.com/kata/57a2013acf1fa5bfc4000921/typescript)~~
 1. ~~[Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/typescript)~~
 1. ~~[Calculate the area of a regular n sides polygon inside a circle of radius r](https://www.codewars.com/kata/5a58ca28e626c55ae000018a/typescript)~~
 1. ~~[CamelCase Method](https://www.codewars.com/kata/587731fda577b3d1b0001196/typescript)~~
@@ -355,15 +350,18 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/typescript)~~
 1. ~~[Deodorant Evaporator](https://www.codewars.com/kata/5506b230a11c0aeab3000c1f/typescript)~~
 1. ~~[Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/typescript)~~
+1. ~~[Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/typescript)~~
+1. ~~[Easy Line](https://www.codewars.com/kata/56e7d40129035aed6c000632/typescript)~~
+1. ~~[Easy wallpaper](https://www.codewars.com/kata/567501aec64b81e252000003/typescript)~~
 1. ~~[Exclamation marks series #1: Remove a exclamation mark from the end of string](https://www.codewars.com/kata/57fae964d80daa229d000126/typescript)~~
 1. ~~[Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string](https://www.codewars.com/kata/57faf12b21c84b5ba30001b0/typescript)~~
-1. ~~[Find duplicates in array by properties keys in another array](https://www.codewars.com/kata/58cc070abd22e324b300002a/typescript)~~
 1. ~~[Find Maximum and Minimum Values of a List](https://www.codewars.com/kata/577a98a6ae28071780000989/typescript)~~
+1. ~~[Find duplicates in array by properties keys in another array](https://www.codewars.com/kata/58cc070abd22e324b300002a/typescript)~~
 1. ~~[Find the missing letter](https://www.codewars.com/kata/5839edaa6754d6fec10000a2/typescript)~~
 1. ~~[Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/typescript)~~
 1. ~~[Find the position!](https://www.codewars.com/kata/5808e2006b65bff35500008f/typescript)~~
-1. ~~[Find the smallest](https://www.codewars.com/kata/573992c724fc289553000e95/typescript)~~
 1. ~~[Find the smallest integer in the array](https://www.codewars.com/kata/55a2d7ebe362935a210000b2/typescript)~~
+1. ~~[Find the smallest](https://www.codewars.com/kata/573992c724fc289553000e95/typescript)~~
 1. ~~[Find the unique number](https://www.codewars.com/kata/585d7d5adb20cf33cb000235/typescript)~~
 1. ~~[Find the unique string](https://www.codewars.com/kata/585d8c8a28bc7403ea0000c3/typescript)~~
 1. ~~[Find unique in array by properties keys in another array](https://www.codewars.com/kata/58cc0705bd22e324b3000028/typescript)~~
@@ -372,8 +370,8 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Genetic Algorithm Series - #3 Crossover](https://www.codewars.com/kata/567d71b93f8a50f461000019/typescript)~~
 1. ~~[Learning TypeScript. Advanced Types. Intersection Types](https://www.codewars.com/kata/5916c87540ef95d8e1000007/typescript)~~
 1. ~~[Learning TypeScript. Advanced Types. Union Types](https://www.codewars.com/kata/59182a2f40ef95046400003c/typescript)~~
-1. ~~[Learning TypeScript. Basic Types](https://www.codewars.com/kata/5914c6ee51f1d39b5600001c/typescript)~~
 1. ~~[Learning TypeScript. Basic Types. Type Assertions](https://www.codewars.com/kata/5916b952e76dc9cbcb000066/typescript)~~
+1. ~~[Learning TypeScript. Basic Types](https://www.codewars.com/kata/5914c6ee51f1d39b5600001c/typescript)~~
 1. ~~[Learning TypeScript. Classes & Interfaces.  Setters](https://www.codewars.com/kata/590b85b745eaa415e10000b1/typescript)~~
 1. ~~[Learning TypeScript. Classes & Interfaces. Abstract classes](https://www.codewars.com/kata/590cb67bc69e3a31d0000042/typescript)~~
 1. ~~[Learning TypeScript. Classes & Interfaces. Implement interface methods](https://www.codewars.com/kata/591305520c6f9f5c93000052/typescript)~~
@@ -384,6 +382,8 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Moves in squared strings (II)](https://www.codewars.com/kata/56dbe7f113c2f63570000b86/typescript)~~
 1. ~~[Moves in squared strings (III)](https://www.codewars.com/kata/56dbeec613c2f63be4000be6/typescript)~~
 1. ~~[Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/typescript)~~
+1. ~~[Multiply](https://www.codewars.com/kata/50654ddff44f800200000004/typescript)~~
+1. ~~[Mumbling](https://www.codewars.com/kata/5667e8f4e3f572a8f2000039/typescript)~~
 1. ~~[Opposite number](https://www.codewars.com/kata/56dec885c54a926dcd001095/typescript)~~
 1. ~~[Regex validate PIN code](https://www.codewars.com/kata/55f8a9c06c018a0d6e000132/typescript)~~
 1. ~~[Simple Encryption #2 - Index-Difference](https://www.codewars.com/kata/5782b5ad202c0ef42f0012cb/typescript)~~
