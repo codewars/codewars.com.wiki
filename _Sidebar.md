@@ -36,6 +36,7 @@
 - [List of kata that are candidates to retirement](https://github.com/Codewars/codewars.com/wiki/List-of-kata-that-are-candidates-to-retirement)
 - [List of Kata Affected by Runner Update](https://github.com/Codewars/codewars.com/wiki/List-of-Affected-Kata)
 - [List of C Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-C-Kata-to-Update)
+- [List of C# Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-C-Sharp-Kata-to-Update)
 - [List of Haskell Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Haskell-Kata-to-Update)
 - [List of TypeScript Kata to Update to 3.3](https://github.com/Codewars/codewars.com/wiki/List-of-TypeScript-Kata-to-Update-to-3.3)
 - [List of Julia Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Julia-Kata-to-Update)
