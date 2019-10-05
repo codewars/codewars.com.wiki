@@ -19,15 +19,7 @@ Also, consider fixing unidiomatic TypeScript:
 
 The following kata needs to be updated. Any help will be appreciated.
 
-1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/typescript)
-1. [Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014/typescript)
-1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/typescript)
-1. [Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c/typescript)
-1. [Catching Car Mileage Numbers](https://www.codewars.com/kata/52c4dd683bfd3b434c000292/typescript)
-1. [Century From Year](https://www.codewars.com/kata/5a3fe3dde1ce0e8ed6000097/typescript)
-1. [Ch4113ng3](https://www.codewars.com/kata/59e9f404fc3c49ab24000112/typescript)
 1. [Check and Mate?](https://www.codewars.com/kata/52fcc820f7214727bc0004b7/typescript)
-1. [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119/typescript)
 1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/typescript)
 1. [Collatz Conjecture Length](https://www.codewars.com/kata/54fb963d3fe32351f2000102/typescript)
 1. [Collision Detection](https://www.codewars.com/kata/599da159a30addffd00000af/typescript)
@@ -315,15 +307,16 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Average Scores](https://www.codewars.com/kata/57b68bc7b69bfc8209000307/typescript)~~
 1. ~~[Averages of numbers](https://www.codewars.com/kata/57d2807295497e652b000139/typescript)~~
 1. ~~[BASIC: Making Six Toast.](https://www.codewars.com/kata/5834fec22fb0ba7d080000e8/typescript)~~
-1. ~~[Basic Training: Add item to an Array](https://www.codewars.com/kata/511f0fe64ae8683297000001/typescript)~~
 1. ~~[Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/typescript)~~
 1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/typescript)~~
 1. ~~[Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/typescript)~~
 1. ~~[Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/typescript)~~
 1. ~~[Basic Mathematical Operations](https://www.codewars.com/kata/57356c55867b9b7a60000bd7/typescript)~~
+1. ~~[Basic Training: Add item to an Array](https://www.codewars.com/kata/511f0fe64ae8683297000001/typescript)~~
 1. ~~[Basic subclasses - Adam and Eve](https://www.codewars.com/kata/547274e24481cfc469000416/typescript)~~
 1. ~~[Beginner Series #3 Sum of Numbers](https://www.codewars.com/kata/55f2b110f61eb01779000053/typescript)~~
 1. ~~[Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/typescript)~~
+1. ~~[Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/typescript)~~
 1. ~~[Bleatrix Trotter (The Counting Sheep)](https://www.codewars.com/kata/59245b3c794d54b06600002a/typescript)~~
 1. ~~[Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/typescript)~~
 1. ~~[Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/typescript)~~
@@ -336,6 +329,13 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Calculate mean and concatenate string](https://www.codewars.com/kata/56f7493f5d7c12d1690000b6/typescript)~~
 1. ~~[Calculate the area of a regular n sides polygon inside a circle of radius r](https://www.codewars.com/kata/5a58ca28e626c55ae000018a/typescript)~~
 1. ~~[CamelCase Method](https://www.codewars.com/kata/587731fda577b3d1b0001196/typescript)~~
+1. ~~[Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014/typescript)~~
+1. ~~[Cartesian neighbors distance](https://www.codewars.com/kata/59cd39a7a25c8c117d00020c/typescript)~~
+1. ~~[Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/typescript)~~
+1. ~~[Catching Car Mileage Numbers](https://www.codewars.com/kata/52c4dd683bfd3b434c000292/typescript)~~
+1. ~~[Century From Year](https://www.codewars.com/kata/5a3fe3dde1ce0e8ed6000097/typescript)~~
+1. ~~[Ch4113ng3](https://www.codewars.com/kata/59e9f404fc3c49ab24000112/typescript)~~
+1. ~~[Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119/typescript)~~
 1. ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~~
 1. ~~[Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/typescript)~~
 1. ~~[Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/typescript)~~
