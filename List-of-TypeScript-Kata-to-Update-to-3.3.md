@@ -9,7 +9,7 @@ After running a script to automatically update existing kata, we found that most
 To enable `3.3`, the errors need to be fixed by editing kata. See [Privileges](https://github.com/Codewars/codewars.com/wiki/Privileges) for what you need to be able to edit kata.
 For most errors, solutions shouldn't be invalidated if it's written properly.
 
-If a kata uses preloaded code, it needs to be imported explicitly (`import { foo } from "./setup"`) to enable `3.3`. This might invalidate solutions depending on the usage.
+If a kata uses preloaded code, it needs to be imported explicitly (`import { foo } from "./preloaded"`) to enable `3.3`. This might invalidate solutions depending on the usage.
 
 Also, consider fixing unidiomatic TypeScript:
 - Using static methods in unnecessary class instead of simple function.
@@ -19,7 +19,6 @@ Also, consider fixing unidiomatic TypeScript:
 
 The following kata needs to be updated. Any help will be appreciated.
 
-1. [Basic Training: Add item to an Array](https://www.codewars.com/kata/511f0fe64ae8683297000001/typescript)
 1. [Binary Genetic Algorithms](https://www.codewars.com/kata/526f35b9c103314662000007/typescript)
 1. [Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014/typescript)
 1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/typescript)
@@ -316,6 +315,7 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Average Scores](https://www.codewars.com/kata/57b68bc7b69bfc8209000307/typescript)~~
 1. ~~[Averages of numbers](https://www.codewars.com/kata/57d2807295497e652b000139/typescript)~~
 1. ~~[BASIC: Making Six Toast.](https://www.codewars.com/kata/5834fec22fb0ba7d080000e8/typescript)~~
+1. ~~[Basic Training: Add item to an Array](https://www.codewars.com/kata/511f0fe64ae8683297000001/typescript)~~
 1. ~~[Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/typescript)~~
 1. ~~[Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/typescript)~~
 1. ~~[Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/typescript)~~
