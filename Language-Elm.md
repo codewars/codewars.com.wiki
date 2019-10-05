@@ -64,6 +64,13 @@ suite =
 ### Packages
 
 - `elm/core`
+- `elm-community/array-extra`
+- `elm-community/basics-extra`
+- `elm-community/dict-extra`
+- `elm-community/list-extra`
+- `elm-community/maybe-extra`
+- `elm-community/random-extra`
+- `elm-community/string-extra`
 - `elm-explorations/test`
 
 ### Services
