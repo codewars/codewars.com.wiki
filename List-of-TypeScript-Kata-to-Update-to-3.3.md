@@ -20,12 +20,6 @@ Also, consider fixing unidiomatic TypeScript:
 The following kata needs to be updated. Any help will be appreciated.
 
 1. [Check and Mate?](https://www.codewars.com/kata/52fcc820f7214727bc0004b7/typescript)
-1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/typescript)
-1. [Collatz Conjecture Length](https://www.codewars.com/kata/54fb963d3fe32351f2000102/typescript)
-1. [Collision Detection](https://www.codewars.com/kata/599da159a30addffd00000af/typescript)
-1. [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/typescript)
-1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/typescript)
-1. [Compare Strings by Sum of Chars](https://www.codewars.com/kata/576bb3c4b1abc497ec000065/typescript)
 1. [Coordinates Validator](https://www.codewars.com/kata/5269452810342858ec000951/typescript)
 1. [Correct the time-string](https://www.codewars.com/kata/57873ab5e55533a2890000c7/typescript)
 1. [Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044/typescript)
@@ -336,6 +330,12 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Century From Year](https://www.codewars.com/kata/5a3fe3dde1ce0e8ed6000097/typescript)~~
 1. ~~[Ch4113ng3](https://www.codewars.com/kata/59e9f404fc3c49ab24000112/typescript)~~
 1. ~~[Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119/typescript)~~
+1. ~~[Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/typescript)~~
+1. ~~[Collatz Conjecture Length](https://www.codewars.com/kata/54fb963d3fe32351f2000102/typescript)~~
+1. ~~[Collision Detection](https://www.codewars.com/kata/599da159a30addffd00000af/typescript)~~
+1. ~~[Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/typescript)~~
+1. ~~[Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/typescript)~~
+1. ~~[Compare Strings by Sum of Chars](https://www.codewars.com/kata/576bb3c4b1abc497ec000065/typescript)~~
 1. ~~[Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/typescript)~~
 1. ~~[Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/typescript)~~
 1. ~~[Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/typescript)~~
