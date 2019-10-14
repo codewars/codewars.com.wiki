@@ -15,8 +15,8 @@
 
 #### 2.13
 
-- `cats-core` `2.0.0-RC1`
-- `cats-effect` `2.0.0-RC1`
+- `cats-core` `2.0.0`
+- `cats-effect` `2.0.0`
 
 ### Services
 
