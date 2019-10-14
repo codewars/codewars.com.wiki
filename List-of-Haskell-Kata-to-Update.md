@@ -43,7 +43,7 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [`
 
 ### List of Kata
 
-We have the following 1025 kata with default version set to GHC 7.10. Any help updating them will be appreciated.
+We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
 1. [ Calculate Fibonacci  return count of digit occurrences](https://www.codewars.com/kata/5779f894ec8832493f00002d/haskell)
 1. [(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell)
@@ -797,11 +797,6 @@ We have the following 1025 kata with default version set to GHC 7.10. Any help u
 1. [The Student and the Fizzled Calculator (Check whether a product is smaller than a certain number)](https://www.codewars.com/kata/551d9695bf4e5283c70005b9/haskell)
 1. [The Tale of Two Zeros](https://www.codewars.com/kata/563c39f92f7bed9572000011/haskell)
 1. [They say that only the name is long enough to attract attention. They also said that only a simple Kata will have someone to solve it. This is a sadly story #1: Are they opposite?](https://www.codewars.com/kata/574b1916a3ebd6e4fa0012e7/haskell)
-1. [Thinkful - List and Loop Drills: Lists of lists](https://www.codewars.com/kata/586e1d458cb711f0a800033b/haskell)
-1. [Thinkful - List Drills: Longest word](https://www.codewars.com/kata/58670300f04e7449290000e5/haskell)
-1. [Thinkful - Number Drills: Rømer temperature](https://www.codewars.com/kata/5862eeeae20244d5eb000005/haskell)
-1. [Thinkful - String Drills: Areacode extractor](https://www.codewars.com/kata/585a36b445376cbc22000072/haskell)
-1. [Thinkful - String Drills: Repeater](https://www.codewars.com/kata/585a1a227cb58d8d740001c3/haskell)
 1. [Thinking & Testing : Incomplete string](https://www.codewars.com/kata/56d9292cc11bcc3629000533/haskell)
 1. [Thinking & Testing : Something capitalized](https://www.codewars.com/kata/56d93f249c844788bc000002/haskell)
 1. [Thinking & Testing : True or False](https://www.codewars.com/kata/56d931ecc443d475d5000003/haskell)
@@ -1092,3 +1087,8 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. ~~[ASCII85 Encoding & Decoding](https://www.codewars.com/kata/5277dc3ff4bfbd9a36000c1c/haskell)~~
 1. ~~[Auto program generation](https://www.codewars.com/kata/5840bf7d6312ce9a2000017f/haskell)~~
 1. ~~[Roman Numerals Decoder](https://www.codewars.com/kata/51b6249c4612257ac0000005/haskell)~~
+1. ~~[Thinkful - List and Loop Drills: Lists of lists](https://www.codewars.com/kata/586e1d458cb711f0a800033b/haskell)~~
+1. ~~[Thinkful - List Drills: Longest word](https://www.codewars.com/kata/58670300f04e7449290000e5/haskell)~~
+1. ~~[Thinkful - Number Drills: Rømer temperature](https://www.codewars.com/kata/5862eeeae20244d5eb000005/haskell)~~
+1. ~~[Thinkful - String Drills: Areacode extractor](https://www.codewars.com/kata/585a36b445376cbc22000072/haskell)~~
+1. ~~[Thinkful - String Drills: Repeater](https://www.codewars.com/kata/585a1a227cb58d8d740001c3/haskell)~~
