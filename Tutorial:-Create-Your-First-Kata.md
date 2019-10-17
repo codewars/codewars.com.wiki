@@ -109,9 +109,9 @@ Good qualities in puzzle katas include:
 - Actually being a puzzle (i.e don't give big, big hints right away)
 - Well-designed and coherent puzzles
 - Subtle but adequately planted hints
-- Puzzle elements that is not finicky - if a user gets the puzzle, he should not need to do lots of fumbling and trial-and-error to get them to work
+- Puzzle elements that are not finicky - if a user gets the puzzle, he should not need to do lots of fumbling and trial-and-error to get them to work
 
-Needless to say, it requires lots of ingenuity to pull of a puzzle kata. It's not for the faint of heart - it's very easy to make a puzzle kata that is a "guess the author's intent" kata, or a "trivial puzzle" kata. They're not very interesting.
+Needless to say, it requires lots of ingenuity to pull off a puzzle kata. It's not for the faint of heart - it's very easy to make a puzzle kata that is a "guess the author's intent" kata, or a "trivial puzzle" kata. They're not very interesting.
 
 ### Challenges
 Challenges katas are very, very tough problems intended to give a challenge to even the veterans, which are, by their nature, difficult to be challenged (otherwise they wouldn't be "veterans"), so one has to go really far to impress them.
