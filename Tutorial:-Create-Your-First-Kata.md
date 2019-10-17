@@ -128,7 +128,7 @@ Things that you should avoid in challenge katas:
 - Total lack of mercy. If you require everyone to write the fastest micro-optimized solution, then only the fastest micro-optimized solution will pass. There should at least be *some* leeway so people don't have to, again, juggle 10 things at once and get annoyed
 - Difficulty by obscurity. Inflating challenges with "guessing the intent" is never a good practice. See also: the point in "Puzzle kata" above
 
-Remember, after all the best challenging puzzles are not about puzzles, they're about *experiences*. When you can craft puzzles that makes people experience and remember the process of figuring it out, you'll have truly become the master. This is what people mean when they say "when I finally solved this I felt very satisfying".
+Remember, after all the best challenging puzzles are not about puzzles, they're about *experiences*. When you can craft puzzles that makes people experience and remember the process of figuring it out, you'll have truly become the master. This is what people mean when they say "when I finally solved this I felt very satisfied".
 
 ### Projects
 
@@ -175,9 +175,9 @@ This often happens for unbalanced katas - while they're asking for doing one thi
 If you find that your kata is too long, mostly from these symptoms:
 - your kata has a very long description
 - a typical solution is very long and yet none of them is hard, the only difficulty is from the tediousness
-- your kata requires doing many things together
+- your kata requires doing many things together,
 
-, you might want to break up your kata in separate parts if appropriate.
+you might want to break up your kata in separate parts if appropriate.
 
 Quoting power user @JohanWiltink's comment on one of the beta katas:
 
@@ -194,13 +194,13 @@ The key thing about tests is that a test should perform two things:
 1. Accept all conforming solutions
 2. Reject all non-conforming solutions
 
-Some people might think that only point 1 is necessary, which is obviously untrue: test that accepts **everything** is pointless. Good tests will let the correct solutions, *and only* the correct solutions, to pass.
+Some people might think that only point 1 is necessary, which is obviously untrue: test that accepts **everything** is pointless. Good tests will let the correct solutions -- *and only* the correct solutions -- pass.
 
-For normal katas, a good set of tests should cover all these aspects:
+For normal katas, a good set of tests should cover all of these aspects:
 - Test basic functionality
 - Has full coverage (if that's impossible, at least have decent coverage)
-- Covers edge cases thoroughly
-- Randomized tests to probe user solution with random samples (and so that pattern-matching against the tests are impossible)
+- Cover edge cases thoroughly
+- Randomized tests to probe user solution with random samples (and so that pattern-matching against the tests is impossible)
 - Stress/performance/code characteristic tests if needed
 
 The first three should be put into fixed tests. The fourth item should be put into random tests. Ideally the last item would be in isolation, or covered by random tests. The last item is optional.
