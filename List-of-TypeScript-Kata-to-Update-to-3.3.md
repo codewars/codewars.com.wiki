@@ -51,10 +51,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/typescript)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/typescript)
 1. [Equalize the array!](https://www.codewars.com/kata/580a1a4af195dbc9ed00006c/typescript)
-1. [Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/typescript)
-1. [Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7/typescript)
-1. [Esolang Interpreters #3 - Custom Paintf**k Interpreter](https://www.codewars.com/kata/5868a68ba44cfc763e00008d/typescript)
-1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/typescript)
 1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/typescript)
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/typescript)
 1. [Even numbers in an array](https://www.codewars.com/kata/5a431c0de1ce0ec33a00000c/typescript)
@@ -344,6 +340,10 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/typescript)~~
 1. ~~[Easy Line](https://www.codewars.com/kata/56e7d40129035aed6c000632/typescript)~~
 1. ~~[Easy wallpaper](https://www.codewars.com/kata/567501aec64b81e252000003/typescript)~~
+1. ~~[Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/typescript)~~
+1. ~~[Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7/typescript)~~
+1. ~~[Esolang Interpreters #3 - Custom Paintf\*\*k Interpreter](https://www.codewars.com/kata/5868a68ba44cfc763e00008d/typescript)~~
+1. ~~[Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/typescript)~~
 1. ~~[Exclamation marks series #1: Remove a exclamation mark from the end of string](https://www.codewars.com/kata/57fae964d80daa229d000126/typescript)~~
 1. ~~[Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string](https://www.codewars.com/kata/57faf12b21c84b5ba30001b0/typescript)~~
 1. ~~[Find Maximum and Minimum Values of a List](https://www.codewars.com/kata/577a98a6ae28071780000989/typescript)~~
