@@ -67,8 +67,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [File Path Operations](https://www.codewars.com/kata/5844e0890d3bedc5c5000e54/typescript)
 1. [Financing Plan on Planet XY140Z-n](https://www.codewars.com/kata/559ce00b70041bc7b600013d/typescript)
 1. [First Variation on Caesar Cipher](https://www.codewars.com/kata/5508249a98b3234f420000fb/typescript)
-1. [Floating-point Approximation (I)](https://www.codewars.com/kata/58184387d14fc32f2b0012b2/typescript)
-1. [Floating-point Approximation (II)](https://www.codewars.com/kata/581ee0db1bbdd04e010002fd/typescript)
 1. [Fold an array](https://www.codewars.com/kata/57ea70aa5500adfe8a000110/typescript)
 1. [Framed Reflection](https://www.codewars.com/kata/581331293788bc1702001fa6/typescript)
 1. [Frequency sequence](https://www.codewars.com/kata/585a033e3a36cdc50a00011c/typescript)
@@ -358,6 +356,8 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Find the unique number](https://www.codewars.com/kata/585d7d5adb20cf33cb000235/typescript)~~
 1. ~~[Find the unique string](https://www.codewars.com/kata/585d8c8a28bc7403ea0000c3/typescript)~~
 1. ~~[Find unique in array by properties keys in another array](https://www.codewars.com/kata/58cc0705bd22e324b3000028/typescript)~~
+1. ~~[Floating-point Approximation (I)](https://www.codewars.com/kata/58184387d14fc32f2b0012b2/typescript)~~
+1. ~~[Floating-point Approximation (II)](https://www.codewars.com/kata/581ee0db1bbdd04e010002fd/typescript)~~
 1. ~~[Genetic Algorithm Series - #1 Generate](https://www.codewars.com/kata/567d609f1c16d7369c000008/typescript)~~
 1. ~~[Genetic Algorithm Series - #2 Mutation](https://www.codewars.com/kata/567b39b27d0a4606a5000057/typescript)~~
 1. ~~[Genetic Algorithm Series - #3 Crossover](https://www.codewars.com/kata/567d71b93f8a50f461000019/typescript)~~
