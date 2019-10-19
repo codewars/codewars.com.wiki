@@ -242,7 +242,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Truthy and Falsy](https://www.codewars.com/kata/595c2988d946a13298000157/typescript)
 1. [Turn the Mars rover to take pictures](https://www.codewars.com/kata/588e68aed4cff457d300002e/typescript)
 1. [Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/typescript)
-1. [Two Oldest Ages](https://www.codewars.com/kata/511f11d355fe575d2c000001/typescript)
 1. [Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/typescript)
 1. [Unflatten a list (Easy)](https://www.codewars.com/kata/57e2dd0bec7d247e5600013a/typescript)
 1. [Unflatten a list (Harder than easy)](https://www.codewars.com/kata/57e5aa1d7fbcc988800001ae/typescript)
@@ -384,3 +383,4 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Simple Encryption #4 - Qwerty](https://www.codewars.com/kata/57f14afa5f2f226d7d0000f4/typescript)~~
 1. ~~[Training JS #29: methods of arrayObject---concat() and join()](https://www.codewars.com/kata/5731861d05d14d6f50000626/typescript)~~
 1. ~~[Training JS #7: if..else and ternary operator](https://www.codewars.com/kata/57202aefe8d6c514300001fd/typescript)~~
+1. ~~[Two Oldest Ages](https://www.codewars.com/kata/511f11d355fe575d2c000001/typescript)~~
