@@ -388,6 +388,8 @@ _Suggestions:_
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/hello-world
   - JS, Python, Rust, exact duplicate of https://www.codewars.com/kata/thinkful-string-drills-hello-world
   - Close duplicate of https://www.codewars.com/kata/grasshopper-debug-sayhello
+- [ ] https://www.codewars.com/kata/see-you-next-happy-year/
+  - same problem as https://www.codewars.com/kata/simple-fun-number-144-distinct-digit-year/, copy-pasted function body to solve in C
 ---
 
 Resolved:
