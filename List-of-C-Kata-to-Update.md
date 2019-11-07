@@ -1,6 +1,6 @@
 The following kata doesn't work with Clang 8. Please help updating them.
 
-1. [Challenge Fun #10: Integer Square Root](https://www.codewars.com/kata/58a3fa665973c2a6e80000c4/c) Timeouts
+1. ~~[Challenge Fun #10: Integer Square Root](https://www.codewars.com/kata/58a3fa665973c2a6e80000c4/c) Timeouts~~
 1. [Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/c) `memory clobbered before allocated block`
 1. [Decode the Morse code, for real](https://www.codewars.com/kata/54acd76f7207c6a2880012bb/c) Seems to work, but lots of warnings.
 1. [Disemvowel Trolls](https://www.codewars.com/kata/52fba66badcd10859f00097e/c) `
