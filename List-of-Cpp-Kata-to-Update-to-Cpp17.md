@@ -19,7 +19,6 @@ std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
 1. [Compile time #3.1 Make string](https://www.codewars.com/kata/5a7ab27bfd57772f4d001301/cpp)
 1. [Decode the Morse code, for real](https://www.codewars.com/kata/54acd76f7207c6a2880012bb/cpp)
 1. [Determine the logarithm base](https://www.codewars.com/kata/5ae1dcde9c0e489ae00019fc/cpp)
-1. [Double Cola](https://www.codewars.com/kata/551dd1f424b7a4cdae0001f0/cpp)
 1. [Find most frequent element in a list](https://www.codewars.com/kata/59b1314d44a4b7b93b000073/cpp)
 1. [LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f/cpp)
 1. [Lucas numbers](https://www.codewars.com/kata/55a7de09273f6652b200002e/cpp)
@@ -66,3 +65,4 @@ std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
 1. ~~[Sort array by string length](https://www.codewars.com/kata/57ea5b0b75ae11d1e800006c/cpp)~~
 1. ~~[Take a Ten Minute Walk](https://www.codewars.com/kata/54da539698b8a2ad76000228/cpp)~~
 1. ~~[Tic-Tac-Toe-like table Generator](https://www.codewars.com/kata/5b817c2a0ce070ace8002be0/cpp)~~
+1. ~~[Double Cola](https://www.codewars.com/kata/551dd1f424b7a4cdae0001f0/cpp)~~
