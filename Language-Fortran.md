@@ -2,7 +2,8 @@
 Beta
 
 ### Versions
-Fortran 95
+
+- `f2008` with GFortran 9
 
 ### Test Frameworks
 
