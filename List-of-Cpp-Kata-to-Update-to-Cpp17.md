@@ -33,7 +33,6 @@ std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
 1. [Simple string division II](https://www.codewars.com/kata/5b8be3ae36332f341e00015e/cpp)
 1. [Smallest possible sum ](https://www.codewars.com/kata/52f677797c461daaf7000740/cpp)
 1. [Smooth numbers](https://www.codewars.com/kata/5b2f6ad842b27ea689000082/cpp)
-1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/cpp)
 1. [Sort](https://www.codewars.com/kata/59562411b6819f7fe3000611/cpp)
 1. [String subpattern recognition II](https://www.codewars.com/kata/5a4a391ad8e145cdee0000c4/cpp)
 1. [String subpattern recognition III](https://www.codewars.com/kata/5a4a2973d8e14586c700000a/cpp)
@@ -62,6 +61,7 @@ std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
 1. ~~[SNAP](https://www.codewars.com/kata/5b49cc5a578c6ab6b200004c/cpp)~~
 1. ~~[Shortest Knight Path](https://www.codewars.com/kata/549ee8b47111a81214000941/cpp)~~
 1. ~~[Simpler Interactive Interpreter](https://www.codewars.com/kata/53005a7b26d12be55c000243/cpp)~~
+1. ~~[Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/cpp)~~
 1. ~~[Sort and Star](https://www.codewars.com/kata/57cfdf34902f6ba3d300001e/cpp)~~
 1. ~~[Sort array by string length](https://www.codewars.com/kata/57ea5b0b75ae11d1e800006c/cpp)~~
 1. ~~[Take a Ten Minute Walk](https://www.codewars.com/kata/54da539698b8a2ad76000228/cpp)~~
