@@ -19,9 +19,6 @@ std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
 1. [Determine the logarithm base](https://www.codewars.com/kata/5ae1dcde9c0e489ae00019fc/cpp)
 1. [Double Cola](https://www.codewars.com/kata/551dd1f424b7a4cdae0001f0/cpp)
 1. [Find most frequent element in a list](https://www.codewars.com/kata/59b1314d44a4b7b93b000073/cpp)
-1. [Highest Scoring Word](https://www.codewars.com/kata/57eb8fcdf670e99d9b000272/cpp)
-1. [Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035/cpp)
-1. [How many feelings?](https://www.codewars.com/kata/5a33ec23ee1aaebecf000130/cpp)
 1. [Hëävÿ Mëtäl Ümläüts](https://www.codewars.com/kata/57d4e99bec16701a67000033/cpp)
 1. [LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f/cpp)
 1. [Lucas numbers](https://www.codewars.com/kata/55a7de09273f6652b200002e/cpp)
@@ -29,9 +26,6 @@ std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
 1. [Multiplying numbers as strings](https://www.codewars.com/kata/55911ef14065454c75000062/cpp)
 1. [N Linear](https://www.codewars.com/kata/5aa417aa4a6b344e2200009d/cpp)
 1. [Passing through jugglers](https://www.codewars.com/kata/5db0c48c7eb433000ee7b6fc/cpp)
-1. [Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050/cpp)
-1. [Possiblities Array](https://www.codewars.com/kata/59b710ed70a3b7dd8f000027/cpp)
-1. [Prize Draw](https://www.codewars.com/kata/5616868c81a0f281e500005c/cpp)
 1. [SNAP](https://www.codewars.com/kata/5b49cc5a578c6ab6b200004c/cpp)
 1. [Scramblies](https://www.codewars.com/kata/55c04b4cc56a697bb0000048/cpp)
 1. [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5/cpp)
@@ -66,3 +60,9 @@ std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
 1. ~~[Find The Parity Outlier](https://www.codewars.com/kata/5526fc09a1bbd946250002dc/cpp)~~
 1. ~~[Find the Missing Number](https://www.codewars.com/kata/57f5e7bd60d0a0cfd900032d/cpp)~~
 1. ~~[Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/cpp)~~
+1. ~~[Highest Scoring Word](https://www.codewars.com/kata/57eb8fcdf670e99d9b000272/cpp)~~
+1. ~~[Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035/cpp)~~
+1. ~~[How many feelings?](https://www.codewars.com/kata/5a33ec23ee1aaebecf000130/cpp)~~
+1. ~~[Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050/cpp)~~
+1. ~~[Possiblities Array](https://www.codewars.com/kata/59b710ed70a3b7dd8f000027/cpp)~~
+1. ~~[Prize Draw](https://www.codewars.com/kata/5616868c81a0f281e500005c/cpp)~~
