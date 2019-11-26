@@ -3,7 +3,7 @@ Beta
 
 ### Versions
 
-- `f2008` with GFortran 9
+- `f2008` with GFortran 9 (`-std=f2008 -fall-intrinsics`)
 
 ### Test Frameworks
 
