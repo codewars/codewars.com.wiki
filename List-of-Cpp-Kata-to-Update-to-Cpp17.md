@@ -8,18 +8,19 @@ std:random_suffle(vec.begin(), vec.end());
 std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
 ```
 
+1. [\[wiz\] \[problem 1\]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)
 1. [1-800-CODE-WAR](https://www.codewars.com/kata/5a3267b2ee1aaead3d000037/cpp)
 1. [6 By 6 Skyscrapers](https://www.codewars.com/kata/5679d5a3f2272011d700000d/cpp)
 1. [7×7 Skyscrapers](https://www.codewars.com/kata/5917a2205ffc30ec3a0000a8/cpp)
 1. [ASCII Games: Warning: Ice!](https://www.codewars.com/kata/58f4cc4e43251b1be6000082/cpp)
 1. [Birthday present](https://www.codewars.com/kata/5858e76fd41fc69335000093/cpp)
 1. [Compare powers](https://www.codewars.com/kata/55b2549a781b5336c0000103/cpp)
+1. [Compile time #3 itoa (number to string)](https://www.codewars.com/kata/5a79713d373c2e3b4a000199/cpp)
 1. [Compile time #3.1 Make string](https://www.codewars.com/kata/5a7ab27bfd57772f4d001301/cpp)
 1. [Decode the Morse code, for real](https://www.codewars.com/kata/54acd76f7207c6a2880012bb/cpp)
 1. [Determine the logarithm base](https://www.codewars.com/kata/5ae1dcde9c0e489ae00019fc/cpp)
 1. [Double Cola](https://www.codewars.com/kata/551dd1f424b7a4cdae0001f0/cpp)
 1. [Find most frequent element in a list](https://www.codewars.com/kata/59b1314d44a4b7b93b000073/cpp)
-1. [Hëävÿ Mëtäl Ümläüts](https://www.codewars.com/kata/57d4e99bec16701a67000033/cpp)
 1. [LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f/cpp)
 1. [Lucas numbers](https://www.codewars.com/kata/55a7de09273f6652b200002e/cpp)
 1. [Ludic numbers](https://www.codewars.com/kata/5d06b607e1021600183f64f7/cpp)
@@ -34,10 +35,9 @@ std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
 1. [Smooth numbers](https://www.codewars.com/kata/5b2f6ad842b27ea689000082/cpp)
 1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/cpp)
 1. [Sort](https://www.codewars.com/kata/59562411b6819f7fe3000611/cpp)
-1. [String subpattern recognition III](https://www.codewars.com/kata/5a4a2973d8e14586c700000a/cpp)
 1. [String subpattern recognition II](https://www.codewars.com/kata/5a4a391ad8e145cdee0000c4/cpp)
+1. [String subpattern recognition III](https://www.codewars.com/kata/5a4a2973d8e14586c700000a/cpp)
 1. [Sums of Parts](https://www.codewars.com/kata/5ce399e0047a45001c853c2b/cpp)
-1. [\[wiz\] \[problem 1\]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)
 
 ### Updated
 
