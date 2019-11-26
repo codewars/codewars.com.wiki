@@ -1,6 +1,12 @@
 C++17 support was added, but the following kata needs manual update.
 
-The most common reason of incompatibility seems to be the use of deprecated `std::random_shuffle`.
+The most common reason of incompatibility seems to be the use of deprecated `std::random_shuffle`:
+
+```cpp
+std:random_suffle(vec.begin(), vec.end());
+// needs to be changed to
+std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
+```
 
 1. [\[wiz\] \[problem 1\]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)
 1. [1-800-CODE-WAR](https://www.codewars.com/kata/5a3267b2ee1aaead3d000037/cpp)
