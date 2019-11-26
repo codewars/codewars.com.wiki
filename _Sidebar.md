@@ -43,3 +43,4 @@
 - [List of Swift Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Swift-Kata-to-Update)
 - [List of Scala 2.12 Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Scala-2.12-Kata-to-Update)
 - [List of Nim Kata to Update to 1.0](https://github.com/Codewars/codewars.com/wiki/List-of-Nim-Kata-to-Update-to-1.0)
+- [List of C++ Kata to Update to C++17](https://github.com/Codewars/codewars.com/wiki/List-of-Cpp-Kata-to-Update-to-Cpp17)
