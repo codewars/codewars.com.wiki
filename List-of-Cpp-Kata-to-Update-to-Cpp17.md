@@ -26,24 +26,17 @@ std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
 1. [Multiplying numbers as strings](https://www.codewars.com/kata/55911ef14065454c75000062/cpp)
 1. [N Linear](https://www.codewars.com/kata/5aa417aa4a6b344e2200009d/cpp)
 1. [Passing through jugglers](https://www.codewars.com/kata/5db0c48c7eb433000ee7b6fc/cpp)
-1. [SNAP](https://www.codewars.com/kata/5b49cc5a578c6ab6b200004c/cpp)
 1. [Scramblies](https://www.codewars.com/kata/55c04b4cc56a697bb0000048/cpp)
 1. [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5/cpp)
 1. [Separate The Wheat From The Chaff](https://www.codewars.com/kata/5bdcd20478d24e664d00002c/cpp)
-1. [Shortest Knight Path](https://www.codewars.com/kata/549ee8b47111a81214000941/cpp)
 1. [Simple string division II](https://www.codewars.com/kata/5b8be3ae36332f341e00015e/cpp)
-1. [Simpler Interactive Interpreter](https://www.codewars.com/kata/53005a7b26d12be55c000243/cpp)
 1. [Smallest possible sum ](https://www.codewars.com/kata/52f677797c461daaf7000740/cpp)
 1. [Smooth numbers](https://www.codewars.com/kata/5b2f6ad842b27ea689000082/cpp)
 1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/cpp)
-1. [Sort and Star](https://www.codewars.com/kata/57cfdf34902f6ba3d300001e/cpp)
-1. [Sort array by string length](https://www.codewars.com/kata/57ea5b0b75ae11d1e800006c/cpp)
 1. [Sort](https://www.codewars.com/kata/59562411b6819f7fe3000611/cpp)
 1. [String subpattern recognition III](https://www.codewars.com/kata/5a4a2973d8e14586c700000a/cpp)
 1. [String subpattern recognition II](https://www.codewars.com/kata/5a4a391ad8e145cdee0000c4/cpp)
 1. [Sums of Parts](https://www.codewars.com/kata/5ce399e0047a45001c853c2b/cpp)
-1. [Take a Ten Minute Walk](https://www.codewars.com/kata/54da539698b8a2ad76000228/cpp)
-1. [Tic-Tac-Toe-like table Generator](https://www.codewars.com/kata/5b817c2a0ce070ace8002be0/cpp)
 1. [\[wiz\] \[problem 1\]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)
 
 ### Updated
@@ -66,3 +59,10 @@ std::shuffle(vec.begin(), vec.end(), std::mt19937(std::random_device()()));
 1. ~~[Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050/cpp)~~
 1. ~~[Possiblities Array](https://www.codewars.com/kata/59b710ed70a3b7dd8f000027/cpp)~~
 1. ~~[Prize Draw](https://www.codewars.com/kata/5616868c81a0f281e500005c/cpp)~~
+1. ~~[SNAP](https://www.codewars.com/kata/5b49cc5a578c6ab6b200004c/cpp)~~
+1. ~~[Shortest Knight Path](https://www.codewars.com/kata/549ee8b47111a81214000941/cpp)~~
+1. ~~[Simpler Interactive Interpreter](https://www.codewars.com/kata/53005a7b26d12be55c000243/cpp)~~
+1. ~~[Sort and Star](https://www.codewars.com/kata/57cfdf34902f6ba3d300001e/cpp)~~
+1. ~~[Sort array by string length](https://www.codewars.com/kata/57ea5b0b75ae11d1e800006c/cpp)~~
+1. ~~[Take a Ten Minute Walk](https://www.codewars.com/kata/54da539698b8a2ad76000228/cpp)~~
+1. ~~[Tic-Tac-Toe-like table Generator](https://www.codewars.com/kata/5b817c2a0ce070ace8002be0/cpp)~~
