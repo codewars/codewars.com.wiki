@@ -35,7 +35,7 @@ main.cpp:24:23: error: no matching constructor for initialization of 'std::mt199
 can be replaced with
 ```cpp
 #include <random>
-int randint(int min, int max) {
+auto randint(int min, int max) {
   static std::random_device rd;
   static std::mt19937 rng(rd());
   std::uniform_int_distribution<int> uni(min, max);
@@ -49,16 +49,16 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 1. ~~[Alphabetized](https://www.codewars.com/kata/5970df092ef474680a0000c9/cpp)~~
 1. ~~[Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255/cpp)~~
 1. ~~[Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/cpp)~~
-1. [Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3/cpp)
-1. [Bit Counting](https://www.codewars.com/kata/526571aae218b8ee490006f4/cpp)
-1. [Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/cpp)
-1. [Calculate Monthly Mortgage Payment](https://www.codewars.com/kata/5886677b9a08e2f9c90000c7/cpp)
-1. [Cat and Mouse - Harder Version](https://www.codewars.com/kata/57ee2a1b7b45efcf700001bf/cpp)
-1. [Cat years, Dog years](https://www.codewars.com/kata/5a6663e9fd56cb5ab800008b/cpp)
-1. [Compare powers](https://www.codewars.com/kata/55b2549a781b5336c0000103/cpp)
-1. [Correct the mistakes of the character recognition software](https://www.codewars.com/kata/577bd026df78c19bca0002c0/cpp)
-1. [Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83/cpp)
-1. [Custom Christmas Tree III: the center of leaves](https://www.codewars.com/kata/5a4076f3e1ce0ee6d4000010/cpp)
+1. ~~[Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3/cpp)~~
+1. ~~[Bit Counting](https://www.codewars.com/kata/526571aae218b8ee490006f4/cpp)~~
+1. ~~[Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/cpp)~~
+1. ~~[Calculate Monthly Mortgage Payment](https://www.codewars.com/kata/5886677b9a08e2f9c90000c7/cpp)~~
+1. ~~[Cat and Mouse - Harder Version](https://www.codewars.com/kata/57ee2a1b7b45efcf700001bf/cpp)~~
+1. ~~[Cat years, Dog years](https://www.codewars.com/kata/5a6663e9fd56cb5ab800008b/cpp)~~
+1. ~~[Compare powers](https://www.codewars.com/kata/55b2549a781b5336c0000103/cpp)~~
+1. ~~[Correct the mistakes of the character recognition software](https://www.codewars.com/kata/577bd026df78c19bca0002c0/cpp)~~
+1. ~~[Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83/cpp)~~
+1. ~~[Custom Christmas Tree III: the center of leaves](https://www.codewars.com/kata/5a4076f3e1ce0ee6d4000010/cpp)~~
 1. [Dominant array elements](https://www.codewars.com/kata/5a04133e32b8b998dc000089/cpp)
 1. [Duck Shoot - Easy Version](https://www.codewars.com/kata/57d27a0a26427672b900046f/cpp)
 1. [English beggars](https://www.codewars.com/kata/59590976838112bfea0000fa/cpp)
