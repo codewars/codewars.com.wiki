@@ -129,8 +129,6 @@ These are grouped by common causes.
     - Exit code not zero
 1. [Decode the Morse code, for real](https://www.codewars.com/kata/54acd76f7207c6a2880012bb/cpp)
     - Sometimes fails
-1. [Determine the logarithm base](https://www.codewars.com/kata/5ae1dcde9c0e489ae00019fc/cpp)
-    - No matching function for call to 'DetermineBase'
 1. [Matrix Square Up,  B!](https://www.codewars.com/kata/5a972f30ba1bb5a2590000a0/cpp)
     - `std::bad_alloc`
 1. [Passing through jugglers](https://www.codewars.com/kata/5db0c48c7eb433000ee7b6fc/cpp)
@@ -229,4 +227,5 @@ These are grouped by common causes.
 #### Others
 
 1. ~~[Base -2](https://www.codewars.com/kata/54c14c1b86b33df1ff000026/cpp)~~
+1. ~~[Determine the logarithm base](https://www.codewars.com/kata/5ae1dcde9c0e489ae00019fc/cpp)~~
 1. ~~[Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5/cpp)~~
