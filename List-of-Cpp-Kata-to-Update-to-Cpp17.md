@@ -71,17 +71,17 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 1. ~~[Find heavy ball - level: novice](https://www.codewars.com/kata/544047f0cf362503e000036e/cpp)~~
 1. ~~[Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/cpp)~~
 1. ~~[Fix string case](https://www.codewars.com/kata/5b180e9fedaa564a7000009a/cpp)~~
-1. [Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035/cpp)
-1. [How Many Unique Consonants?](https://www.codewars.com/kata/5a19226646d843de9000007d/cpp)
-1. [Jackie's Game](https://www.codewars.com/kata/59a727dad0a5fff37f0000cd/cpp)
-1. [Life without primes](https://www.codewars.com/kata/59f8750ac374cba8f0000033/cpp)
-1. [Longest palindrome](https://www.codewars.com/kata/5a0178f66f793bc5b0001728/cpp)
-1. [LZ78 compression](https://www.codewars.com/kata/5db42a943c3c65001dcedb1a/cpp)
-1. [Max number of people and year in a specific place](https://www.codewars.com/kata/5c01c1525486bf12bd0001cd/cpp)
-1. [Mid-Endian numbers](https://www.codewars.com/kata/5b3e3ca99c9a75a62400016d/cpp)
-1. [Minimum and Maximum Product of k Elements - Advanced](https://www.codewars.com/kata/5b05867c87566a947a00001c/cpp)
-1. [N smallest elements in original order](https://www.codewars.com/kata/5aec1ed7de4c7f3517000079/cpp)
-1. [Number Format](https://www.codewars.com/kata/565c4e1303a0a006d7000127/cpp)
+1. ~~[Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035/cpp)~~
+1. ~~[How Many Unique Consonants?](https://www.codewars.com/kata/5a19226646d843de9000007d/cpp)~~
+1. ~~[Jackie's Game](https://www.codewars.com/kata/59a727dad0a5fff37f0000cd/cpp)~~
+1. ~~[Life without primes](https://www.codewars.com/kata/59f8750ac374cba8f0000033/cpp)~~
+1. ~~[Longest palindrome](https://www.codewars.com/kata/5a0178f66f793bc5b0001728/cpp)~~
+1. ~~[LZ78 compression](https://www.codewars.com/kata/5db42a943c3c65001dcedb1a/cpp)~~
+1. ~~[Max number of people and year in a specific place](https://www.codewars.com/kata/5c01c1525486bf12bd0001cd/cpp)~~
+1. ~~[Mid-Endian numbers](https://www.codewars.com/kata/5b3e3ca99c9a75a62400016d/cpp)~~
+1. ~~[Minimum and Maximum Product of k Elements - Advanced](https://www.codewars.com/kata/5b05867c87566a947a00001c/cpp)~~
+1. ~~[N smallest elements in original order](https://www.codewars.com/kata/5aec1ed7de4c7f3517000079/cpp)~~
+1. ~~[Number Format](https://www.codewars.com/kata/565c4e1303a0a006d7000127/cpp)~~
 1. [Number of measurements to spot the counterfeit coin](https://www.codewars.com/kata/59530d2401d6039f8600001f/cpp)
 1. [Number of People in the Bus](https://www.codewars.com/kata/5648b12ce68d9daa6b000099/cpp)
 1. [Odd Not Prime](https://www.codewars.com/kata/5a9996fa8e503f2b4a002e7a/cpp)
