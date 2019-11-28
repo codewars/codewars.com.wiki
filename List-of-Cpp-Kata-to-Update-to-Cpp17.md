@@ -102,7 +102,7 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 
 #### Ambiguity
 
-1. [1-800-CODE-WAR](https://www.codewars.com/kata/5a3267b2ee1aaead3d000037/cpp)
+1. ~~[1-800-CODE-WAR](https://www.codewars.com/kata/5a3267b2ee1aaead3d000037/cpp)~~
     - Ambiguous partial specializations of `Stringizer`
 1. [6 By 6 Skyscrapers](https://www.codewars.com/kata/5679d5a3f2272011d700000d/cpp)
     - Reference to `byte` is ambiguous
