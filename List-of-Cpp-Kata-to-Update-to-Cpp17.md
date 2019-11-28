@@ -113,8 +113,6 @@ These are grouped by common causes.
     - `static_assert` expression is not an integral constant expression
 1. [Compile time #3.1 Make string](https://www.codewars.com/kata/5a7ab27bfd57772f4d001301/cpp)
     - `static_assert` expression is not an integral constant expression
-1. [Sqrt approximation](https://www.codewars.com/kata/52ecde1244751a799b00018a/cpp)
-    - `static_assert` failed in `std::uniform_int_distribution`
 
 #### Others
 
@@ -223,6 +221,10 @@ These are grouped by common causes.
 #### ~~Use of undeclared identifier `memset`/`memcmp`~~
 1. ~~[Compose protocol packet](https://www.codewars.com/kata/5af31e67252e668be2000120/cpp)~~
 1. ~~[Fiber Optic Network](https://www.codewars.com/kata/5a288fe68882f3cb420000e0/cpp)~~
+
+#### `static_assert`
+1. ~~[Sqrt approximation](https://www.codewars.com/kata/52ecde1244751a799b00018a/cpp)~~
+    - `static_assert` failed in `std::uniform_int_distribution`
 
 #### Others
 
