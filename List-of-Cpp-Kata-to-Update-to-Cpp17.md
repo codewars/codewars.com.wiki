@@ -59,18 +59,18 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 1. ~~[Correct the mistakes of the character recognition software](https://www.codewars.com/kata/577bd026df78c19bca0002c0/cpp)~~
 1. ~~[Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83/cpp)~~
 1. ~~[Custom Christmas Tree III: the center of leaves](https://www.codewars.com/kata/5a4076f3e1ce0ee6d4000010/cpp)~~
-1. [Dominant array elements](https://www.codewars.com/kata/5a04133e32b8b998dc000089/cpp)
-1. [Duck Shoot - Easy Version](https://www.codewars.com/kata/57d27a0a26427672b900046f/cpp)
-1. [English beggars](https://www.codewars.com/kata/59590976838112bfea0000fa/cpp)
-1. [Epoch Date String](https://www.codewars.com/kata/58ac8dfe15152f70370002d0/cpp)
-1. [Even numbers in an array](https://www.codewars.com/kata/5a431c0de1ce0ec33a00000c/cpp)
-1. [Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/cpp)
-1. [Fake Binary](https://www.codewars.com/kata/57eae65a4321032ce000002d/cpp)
-1. [Find heavy ball - level: conqueror](https://www.codewars.com/kata/54404a06cf36258b08000364/cpp)
-1. [Find heavy ball - level: master](https://www.codewars.com/kata/544034f426bc6adda200000e/cpp)
-1. [Find heavy ball - level: novice](https://www.codewars.com/kata/544047f0cf362503e000036e/cpp)
-1. [Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/cpp)
-1. [Fix string case](https://www.codewars.com/kata/5b180e9fedaa564a7000009a/cpp)
+1. ~~[Dominant array elements](https://www.codewars.com/kata/5a04133e32b8b998dc000089/cpp)~~
+1. ~~[Duck Shoot - Easy Version](https://www.codewars.com/kata/57d27a0a26427672b900046f/cpp)~~
+1. ~~[English beggars](https://www.codewars.com/kata/59590976838112bfea0000fa/cpp)~~
+1. ~~[Epoch Date String](https://www.codewars.com/kata/58ac8dfe15152f70370002d0/cpp)~~
+1. ~~[Even numbers in an array](https://www.codewars.com/kata/5a431c0de1ce0ec33a00000c/cpp)~~
+1. ~~[Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/cpp)~~
+1. ~~[Fake Binary](https://www.codewars.com/kata/57eae65a4321032ce000002d/cpp)~~
+1. ~~[Find heavy ball - level: conqueror](https://www.codewars.com/kata/54404a06cf36258b08000364/cpp)~~
+1. ~~[Find heavy ball - level: master](https://www.codewars.com/kata/544034f426bc6adda200000e/cpp)~~
+1. ~~[Find heavy ball - level: novice](https://www.codewars.com/kata/544047f0cf362503e000036e/cpp)~~
+1. ~~[Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/cpp)~~
+1. ~~[Fix string case](https://www.codewars.com/kata/5b180e9fedaa564a7000009a/cpp)~~
 1. [Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035/cpp)
 1. [How Many Unique Consonants?](https://www.codewars.com/kata/5a19226646d843de9000007d/cpp)
 1. [Jackie's Game](https://www.codewars.com/kata/59a727dad0a5fff37f0000cd/cpp)
