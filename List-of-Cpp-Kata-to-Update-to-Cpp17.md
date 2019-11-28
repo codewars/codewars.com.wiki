@@ -4,6 +4,55 @@ These are grouped by common causes.
 
 #### No matching constructor for initialization of `std::mt19937` or `std::mt19937_64`
 
+Copy&Pasted code:
+```cpp
+#include <random>
+struct seeder{
+  template<typename T>
+  void generate(T begin, T end) const {
+    for (std::random_device r; begin != end; begin++) *begin = r();
+  }
+};
+
+auto& prng_engine(){
+  seeder s;
+  static std::mt19937 engine{s};
+  return engine;
+}
+
+auto randint(int a, int b){
+  std::uniform_int_distribution<> dist{a, b};
+  return dist(prng_engine());
+}
+```
+```
+main.cpp:24:23: error: no matching constructor for initialization of 'std::mt19937' (aka 'mersenne_twister_engine<unsigned long, 32,
+ 624, 397, 31, 2567483615UL, 11, 4294967295UL, 7, 2636928640UL, 15, 4022730752UL, 18, 1812433253UL>')
+  static std::mt19937 engine{s};
+                      ^     ~~~
+/usr/bin/../lib/gcc/x86_64-linux-gnu/9/../../../../include/c++/9/bits/random.h:461:11: note: candidate constructor (the implicit copy
+ constructor) not viable: no known conversion from 'seeder' to 'const std::mersenne_twister_engine<unsigned long, 32, 624, 397, 31,
+ 2567483615, 11, 4294967295, 7, 2636928640, 15, 4022730752, 18, 1812433253>' for 1st argument
+    class mersenne_twister_engine
+          ^
+/usr/bin/../lib/gcc/x86_64-linux-gnu/9/../../../../include/c++/9/bits/random.h:461:11: note: candidate constructor (the implicit move
+ constructor) not viable: no known conversion from 'seeder' to 'std::mersenne_twister_engine<unsigned long, 32, 624, 397, 31,
+ 2567483615, 11, 4294967295, 7, 2636928640, 15, 4022730752, 18, 1812433253>' for 1st argument
+/usr/bin/../lib/gcc/x86_64-linux-gnu/9/../../../../include/c++/9/bits/random.h:519:7: note: candidate constructor not viable: no known
+ conversion from 'seeder' to 'std::mersenne_twister_engine<unsigned long, 32, 624, 397, 31, 2567483615, 11, 4294967295, 7, 2636928640,
+ 15, 4022730752, 18, 1812433253>::result_type' (aka 'unsigned long') for 1st argument
+      mersenne_twister_engine(result_type __sd)
+      ^
+/usr/bin/../lib/gcc/x86_64-linux-gnu/9/../../../../include/c++/9/bits/random.h:530:9: note: candidate template ignored: substitution
+ failure [with _Sseq = seeder]: no type named 'result_type' in 'seeder'
+        mersenne_twister_engine(_Sseq& __q)
+        ^
+/usr/bin/../lib/gcc/x86_64-linux-gnu/9/../../../../include/c++/9/bits/random.h:516:7: note: candidate constructor not viable: requires
+ 0 arguments, but 1 was provided
+      mersenne_twister_engine() : mersenne_twister_engine(default_seed) { }
+      ^
+```
+
 1. [All Star Code Challenge #18](https://www.codewars.com/kata/5865918c6b569962950002a1/cpp)
 1. [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/cpp)
 1. [Alphabetized](https://www.codewars.com/kata/5970df092ef474680a0000c9/cpp)
