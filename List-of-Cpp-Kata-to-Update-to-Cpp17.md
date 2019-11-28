@@ -211,7 +211,7 @@ These are grouped by common causes.
 1. ~~[LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f/cpp)~~
 1. ~~[Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/cpp)~~
 
-#### Use of undeclared identifier `strcpy`/`strlen`/`strcat`/`strcmp`
+#### ~~Use of undeclared identifier `strcpy`/`strlen`/`strcat`/`strcmp`~~
 1. ~~[Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/cpp)~~
 1. ~~[C Puzzle: Pointer Monster](https://www.codewars.com/kata/59cf6087aeb284909d00009c/cpp)~~
 1. ~~[Form The Largest ](https://www.codewars.com/kata/5a4ea304b3bfa89a9900008e/cpp)~~
