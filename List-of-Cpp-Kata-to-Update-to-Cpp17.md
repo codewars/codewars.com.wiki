@@ -158,10 +158,10 @@ These are grouped by common causes.
 1. [STRONGN  Strong Number (Special Numbers Series #2)  ](https://www.codewars.com/kata/5a4d303f880385399b000001/cpp)
 1. [Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd/cpp)
 
-#### Use of undeclared identifier `memset`/`memcmp`
+#### ~~Use of undeclared identifier `memset`/`memcmp`~~
 > Fix: Add `#include <cstring>`
-1. [Compose protocol packet](https://www.codewars.com/kata/5af31e67252e668be2000120/cpp)
-1. [Fiber Optic Network](https://www.codewars.com/kata/5a288fe68882f3cb420000e0/cpp)
+1. ~~[Compose protocol packet](https://www.codewars.com/kata/5af31e67252e668be2000120/cpp)~~
+1. ~~[Fiber Optic Network](https://www.codewars.com/kata/5a288fe68882f3cb420000e0/cpp)~~
 
 #### No member named 'str' in `std::basic_ostream<char>`
 
