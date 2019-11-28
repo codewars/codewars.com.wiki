@@ -44,11 +44,11 @@ int randint(int min, int max) {
 ```
 from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 
-1. [All Star Code Challenge #18](https://www.codewars.com/kata/5865918c6b569962950002a1/cpp)
-1. [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/cpp)
-1. [Alphabetized](https://www.codewars.com/kata/5970df092ef474680a0000c9/cpp)
-1. [Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255/cpp)
-1. [Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/cpp)
+1. ~~[All Star Code Challenge #18](https://www.codewars.com/kata/5865918c6b569962950002a1/cpp)~~
+1. ~~[Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/cpp)~~
+1. ~~[Alphabetized](https://www.codewars.com/kata/5970df092ef474680a0000c9/cpp)~~
+1. ~~[Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255/cpp)~~
+1. ~~[Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/cpp)~~
 1. [Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3/cpp)
 1. [Bit Counting](https://www.codewars.com/kata/526571aae218b8ee490006f4/cpp)
 1. [Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/cpp)
