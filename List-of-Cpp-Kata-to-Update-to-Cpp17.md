@@ -144,6 +144,8 @@ These are grouped by common causes.
 1. [Sliding Puzzle Solver](https://www.codewars.com/kata/5a20eeccee1aae3cbc000090/cpp)
 1. [Sorted? yes? no? how?](https://www.codewars.com/kata/580a4734d6df748060000045/cpp)
 1. [The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008/cpp)
+1. [Power Trader [PART 1]: Product hours](https://www.codewars.com/kata/582e2448fe38019857000038/cpp)
+    - No type named 'tm' in namespace 'std'
 
 #### Use of undeclared identifier `strcpy`/`strlen`/`strcat`/`strcmp`
 > Fix: Add `#include <cstring>`
@@ -219,8 +221,6 @@ These are grouped by common causes.
     - No matching function for call to 'DetermineBase'
 1. [Passing through jugglers](https://www.codewars.com/kata/5db0c48c7eb433000ee7b6fc/cpp)
     - Non-constant-expression cannot be narrowed from type 'unsigned long' to 'int' in initializer list
-1. [Power Trader [PART 1]: Product hours](https://www.codewars.com/kata/582e2448fe38019857000038/cpp)
-    - No type named 'tm' in namespace 'std'
 1. [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5/cpp)
     - ??? Undefined reference to `cr_log`
 1. [Shortest Knight Path](https://www.codewars.com/kata/549ee8b47111a81214000941/cpp)
