@@ -191,6 +191,14 @@ These are grouped by common causes.
 1. [Sqrt approximation](https://www.codewars.com/kata/52ecde1244751a799b00018a/cpp)
     - `static_assert` failed in `std::uniform_int_distribution`
 
+#### Use of undeclared identifier `ULLONG_MAX` `INT_MAX` `ULLONG_MAX`
+
+> Fix: Add `#include <climits>`
+
+1. [Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/cpp)
+1. [LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f/cpp)
+1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/cpp)
+
 #### Others
 
 1. [ASCII Games: Warning: Ice!](https://www.codewars.com/kata/58f4cc4e43251b1be6000082/cpp)
@@ -209,14 +217,8 @@ These are grouped by common causes.
     - Sometimes fails
 1. [Determine the logarithm base](https://www.codewars.com/kata/5ae1dcde9c0e489ae00019fc/cpp)
     - No matching function for call to 'DetermineBase'
-1. [Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/cpp)
-    - Use of undeclared identifier `ULLONG_MAX`
-1. [LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f/cpp)
-    - Use of undeclared identifier `INT_MAX`
 1. [Passing through jugglers](https://www.codewars.com/kata/5db0c48c7eb433000ee7b6fc/cpp)
     - Non-constant-expression cannot be narrowed from type 'unsigned long' to 'int' in initializer list
-1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/cpp)
-    - Use of undeclared identifier `ULLONG_MAX`
 1. [Power Trader [PART 1]: Product hours](https://www.codewars.com/kata/582e2448fe38019857000038/cpp)
     - No type named 'tm' in namespace 'std'
 1. [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5/cpp)
