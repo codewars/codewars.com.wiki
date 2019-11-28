@@ -3,7 +3,7 @@ C++17 support was added, but the following kata needs manual update.
 These are grouped by common causes.
 
 #### No member named 'chrono' in namespace 'std'
-
+> Fix: Add `#include <chrono>`
 1. [80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063/cpp)
 1. [80's Kids #5: You Can't Do That on Television](https://www.codewars.com/kata/5667525f0f157f7a0a000004/cpp)
 1. [Array - squareUp b!](https://www.codewars.com/kata/5a8bcd980025e99381000099/cpp)
@@ -129,6 +129,8 @@ These are grouped by common causes.
 
 
 #### No member named 'time' in namespace 'std'
+
+> Fix: Add `#include <ctime>`
 
 1. [Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076/cpp)
 1. [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/cpp)
