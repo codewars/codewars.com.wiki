@@ -150,13 +150,13 @@ These are grouped by common causes.
 #### Use of undeclared identifier `strcpy`/`strlen`/`strcat`/`strcmp`
 > Fix: Add `#include <cstring>`
 1. [[wiz] [problem 1]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)
-1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/cpp)
-1. [C Puzzle: Pointer Monster](https://www.codewars.com/kata/59cf6087aeb284909d00009c/cpp)
-1. [Form The Largest ](https://www.codewars.com/kata/5a4ea304b3bfa89a9900008e/cpp)
-1. [GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f/cpp)
-1. [GA-DE-RY-PO-LU-KI cypher vol 2](https://www.codewars.com/kata/592b7b16281da94068000107/cpp)
-1. [STRONGN  Strong Number (Special Numbers Series #2)  ](https://www.codewars.com/kata/5a4d303f880385399b000001/cpp)
-1. [Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd/cpp)
+1. ~~[Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/cpp)~~
+1. ~~[C Puzzle: Pointer Monster](https://www.codewars.com/kata/59cf6087aeb284909d00009c/cpp)~~
+1. ~~[Form The Largest ](https://www.codewars.com/kata/5a4ea304b3bfa89a9900008e/cpp)~~
+1. ~~[GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f/cpp)~~
+1. ~~[GA-DE-RY-PO-LU-KI cypher vol 2](https://www.codewars.com/kata/592b7b16281da94068000107/cpp)~~
+1. ~~[STRONGN  Strong Number (Special Numbers Series #2)  ](https://www.codewars.com/kata/5a4d303f880385399b000001/cpp)~~
+1. ~~[Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd/cpp)~~
 
 #### ~~Use of undeclared identifier `memset`/`memcmp`~~
 > Fix: Add `#include <cstring>`
