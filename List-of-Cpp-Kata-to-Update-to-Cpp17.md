@@ -128,23 +128,21 @@ These are grouped by common causes.
 1. [V     A     P     O     R     C     O     D     E](https://www.codewars.com/kata/5966eeb31b229e44eb00007a/cpp)
 
 
-#### No member named 'time' in namespace 'std'
-
+#### ~~No member named 'time' in namespace 'std'~~
 > Fix: Add `#include <ctime>`
-
-1. [Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076/cpp)
-1. [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/cpp)
-1. [Don't give me five!](https://www.codewars.com/kata/5813d19765d81c592200001a/cpp)
-1. [Fun with operators](https://www.codewars.com/kata/5813084c6858b6ba7b00006a/cpp)
-1. [Fun with trees: array to tree](https://www.codewars.com/kata/57e5a6a67fbcc9ba900021cd/cpp)
-1. [Fun with trees: max sum](https://www.codewars.com/kata/57e5279b7cf1aea5cf000359/cpp)
-1. [Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024/cpp)
-1. [Mean vs. Median](https://www.codewars.com/kata/5806445c3f1f9c2f72000031/cpp)
-1. [MOD 256 without the MOD operator](https://www.codewars.com/kata/581e1d083a4820eb4f00004f/cpp)
-1. [Sliding Puzzle Solver](https://www.codewars.com/kata/5a20eeccee1aae3cbc000090/cpp)
-1. [Sorted? yes? no? how?](https://www.codewars.com/kata/580a4734d6df748060000045/cpp)
-1. [The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008/cpp)
-1. [Power Trader [PART 1]: Product hours](https://www.codewars.com/kata/582e2448fe38019857000038/cpp)
+1. ~~[Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076/cpp)~~
+1. ~~[Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/cpp)~~
+1. ~~[Don't give me five!](https://www.codewars.com/kata/5813d19765d81c592200001a/cpp)~~
+1. ~~[Fun with operators](https://www.codewars.com/kata/5813084c6858b6ba7b00006a/cpp)~~
+1. ~~[Fun with trees: array to tree](https://www.codewars.com/kata/57e5a6a67fbcc9ba900021cd/cpp)~~
+1. ~~[Fun with trees: max sum](https://www.codewars.com/kata/57e5279b7cf1aea5cf000359/cpp)~~
+1. ~~[Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024/cpp)~~
+1. ~~[Mean vs. Median](https://www.codewars.com/kata/5806445c3f1f9c2f72000031/cpp)~~
+1. ~~[MOD 256 without the MOD operator](https://www.codewars.com/kata/581e1d083a4820eb4f00004f/cpp)~~
+1. ~~[Sliding Puzzle Solver](https://www.codewars.com/kata/5a20eeccee1aae3cbc000090/cpp)~~
+1. ~~[Sorted? yes? no? how?](https://www.codewars.com/kata/580a4734d6df748060000045/cpp)~~
+1. ~~[The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008/cpp)~~
+1. ~~[Power Trader [PART 1]: Product hours](https://www.codewars.com/kata/582e2448fe38019857000038/cpp)~~
     - No type named 'tm' in namespace 'std'
 
 #### Use of undeclared identifier `strcpy`/`strlen`/`strcat`/`strcmp`
