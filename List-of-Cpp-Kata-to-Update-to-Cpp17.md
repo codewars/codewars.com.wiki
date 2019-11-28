@@ -2,7 +2,7 @@ C++17 support was added, but the following kata needs manual update.
 
 These are grouped by common causes.
 
-#### No member named 'chrono' in namespace 'std'
+#### ~~No member named 'chrono' in namespace 'std'~~
 > Fix: Add `#include <chrono>`
 1. ~~[80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063/cpp)~~
 1. ~~[80's Kids #5: You Can't Do That on Television](https://www.codewars.com/kata/5667525f0f157f7a0a000004/cpp)~~
@@ -19,29 +19,29 @@ These are grouped by common causes.
 1. ~~[How many times does it contain?](https://www.codewars.com/kata/584466950d3bedb9b300001f/cpp)~~
 1. ~~[Letterbox Paint-Squad](https://www.codewars.com/kata/597d75744f4190857a00008d/cpp)~~
 1. ~~[longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/cpp)~~
-1. [Not prime numbers](https://www.codewars.com/kata/5a9a70cf5084d74ff90000f7/cpp)
-1. [Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c/cpp)
-1. [Password System](https://www.codewars.com/kata/57a23e3753ba332b8e0008da/cpp)
-1. [Photocopy decay](https://www.codewars.com/kata/5b6fcd9668cb2e282d00000f/cpp)
-1. [Print number with character](https://www.codewars.com/kata/5bc5c0f8eba26e792400012a/cpp)
-1. [Rock Off!](https://www.codewars.com/kata/5b097da6c3323ac067000036/cpp)
-1. [Simple Fun #176: Reverse Letter](https://www.codewars.com/kata/58b8c94b7df3f116eb00005b/cpp)
-1. [Simple Fun #27: Rectangle Rotation](https://www.codewars.com/kata/5886e082a836a691340000c3/cpp)
-1. [Simple Fun #37:  House Numbers Sum](https://www.codewars.com/kata/58880c6e79a0a3e459000004/cpp)
-1. [Simple Fun #74: Growing Plant](https://www.codewars.com/kata/58941fec8afa3618c9000184/cpp)
-1. [Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7/cpp)
-1. [Simple prime streaming](https://www.codewars.com/kata/5a908da30025e995880000e3/cpp)
-1. [Sort - one, three, two](https://www.codewars.com/kata/56f4ff45af5b1f8cd100067d/cpp)
-1. [Stacked Balls - 2D](https://www.codewars.com/kata/5bb804397274c772b40000ca/cpp)
-1. [Stacked Balls - 3D (square base)](https://www.codewars.com/kata/5bb493932ce53339dc0000c2/cpp)
-1. [Stacked Balls - 3D (triangle base)](https://www.codewars.com/kata/5bbad1082ce5333f8b000006/cpp)
-1. [Sum of differences between products and LCMs](https://www.codewars.com/kata/56e56756404bb1c950000992/cpp)
-1. [The Deaf Rats of Hamelin](https://www.codewars.com/kata/598106cb34e205e074000031/cpp)
-1. [Tic-Tac-Toe (3D)](https://www.codewars.com/kata/5aa67541373c2e69a20000c9/cpp)
-1. [TV Remote](https://www.codewars.com/kata/5a5032f4fd56cb958e00007a/cpp)
-1. [TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009/cpp)
-1. [TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057/cpp)
-1. [TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120/cpp)
+1. ~~[Not prime numbers](https://www.codewars.com/kata/5a9a70cf5084d74ff90000f7/cpp)~~
+1. ~~[Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c/cpp)~~
+1. ~~[Password System](https://www.codewars.com/kata/57a23e3753ba332b8e0008da/cpp)~~
+1. ~~[Photocopy decay](https://www.codewars.com/kata/5b6fcd9668cb2e282d00000f/cpp)~~
+1. ~~[Print number with character](https://www.codewars.com/kata/5bc5c0f8eba26e792400012a/cpp)~~
+1. ~~[Rock Off!](https://www.codewars.com/kata/5b097da6c3323ac067000036/cpp)~~
+1. ~~[Simple Fun #176: Reverse Letter](https://www.codewars.com/kata/58b8c94b7df3f116eb00005b/cpp)~~
+1. ~~[Simple Fun #27: Rectangle Rotation](https://www.codewars.com/kata/5886e082a836a691340000c3/cpp)~~
+1. ~~[Simple Fun #37:  House Numbers Sum](https://www.codewars.com/kata/58880c6e79a0a3e459000004/cpp)~~
+1. ~~[Simple Fun #74: Growing Plant](https://www.codewars.com/kata/58941fec8afa3618c9000184/cpp)~~
+1. ~~[Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7/cpp)~~
+1. ~~[Simple prime streaming](https://www.codewars.com/kata/5a908da30025e995880000e3/cpp)~~
+1. ~~[Sort - one, three, two](https://www.codewars.com/kata/56f4ff45af5b1f8cd100067d/cpp)~~
+1. ~~[Stacked Balls - 2D](https://www.codewars.com/kata/5bb804397274c772b40000ca/cpp)~~
+1. ~~[Stacked Balls - 3D (square base)](https://www.codewars.com/kata/5bb493932ce53339dc0000c2/cpp)~~
+1. ~~[Stacked Balls - 3D (triangle base)](https://www.codewars.com/kata/5bbad1082ce5333f8b000006/cpp)~~
+1. ~~[Sum of differences between products and LCMs](https://www.codewars.com/kata/56e56756404bb1c950000992/cpp)~~
+1. ~~[The Deaf Rats of Hamelin](https://www.codewars.com/kata/598106cb34e205e074000031/cpp)~~
+1. ~~[Tic-Tac-Toe (3D)](https://www.codewars.com/kata/5aa67541373c2e69a20000c9/cpp)~~
+1. ~~[TV Remote](https://www.codewars.com/kata/5a5032f4fd56cb958e00007a/cpp)~~
+1. ~~[TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009/cpp)~~
+1. ~~[TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057/cpp)~~
+1. ~~[TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120/cpp)~~
 
 #### No matching constructor for initialization of `std::mt19937` or `std::mt19937_64`
 
