@@ -44,44 +44,6 @@ auto randint(int min, int max) {
 ```
 from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 
-1. ~~[All Star Code Challenge #18](https://www.codewars.com/kata/5865918c6b569962950002a1/cpp)~~
-1. ~~[Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/cpp)~~
-1. ~~[Alphabetized](https://www.codewars.com/kata/5970df092ef474680a0000c9/cpp)~~
-1. ~~[Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255/cpp)~~
-1. ~~[Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/cpp)~~
-1. ~~[Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3/cpp)~~
-1. ~~[Bit Counting](https://www.codewars.com/kata/526571aae218b8ee490006f4/cpp)~~
-1. ~~[Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/cpp)~~
-1. ~~[Calculate Monthly Mortgage Payment](https://www.codewars.com/kata/5886677b9a08e2f9c90000c7/cpp)~~
-1. ~~[Cat and Mouse - Harder Version](https://www.codewars.com/kata/57ee2a1b7b45efcf700001bf/cpp)~~
-1. ~~[Cat years, Dog years](https://www.codewars.com/kata/5a6663e9fd56cb5ab800008b/cpp)~~
-1. ~~[Compare powers](https://www.codewars.com/kata/55b2549a781b5336c0000103/cpp)~~
-1. ~~[Correct the mistakes of the character recognition software](https://www.codewars.com/kata/577bd026df78c19bca0002c0/cpp)~~
-1. ~~[Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83/cpp)~~
-1. ~~[Custom Christmas Tree III: the center of leaves](https://www.codewars.com/kata/5a4076f3e1ce0ee6d4000010/cpp)~~
-1. ~~[Dominant array elements](https://www.codewars.com/kata/5a04133e32b8b998dc000089/cpp)~~
-1. ~~[Duck Shoot - Easy Version](https://www.codewars.com/kata/57d27a0a26427672b900046f/cpp)~~
-1. ~~[English beggars](https://www.codewars.com/kata/59590976838112bfea0000fa/cpp)~~
-1. ~~[Epoch Date String](https://www.codewars.com/kata/58ac8dfe15152f70370002d0/cpp)~~
-1. ~~[Even numbers in an array](https://www.codewars.com/kata/5a431c0de1ce0ec33a00000c/cpp)~~
-1. ~~[Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/cpp)~~
-1. ~~[Fake Binary](https://www.codewars.com/kata/57eae65a4321032ce000002d/cpp)~~
-1. ~~[Find heavy ball - level: conqueror](https://www.codewars.com/kata/54404a06cf36258b08000364/cpp)~~
-1. ~~[Find heavy ball - level: master](https://www.codewars.com/kata/544034f426bc6adda200000e/cpp)~~
-1. ~~[Find heavy ball - level: novice](https://www.codewars.com/kata/544047f0cf362503e000036e/cpp)~~
-1. ~~[Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/cpp)~~
-1. ~~[Fix string case](https://www.codewars.com/kata/5b180e9fedaa564a7000009a/cpp)~~
-1. ~~[Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035/cpp)~~
-1. ~~[How Many Unique Consonants?](https://www.codewars.com/kata/5a19226646d843de9000007d/cpp)~~
-1. ~~[Jackie's Game](https://www.codewars.com/kata/59a727dad0a5fff37f0000cd/cpp)~~
-1. ~~[Life without primes](https://www.codewars.com/kata/59f8750ac374cba8f0000033/cpp)~~
-1. ~~[Longest palindrome](https://www.codewars.com/kata/5a0178f66f793bc5b0001728/cpp)~~
-1. ~~[LZ78 compression](https://www.codewars.com/kata/5db42a943c3c65001dcedb1a/cpp)~~
-1. ~~[Max number of people and year in a specific place](https://www.codewars.com/kata/5c01c1525486bf12bd0001cd/cpp)~~
-1. ~~[Mid-Endian numbers](https://www.codewars.com/kata/5b3e3ca99c9a75a62400016d/cpp)~~
-1. ~~[Minimum and Maximum Product of k Elements - Advanced](https://www.codewars.com/kata/5b05867c87566a947a00001c/cpp)~~
-1. ~~[N smallest elements in original order](https://www.codewars.com/kata/5aec1ed7de4c7f3517000079/cpp)~~
-1. ~~[Number Format](https://www.codewars.com/kata/565c4e1303a0a006d7000127/cpp)~~
 1. [Number of measurements to spot the counterfeit coin](https://www.codewars.com/kata/59530d2401d6039f8600001f/cpp)
 1. [Number of People in the Bus](https://www.codewars.com/kata/5648b12ce68d9daa6b000099/cpp)
 1. [Odd Not Prime](https://www.codewars.com/kata/5a9996fa8e503f2b4a002e7a/cpp)
@@ -186,6 +148,46 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
     - Crashes
 
 ## Updated
+
+#### No matching constructor for initialization of `std::mt19937` or `std::mt19937_64`
+1. ~~[All Star Code Challenge #18](https://www.codewars.com/kata/5865918c6b569962950002a1/cpp)~~
+1. ~~[Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/cpp)~~
+1. ~~[Alphabetized](https://www.codewars.com/kata/5970df092ef474680a0000c9/cpp)~~
+1. ~~[Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255/cpp)~~
+1. ~~[Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/cpp)~~
+1. ~~[Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3/cpp)~~
+1. ~~[Bit Counting](https://www.codewars.com/kata/526571aae218b8ee490006f4/cpp)~~
+1. ~~[Boiled Eggs](https://www.codewars.com/kata/52b5247074ea613a09000164/cpp)~~
+1. ~~[Calculate Monthly Mortgage Payment](https://www.codewars.com/kata/5886677b9a08e2f9c90000c7/cpp)~~
+1. ~~[Cat and Mouse - Harder Version](https://www.codewars.com/kata/57ee2a1b7b45efcf700001bf/cpp)~~
+1. ~~[Cat years, Dog years](https://www.codewars.com/kata/5a6663e9fd56cb5ab800008b/cpp)~~
+1. ~~[Compare powers](https://www.codewars.com/kata/55b2549a781b5336c0000103/cpp)~~
+1. ~~[Correct the mistakes of the character recognition software](https://www.codewars.com/kata/577bd026df78c19bca0002c0/cpp)~~
+1. ~~[Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83/cpp)~~
+1. ~~[Custom Christmas Tree III: the center of leaves](https://www.codewars.com/kata/5a4076f3e1ce0ee6d4000010/cpp)~~
+1. ~~[Dominant array elements](https://www.codewars.com/kata/5a04133e32b8b998dc000089/cpp)~~
+1. ~~[Duck Shoot - Easy Version](https://www.codewars.com/kata/57d27a0a26427672b900046f/cpp)~~
+1. ~~[English beggars](https://www.codewars.com/kata/59590976838112bfea0000fa/cpp)~~
+1. ~~[Epoch Date String](https://www.codewars.com/kata/58ac8dfe15152f70370002d0/cpp)~~
+1. ~~[Even numbers in an array](https://www.codewars.com/kata/5a431c0de1ce0ec33a00000c/cpp)~~
+1. ~~[Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/cpp)~~
+1. ~~[Fake Binary](https://www.codewars.com/kata/57eae65a4321032ce000002d/cpp)~~
+1. ~~[Find heavy ball - level: conqueror](https://www.codewars.com/kata/54404a06cf36258b08000364/cpp)~~
+1. ~~[Find heavy ball - level: master](https://www.codewars.com/kata/544034f426bc6adda200000e/cpp)~~
+1. ~~[Find heavy ball - level: novice](https://www.codewars.com/kata/544047f0cf362503e000036e/cpp)~~
+1. ~~[Find the odd int](https://www.codewars.com/kata/54da5a58ea159efa38000836/cpp)~~
+1. ~~[Fix string case](https://www.codewars.com/kata/5b180e9fedaa564a7000009a/cpp)~~
+1. ~~[Highest and Lowest](https://www.codewars.com/kata/554b4ac871d6813a03000035/cpp)~~
+1. ~~[How Many Unique Consonants?](https://www.codewars.com/kata/5a19226646d843de9000007d/cpp)~~
+1. ~~[Jackie's Game](https://www.codewars.com/kata/59a727dad0a5fff37f0000cd/cpp)~~
+1. ~~[Life without primes](https://www.codewars.com/kata/59f8750ac374cba8f0000033/cpp)~~
+1. ~~[Longest palindrome](https://www.codewars.com/kata/5a0178f66f793bc5b0001728/cpp)~~
+1. ~~[LZ78 compression](https://www.codewars.com/kata/5db42a943c3c65001dcedb1a/cpp)~~
+1. ~~[Max number of people and year in a specific place](https://www.codewars.com/kata/5c01c1525486bf12bd0001cd/cpp)~~
+1. ~~[Mid-Endian numbers](https://www.codewars.com/kata/5b3e3ca99c9a75a62400016d/cpp)~~
+1. ~~[Minimum and Maximum Product of k Elements - Advanced](https://www.codewars.com/kata/5b05867c87566a947a00001c/cpp)~~
+1. ~~[N smallest elements in original order](https://www.codewars.com/kata/5aec1ed7de4c7f3517000079/cpp)~~
+1. ~~[Number Format](https://www.codewars.com/kata/565c4e1303a0a006d7000127/cpp)~~
 
 #### ~~No member named 'chrono' in namespace 'std'~~
 1. ~~[80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063/cpp)~~
