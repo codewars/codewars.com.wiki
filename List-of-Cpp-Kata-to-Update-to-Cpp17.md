@@ -2,47 +2,6 @@ C++17 support was added, but the following kata needs manual update.
 
 These are grouped by common causes.
 
-#### ~~No member named 'chrono' in namespace 'std'~~
-> Fix: Add `#include <chrono>`
-1. ~~[80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063/cpp)~~
-1. ~~[80's Kids #5: You Can't Do That on Television](https://www.codewars.com/kata/5667525f0f157f7a0a000004/cpp)~~
-1. ~~[Array - squareUp b!](https://www.codewars.com/kata/5a8bcd980025e99381000099/cpp)~~
-1. ~~[Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014/cpp)~~
-1. ~~[Cogs](https://www.codewars.com/kata/59e1b9ce7997cbecb9000014/cpp)~~
-1. ~~[Cogs 2](https://www.codewars.com/kata/59e72bdcfc3c4974190000d9/cpp)~~
-1. ~~[Curing Arachnophobia](https://www.codewars.com/kata/5bc73331797b005d18000255/cpp)~~
-1. ~~[FIXME: Hello](https://www.codewars.com/kata/5b0a80ce84a30f4762000069/cpp)~~
-1. ~~[Frequency Analysis With Buckets](https://www.codewars.com/kata/5ac95cb05624bac42e000005/cpp)~~
-1. ~~[Fruit Machine](https://www.codewars.com/kata/590adadea658017d90000039/cpp)~~
-1. ~~[Heroes of Might & Magic II:  One-on-One](https://www.codewars.com/kata/5b114e854de8651b6b000123/cpp)~~
-1. ~~[How long should you cook this for?](https://www.codewars.com/kata/5aefd0a686d075d5f3000091/cpp)~~
-1. ~~[How many times does it contain?](https://www.codewars.com/kata/584466950d3bedb9b300001f/cpp)~~
-1. ~~[Letterbox Paint-Squad](https://www.codewars.com/kata/597d75744f4190857a00008d/cpp)~~
-1. ~~[longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/cpp)~~
-1. ~~[Not prime numbers](https://www.codewars.com/kata/5a9a70cf5084d74ff90000f7/cpp)~~
-1. ~~[Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c/cpp)~~
-1. ~~[Password System](https://www.codewars.com/kata/57a23e3753ba332b8e0008da/cpp)~~
-1. ~~[Photocopy decay](https://www.codewars.com/kata/5b6fcd9668cb2e282d00000f/cpp)~~
-1. ~~[Print number with character](https://www.codewars.com/kata/5bc5c0f8eba26e792400012a/cpp)~~
-1. ~~[Rock Off!](https://www.codewars.com/kata/5b097da6c3323ac067000036/cpp)~~
-1. ~~[Simple Fun #176: Reverse Letter](https://www.codewars.com/kata/58b8c94b7df3f116eb00005b/cpp)~~
-1. ~~[Simple Fun #27: Rectangle Rotation](https://www.codewars.com/kata/5886e082a836a691340000c3/cpp)~~
-1. ~~[Simple Fun #37:  House Numbers Sum](https://www.codewars.com/kata/58880c6e79a0a3e459000004/cpp)~~
-1. ~~[Simple Fun #74: Growing Plant](https://www.codewars.com/kata/58941fec8afa3618c9000184/cpp)~~
-1. ~~[Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7/cpp)~~
-1. ~~[Simple prime streaming](https://www.codewars.com/kata/5a908da30025e995880000e3/cpp)~~
-1. ~~[Sort - one, three, two](https://www.codewars.com/kata/56f4ff45af5b1f8cd100067d/cpp)~~
-1. ~~[Stacked Balls - 2D](https://www.codewars.com/kata/5bb804397274c772b40000ca/cpp)~~
-1. ~~[Stacked Balls - 3D (square base)](https://www.codewars.com/kata/5bb493932ce53339dc0000c2/cpp)~~
-1. ~~[Stacked Balls - 3D (triangle base)](https://www.codewars.com/kata/5bbad1082ce5333f8b000006/cpp)~~
-1. ~~[Sum of differences between products and LCMs](https://www.codewars.com/kata/56e56756404bb1c950000992/cpp)~~
-1. ~~[The Deaf Rats of Hamelin](https://www.codewars.com/kata/598106cb34e205e074000031/cpp)~~
-1. ~~[Tic-Tac-Toe (3D)](https://www.codewars.com/kata/5aa67541373c2e69a20000c9/cpp)~~
-1. ~~[TV Remote](https://www.codewars.com/kata/5a5032f4fd56cb958e00007a/cpp)~~
-1. ~~[TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009/cpp)~~
-1. ~~[TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057/cpp)~~
-1. ~~[TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120/cpp)~~
-
 #### No matching constructor for initialization of `std::mt19937` or `std::mt19937_64`
 
 1. [All Star Code Challenge #18](https://www.codewars.com/kata/5865918c6b569962950002a1/cpp)
@@ -127,39 +86,6 @@ These are grouped by common causes.
 1. [V     A     P     O     R     C     O     D     E](https://www.codewars.com/kata/5966eeb31b229e44eb00007a/cpp)
 
 
-#### ~~No member named 'time' in namespace 'std'~~
-> Fix: Add `#include <ctime>`
-1. ~~[Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076/cpp)~~
-1. ~~[Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/cpp)~~
-1. ~~[Don't give me five!](https://www.codewars.com/kata/5813d19765d81c592200001a/cpp)~~
-1. ~~[Fun with operators](https://www.codewars.com/kata/5813084c6858b6ba7b00006a/cpp)~~
-1. ~~[Fun with trees: array to tree](https://www.codewars.com/kata/57e5a6a67fbcc9ba900021cd/cpp)~~
-1. ~~[Fun with trees: max sum](https://www.codewars.com/kata/57e5279b7cf1aea5cf000359/cpp)~~
-1. ~~[Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024/cpp)~~
-1. ~~[Mean vs. Median](https://www.codewars.com/kata/5806445c3f1f9c2f72000031/cpp)~~
-1. ~~[MOD 256 without the MOD operator](https://www.codewars.com/kata/581e1d083a4820eb4f00004f/cpp)~~
-1. ~~[Sliding Puzzle Solver](https://www.codewars.com/kata/5a20eeccee1aae3cbc000090/cpp)~~
-1. ~~[Sorted? yes? no? how?](https://www.codewars.com/kata/580a4734d6df748060000045/cpp)~~
-1. ~~[The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008/cpp)~~
-1. ~~[Power Trader [PART 1]: Product hours](https://www.codewars.com/kata/582e2448fe38019857000038/cpp)~~
-    - No type named 'tm' in namespace 'std'
-
-#### Use of undeclared identifier `strcpy`/`strlen`/`strcat`/`strcmp`
-> Fix: Add `#include <cstring>`
-1. [[wiz] [problem 1]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)
-1. ~~[Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/cpp)~~
-1. ~~[C Puzzle: Pointer Monster](https://www.codewars.com/kata/59cf6087aeb284909d00009c/cpp)~~
-1. ~~[Form The Largest ](https://www.codewars.com/kata/5a4ea304b3bfa89a9900008e/cpp)~~
-1. ~~[GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f/cpp)~~
-1. ~~[GA-DE-RY-PO-LU-KI cypher vol 2](https://www.codewars.com/kata/592b7b16281da94068000107/cpp)~~
-1. ~~[STRONGN  Strong Number (Special Numbers Series #2)  ](https://www.codewars.com/kata/5a4d303f880385399b000001/cpp)~~
-1. ~~[Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd/cpp)~~
-
-#### ~~Use of undeclared identifier `memset`/`memcmp`~~
-> Fix: Add `#include <cstring>`
-1. ~~[Compose protocol packet](https://www.codewars.com/kata/5af31e67252e668be2000120/cpp)~~
-1. ~~[Fiber Optic Network](https://www.codewars.com/kata/5a288fe68882f3cb420000e0/cpp)~~
-
 #### No member named 'str' in `std::basic_ostream<char>`
 
 1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/cpp)
@@ -190,20 +116,11 @@ These are grouped by common causes.
 1. [Sqrt approximation](https://www.codewars.com/kata/52ecde1244751a799b00018a/cpp)
     - `static_assert` failed in `std::uniform_int_distribution`
 
-#### ~~Use of undeclared identifier `ULLONG_MAX` `INT_MAX` `ULLONG_MAX`~~
-
-> Fix: Add `#include <climits>`
-
-1. ~~[Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/cpp)~~
-1. ~~[LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f/cpp)~~
-1. ~~[Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/cpp)~~
-
 #### Others
 
+1. [[wiz] [problem 1]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)
 1. [ASCII Games: Warning: Ice!](https://www.codewars.com/kata/58f4cc4e43251b1be6000082/cpp)
     - Non-constant-expression cannot be narrowed from type 'unsigned long' to 'int' in initializer list
-1. ~~[Base -2](https://www.codewars.com/kata/54c14c1b86b33df1ff000026/cpp)~~
-    - No member named `bitset` in namespace `std`.
 1. [Basics 09: Shifting Bits, right...?](https://www.codewars.com/kata/56c1c1e4876de7e0cb000a10/cpp)
     - Exit code not zero
     - Shift count >= width of type
@@ -220,7 +137,6 @@ These are grouped by common causes.
     - `std::bad_alloc`
 1. [Passing through jugglers](https://www.codewars.com/kata/5db0c48c7eb433000ee7b6fc/cpp)
     - Non-constant-expression cannot be narrowed from type 'unsigned long' to 'int' in initializer list
-1. ~~[Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5/cpp)~~
 1. [Shortest Knight Path](https://www.codewars.com/kata/549ee8b47111a81214000941/cpp)
     - Timeouts
 1. [Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053/cpp)
@@ -232,3 +148,83 @@ These are grouped by common causes.
     - Sometimes fails?
 1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/cpp)
     - Crashes
+
+## Updated
+
+#### ~~No member named 'chrono' in namespace 'std'~~
+1. ~~[80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063/cpp)~~
+1. ~~[80's Kids #5: You Can't Do That on Television](https://www.codewars.com/kata/5667525f0f157f7a0a000004/cpp)~~
+1. ~~[Array - squareUp b!](https://www.codewars.com/kata/5a8bcd980025e99381000099/cpp)~~
+1. ~~[Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014/cpp)~~
+1. ~~[Cogs](https://www.codewars.com/kata/59e1b9ce7997cbecb9000014/cpp)~~
+1. ~~[Cogs 2](https://www.codewars.com/kata/59e72bdcfc3c4974190000d9/cpp)~~
+1. ~~[Curing Arachnophobia](https://www.codewars.com/kata/5bc73331797b005d18000255/cpp)~~
+1. ~~[FIXME: Hello](https://www.codewars.com/kata/5b0a80ce84a30f4762000069/cpp)~~
+1. ~~[Frequency Analysis With Buckets](https://www.codewars.com/kata/5ac95cb05624bac42e000005/cpp)~~
+1. ~~[Fruit Machine](https://www.codewars.com/kata/590adadea658017d90000039/cpp)~~
+1. ~~[Heroes of Might & Magic II:  One-on-One](https://www.codewars.com/kata/5b114e854de8651b6b000123/cpp)~~
+1. ~~[How long should you cook this for?](https://www.codewars.com/kata/5aefd0a686d075d5f3000091/cpp)~~
+1. ~~[How many times does it contain?](https://www.codewars.com/kata/584466950d3bedb9b300001f/cpp)~~
+1. ~~[Letterbox Paint-Squad](https://www.codewars.com/kata/597d75744f4190857a00008d/cpp)~~
+1. ~~[longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/cpp)~~
+1. ~~[Not prime numbers](https://www.codewars.com/kata/5a9a70cf5084d74ff90000f7/cpp)~~
+1. ~~[Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c/cpp)~~
+1. ~~[Password System](https://www.codewars.com/kata/57a23e3753ba332b8e0008da/cpp)~~
+1. ~~[Photocopy decay](https://www.codewars.com/kata/5b6fcd9668cb2e282d00000f/cpp)~~
+1. ~~[Print number with character](https://www.codewars.com/kata/5bc5c0f8eba26e792400012a/cpp)~~
+1. ~~[Rock Off!](https://www.codewars.com/kata/5b097da6c3323ac067000036/cpp)~~
+1. ~~[Simple Fun #176: Reverse Letter](https://www.codewars.com/kata/58b8c94b7df3f116eb00005b/cpp)~~
+1. ~~[Simple Fun #27: Rectangle Rotation](https://www.codewars.com/kata/5886e082a836a691340000c3/cpp)~~
+1. ~~[Simple Fun #37:  House Numbers Sum](https://www.codewars.com/kata/58880c6e79a0a3e459000004/cpp)~~
+1. ~~[Simple Fun #74: Growing Plant](https://www.codewars.com/kata/58941fec8afa3618c9000184/cpp)~~
+1. ~~[Simple letter removal](https://www.codewars.com/kata/5b728f801db5cec7320000c7/cpp)~~
+1. ~~[Simple prime streaming](https://www.codewars.com/kata/5a908da30025e995880000e3/cpp)~~
+1. ~~[Sort - one, three, two](https://www.codewars.com/kata/56f4ff45af5b1f8cd100067d/cpp)~~
+1. ~~[Stacked Balls - 2D](https://www.codewars.com/kata/5bb804397274c772b40000ca/cpp)~~
+1. ~~[Stacked Balls - 3D (square base)](https://www.codewars.com/kata/5bb493932ce53339dc0000c2/cpp)~~
+1. ~~[Stacked Balls - 3D (triangle base)](https://www.codewars.com/kata/5bbad1082ce5333f8b000006/cpp)~~
+1. ~~[Sum of differences between products and LCMs](https://www.codewars.com/kata/56e56756404bb1c950000992/cpp)~~
+1. ~~[The Deaf Rats of Hamelin](https://www.codewars.com/kata/598106cb34e205e074000031/cpp)~~
+1. ~~[Tic-Tac-Toe (3D)](https://www.codewars.com/kata/5aa67541373c2e69a20000c9/cpp)~~
+1. ~~[TV Remote](https://www.codewars.com/kata/5a5032f4fd56cb958e00007a/cpp)~~
+1. ~~[TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009/cpp)~~
+1. ~~[TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057/cpp)~~
+1. ~~[TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120/cpp)~~
+
+#### ~~No member named 'time' in namespace 'std'~~
+1. ~~[Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076/cpp)~~
+1. ~~[Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/cpp)~~
+1. ~~[Don't give me five!](https://www.codewars.com/kata/5813d19765d81c592200001a/cpp)~~
+1. ~~[Fun with operators](https://www.codewars.com/kata/5813084c6858b6ba7b00006a/cpp)~~
+1. ~~[Fun with trees: array to tree](https://www.codewars.com/kata/57e5a6a67fbcc9ba900021cd/cpp)~~
+1. ~~[Fun with trees: max sum](https://www.codewars.com/kata/57e5279b7cf1aea5cf000359/cpp)~~
+1. ~~[Gerrymander Solver](https://www.codewars.com/kata/5a70285ab17101627a000024/cpp)~~
+1. ~~[Mean vs. Median](https://www.codewars.com/kata/5806445c3f1f9c2f72000031/cpp)~~
+1. ~~[MOD 256 without the MOD operator](https://www.codewars.com/kata/581e1d083a4820eb4f00004f/cpp)~~
+1. ~~[Sliding Puzzle Solver](https://www.codewars.com/kata/5a20eeccee1aae3cbc000090/cpp)~~
+1. ~~[Sorted? yes? no? how?](https://www.codewars.com/kata/580a4734d6df748060000045/cpp)~~
+1. ~~[The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008/cpp)~~
+1. ~~[Power Trader [PART 1]: Product hours](https://www.codewars.com/kata/582e2448fe38019857000038/cpp)~~
+
+#### ~~Use of undeclared identifier `ULLONG_MAX` `INT_MAX` `ULLONG_MAX`~~
+1. ~~[Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/cpp)~~
+1. ~~[LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f/cpp)~~
+1. ~~[Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/cpp)~~
+
+#### Use of undeclared identifier `strcpy`/`strlen`/`strcat`/`strcmp`
+1. ~~[Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/cpp)~~
+1. ~~[C Puzzle: Pointer Monster](https://www.codewars.com/kata/59cf6087aeb284909d00009c/cpp)~~
+1. ~~[Form The Largest ](https://www.codewars.com/kata/5a4ea304b3bfa89a9900008e/cpp)~~
+1. ~~[GA-DE-RY-PO-LU-KI cypher](https://www.codewars.com/kata/592a6ad46d6c5a62b600003f/cpp)~~
+1. ~~[GA-DE-RY-PO-LU-KI cypher vol 2](https://www.codewars.com/kata/592b7b16281da94068000107/cpp)~~
+1. ~~[STRONGN  Strong Number (Special Numbers Series #2)  ](https://www.codewars.com/kata/5a4d303f880385399b000001/cpp)~~
+1. ~~[Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd/cpp)~~
+
+#### ~~Use of undeclared identifier `memset`/`memcmp`~~
+1. ~~[Compose protocol packet](https://www.codewars.com/kata/5af31e67252e668be2000120/cpp)~~
+1. ~~[Fiber Optic Network](https://www.codewars.com/kata/5a288fe68882f3cb420000e0/cpp)~~
+
+#### Others
+
+1. ~~[Base -2](https://www.codewars.com/kata/54c14c1b86b33df1ff000026/cpp)~~
+1. ~~[Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5/cpp)~~
