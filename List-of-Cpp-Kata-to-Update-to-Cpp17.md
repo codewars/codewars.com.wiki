@@ -146,7 +146,7 @@ These are grouped by common causes.
 1. [The boolean order](https://www.codewars.com/kata/59eb1e4a0863c7ff7e000008/cpp)
 
 #### Use of undeclared identifier `strcpy`/`strlen`/`strcat`/`strcmp`
-
+> Fix: Add `#include <cstring>`
 1. [[wiz] [problem 1]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)
 1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/cpp)
 1. [C Puzzle: Pointer Monster](https://www.codewars.com/kata/59cf6087aeb284909d00009c/cpp)
@@ -157,7 +157,7 @@ These are grouped by common causes.
 1. [Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd/cpp)
 
 #### Use of undeclared identifier `memset`/`memcmp`
-
+> Fix: Add `#include <cstring>`
 1. [Compose protocol packet](https://www.codewars.com/kata/5af31e67252e668be2000120/cpp)
 1. [Fiber Optic Network](https://www.codewars.com/kata/5a288fe68882f3cb420000e0/cpp)
 
