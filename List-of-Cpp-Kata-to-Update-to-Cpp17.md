@@ -193,13 +193,13 @@ These are grouped by common causes.
 1. [Sqrt approximation](https://www.codewars.com/kata/52ecde1244751a799b00018a/cpp)
     - `static_assert` failed in `std::uniform_int_distribution`
 
-#### Use of undeclared identifier `ULLONG_MAX` `INT_MAX` `ULLONG_MAX`
+#### ~~Use of undeclared identifier `ULLONG_MAX` `INT_MAX` `ULLONG_MAX`~~
 
 > Fix: Add `#include <climits>`
 
-1. [Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/cpp)
-1. [LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f/cpp)
-1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/cpp)
+1. ~~[Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/cpp)~~
+1. ~~[LCM Cardinality](https://www.codewars.com/kata/5c45bef3b6adcb0001d3cc5f/cpp)~~
+1. ~~[Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/cpp)~~
 
 #### Others
 
