@@ -4,22 +4,21 @@ These are grouped by common causes.
 
 #### No member named 'chrono' in namespace 'std'
 > Fix: Add `#include <chrono>`
-1. [80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063/cpp)
-1. [80's Kids #5: You Can't Do That on Television](https://www.codewars.com/kata/5667525f0f157f7a0a000004/cpp)
-1. [Array - squareUp b!](https://www.codewars.com/kata/5a8bcd980025e99381000099/cpp)
-1. [Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014/cpp)
-1. [Cogs](https://www.codewars.com/kata/59e1b9ce7997cbecb9000014/cpp)
-1. [Cogs 2](https://www.codewars.com/kata/59e72bdcfc3c4974190000d9/cpp)
-1. [Curing Arachnophobia](https://www.codewars.com/kata/5bc73331797b005d18000255/cpp)
-1. [FIXME: Hello](https://www.codewars.com/kata/5b0a80ce84a30f4762000069/cpp)
-1. [Frequency Analysis With Buckets](https://www.codewars.com/kata/5ac95cb05624bac42e000005/cpp)
-1. [Fruit Machine](https://www.codewars.com/kata/590adadea658017d90000039/cpp)
-1. [Heroes of Might & Magic II:  One-on-One](https://www.codewars.com/kata/5b114e854de8651b6b000123/cpp)
-1. [How long should you cook this for?](https://www.codewars.com/kata/5aefd0a686d075d5f3000091/cpp)
-1. [How many times does it contain?](https://www.codewars.com/kata/584466950d3bedb9b300001f/cpp)
-1. [Letterbox Paint-Squad](https://www.codewars.com/kata/597d75744f4190857a00008d/cpp)
-1. [longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/cpp)
-1. [Matrix Square Up,  B!](https://www.codewars.com/kata/5a972f30ba1bb5a2590000a0/cpp)
+1. ~~[80's Kids #2: Help ALF Find His Spaceship](https://www.codewars.com/kata/5660aa3d5e011dfd6e000063/cpp)~~
+1. ~~[80's Kids #5: You Can't Do That on Television](https://www.codewars.com/kata/5667525f0f157f7a0a000004/cpp)~~
+1. ~~[Array - squareUp b!](https://www.codewars.com/kata/5a8bcd980025e99381000099/cpp)~~
+1. ~~[Car Park Escape](https://www.codewars.com/kata/591eab1d192fe0435e000014/cpp)~~
+1. ~~[Cogs](https://www.codewars.com/kata/59e1b9ce7997cbecb9000014/cpp)~~
+1. ~~[Cogs 2](https://www.codewars.com/kata/59e72bdcfc3c4974190000d9/cpp)~~
+1. ~~[Curing Arachnophobia](https://www.codewars.com/kata/5bc73331797b005d18000255/cpp)~~
+1. ~~[FIXME: Hello](https://www.codewars.com/kata/5b0a80ce84a30f4762000069/cpp)~~
+1. ~~[Frequency Analysis With Buckets](https://www.codewars.com/kata/5ac95cb05624bac42e000005/cpp)~~
+1. ~~[Fruit Machine](https://www.codewars.com/kata/590adadea658017d90000039/cpp)~~
+1. ~~[Heroes of Might & Magic II:  One-on-One](https://www.codewars.com/kata/5b114e854de8651b6b000123/cpp)~~
+1. ~~[How long should you cook this for?](https://www.codewars.com/kata/5aefd0a686d075d5f3000091/cpp)~~
+1. ~~[How many times does it contain?](https://www.codewars.com/kata/584466950d3bedb9b300001f/cpp)~~
+1. ~~[Letterbox Paint-Squad](https://www.codewars.com/kata/597d75744f4190857a00008d/cpp)~~
+1. ~~[longest_palindrome](https://www.codewars.com/kata/54bb6f887e5a80180900046b/cpp)~~
 1. [Not prime numbers](https://www.codewars.com/kata/5a9a70cf5084d74ff90000f7/cpp)
 1. [Odd-Even String Sort](https://www.codewars.com/kata/580755730b5a77650500010c/cpp)
 1. [Password System](https://www.codewars.com/kata/57a23e3753ba332b8e0008da/cpp)
@@ -217,6 +216,8 @@ These are grouped by common causes.
     - Sometimes fails
 1. [Determine the logarithm base](https://www.codewars.com/kata/5ae1dcde9c0e489ae00019fc/cpp)
     - No matching function for call to 'DetermineBase'
+1. [Matrix Square Up,  B!](https://www.codewars.com/kata/5a972f30ba1bb5a2590000a0/cpp)
+    - `std::bad_alloc`
 1. [Passing through jugglers](https://www.codewars.com/kata/5db0c48c7eb433000ee7b6fc/cpp)
     - Non-constant-expression cannot be narrowed from type 'unsigned long' to 'int' in initializer list
 1. ~~[Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5/cpp)~~
