@@ -221,8 +221,7 @@ These are grouped by common causes.
     - No matching function for call to 'DetermineBase'
 1. [Passing through jugglers](https://www.codewars.com/kata/5db0c48c7eb433000ee7b6fc/cpp)
     - Non-constant-expression cannot be narrowed from type 'unsigned long' to 'int' in initializer list
-1. [Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5/cpp)
-    - ??? Undefined reference to `cr_log`
+1. ~~[Secret Agent Time Travel Calculations](https://www.codewars.com/kata/5c1556f37f0627f75b0000d5/cpp)~~
 1. [Shortest Knight Path](https://www.codewars.com/kata/549ee8b47111a81214000941/cpp)
     - Timeouts
 1. [Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053/cpp)
