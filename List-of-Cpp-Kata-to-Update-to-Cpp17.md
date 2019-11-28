@@ -1,6 +1,6 @@
 C++17 support was added, but the following kata needs manual update.
 
-These are grouped by common causes.
+These are grouped by common errors.
 
 #### No matching constructor for initialization of `std::mt19937` or `std::mt19937_64`
 
@@ -35,7 +35,6 @@ main.cpp:24:23: error: no matching constructor for initialization of 'std::mt199
 can be replaced with
 ```cpp
 #include <random>
-// See https://stackoverflow.com/a/19728404
 int randint(int min, int max) {
   static std::random_device rd;
   static std::mt19937 rng(rd());
@@ -43,7 +42,7 @@ int randint(int min, int max) {
   return uni(rng);
 }
 ```
-Feel free to update this snippet if this is incorrect or if there's better alternative.
+from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 
 1. [All Star Code Challenge #18](https://www.codewars.com/kata/5865918c6b569962950002a1/cpp)
 1. [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/cpp)
