@@ -203,7 +203,7 @@ These are grouped by common causes.
 
 1. [ASCII Games: Warning: Ice!](https://www.codewars.com/kata/58f4cc4e43251b1be6000082/cpp)
     - Non-constant-expression cannot be narrowed from type 'unsigned long' to 'int' in initializer list
-1. [Base -2](https://www.codewars.com/kata/54c14c1b86b33df1ff000026/cpp)
+1. ~~[Base -2](https://www.codewars.com/kata/54c14c1b86b33df1ff000026/cpp)~~
     - No member named `bitset` in namespace `std`.
 1. [Basics 09: Shifting Bits, right...?](https://www.codewars.com/kata/56c1c1e4876de7e0cb000a10/cpp)
     - Exit code not zero
