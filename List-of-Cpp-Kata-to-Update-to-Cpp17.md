@@ -90,10 +90,10 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 
 #### No member named 'str' in `std::basic_ostream<char>`
 
-1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/cpp)
-1. [Fantabulous Birthday](https://www.codewars.com/kata/5be83eb488c754f304000185/cpp)
-1. [Ferry Loading](https://www.codewars.com/kata/5b9a6d77d16ffeea92000102/cpp)
-1. [Or And](https://www.codewars.com/kata/5bc6f4534be9777fae000028/cpp)
+1. ~~[Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/cpp)~~
+1. ~~[Fantabulous Birthday](https://www.codewars.com/kata/5be83eb488c754f304000185/cpp)~~
+1. ~~[Ferry Loading](https://www.codewars.com/kata/5b9a6d77d16ffeea92000102/cpp)~~
+1. ~~[Or And](https://www.codewars.com/kata/5bc6f4534be9777fae000028/cpp)~~
 1. [Primes in numbers](https://www.codewars.com/kata/54d512e62a5e54c96200019e/cpp)
 1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/cpp)
 1. [Splitting Numbers ](https://www.codewars.com/kata/5b7d72b77a2013975700015c/cpp)
