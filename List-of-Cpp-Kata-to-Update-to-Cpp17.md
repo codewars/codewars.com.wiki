@@ -87,19 +87,6 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 1. [Unique In Order](https://www.codewars.com/kata/54e6533c92449cc251001667/cpp)
 1. [V     A     P     O     R     C     O     D     E](https://www.codewars.com/kata/5966eeb31b229e44eb00007a/cpp)
 
-
-#### No member named 'str' in `std::basic_ostream<char>`
-
-1. ~~[Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/cpp)~~
-1. ~~[Fantabulous Birthday](https://www.codewars.com/kata/5be83eb488c754f304000185/cpp)~~
-1. ~~[Ferry Loading](https://www.codewars.com/kata/5b9a6d77d16ffeea92000102/cpp)~~
-1. ~~[Or And](https://www.codewars.com/kata/5bc6f4534be9777fae000028/cpp)~~
-1. [Primes in numbers](https://www.codewars.com/kata/54d512e62a5e54c96200019e/cpp)
-1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/cpp)
-1. [Splitting Numbers ](https://www.codewars.com/kata/5b7d72b77a2013975700015c/cpp)
-1. [Sum by Factors](https://www.codewars.com/kata/54d496788776e49e6b00052f/cpp)
-
-
 #### Ambiguity
 
 1. ~~[1-800-CODE-WAR](https://www.codewars.com/kata/5a3267b2ee1aaead3d000037/cpp)~~
@@ -228,6 +215,17 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 1. ~~[TV Remote (shift and space)](https://www.codewars.com/kata/5b277e94b6989dd1d9000009/cpp)~~
 1. ~~[TV Remote (symbols)](https://www.codewars.com/kata/5b3077019212cbf803000057/cpp)~~
 1. ~~[TV Remote (wrap)](https://www.codewars.com/kata/5b2c2c95b6989da552000120/cpp)~~
+
+#### ~~No member named 'str' in `std::basic_ostream<char>`~~
+
+1. ~~[Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/cpp)~~
+1. ~~[Fantabulous Birthday](https://www.codewars.com/kata/5be83eb488c754f304000185/cpp)~~
+1. ~~[Ferry Loading](https://www.codewars.com/kata/5b9a6d77d16ffeea92000102/cpp)~~
+1. ~~[Or And](https://www.codewars.com/kata/5bc6f4534be9777fae000028/cpp)~~
+1. ~~[Primes in numbers](https://www.codewars.com/kata/54d512e62a5e54c96200019e/cpp)~~
+1. ~~[Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/cpp)~~
+1. ~~[Splitting Numbers ](https://www.codewars.com/kata/5b7d72b77a2013975700015c/cpp)~~
+1. ~~[Sum by Factors](https://www.codewars.com/kata/54d496788776e49e6b00052f/cpp)~~
 
 #### ~~No member named 'time' in namespace 'std'~~
 1. ~~[Blaine is a pain](https://www.codewars.com/kata/59b47ff18bcb77a4d1000076/cpp)~~
