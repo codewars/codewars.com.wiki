@@ -61,7 +61,6 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Fake Binary](https://www.codewars.com/kata/57eae65a4321032ce000002d/typescript)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/typescript)
 1. [File Path Operations](https://www.codewars.com/kata/5844e0890d3bedc5c5000e54/typescript)
-1. [Financing Plan on Planet XY140Z-n](https://www.codewars.com/kata/559ce00b70041bc7b600013d/typescript)
 1. [First Variation on Caesar Cipher](https://www.codewars.com/kata/5508249a98b3234f420000fb/typescript)
 1. [Fold an array](https://www.codewars.com/kata/57ea70aa5500adfe8a000110/typescript)
 1. [Framed Reflection](https://www.codewars.com/kata/581331293788bc1702001fa6/typescript)
@@ -345,6 +344,7 @@ The following kata needs to be updated. Any help will be appreciated.
 1. ~~[Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/typescript)~~
 1. ~~[Exclamation marks series #1: Remove a exclamation mark from the end of string](https://www.codewars.com/kata/57fae964d80daa229d000126/typescript)~~
 1. ~~[Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string](https://www.codewars.com/kata/57faf12b21c84b5ba30001b0/typescript)~~
+1. ~~[Financing Plan on Planet XY140Z-n](https://www.codewars.com/kata/559ce00b70041bc7b600013d/typescript)~~
 1. ~~[Find Maximum and Minimum Values of a List](https://www.codewars.com/kata/577a98a6ae28071780000989/typescript)~~
 1. ~~[Find duplicates in array by properties keys in another array](https://www.codewars.com/kata/58cc070abd22e324b300002a/typescript)~~
 1. ~~[Find the missing letter](https://www.codewars.com/kata/5839edaa6754d6fec10000a2/typescript)~~
