@@ -1,4 +1,4 @@
-Python 2 will reach its EOL on [2010-01-01](https://pythonclock.org/).
+Python 2 will reach its EOL on [2020-01-01](https://pythonclock.org/).
 
 The following kata seems to require manual updates to enable Python 3.
 
