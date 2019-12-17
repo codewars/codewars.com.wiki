@@ -519,9 +519,9 @@ The following kata seems to require manual updates to enable Python 3.
 The following has Python 3.4 enabled, but not 3.6:
 
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
-1. [Connect Letters](https://www.codewars.com/kata/58f5f479bc60c6898d00009e/python)
+~~1. [Connect Letters](https://www.codewars.com/kata/58f5f479bc60c6898d00009e/python)~~
 1. [Exact p](https://www.codewars.com/kata/59baf6676a9b6053950007b1/python)
-1. [Streaky Patterns in Coin Flips](https://www.codewars.com/kata/5c1ac4f002c59c725900003f/python)
+~~1. [Streaky Patterns in Coin Flips](https://www.codewars.com/kata/5c1ac4f002c59c725900003f/python)~~
 1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)
 
 Python 3.4 will be removed once these are updated.
