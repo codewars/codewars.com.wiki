@@ -26,12 +26,8 @@ The following kata seems to require manual updates to enable Python 3.
 1. [Alternate Square Sum](https://www.codewars.com/kata/559d7951ce5e0da654000073/python)
 1. [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/python)
 1. [Are the numbers in order?](https://www.codewars.com/kata/56b7f2f3f18876033f000307/python)
-1. [Are there any arrows left?](https://www.codewars.com/kata/559f860f8c0d6c7784000119/python)
-1. [Are there doubles?](https://www.codewars.com/kata/56a24b4d9f3671584d000039/python)
-1. [Array comparator](https://www.codewars.com/kata/561046a9f629a8aac000001d/python)
 1. [ASCII hex converter](https://www.codewars.com/kata/52fea6fd158f0576b8000089/python)
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
-1. [Autocomplete! Yay!](https://www.codewars.com/kata/5389864ec72ce03383000484/python)
 1. [Base64 Encoding](https://www.codewars.com/kata/5270f22f862516c686000161/python)
 1. [Binary operations #1](https://www.codewars.com/kata/560e80734267381a270000a2/python)
 1. [Binary Pyramid 101](https://www.codewars.com/kata/5596700a386158e3aa000011/python)
@@ -508,9 +504,7 @@ The following kata seems to require manual updates to enable Python 3.
 The following has Python 3.4 enabled, but not 3.6:
 
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
-1. ~~[Connect Letters](https://www.codewars.com/kata/58f5f479bc60c6898d00009e/python)~~
 1. [Exact p](https://www.codewars.com/kata/59baf6676a9b6053950007b1/python)
-1. ~~[Streaky Patterns in Coin Flips](https://www.codewars.com/kata/5c1ac4f002c59c725900003f/python)~~
 1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)
 
 Python 3.4 will be removed once these are updated.
