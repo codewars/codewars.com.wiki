@@ -102,7 +102,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python)
 1. [The Mysterious Wall](https://www.codewars.com/kata/5939b753942a2700860000df/python)
 1. [Time For Validation](https://www.codewars.com/kata/560316ebd59297a89a000094/python)
-1. [Unpack](https://www.codewars.com/kata/56ee74e7fd6a2c3c7800037e/python)
+1. ~~[Unpack](https://www.codewars.com/kata/56ee74e7fd6a2c3c7800037e/python)~~
 
 #### With `xrange`
 1. [(m, k)-Perfect Number](https://www.codewars.com/kata/5597ca93d5b5b37db8000066/python)
