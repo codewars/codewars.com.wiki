@@ -3,7 +3,6 @@ Python 2 will reach its EOL on [2020-01-01](https://pythonclock.org/).
 The following kata seems to require manual updates to enable Python 3. The most common reason is the use of `xrange` and/or `print` statement.
 
 #### Without `xrange`/`print`
-1. [#02 - Music Theory - Validate rhythm](https://www.codewars.com/kata/57091b473f1008c03f001a2a/python)
 1. [#6 Matrices:  How Many Matrices Do These Elements Produce?](https://www.codewars.com/kata/59040fdae1bfd334ca00007a/python)
 1. [#7 Matrices: Focused on the Contour](https://www.codewars.com/kata/590572de63bfadf5d4000027/python)
 1. [#8 Matrices: Up and Down Sorting For Each Column](https://www.codewars.com/kata/590b8d5cee471472f40000aa/python)
@@ -25,12 +24,10 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Dobble](https://www.codewars.com/kata/5713d18ec82eff7766000bb2/python)
 1. [Endless String](https://www.codewars.com/kata/57048c1275263af10b00063e/python)
 1. [Excel's COUNTIF, SUMIF and AVERAGEIF functions](https://www.codewars.com/kata/56055244356dc5c45c00001e/python)
-1. [Find Numbers with Same Amount of Divisors](https://www.codewars.com/kata/55f1614853ddee8bd4000014/python)
 1. [Find the anonymous function](https://www.codewars.com/kata/55a12bb8f0fac1ba340000aa/python)
 1. [First n Prime Numbers](https://www.codewars.com/kata/535bfa2ccdbf509be8000113/python)
 1. [Game of Thrones : Wildlings are coming!](https://www.codewars.com/kata/56d1e13be0b15062d5001148/python)
 1. [Generate user links](https://www.codewars.com/kata/57037ed25a7263ac35000c80/python)
-1. [Generating Numbers  From Digits #1](https://www.codewars.com/kata/584d05422609c8890f0000be/python)
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python)
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/python)
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/python)
@@ -395,7 +392,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Surrounding Primes for a value](https://www.codewars.com/kata/560b8d7106ede725dd0000e2/python)
 1. [The Sum and The Rest of Certain Pairs of Numbers have to be Perfect Squares](https://www.codewars.com/kata/561e1e2e6b2e78407d000011/python)
 1. [The Sum of The First and The Last Prime Factor Make Chains of Numbers](https://www.codewars.com/kata/5629b94e34e04f8fb200008e/python)
-1. [The Sum Of The Prime Factors Of a Number... What For?](https://www.codewars.com/kata/5626ec066d35051d4500009e/python)
 1. [When Sigma1 Function Has Equals Values For an Integer and Its Reversed One](https://www.codewars.com/kata/5619dbc22e69620e5a000010/python)
 1. [When The Sum of The Divisors Is A Multiple Of The Prime Factors Sum](https://www.codewars.com/kata/562c04fc8546d8147b000039/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
