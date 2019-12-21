@@ -120,7 +120,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Classy Extentions](https://www.codewars.com/kata/55a14aa4817efe41c20000bc/python)
 1. ~~[Clock in Mirror](https://www.codewars.com/kata/56548dad6dae7b8756000037/python)~~
 1. ~~[Colour Association](https://www.codewars.com/kata/56d6b7e43e8186c228000637/python)~~
-1. [Combine objects](https://www.codewars.com/kata/56bd9e4b0d0b64eaf5000819/python)
+1. ~~[Combine objects](https://www.codewars.com/kata/56bd9e4b0d0b64eaf5000819/python)~~
 1. [Common Substrings](https://www.codewars.com/kata/5669a5113c8ebf16ed00004c/python)
 1. [Complete The Pattern #16](https://www.codewars.com/kata/55ae997d1c40a199e6000018/python)
 1. [Compound interest calculator](https://www.codewars.com/kata/566eca81b1a2cc3323000010/python)
