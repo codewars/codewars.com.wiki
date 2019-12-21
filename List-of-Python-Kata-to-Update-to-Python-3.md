@@ -108,7 +108,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [(m, k)-Perfect Number](https://www.codewars.com/kata/5597ca93d5b5b37db8000066/python)
 1. [8 Squares Puzzle](https://www.codewars.com/kata/5589f9148b759e52fd0000f5/python)
 1. [80's Kids #5: You Can't Do That on Television](https://www.codewars.com/kata/5667525f0f157f7a0a000004/python)
-1. [A for Apple](https://www.codewars.com/kata/55de3f83e92c3e521a00002a/python)
+1. ~~[A for Apple](https://www.codewars.com/kata/55de3f83e92c3e521a00002a/python)~~
 1. [A Knight's Tour](https://www.codewars.com/kata/5664740e6072d2eebe00001b/python)
 1. [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/python)
 1. [Binary Search Trees](https://www.codewars.com/kata/571a551a196bb0567f000603/python)
