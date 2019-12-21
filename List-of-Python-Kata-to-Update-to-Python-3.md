@@ -118,7 +118,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. ~~[Calculate the function f(x) for a simple linear sequence (Easy)](https://www.codewars.com/kata/5476f4ca03810c0fc0000098/python)~~
 1. [Cambridge Word Scramble](https://www.codewars.com/kata/564e48ebaaad20181e000024/python)
 1. ~~[Case swapping](https://www.codewars.com/kata/5590961e6620c0825000008f/python)~~
-1. [Character Counter](https://www.codewars.com/kata/56786a687e9a88d1cf00005d/python)
+1. ~~[Character Counter](https://www.codewars.com/kata/56786a687e9a88d1cf00005d/python)~~
 1. [Class conundrum - Bug Fixing #7](https://www.codewars.com/kata/55cd4ce59382498cbd000080/python)
 1. [Classy Extentions](https://www.codewars.com/kata/55a14aa4817efe41c20000bc/python)
 1. [Clock in Mirror](https://www.codewars.com/kata/56548dad6dae7b8756000037/python)
