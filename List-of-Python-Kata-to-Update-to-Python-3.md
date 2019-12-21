@@ -114,7 +114,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Binary Search Trees](https://www.codewars.com/kata/571a551a196bb0567f000603/python)
 1. [C.Wars](https://www.codewars.com/kata/55968ab32cf633c3f8000008/python)
 1. [Cable Matching Problem](https://www.codewars.com/kata/5549dea83e7e6cda420000c4/python)
-1. [Calculate String Rotation](https://www.codewars.com/kata/5596f6e9529e9ab6fb000014/python)
+1. ~~[Calculate String Rotation](https://www.codewars.com/kata/5596f6e9529e9ab6fb000014/python)~~
 1. [Calculate the function f(x) for a simple linear sequence (Easy)](https://www.codewars.com/kata/5476f4ca03810c0fc0000098/python)
 1. [Cambridge Word Scramble](https://www.codewars.com/kata/564e48ebaaad20181e000024/python)
 1. [Case swapping](https://www.codewars.com/kata/5590961e6620c0825000008f/python)
