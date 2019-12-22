@@ -108,7 +108,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. ~~[A for Apple](https://www.codewars.com/kata/55de3f83e92c3e521a00002a/python)~~
 1. [A Knight's Tour](https://www.codewars.com/kata/5664740e6072d2eebe00001b/python)
 1. [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/python)
-1. [Binary Search Trees](https://www.codewars.com/kata/571a551a196bb0567f000603/python)
+1. ~~[Binary Search Trees](https://www.codewars.com/kata/571a551a196bb0567f000603/python)~~
 1. [C.Wars](https://www.codewars.com/kata/55968ab32cf633c3f8000008/python)
 1. [Cable Matching Problem](https://www.codewars.com/kata/5549dea83e7e6cda420000c4/python)
 1. ~~[Calculate String Rotation](https://www.codewars.com/kata/5596f6e9529e9ab6fb000014/python)~~
