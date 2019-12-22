@@ -173,7 +173,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Genetic Algorithm Series - #3 Crossover](https://www.codewars.com/kata/567d71b93f8a50f461000019/python)
 1. [Genetic Algorithm Series - #4 Get population and fitnesses](https://www.codewars.com/kata/567b468357ed7411be00004a/python)
 1. [Get the Excel column title!](https://www.codewars.com/kata/56d082c24f60457198000e77/python)
-1. [Get the Middle Character](https://www.codewars.com/kata/56747fd5cb988479af000028/python)
+1.  ~~[Get the Middle Character](https://www.codewars.com/kata/56747fd5cb988479af000028/python)~~
 1. [Get your steppin' on son](https://www.codewars.com/kata/55e00266d494ce5155000032/python)
 1. [Ghostbusters (whitespace removal)](https://www.codewars.com/kata/5668e3800636a6cd6a000018/python)
 1. [Grasshopper - Array Mean](https://www.codewars.com/kata/55d277882e139d0b6000005d/python)
