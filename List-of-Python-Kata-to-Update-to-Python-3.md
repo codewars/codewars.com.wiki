@@ -216,7 +216,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Money, Money, Money](https://www.codewars.com/kata/563f037412e5ada593000114/python)
 1. [Morse Encoding](https://www.codewars.com/kata/536602df5d0266e7b0000d31/python)
 1. [Most improved - Puzzles #4](https://www.codewars.com/kata/55da2a419f8361df45000025/python)
-1. [Multiply the number](https://www.codewars.com/kata/5708f682c69b48047b000e07/python)
+1. ~~[Multiply the number](https://www.codewars.com/kata/5708f682c69b48047b000e07/python)~~
 1. [My head is at the wrong end!](https://www.codewars.com/kata/56f699cd9400f5b7d8000b55/python)
 1. [Mystery Function](https://www.codewars.com/kata/56b2abae51646a143400001d/python)
 1. [Name on billboard](https://www.codewars.com/kata/570e8ec4127ad143660001fd/python)
