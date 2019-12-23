@@ -35,6 +35,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Instant Runoff Voting](https://www.codewars.com/kata/52996b5c99fdcb5f20000004/python)
 1. [Integer to English](https://www.codewars.com/kata/53c94a82689f84c2dd00007d/python)
 1. [Integer to string deciphering](https://www.codewars.com/kata/563287ba5ff63e03f80000bc/python)
+1. [IPv4 Parser](https://www.codewars.com/kata/556d120c7c58dacb9100008b/python)
 1. [Kata Impossible I - The Impossible Lottery](https://www.codewars.com/kata/56caf4a1145912a5c4000b76/python)
 1. [Linked Lists - Front Back Split](https://www.codewars.com/kata/55e1d2ba1a3229674d000037/python)
 1. [Linked Lists - Merge Sort](https://www.codewars.com/kata/55e5fa3501fd9c3f4d000050/python)
