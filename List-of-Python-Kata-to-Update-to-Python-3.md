@@ -136,7 +136,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Deficiently Abundant Perfect Amicable Numbers](https://www.codewars.com/kata/56bc7687e8936faed5000c09/python)
 1. [Did she say hallo?](https://www.codewars.com/kata/56a4addbfd4a55694100001f/python)
 1. [Distance from the average](https://www.codewars.com/kata/568ff914fc7a40a18500005c/python)
-1. [DNA Sequence Tester](https://www.codewars.com/kata/56fbb2b8fca8b97e4d000a31/python)
+1. --[DNA Sequence Tester](https://www.codewars.com/kata/56fbb2b8fca8b97e4d000a31/python)--
 1. [Down Arrow With Numbers](https://www.codewars.com/kata/5645b24e802c6326f7000049/python)
 1. [Dropcaps](https://www.codewars.com/kata/559e5b717dd758a3eb00005a/python)
 1. [Drunk friend](https://www.codewars.com/kata/558ffec0f0584f24250000a0/python)
