@@ -35,7 +35,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Instant Runoff Voting](https://www.codewars.com/kata/52996b5c99fdcb5f20000004/python)
 1. [Integer to English](https://www.codewars.com/kata/53c94a82689f84c2dd00007d/python)
 1. [Integer to string deciphering](https://www.codewars.com/kata/563287ba5ff63e03f80000bc/python)
-1. ~~[IPv4 Parser](https://www.codewars.com/kata/556d120c7c58dacb9100008b/python)~~
 1. [Kata Impossible I - The Impossible Lottery](https://www.codewars.com/kata/56caf4a1145912a5c4000b76/python)
 1. [Linked Lists - Front Back Split](https://www.codewars.com/kata/55e1d2ba1a3229674d000037/python)
 1. [Linked Lists - Merge Sort](https://www.codewars.com/kata/55e5fa3501fd9c3f4d000050/python)
@@ -99,40 +98,21 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python)
 1. [The Mysterious Wall](https://www.codewars.com/kata/5939b753942a2700860000df/python)
 1. [Time For Validation](https://www.codewars.com/kata/560316ebd59297a89a000094/python)
-1. ~~[Unpack](https://www.codewars.com/kata/56ee74e7fd6a2c3c7800037e/python)~~
 
 #### With `xrange`
 1. [(m, k)-Perfect Number](https://www.codewars.com/kata/5597ca93d5b5b37db8000066/python)
 1. [8 Squares Puzzle](https://www.codewars.com/kata/5589f9148b759e52fd0000f5/python)
-1. [80's Kids #5: You Can't Do That on Television](https://www.codewars.com/kata/5667525f0f157f7a0a000004/python)
-1. ~~[A for Apple](https://www.codewars.com/kata/55de3f83e92c3e521a00002a/python)~~
 1. [A Knight's Tour](https://www.codewars.com/kata/5664740e6072d2eebe00001b/python)
 1. [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/python)
-1. ~~[Binary Search Trees](https://www.codewars.com/kata/571a551a196bb0567f000603/python)~~
 1. [C.Wars](https://www.codewars.com/kata/55968ab32cf633c3f8000008/python)
 1. [Cable Matching Problem](https://www.codewars.com/kata/5549dea83e7e6cda420000c4/python)
-1. ~~[Calculate String Rotation](https://www.codewars.com/kata/5596f6e9529e9ab6fb000014/python)~~
-1. ~~[Calculate the function f(x) for a simple linear sequence (Easy)](https://www.codewars.com/kata/5476f4ca03810c0fc0000098/python)~~
-1. [Cambridge Word Scramble](https://www.codewars.com/kata/564e48ebaaad20181e000024/python)
-1. ~~[Case swapping](https://www.codewars.com/kata/5590961e6620c0825000008f/python)~~
-1. ~~[Character Counter](https://www.codewars.com/kata/56786a687e9a88d1cf00005d/python)~~
-1. ~~[Class conundrum - Bug Fixing #7](https://www.codewars.com/kata/55cd4ce59382498cbd000080/python)~~
 1. [Classy Extentions](https://www.codewars.com/kata/55a14aa4817efe41c20000bc/python)
-1. ~~[Clock in Mirror](https://www.codewars.com/kata/56548dad6dae7b8756000037/python)~~
-1. ~~[Colour Association](https://www.codewars.com/kata/56d6b7e43e8186c228000637/python)~~
-1. ~~[Combine objects](https://www.codewars.com/kata/56bd9e4b0d0b64eaf5000819/python)~~
-1. ~~[Common Substrings](https://www.codewars.com/kata/5669a5113c8ebf16ed00004c/python)~~
-1. ~~[Complete The Pattern #16](https://www.codewars.com/kata/55ae997d1c40a199e6000018/python)~~
 1. [Compound interest calculator](https://www.codewars.com/kata/566eca81b1a2cc3323000010/python)
-1. [CompoundArray](https://www.codewars.com/kata/56044de2aa75e28875000017/python)
 1. [Conference Traveller](https://www.codewars.com/kata/56f5594a575d7d3c0e000ea0/python)
 1. [Consecutive Digit Constraints](https://www.codewars.com/kata/5700f27ec15557962000058c/python)
-1. [Convert natural number to its binary representation](https://www.codewars.com/kata/55fc061dfb8005f480000051/python)
 1. [Credit Card Checker](https://www.codewars.com/kata/56d55dcdc87df58c81000605/python)
-1. [Dad is Commatose](https://www.codewars.com/kata/56a24b309f3671608b00003a/python)
 1. [Days in the year](https://www.codewars.com/kata/56d6c333c9ae3fc32800070f/python)
 1. [Dead Ants](https://www.codewars.com/kata/57d5e850bfcdc545870000b7/python)
-1. [Debug Basic Calculator](https://www.codewars.com/kata/56368f37d464c0a43c00007f/python)
 1. [Deficiently Abundant Perfect Amicable Numbers](https://www.codewars.com/kata/56bc7687e8936faed5000c09/python)
 1. [Did she say hallo?](https://www.codewars.com/kata/56a4addbfd4a55694100001f/python)
 1. [Distance from the average](https://www.codewars.com/kata/568ff914fc7a40a18500005c/python)
@@ -173,7 +153,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Genetic Algorithm Series - #3 Crossover](https://www.codewars.com/kata/567d71b93f8a50f461000019/python)
 1. [Genetic Algorithm Series - #4 Get population and fitnesses](https://www.codewars.com/kata/567b468357ed7411be00004a/python)
 1. [Get the Excel column title!](https://www.codewars.com/kata/56d082c24f60457198000e77/python)
-1.  ~~[Get the Middle Character](https://www.codewars.com/kata/56747fd5cb988479af000028/python)~~
 1. [Get your steppin' on son](https://www.codewars.com/kata/55e00266d494ce5155000032/python)
 1. [Ghostbusters (whitespace removal)](https://www.codewars.com/kata/5668e3800636a6cd6a000018/python)
 1. [Grasshopper - Array Mean](https://www.codewars.com/kata/55d277882e139d0b6000005d/python)
@@ -208,7 +187,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Lexicographic Rank of Permutation](https://www.codewars.com/kata/549f5dbebfabdd79d700051d/python)
 1. [List of pairs instead of dictionary](https://www.codewars.com/kata/56fba2a707cff40aa800078a/python)
 1. [Loose Change (Part 2)](https://www.codewars.com/kata/55722d67355421ab510001ac/python)
-1. [Lucas numbers](https://www.codewars.com/kata/55a7de09273f6652b200002e/python)
 1. [Maximum Area in Histogram](https://www.codewars.com/kata/55c8a81424d93e8f4000001f/python)
 1. [Minimal Cost Binary Search Trees](https://www.codewars.com/kata/571a7c0cf24bdf99a8000df5/python)
 1. [Missing number in Unordered Arithmetic Progression](https://www.codewars.com/kata/568fca718404ad457c000033/python)
@@ -216,7 +194,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Money, Money, Money](https://www.codewars.com/kata/563f037412e5ada593000114/python)
 1. [Morse Encoding](https://www.codewars.com/kata/536602df5d0266e7b0000d31/python)
 1. [Most improved - Puzzles #4](https://www.codewars.com/kata/55da2a419f8361df45000025/python)
-1. ~~[Multiply the number](https://www.codewars.com/kata/5708f682c69b48047b000e07/python)~~
 1. [My head is at the wrong end!](https://www.codewars.com/kata/56f699cd9400f5b7d8000b55/python)
 1. [Mystery Function](https://www.codewars.com/kata/56b2abae51646a143400001d/python)
 1. [Name on billboard](https://www.codewars.com/kata/570e8ec4127ad143660001fd/python)
