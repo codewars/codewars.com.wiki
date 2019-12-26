@@ -112,7 +112,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Consecutive Digit Constraints](https://www.codewars.com/kata/5700f27ec15557962000058c/python)
 1. [Credit Card Checker](https://www.codewars.com/kata/56d55dcdc87df58c81000605/python)
 1. [Days in the year](https://www.codewars.com/kata/56d6c333c9ae3fc32800070f/python)
-1. [Dead Ants](https://www.codewars.com/kata/57d5e850bfcdc545870000b7/python)
+1. ~~[Dead Ants](https://www.codewars.com/kata/57d5e850bfcdc545870000b7/python)~~
 1. [Deficiently Abundant Perfect Amicable Numbers](https://www.codewars.com/kata/56bc7687e8936faed5000c09/python)
 1. [Did she say hallo?](https://www.codewars.com/kata/56a4addbfd4a55694100001f/python)
 1. [Distance from the average](https://www.codewars.com/kata/568ff914fc7a40a18500005c/python)
@@ -198,7 +198,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Nth Perfect Number](https://www.codewars.com/kata/56aefaaf429a2c4000000001/python)
 1. [Nth Root of a Number](https://www.codewars.com/kata/5520714decb43308ea000083/python)
 1. [Number Shortening Filter](https://www.codewars.com/kata/56b4af8ac6167012ec00006f/python)
-1. [Number to Bytes](https://www.codewars.com/kata/5705601c5eef1fad69000674/python)
 1. [Paperboy](https://www.codewars.com/kata/56ed5f13c4e5d6c5b3000745/python)
 1. [Permutations and Dot Products](https://www.codewars.com/kata/5457ea88aed18536fc000a2c/python)
 1. [Pig Sursurunga](https://www.codewars.com/kata/5536aba6e4609cc6a600003d/python)
