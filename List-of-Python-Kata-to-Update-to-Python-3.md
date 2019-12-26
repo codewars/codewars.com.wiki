@@ -75,7 +75,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Trailing zeros in factorials, in any given integer base](https://www.codewars.com/kata/544483c6435206617a00012c/python)
 1. [Triangulate a konvex polygon](https://www.codewars.com/kata/5620ff7c5a045d448c000059/python)
 1. [Turkish National Identity Number](https://www.codewars.com/kata/556021360863a1708900007b/python)
-1. [Unpacking Arguments](https://www.codewars.com/kata/540de1f0716ab384b4000828/python)
 1. [Using the Codewars API - Kata Rank](https://www.codewars.com/kata/57165aa9347e65fa28001923/python)
 1. [Vigenère Autokey Cipher Helper](https://www.codewars.com/kata/52d2e2be94d26fc622000735/python)
 1. [When greatest is less than smallest](https://www.codewars.com/kata/55f2a1c2cb3c95af75000045/python)
