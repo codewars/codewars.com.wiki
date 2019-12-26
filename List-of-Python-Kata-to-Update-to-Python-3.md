@@ -125,7 +125,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Filter the number](https://www.codewars.com/kata/55b051fac50a3292a9000025/python)
 1. [Filter unused digits](https://www.codewars.com/kata/55de6173a8fbe814ee000061/python)
 1. [Find all possible number combos that sum to a number](https://www.codewars.com/kata/555b1890a75b930e63000023/python)
-1. ~~[Find last Fibonacci digit [hardcore version]](https://www.codewars.com/kata/56b7771481290cc283000f28/python)~~
 1. [Find missing numbers](https://www.codewars.com/kata/56d02e6cc6c8b49c510005bb/python)
 1. [Formatting decimal places #1](https://www.codewars.com/kata/5641c3f809bf31f008000042/python)
 1. [Get your steppin' on son](https://www.codewars.com/kata/55e00266d494ce5155000032/python)
@@ -190,7 +189,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/python)
 1. [Translate DNA  in 6 frames](https://www.codewars.com/kata/5708ef48fe2d018413000776/python)
 1. [Triple Shiftian Numbers](https://www.codewars.com/kata/56b7526481290c2ff1000c75/python)
-1. [UN-usual Sort](https://www.codewars.com/kata/5443b8857fc4473cb90008e4/python)
 1. [Upper <body> Strength](https://www.codewars.com/kata/571640812ad763313600132b/python)
 1. [Vampire numbers less than 1 000 000](https://www.codewars.com/kata/558d5c71c68d1e86b000010f/python)
 1. [Video Digest](https://www.codewars.com/kata/5706aa48fb30081ebb000c21/python)
