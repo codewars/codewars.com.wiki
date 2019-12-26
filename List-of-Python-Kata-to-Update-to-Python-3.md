@@ -125,7 +125,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Filter the number](https://www.codewars.com/kata/55b051fac50a3292a9000025/python)
 1. [Filter unused digits](https://www.codewars.com/kata/55de6173a8fbe814ee000061/python)
 1. [Find all possible number combos that sum to a number](https://www.codewars.com/kata/555b1890a75b930e63000023/python)
-1. [Find last Fibonacci digit [hardcore version]](https://www.codewars.com/kata/56b7771481290cc283000f28/python)
+1. ~~[Find last Fibonacci digit [hardcore version]](https://www.codewars.com/kata/56b7771481290cc283000f28/python)~~
 1. [Find missing numbers](https://www.codewars.com/kata/56d02e6cc6c8b49c510005bb/python)
 1. [Formatting decimal places #1](https://www.codewars.com/kata/5641c3f809bf31f008000042/python)
 1. [Get your steppin' on son](https://www.codewars.com/kata/55e00266d494ce5155000032/python)
