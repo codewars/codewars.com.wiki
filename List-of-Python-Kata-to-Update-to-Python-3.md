@@ -3,10 +3,6 @@ Python 2 will reach its EOL on [2020-01-01](https://pythonclock.org/).
 The following kata seems to require manual updates to enable Python 3. The most common reason is the use of `xrange` and/or `print` statement.
 
 #### Without `xrange`/`print`
-1. [#6 Matrices:  How Many Matrices Do These Elements Produce?](https://www.codewars.com/kata/59040fdae1bfd334ca00007a/python)
-1. [#7 Matrices: Focused on the Contour](https://www.codewars.com/kata/590572de63bfadf5d4000027/python)
-1. [#8 Matrices: Up and Down Sorting For Each Column](https://www.codewars.com/kata/590b8d5cee471472f40000aa/python)
-1. [#9 Matrices: Adding diagonal products](https://www.codewars.com/kata/590bb735517888ae6b000012/python)
 1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/python)
 1. [A puzzle from a world of 5 bits](https://www.codewars.com/kata/5660df1eb5f86a73bc00000c/python)
 1. [A tetrahedron of cannonballs](https://www.codewars.com/kata/530e259c7bc88a4ab9000754/python)
@@ -61,7 +57,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Remove an Specific Element of an Array](https://www.codewars.com/kata/581bb3c1c221fb8e790001ef/python)
 1. [Rudimentary Pivot Table](https://www.codewars.com/kata/55807f415ff687ecac00005f/python)
 1. [Sharpen up](https://www.codewars.com/kata/563ba37e1f518cf5d2000032/python)
-1. [SillyCASE](https://www.codewars.com/kata/552ab0a4db0236ff1a00017a/python)
 1. [Simple AKS Primality Test](https://www.codewars.com/kata/5416d02d932c1df3a3000492/python)
 1. [Simple CSS selector comparison](https://www.codewars.com/kata/5379fdfad08fab63c6000a63/python)
 1. [Simple Fun #31:  Is Substitution Cipher?](https://www.codewars.com/kata/58870742c815166a960000af/python)
