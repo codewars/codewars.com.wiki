@@ -139,7 +139,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Minimal Cost Binary Search Trees](https://www.codewars.com/kata/571a7c0cf24bdf99a8000df5/python)
 1. [Morse Encoding](https://www.codewars.com/kata/536602df5d0266e7b0000d31/python)
 1. [Most improved - Puzzles #4](https://www.codewars.com/kata/55da2a419f8361df45000025/python)
-1. [Mystery Function](https://www.codewars.com/kata/56b2abae51646a143400001d/python)
+1. ~~[Mystery Function](https://www.codewars.com/kata/56b2abae51646a143400001d/python)~~
 1. [Node Mania](https://www.codewars.com/kata/5567e7d0adb11174c50000a7/python)
 1. [noobCode 01: SUPERSIZE ME.... or rather, this integer! ](https://www.codewars.com/kata/5709bdd2f088096786000008/python)
 1. [Noonerize Me](https://www.codewars.com/kata/56dbed3a13c2f61ae3000bcd/python)
