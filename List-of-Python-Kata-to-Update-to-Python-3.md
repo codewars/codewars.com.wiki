@@ -108,7 +108,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Days in the year](https://www.codewars.com/kata/56d6c333c9ae3fc32800070f/python)
 1. ~~[Dead Ants](https://www.codewars.com/kata/57d5e850bfcdc545870000b7/python)~~
 1. [Deficiently Abundant Perfect Amicable Numbers](https://www.codewars.com/kata/56bc7687e8936faed5000c09/python)
-1. ~~[Distance from the average](https://www.codewars.com/kata/568ff914fc7a40a18500005c/python)~~
 1. [Drunk friend](https://www.codewars.com/kata/558ffec0f0584f24250000a0/python)
 1. [Egg Drops](https://www.codewars.com/kata/56d3f1743323a8399200063f/python)
 1. [Even Odd Pattern #1](https://www.codewars.com/kata/559e708e72d342b0c900007b/python)
