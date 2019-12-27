@@ -246,7 +246,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Remainder of Z](https://www.codewars.com/kata/570e606fe5c9a0418300153d/python)
 1. [Required Data II (Easy One)](https://www.codewars.com/kata/560985a07add63e1a1000019/python)
 1. [Resultant Moment I](https://www.codewars.com/kata/57a125e772292dadcb0005f5/python)
-1. [Russian postal code checker](https://www.codewars.com/kata/552e45cc30b0dbd01100001a/python)
 1. [Search The 0 Sums Combinations in an Array](https://www.codewars.com/kata/5711fc7c159cde6ac70003e2/python)
 1. [Select The Wanted Products](https://www.codewars.com/kata/568866dfc9062227ae00004d/python)
 1. [self_converge](https://www.codewars.com/kata/54ab259e15613ce0c8001bab/python)
