@@ -19,7 +19,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Dithering](https://www.codewars.com/kata/5426006a60d777c556001aad/python)
 1. [Dobble](https://www.codewars.com/kata/5713d18ec82eff7766000bb2/python)
 1. [Endless String](https://www.codewars.com/kata/57048c1275263af10b00063e/python)
-1. [Excel's COUNTIF, SUMIF and AVERAGEIF functions](https://www.codewars.com/kata/56055244356dc5c45c00001e/python)
 1. [Find the anonymous function](https://www.codewars.com/kata/55a12bb8f0fac1ba340000aa/python)
 1. [First n Prime Numbers](https://www.codewars.com/kata/535bfa2ccdbf509be8000113/python)
 1. [Game of Thrones : Wildlings are coming!](https://www.codewars.com/kata/56d1e13be0b15062d5001148/python)
