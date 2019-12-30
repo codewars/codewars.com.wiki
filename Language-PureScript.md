@@ -63,6 +63,7 @@ spec =
 
 - `prelude`
 - `console`
+- `debug`
 - `effect`
 - `bigints`
 - `rationals`
