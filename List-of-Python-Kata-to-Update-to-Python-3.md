@@ -20,7 +20,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Dobble](https://www.codewars.com/kata/5713d18ec82eff7766000bb2/python)
 1. [Endless String](https://www.codewars.com/kata/57048c1275263af10b00063e/python)
 1. [Find the anonymous function](https://www.codewars.com/kata/55a12bb8f0fac1ba340000aa/python)
-1. [First n Prime Numbers](https://www.codewars.com/kata/535bfa2ccdbf509be8000113/python)
 1. [Game of Thrones : Wildlings are coming!](https://www.codewars.com/kata/56d1e13be0b15062d5001148/python)
 1. [Generate user links](https://www.codewars.com/kata/57037ed25a7263ac35000c80/python)
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python)
@@ -32,7 +31,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Integer to string deciphering](https://www.codewars.com/kata/563287ba5ff63e03f80000bc/python)
 1. [Kata Impossible I - The Impossible Lottery](https://www.codewars.com/kata/56caf4a1145912a5c4000b76/python)
 1. [Linked Lists - Front Back Split](https://www.codewars.com/kata/55e1d2ba1a3229674d000037/python)
-1. [Linked Lists - Merge Sort](https://www.codewars.com/kata/55e5fa3501fd9c3f4d000050/python)
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
 1. [Map and  Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a/python)
 1. [Multiply Two Numbers Without Integers](https://www.codewars.com/kata/55429103e302cfd97500004e/python)
@@ -89,7 +87,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Spreadsheet Cell Name Conversions](https://www.codewars.com/kata/5540b8b79bb322607b000021/python)
 1. [The Enigma Machine - Part 2: A Rotor](https://www.codewars.com/kata/5523d69ec8f5025540000b47/python)
 1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python)
-1. [The Mysterious Wall](https://www.codewars.com/kata/5939b753942a2700860000df/python)
 1. [Time For Validation](https://www.codewars.com/kata/560316ebd59297a89a000094/python)
 
 #### With `xrange`
