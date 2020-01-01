@@ -174,7 +174,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [The U-n-KNOWN but known variables: Multiplication](https://www.codewars.com/kata/571a8920b29485b065000582/python)
 1. [The Union Jack](https://www.codewars.com/kata/5620281f0eeee479cd000020/python)
 1. [Time Converter: hours, minutes, seconds and milliseconds](https://www.codewars.com/kata/56b8b0ae1d36bb86b2000eaa/python)
-1. [Tip Calculator](https://www.codewars.com/kata/56598d8076ee7a0759000087/python)
+1. ~~[Tip Calculator](https://www.codewars.com/kata/56598d8076ee7a0759000087/python)~~
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/python)
 1. [Translate DNA  in 6 frames](https://www.codewars.com/kata/5708ef48fe2d018413000776/python)
 1. [Triple Shiftian Numbers](https://www.codewars.com/kata/56b7526481290c2ff1000c75/python)
