@@ -163,7 +163,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Sorting Time](https://www.codewars.com/kata/57024825005264fe9200057d/python)
 1. [Spanish class help](https://www.codewars.com/kata/563995ce3c2f6f0626000035/python)
 1. [Squarefree Part of a Number](https://www.codewars.com/kata/567cd7da4b9255b96b000022/python)
-1. [Squash the bugs](https://www.codewars.com/kata/56f173a35b91399a05000cb7/python)
+1. ~~[Squash the bugs](https://www.codewars.com/kata/56f173a35b91399a05000cb7/python)~~
 1. [String Suffixes](https://www.codewars.com/kata/559d34cb2e65e765b90000f0/python)
 1. [Sum of all products](https://www.codewars.com/kata/570e236e93214be19d000e1a/python)
 1. [Suzuki needs help lining up his students!](https://www.codewars.com/kata/5701800886306a876a001031/python)
