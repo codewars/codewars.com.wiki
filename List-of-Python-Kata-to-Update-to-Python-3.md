@@ -100,7 +100,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Compound interest calculator](https://www.codewars.com/kata/566eca81b1a2cc3323000010/python)
 1. [Conference Traveller](https://www.codewars.com/kata/56f5594a575d7d3c0e000ea0/python)
 1. [Consecutive Digit Constraints](https://www.codewars.com/kata/5700f27ec15557962000058c/python)
-1. [Credit Card Checker](https://www.codewars.com/kata/56d55dcdc87df58c81000605/python)
+1. ~~[Credit Card Checker](https://www.codewars.com/kata/56d55dcdc87df58c81000605/python)~~
 1. [Days in the year](https://www.codewars.com/kata/56d6c333c9ae3fc32800070f/python)
 1. ~~[Dead Ants](https://www.codewars.com/kata/57d5e850bfcdc545870000b7/python)~~
 1. [Deficiently Abundant Perfect Amicable Numbers](https://www.codewars.com/kata/56bc7687e8936faed5000c09/python)
