@@ -84,7 +84,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Prime Sextuplets](https://www.codewars.com/kata/57bf7fae3b3164dcac000352/python)
 1. [The Enigma Machine - Part 2: A Rotor](https://www.codewars.com/kata/5523d69ec8f5025540000b47/python)
 1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python)
-1. [Time For Validation](https://www.codewars.com/kata/560316ebd59297a89a000094/python)
 
 #### With `xrange`
 1. [(m, k)-Perfect Number](https://www.codewars.com/kata/5597ca93d5b5b37db8000066/python)
