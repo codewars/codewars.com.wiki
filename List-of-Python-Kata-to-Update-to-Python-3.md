@@ -17,8 +17,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Diophantine Equation Solver](https://www.codewars.com/kata/57e32bb7ec7d241045000661/python)
 1. [Dithering](https://www.codewars.com/kata/5426006a60d777c556001aad/python)
 1. [Dobble](https://www.codewars.com/kata/5713d18ec82eff7766000bb2/python)
-1. [Endless String](https://www.codewars.com/kata/57048c1275263af10b00063e/python)
-1. [Find the anonymous function](https://www.codewars.com/kata/55a12bb8f0fac1ba340000aa/python)
 1. [Game of Thrones : Wildlings are coming!](https://www.codewars.com/kata/56d1e13be0b15062d5001148/python)
 1. [Generate user links](https://www.codewars.com/kata/57037ed25a7263ac35000c80/python)
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python)
