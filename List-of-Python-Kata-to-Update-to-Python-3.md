@@ -82,19 +82,12 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [(m, k)-Perfect Number](https://www.codewars.com/kata/5597ca93d5b5b37db8000066/python)
 1. [8 Squares Puzzle](https://www.codewars.com/kata/5589f9148b759e52fd0000f5/python)
 1. [A Knight's Tour](https://www.codewars.com/kata/5664740e6072d2eebe00001b/python)
-1. [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/python)
-1. [C.Wars](https://www.codewars.com/kata/55968ab32cf633c3f8000008/python)
 1. [Cable Matching Problem](https://www.codewars.com/kata/5549dea83e7e6cda420000c4/python)
-1. ~~[Classy Extentions](https://www.codewars.com/kata/55a14aa4817efe41c20000bc/python)~~
 1. [Compound interest calculator](https://www.codewars.com/kata/566eca81b1a2cc3323000010/python)
-1. [Conference Traveller](https://www.codewars.com/kata/56f5594a575d7d3c0e000ea0/python)
 1. [Consecutive Digit Constraints](https://www.codewars.com/kata/5700f27ec15557962000058c/python)
-1. ~~[Credit Card Checker](https://www.codewars.com/kata/56d55dcdc87df58c81000605/python)~~
 1. [Days in the year](https://www.codewars.com/kata/56d6c333c9ae3fc32800070f/python)
-1. ~~[Dead Ants](https://www.codewars.com/kata/57d5e850bfcdc545870000b7/python)~~
 1. [Deficiently Abundant Perfect Amicable Numbers](https://www.codewars.com/kata/56bc7687e8936faed5000c09/python)
 1. [Drunk friend](https://www.codewars.com/kata/558ffec0f0584f24250000a0/python)
-1. ~~[Egg Drops](https://www.codewars.com/kata/56d3f1743323a8399200063f/python)~~
 1. [Even Odd Pattern #1](https://www.codewars.com/kata/559e708e72d342b0c900007b/python)
 1. [Every archer has its arrows](https://www.codewars.com/kata/559f89598c0d6c9b31000125/python)
 1. [Failed Filter - Bug Fixing #3](https://www.codewars.com/kata/55c606e6babfc5b2c500007c/python)
@@ -122,7 +115,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Minimal Cost Binary Search Trees](https://www.codewars.com/kata/571a7c0cf24bdf99a8000df5/python)
 1. [Morse Encoding](https://www.codewars.com/kata/536602df5d0266e7b0000d31/python)
 1. [Most improved - Puzzles #4](https://www.codewars.com/kata/55da2a419f8361df45000025/python)
-1. ~~[Mystery Function](https://www.codewars.com/kata/56b2abae51646a143400001d/python)~~
 1. [Node Mania](https://www.codewars.com/kata/5567e7d0adb11174c50000a7/python)
 1. [noobCode 01: SUPERSIZE ME.... or rather, this integer! ](https://www.codewars.com/kata/5709bdd2f088096786000008/python)
 1. [Noonerize Me](https://www.codewars.com/kata/56dbed3a13c2f61ae3000bcd/python)
@@ -151,7 +143,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Sorting Time](https://www.codewars.com/kata/57024825005264fe9200057d/python)
 1. [Spanish class help](https://www.codewars.com/kata/563995ce3c2f6f0626000035/python)
 1. [Squarefree Part of a Number](https://www.codewars.com/kata/567cd7da4b9255b96b000022/python)
-1. ~~[Squash the bugs](https://www.codewars.com/kata/56f173a35b91399a05000cb7/python)~~
 1. [String Suffixes](https://www.codewars.com/kata/559d34cb2e65e765b90000f0/python)
 1. [Sum of all products](https://www.codewars.com/kata/570e236e93214be19d000e1a/python)
 1. [Suzuki needs help lining up his students!](https://www.codewars.com/kata/5701800886306a876a001031/python)
@@ -162,7 +153,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [The U-n-KNOWN but known variables: Multiplication](https://www.codewars.com/kata/571a8920b29485b065000582/python)
 1. [The Union Jack](https://www.codewars.com/kata/5620281f0eeee479cd000020/python)
 1. [Time Converter: hours, minutes, seconds and milliseconds](https://www.codewars.com/kata/56b8b0ae1d36bb86b2000eaa/python)
-1. ~~[Tip Calculator](https://www.codewars.com/kata/56598d8076ee7a0759000087/python)~~
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/python)
 1. [Translate DNA  in 6 frames](https://www.codewars.com/kata/5708ef48fe2d018413000776/python)
 1. [Triple Shiftian Numbers](https://www.codewars.com/kata/56b7526481290c2ff1000c75/python)
