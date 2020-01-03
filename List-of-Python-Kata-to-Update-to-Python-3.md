@@ -106,7 +106,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Failed Filter - Bug Fixing #3](https://www.codewars.com/kata/55c606e6babfc5b2c500007c/python)
 1. [Failed Sort - Bug Fixing #4](https://www.codewars.com/kata/55c7f90ac8025ebee1000062/python)
 1. [Fill in the gaps in my timesheet.](https://www.codewars.com/kata/564871e795df155582000013/python)
-1. ~~[Filter the number](https://www.codewars.com/kata/55b051fac50a3292a9000025/python)~~
 1. [Filter unused digits](https://www.codewars.com/kata/55de6173a8fbe814ee000061/python)
 1. [Find all possible number combos that sum to a number](https://www.codewars.com/kata/555b1890a75b930e63000023/python)
 1. [Find missing numbers](https://www.codewars.com/kata/56d02e6cc6c8b49c510005bb/python)
