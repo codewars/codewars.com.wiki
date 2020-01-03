@@ -36,7 +36,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [N00bify - English to n00b Translator](https://www.codewars.com/kata/552ec968fcd1975e8100005a/python)
 1. [NIM the game](https://www.codewars.com/kata/54120de842dff35232000195/python)
 1. [Numbers and its Reversal Having Same Prime Factors.](https://www.codewars.com/kata/55ea170313b76622b3000014/python)
-1. [Odd Magic Square](https://www.codewars.com/kata/570b69d96731d4cf9c001597/python)
 1. [One down](https://www.codewars.com/kata/56419475931903e9d1000087/python)
 1. [Poker: Declare a winner](https://www.codewars.com/kata/5701d21964730378ac000cea/python)
 1. [Possible Triangles Formed with Available Iron Rods](https://www.codewars.com/kata/57fed94368d4775c320000c2/python)
