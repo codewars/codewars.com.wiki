@@ -118,7 +118,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Polynomial coefficients](https://www.codewars.com/kata/552c0b1e324dc0d4450000b3/python)
 1. [Polynomial Evaluation - Binomial Form](https://www.codewars.com/kata/56782b25c05cad45f700000f/python)
 1. [Primes with  Two, Even and  Double  Even Jumps](https://www.codewars.com/kata/55df9798b87f0f87d100019a/python)
-1. [Printing Array elements with Comma delimiters](https://www.codewars.com/kata/56e2f59fb2ed128081001328/python)
 1. [Ratio of Bouncy Numbers](https://www.codewars.com/kata/562b099becfe844f3800000a/python)
 1. [Receiving integers as bytes](https://www.codewars.com/kata/56df605f2ebcd54c4d000335/python)
 1. [Recursive Floor Sequence](https://www.codewars.com/kata/56b85fc4f18876abf0000877/python)
