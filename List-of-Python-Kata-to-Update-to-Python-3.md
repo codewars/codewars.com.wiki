@@ -89,7 +89,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Deficiently Abundant Perfect Amicable Numbers](https://www.codewars.com/kata/56bc7687e8936faed5000c09/python)
 1. [Drunk friend](https://www.codewars.com/kata/558ffec0f0584f24250000a0/python)
 1. [Every archer has its arrows](https://www.codewars.com/kata/559f89598c0d6c9b31000125/python)
-1. [Failed Filter - Bug Fixing #3](https://www.codewars.com/kata/55c606e6babfc5b2c500007c/python)
 1. [Failed Sort - Bug Fixing #4](https://www.codewars.com/kata/55c7f90ac8025ebee1000062/python)
 1. [Fill in the gaps in my timesheet.](https://www.codewars.com/kata/564871e795df155582000013/python)
 1. [Filter unused digits](https://www.codewars.com/kata/55de6173a8fbe814ee000061/python)
