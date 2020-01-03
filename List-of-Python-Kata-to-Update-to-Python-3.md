@@ -102,7 +102,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Implementing SHA-1](https://www.codewars.com/kata/56f2f3dfe40b70a005001389/python)
 1. [Infix to Postfix Converter](https://www.codewars.com/kata/52e864d1ffb6ac25db00017f/python)
 1. [Intro to Statistics - Part 2: Boxplots](https://www.codewars.com/kata/55636d7b9cc0d8a79e00009b/python)
-1. [Invalid Input - Error Handling #1](https://www.codewars.com/kata/55e6125ad777b540d9000042/python)
 1. [Job Matching #2](https://www.codewars.com/kata/56c2578be8b139bd5c001bd8/python)
 1. [Knight vs King](https://www.codewars.com/kata/564e1d90c41a8423230000bc/python)
 1. [Kontti Language](https://www.codewars.com/kata/570e1271e5c9a0cf2f000d11/python)
