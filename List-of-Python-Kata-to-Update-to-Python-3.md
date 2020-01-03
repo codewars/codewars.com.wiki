@@ -5,7 +5,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 #### Without `xrange`/`print`
 1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/python)
 1. [A puzzle from a world of 5 bits](https://www.codewars.com/kata/5660df1eb5f86a73bc00000c/python)
-1. [A tetrahedron of cannonballs](https://www.codewars.com/kata/530e259c7bc88a4ab9000754/python)
 1. [Alex & snooker: scores.](https://www.codewars.com/kata/58b28e5830473070e5000007/python)
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
 1. [Building Chains Using  the Arithmetic Derivative of a Number](https://www.codewars.com/kata/572ced1822719279fa0005ea/python)
