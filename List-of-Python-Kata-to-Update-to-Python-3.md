@@ -85,7 +85,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Alternating Loops](https://www.codewars.com/kata/55e529bf6c6497394a0000b5/python)
 1. [C.Wars](https://www.codewars.com/kata/55968ab32cf633c3f8000008/python)
 1. [Cable Matching Problem](https://www.codewars.com/kata/5549dea83e7e6cda420000c4/python)
-1. [Classy Extentions](https://www.codewars.com/kata/55a14aa4817efe41c20000bc/python)
+1. ~~[Classy Extentions](https://www.codewars.com/kata/55a14aa4817efe41c20000bc/python)~~
 1. [Compound interest calculator](https://www.codewars.com/kata/566eca81b1a2cc3323000010/python)
 1. [Conference Traveller](https://www.codewars.com/kata/56f5594a575d7d3c0e000ea0/python)
 1. [Consecutive Digit Constraints](https://www.codewars.com/kata/5700f27ec15557962000058c/python)
