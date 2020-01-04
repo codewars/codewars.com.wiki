@@ -136,8 +136,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [[Geometry A-1.1] Modify point location detector to handle zero-length vectors and precision errors [DRY]](https://www.codewars.com/kata/5550f37131caf073b8000025/python)
 1. [[Geometry A-2]: Length of a vectorChallenge accepted](https://www.codewars.com/kata/554dc2b88fbafd2e95000125/python)
 1. [[Geometry A-3] Does point belong to the vector? [DRY]](https://www.codewars.com/kata/554e5ef27daf4082f6000071/python)
-1. [Alternate Square Sum](https://www.codewars.com/kata/559d7951ce5e0da654000073/python)
-1. [Calculate the Harmonic Conjugated Point of a Triplet  of Aligned Points](https://www.codewars.com/kata/5600e00e42bcb7b9dc00014e/python)
 1. [Chains With Sums and Products](https://www.codewars.com/kata/566b4504595b1b2317000012/python)
 1. [Change detection decorator](https://www.codewars.com/kata/56e02d5f2ebcd50083001300/python)
 1. [Circles: Count the Circles Having a Given Internal Point.](https://www.codewars.com/kata/57b840b2a6fdc7be02000123/python)
