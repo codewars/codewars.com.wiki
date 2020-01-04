@@ -123,7 +123,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Spanish class help](https://www.codewars.com/kata/563995ce3c2f6f0626000035/python)
 1. [Squarefree Part of a Number](https://www.codewars.com/kata/567cd7da4b9255b96b000022/python)
 1. [Sum of all products](https://www.codewars.com/kata/570e236e93214be19d000e1a/python)
-1. [Switch/Case - Bug Fixing #6](https://www.codewars.com/kata/55c933c115a8c426ac000082/python)
 1. [Take a picture !](https://www.codewars.com/kata/56c9f47b0844d85f81000fc2/python)
 1. [The Union Jack](https://www.codewars.com/kata/5620281f0eeee479cd000020/python)
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/python)
