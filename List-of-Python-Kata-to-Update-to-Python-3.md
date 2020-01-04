@@ -125,18 +125,11 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Sum of all products](https://www.codewars.com/kata/570e236e93214be19d000e1a/python)
 1. [Switch/Case - Bug Fixing #6](https://www.codewars.com/kata/55c933c115a8c426ac000082/python)
 1. [Take a picture !](https://www.codewars.com/kata/56c9f47b0844d85f81000fc2/python)
-1. [The old switcheroo 2](https://www.codewars.com/kata/55d6a0e4ededb894be000005/python)
-1. [The Sceptical Kid Generator](https://www.codewars.com/kata/570957fc20a35bd2df0004f9/python)
-1. [The U-n-KNOWN but known variables: Multiplication](https://www.codewars.com/kata/571a8920b29485b065000582/python)
 1. [The Union Jack](https://www.codewars.com/kata/5620281f0eeee479cd000020/python)
-1. [Time Converter: hours, minutes, seconds and milliseconds](https://www.codewars.com/kata/56b8b0ae1d36bb86b2000eaa/python)
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/python)
 1. [Translate DNA  in 6 frames](https://www.codewars.com/kata/5708ef48fe2d018413000776/python)
-1. [Triple Shiftian Numbers](https://www.codewars.com/kata/56b7526481290c2ff1000c75/python)
-1. [Upper <body> Strength](https://www.codewars.com/kata/571640812ad763313600132b/python)
 1. [Vampire numbers less than 1 000 000](https://www.codewars.com/kata/558d5c71c68d1e86b000010f/python)
 1. [Video Digest](https://www.codewars.com/kata/5706aa48fb30081ebb000c21/python)
-1. [Write your own multiplication function](https://www.codewars.com/kata/55988922d24a02ccd0000063/python)
 
 #### With `print`
 1. [ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64/python)
