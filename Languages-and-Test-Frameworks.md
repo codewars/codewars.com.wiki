@@ -55,6 +55,7 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
+- [Prolog](https://github.com/Codewars/codewars.com/wiki/Language-Prolog)
 
 ### Languages without Test Support
 
