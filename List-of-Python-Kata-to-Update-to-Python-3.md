@@ -67,8 +67,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Wordify an integer](https://www.codewars.com/kata/553a2461098c64ae53000041/python)
 
 #### With both `xrange` and `print`
-1. [Jugs, Ewers, and  Buckets](https://www.codewars.com/kata/5564e15eb81e70c90b00004f/python)
-1. [Parse python terminal output](https://www.codewars.com/kata/56cf883b6160347a3000188f/python)
 1. [Polydivisible Numbers](https://www.codewars.com/kata/556206664efbe6376700005c/python)
 1. [Prime Sextuplets](https://www.codewars.com/kata/57bf7fae3b3164dcac000352/python)
 1. [The Enigma Machine - Part 2: A Rotor](https://www.codewars.com/kata/5523d69ec8f5025540000b47/python)
