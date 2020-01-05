@@ -67,10 +67,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Wordify an integer](https://www.codewars.com/kata/553a2461098c64ae53000041/python)
 
 #### With both `xrange` and `print`
-1. [Conway's Game of Life  - Unlimited Edition](https://www.codewars.com/kata/52423db9add6f6fc39000354/python)
-1. [Decode the Morse code, for real](https://www.codewars.com/kata/54acd76f7207c6a2880012bb/python)
-1. [GET TO THE CHOPPA!](https://www.codewars.com/kata/5573f28798d3a46a4900007a/python)
-1. [Intro to Statistics - Part 3: Correlation Coefficients](https://www.codewars.com/kata/55701c1e36941f04ef0000c1/python)
 1. [Jugs, Ewers, and  Buckets](https://www.codewars.com/kata/5564e15eb81e70c90b00004f/python)
 1. [Parse python terminal output](https://www.codewars.com/kata/56cf883b6160347a3000188f/python)
 1. [Polydivisible Numbers](https://www.codewars.com/kata/556206664efbe6376700005c/python)
