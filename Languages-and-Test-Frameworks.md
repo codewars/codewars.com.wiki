@@ -44,6 +44,7 @@ The following languages are supported. Click on one to learn more about the envi
 - [Objective-C](https://github.com/Codewars/codewars.com/wiki/Language-Objective-C)
 - [OCaml](https://github.com/Codewars/codewars.com/wiki/Language-OCaml)
 - [PowerShell](https://github.com/Codewars/codewars.com/wiki/Language-PowerShell)
+- [Prolog](https://github.com/Codewars/codewars.com/wiki/Language-Prolog)
 - [PureScript](https://github.com/Codewars/codewars.com/wiki/Language-PureScript)
 - [R](https://github.com/Codewars/codewars.com/wiki/Language-R)
 - [Racket](https://github.com/Codewars/codewars.com/wiki/Language-Racket)
@@ -55,7 +56,6 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
-- [Prolog](https://github.com/Codewars/codewars.com/wiki/Language-Prolog)
 
 ### Languages without Test Support
 
