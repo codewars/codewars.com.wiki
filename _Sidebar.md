@@ -32,7 +32,7 @@
 
 ### Kata QA
 
-- [Theorem proving Kata that require rank adjustment](https://github.com/Codewars/codewars.com/wiki/Theorem-proving-kata-which-require-rank-adjustment)
+- [Theorem proving kata which require rank adjustment](https://github.com/Codewars/codewars.com/wiki/Theorem-proving-kata-which-require-rank-adjustment)
 - [List of Possible Duplicate Kata](https://github.com/Codewars/codewars.com/wiki/List-of-Possible-Duplicate-Kata)
 - [List of kata that are candidates to retirement](https://github.com/Codewars/codewars.com/wiki/List-of-kata-that-are-candidates-to-retirement)
 - [List of Kata Affected by Runner Update](https://github.com/Codewars/codewars.com/wiki/List-of-Affected-Kata)
