@@ -22,4 +22,4 @@
 | [Running around in circles, optimizing the Double Negation     ](https://www.codewars.com/kata/5cf73c3c97d5f8001b935546) | `4 kyu`      | `6 kyu`        | `5 kyu`   |
 | [Exploring ways to evaluate and compile a trivial language     ](https://www.codewars.com/kata/5cc10885658d6f001281038a) | `2 kyu`      | `5 kyu`        | `5 kyu`   |
 | [Rewriting on any binary equivalence relation                  ](https://www.codewars.com/kata/5cdce6056d6a44002999a062) | `3 kyu`      | `5 kyu`        | `4 kyu`   |
-| [Less is Not More                                              ](https://www.codewars.com/kata/5cf8dc6acb266c00242d7ba3) | `5 kyu`      |                | `6 kyu`   |
+| [Less is Not More                                              ](https://www.codewars.com/kata/5cf8dc6acb266c00242d7ba3) | `5 kyu`      | `6 kyu`        | `6 kyu`   |
