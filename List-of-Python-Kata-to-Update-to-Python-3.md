@@ -61,7 +61,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 #### With `xrange`
 1. [(m, k)-Perfect Number](https://www.codewars.com/kata/5597ca93d5b5b37db8000066/python)
 1. [8 Squares Puzzle](https://www.codewars.com/kata/5589f9148b759e52fd0000f5/python)
-1. [A Knight's Tour](https://www.codewars.com/kata/5664740e6072d2eebe00001b/python)
 1. [Cable Matching Problem](https://www.codewars.com/kata/5549dea83e7e6cda420000c4/python)
 1. [Compound interest calculator](https://www.codewars.com/kata/566eca81b1a2cc3323000010/python)
 1. [Consecutive Digit Constraints](https://www.codewars.com/kata/5700f27ec15557962000058c/python)
