@@ -15,7 +15,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Dobble](https://www.codewars.com/kata/5713d18ec82eff7766000bb2/python)
 1. [Game of Thrones : Wildlings are coming!](https://www.codewars.com/kata/56d1e13be0b15062d5001148/python)
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python)
-1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/python)
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/python)
 1. [How Many Numbers? II](https://www.codewars.com/kata/55f5efd21ad2b48895000040/python)
 1. [Instant Runoff Voting](https://www.codewars.com/kata/52996b5c99fdcb5f20000004/python)
