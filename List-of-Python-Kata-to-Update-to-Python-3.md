@@ -18,7 +18,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/python)
 1. [How Many Numbers? II](https://www.codewars.com/kata/55f5efd21ad2b48895000040/python)
 1. [Instant Runoff Voting](https://www.codewars.com/kata/52996b5c99fdcb5f20000004/python)
-1. [Integer to English](https://www.codewars.com/kata/53c94a82689f84c2dd00007d/python)
 1. [Integer to string deciphering](https://www.codewars.com/kata/563287ba5ff63e03f80000bc/python)
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
 1. [Map and  Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a/python)
