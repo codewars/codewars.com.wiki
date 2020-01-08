@@ -70,7 +70,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Implementing SHA-1](https://www.codewars.com/kata/56f2f3dfe40b70a005001389/python)
 1. [Infix to Postfix Converter](https://www.codewars.com/kata/52e864d1ffb6ac25db00017f/python)
 1. [Intro to Statistics - Part 2: Boxplots](https://www.codewars.com/kata/55636d7b9cc0d8a79e00009b/python)
-1. [Lexicographic Rank of Permutation](https://www.codewars.com/kata/549f5dbebfabdd79d700051d/python)
 1. [List of pairs instead of dictionary](https://www.codewars.com/kata/56fba2a707cff40aa800078a/python)
 1. [Loose Change (Part 2)](https://www.codewars.com/kata/55722d67355421ab510001ac/python)
 1. [Maximum Area in Histogram](https://www.codewars.com/kata/55c8a81424d93e8f4000001f/python)
