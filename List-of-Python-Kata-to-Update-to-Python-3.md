@@ -52,7 +52,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Turkish National Identity Number](https://www.codewars.com/kata/556021360863a1708900007b/python)
 1. [Using the Codewars API - Kata Rank](https://www.codewars.com/kata/57165aa9347e65fa28001923/python)
 1. [Vigenère Autokey Cipher Helper](https://www.codewars.com/kata/52d2e2be94d26fc622000735/python)
-1. [Will Nessie Emerge?](https://www.codewars.com/kata/5696e50654da6fcd30000044/python)
 
 #### With both `xrange` and `print`
 1. [Polydivisible Numbers](https://www.codewars.com/kata/556206664efbe6376700005c/python)
