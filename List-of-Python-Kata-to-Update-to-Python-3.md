@@ -3,7 +3,6 @@ Python 2 will reach its EOL on [2020-01-01](https://pythonclock.org/).
 The following kata seems to require manual updates to enable Python 3. The most common reason is the use of `xrange` and/or `print` statement.
 
 #### Without `xrange`/`print`
-1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/python)
 1. [A puzzle from a world of 5 bits](https://www.codewars.com/kata/5660df1eb5f86a73bc00000c/python)
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
 1. [Cheating a bit...](https://www.codewars.com/kata/536cce5f49aa8b3648000b52/python)
