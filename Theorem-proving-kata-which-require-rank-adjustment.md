@@ -1,5 +1,7 @@
 # Theorem proving kata which require rank adjustment
 
+See also: [#2001](https://github.com/Codewars/codewars.com/issues/2001)
+
 |           Kata                | Current Rank | @DonaldKellett | @monadius |
 | ----------------------------- | ------------ | -------------- | --------- |
 | [Program Verification #1 - The sum of an arithmetic progression](https://www.codewars.com/kata/5c8b332197eb04000887fd63) | `2 kyu`      | `6 kyu`        | `6 kyu`   |
