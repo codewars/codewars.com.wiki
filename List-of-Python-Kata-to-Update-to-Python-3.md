@@ -110,7 +110,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Find the Next Powers Higher than a Given Value  With Given Constraints](https://www.codewars.com/kata/56b8889bf188760f84000b90/python)
 1. [Find the Partition with Maximum Product Value](https://www.codewars.com/kata/5716a4c2794d305f4900156b/python)
 1. [Finding the Closest Maximum Values of a Function to an Upper Limit](https://www.codewars.com/kata/56085481f82c1672d000001f/python)
-1. [Give The Biggest Prime Factor And The Biggest Divisor Of A Number](https://www.codewars.com/kata/5646ac68901dc5c31a000022/python)
 1. [Great Total Additions of All Possible Arrays from a List.](https://www.codewars.com/kata/568f2d5762282da21d000011/python)
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python)
 1. [Helpers For a 3DGame I: Biggest Triangle in a Sphere](https://www.codewars.com/kata/57deba2e8a8b8db0a4000ad6/python)
