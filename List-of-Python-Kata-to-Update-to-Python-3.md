@@ -4,12 +4,9 @@ The following kata seems to require manual updates to enable Python 3. The most 
 
 #### Without `xrange`/`print`
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
-1. [Dithering](https://www.codewars.com/kata/5426006a60d777c556001aad/python)
-1. [Dobble](https://www.codewars.com/kata/5713d18ec82eff7766000bb2/python)
 1. [Game of Thrones : Wildlings are coming!](https://www.codewars.com/kata/56d1e13be0b15062d5001148/python)
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python)
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/python)
-1. [How Many Numbers? II](https://www.codewars.com/kata/55f5efd21ad2b48895000040/python)
 1. [Instant Runoff Voting](https://www.codewars.com/kata/52996b5c99fdcb5f20000004/python)
 1. [Integer to string deciphering](https://www.codewars.com/kata/563287ba5ff63e03f80000bc/python)
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
