@@ -7,8 +7,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Game of Thrones : Wildlings are coming!](https://www.codewars.com/kata/56d1e13be0b15062d5001148/python)
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python)
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/python)
-1. [Instant Runoff Voting](https://www.codewars.com/kata/52996b5c99fdcb5f20000004/python)
-1. [Integer to string deciphering](https://www.codewars.com/kata/563287ba5ff63e03f80000bc/python)
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
 1. [Map and  Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a/python)
 1. [Multiply Two Numbers Without Integers](https://www.codewars.com/kata/55429103e302cfd97500004e/python)
