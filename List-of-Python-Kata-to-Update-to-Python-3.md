@@ -120,7 +120,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Numbers With a Certain Amount of Permutable Powers ](https://www.codewars.com/kata/5646226a784d9e4301000039/python)
 1. [Pandigital Powers](https://www.codewars.com/kata/572a0fd8984419070e000491/python)
 1. [Polynomials I: String Format](https://www.codewars.com/kata/56917304360b39073f00003b/python)
-1. [Product Partitions II](https://www.codewars.com/kata/5614adad2283aa822f0000b3/python)
 1. [Remainder of Z](https://www.codewars.com/kata/570e606fe5c9a0418300153d/python)
 1. [Resultant Moment I](https://www.codewars.com/kata/57a125e772292dadcb0005f5/python)
 1. [Search The 0 Sums Combinations in an Array](https://www.codewars.com/kata/5711fc7c159cde6ac70003e2/python)
