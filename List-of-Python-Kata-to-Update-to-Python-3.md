@@ -10,7 +10,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
 1. [Map and Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a/python)
 1. [Multiply Two Numbers Without Integers](https://www.codewars.com/kata/55429103e302cfd97500004e/python)
-1. [Possible Triangles Formed with Available Iron Rods](https://www.codewars.com/kata/57fed94368d4775c320000c2/python)
 1. [Prime or not. [Hard mode] JK](https://www.codewars.com/kata/5ae9933f783bb40ae800008a/python)
 1. [Pyramid Slide Down](https://www.codewars.com/kata/551f23362ff852e2ab000037/python)
 1. [Querysets](https://www.codewars.com/kata/572a03a8ca1f70a005000b84/python)
