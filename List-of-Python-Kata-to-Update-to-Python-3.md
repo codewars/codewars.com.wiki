@@ -4,10 +4,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 
 #### Without `xrange`/`print`
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
-1. [Cheating a bit...](https://www.codewars.com/kata/536cce5f49aa8b3648000b52/python)
-1. [Currying vs. Partial Application](https://www.codewars.com/kata/53cf7e37e9876c35a60002c9/python)
-1. [Debugger](https://www.codewars.com/kata/54bebed0d5b56c5b2600027f/python)
-1. [Diophantine Equation Solver](https://www.codewars.com/kata/57e32bb7ec7d241045000661/python)
 1. [Dithering](https://www.codewars.com/kata/5426006a60d777c556001aad/python)
 1. [Dobble](https://www.codewars.com/kata/5713d18ec82eff7766000bb2/python)
 1. [Game of Thrones : Wildlings are coming!](https://www.codewars.com/kata/56d1e13be0b15062d5001148/python)
