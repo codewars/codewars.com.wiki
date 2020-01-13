@@ -2,6 +2,13 @@ Python 2 will reach its EOL on [2020-01-01](https://pythonclock.org/).
 
 The following kata seems to require manual updates to enable Python 3. The most common reason is the use of `xrange` and/or `print` statement.
 
+#### Breakin, broken, difficult or pointless updates
+1. [CIS 122 #1 Simple Printing](https://www.codewars.com/kata/55cd156ead636caae3000099/python)
+1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/python)
+1. [Sum and Rest the  Number with its Reversed and See What Happens](https://www.codewars.com/kata/5603a9585480c94bd5000073/python)
+1. [Receiving integers as bytes](https://www.codewars.com/kata/56df605f2ebcd54c4d000335/python)
+1. [Sierpinski's Gasket](https://www.codewars.com/kata/53ea3ad17b5dfe1946000278/python)
+
 #### Without `xrange`/`print`
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
 1. [Game of Thrones : Wildlings are coming!](https://www.codewars.com/kata/56d1e13be0b15062d5001148/python)
@@ -54,9 +61,7 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Polynomial coefficients](https://www.codewars.com/kata/552c0b1e324dc0d4450000b3/python)
 1. [Primes with  Two, Even and  Double  Even Jumps](https://www.codewars.com/kata/55df9798b87f0f87d100019a/python)
 1. [Ratio of Bouncy Numbers](https://www.codewars.com/kata/562b099becfe844f3800000a/python)
-1. [Receiving integers as bytes](https://www.codewars.com/kata/56df605f2ebcd54c4d000335/python)
 1. [Recursive Floor Sequence](https://www.codewars.com/kata/56b85fc4f18876abf0000877/python)
-1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/python)
 1. [Snakes and Camels](https://www.codewars.com/kata/5598cb0b3e1af1fbfc00002f/python)
 1. [Squarefree Part of a Number](https://www.codewars.com/kata/567cd7da4b9255b96b000022/python)
 1. [Sum of all products](https://www.codewars.com/kata/570e236e93214be19d000e1a/python)
@@ -73,7 +78,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Chains With Sums and Products](https://www.codewars.com/kata/566b4504595b1b2317000012/python)
 1. [Change detection decorator](https://www.codewars.com/kata/56e02d5f2ebcd50083001300/python)
 1. [Circles: Count the Circles Having a Given Internal Point.](https://www.codewars.com/kata/57b840b2a6fdc7be02000123/python)
-1. [CIS 122 #1 Simple Printing](https://www.codewars.com/kata/55cd156ead636caae3000099/python)
 1. [CIS 122 #3 Simple Operations](https://www.codewars.com/kata/55e2279fe6beae2d3700007b/python)
 1. [CIS 122 #4 Modules and Parameters](https://www.codewars.com/kata/55e8ec4f6e59675b2f0000f7/python)
 1. [CIS 122 #5 Functions and Return Values](https://www.codewars.com/kata/55ea0bbbf6d229c1c90000ff/python)
@@ -107,11 +111,9 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Remainder of Z](https://www.codewars.com/kata/570e606fe5c9a0418300153d/python)
 1. [Resultant Moment I](https://www.codewars.com/kata/57a125e772292dadcb0005f5/python)
 1. [Select The Wanted Products](https://www.codewars.com/kata/568866dfc9062227ae00004d/python)
-1. [Sierpinski's Gasket](https://www.codewars.com/kata/53ea3ad17b5dfe1946000278/python)
 1. [Some Tips For Quality Control I](https://www.codewars.com/kata/570f3e06c983eb5d390008b8/python)
 1. [Something similar to RokuLiuYeoseot- Nacci](https://www.codewars.com/kata/5683838837b2d1db32000021/python)
 1. [Sort a massive list of strings (hard)](https://www.codewars.com/kata/5820e17770ca28df760012d7/python)
-1. [Sum and Rest the  Number with its Reversed and See What Happens](https://www.codewars.com/kata/5603a9585480c94bd5000073/python)
 1. [The Sum and The Rest of Certain Pairs of Numbers have to be Perfect Squares](https://www.codewars.com/kata/561e1e2e6b2e78407d000011/python)
 1. [When Sigma1 Function Has Equals Values For an Integer and Its Reversed One](https://www.codewars.com/kata/5619dbc22e69620e5a000010/python)
 1. [When The Sum of The Divisors Is A Multiple Of The Prime Factors Sum](https://www.codewars.com/kata/562c04fc8546d8147b000039/python)
