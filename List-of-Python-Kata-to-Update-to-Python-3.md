@@ -2,7 +2,7 @@ Python 2 will reach its EOL on [2020-01-01](https://pythonclock.org/).
 
 The following kata seems to require manual updates to enable Python 3. The most common reason is the use of `xrange` and/or `print` statement.
 
-#### Breaking, broken, difficult or pointless updates
+#### Breaking, buggy, difficult or pointless updates
 1. [CIS 122 #1 Simple Printing](https://www.codewars.com/kata/55cd156ead636caae3000099/python)
 1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/python)
 1. [Sum and Rest the  Number with its Reversed and See What Happens](https://www.codewars.com/kata/5603a9585480c94bd5000073/python)
@@ -87,7 +87,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Conway's Game of Life](https://www.codewars.com/kata/525fbff0594da0665c0003a3/python)
 1. [Counting Cuts](https://www.codewars.com/kata/56c5803a27be2ca2b8000931/python)
 1. [Decode the Morse code, advanced](https://www.codewars.com/kata/54b72c16cd7f5154e9000457/python)
-1. [Don't Eat the Last Cake!](https://www.codewars.com/kata/5384df88aa6fc164bb000e7d/python)
 1. [Features of a Given Array](https://www.codewars.com/kata/569ff2622f71816610000048/python)
 1. [Find Amount of Certain Combinations than its Sum of Elements Are Within a Given Range](https://www.codewars.com/kata/5713338968e0cf779b00096e/python)
 1. [Find Product Partitions With Maximum or Minimum Score](https://www.codewars.com/kata/571dd22c2b97f2ce400010d4/python)
