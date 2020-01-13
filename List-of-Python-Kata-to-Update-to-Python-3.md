@@ -106,7 +106,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Polynomials I: String Format](https://www.codewars.com/kata/56917304360b39073f00003b/python)
 1. [Remainder of Z](https://www.codewars.com/kata/570e606fe5c9a0418300153d/python)
 1. [Resultant Moment I](https://www.codewars.com/kata/57a125e772292dadcb0005f5/python)
-1. [Search The 0 Sums Combinations in an Array](https://www.codewars.com/kata/5711fc7c159cde6ac70003e2/python)
 1. [Select The Wanted Products](https://www.codewars.com/kata/568866dfc9062227ae00004d/python)
 1. [Sierpinski's Gasket](https://www.codewars.com/kata/53ea3ad17b5dfe1946000278/python)
 1. [Some Tips For Quality Control I](https://www.codewars.com/kata/570f3e06c983eb5d390008b8/python)
