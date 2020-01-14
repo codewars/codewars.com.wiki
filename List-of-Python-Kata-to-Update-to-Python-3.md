@@ -63,7 +63,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Ratio of Bouncy Numbers](https://www.codewars.com/kata/562b099becfe844f3800000a/python)
 1. [Recursive Floor Sequence](https://www.codewars.com/kata/56b85fc4f18876abf0000877/python)
 1. [Snakes and Camels](https://www.codewars.com/kata/5598cb0b3e1af1fbfc00002f/python)
-1. [Squarefree Part of a Number](https://www.codewars.com/kata/567cd7da4b9255b96b000022/python)
 1. [Sum of all products](https://www.codewars.com/kata/570e236e93214be19d000e1a/python)
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/python)
 1. [Translate DNA  in 6 frames](https://www.codewars.com/kata/5708ef48fe2d018413000776/python)
