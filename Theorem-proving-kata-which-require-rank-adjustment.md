@@ -25,3 +25,4 @@ See also: [#2001](https://github.com/Codewars/codewars.com/issues/2001)
 | [Exploring ways to evaluate and compile a trivial language     ](https://www.codewars.com/kata/5cc10885658d6f001281038a) | `2 kyu`      | `5 kyu`        | `5 kyu`   | `5 kyu` |
 | [Rewriting on any binary equivalence relation                  ](https://www.codewars.com/kata/5cdce6056d6a44002999a062) | `3 kyu`      | `5 kyu`        | `4 kyu`   | `4 kyu` |
 | [Less is Not More                                              ](https://www.codewars.com/kata/5cf8dc6acb266c00242d7ba3) | `5 kyu`      | `6 kyu`        | `6 kyu`   | `6 kyu` |
+| [A special set of matrices with unique representation](https://www.codewars.com/kata/5c930224c4661143a6666add/) | `4 kyu` | `5 kyu` | | |
