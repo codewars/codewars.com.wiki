@@ -2,12 +2,12 @@ Python 2 will reach its EOL on [2020-01-01](https://pythonclock.org/).
 
 The following kata seems to require manual updates to enable Python 3. The most common reason is the use of `xrange` and/or `print` statement.
 
-#### Breaking, buggy, difficult or pointless updates (needs boss and/or collective advice)
-1. [CIS 122 #1 Simple Printing](https://www.codewars.com/kata/55cd156ead636caae3000099/python)
-1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/python)
-1. [Sum and Rest the  Number with its Reversed and See What Happens](https://www.codewars.com/kata/5603a9585480c94bd5000073/python)
-1. [Receiving integers as bytes](https://www.codewars.com/kata/56df605f2ebcd54c4d000335/python)
-1. [Sierpinski's Gasket](https://www.codewars.com/kata/53ea3ad17b5dfe1946000278/python)
+#### Breaking, buggy, difficult or pointless updates (needs a boss and/or collective advice)
+1. [CIS 122 #1 Simple Printing](https://www.codewars.com/kata/55cd156ead636caae3000099/python) (2/3 of the (so verbose) description to remove, and half of the code, is that ok?)
+1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/python) (issue from new runner, is a complete refactoring possible/desirable?)
+1. [Sum and Rest the  Number with its Reversed and See What Happens](https://www.codewars.com/kata/5603a9585480c94bd5000073/python) (a single print to replace but when I publish, I get a "You do not have permissions to view this page" message)
+1. [Receiving integers as bytes](https://www.codewars.com/kata/56df605f2ebcd54c4d000335/python) (str/bytes spaghetti)
+1. [Sierpinski's Gasket](https://www.codewars.com/kata/53ea3ad17b5dfe1946000278/python) (uses StringIO and print >>out to handle string…)
 
 #### Without `xrange`/`print`
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
