@@ -86,7 +86,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Counting Cuts](https://www.codewars.com/kata/56c5803a27be2ca2b8000931/python)
 1. [Decode the Morse code, advanced](https://www.codewars.com/kata/54b72c16cd7f5154e9000457/python)
 1. [Features of a Given Array](https://www.codewars.com/kata/569ff2622f71816610000048/python)
-1. [Find Amount of Certain Combinations than its Sum of Elements Are Within a Given Range](https://www.codewars.com/kata/5713338968e0cf779b00096e/python)
 1. [Find Product Partitions With Maximum or Minimum Score](https://www.codewars.com/kata/571dd22c2b97f2ce400010d4/python)
 1. [Find the Longest Increasing or Decreasing  Combination in an Array](https://www.codewars.com/kata/5715508de1bf8174c1001832/python)
 1. [Find the Next Powers Higher than a Given Value  With Given Constraints](https://www.codewars.com/kata/56b8889bf188760f84000b90/python)
