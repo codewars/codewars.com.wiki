@@ -2,7 +2,7 @@ Python 2 will reach its EOL on [2020-01-01](https://pythonclock.org/).
 
 The following kata seems to require manual updates to enable Python 3. The most common reason is the use of `xrange` and/or `print` statement.
 
-#### Breaking, buggy, difficult or pointless updates
+#### Breaking, buggy, difficult or pointless updates (needs boss and/or collective advice)
 1. [CIS 122 #1 Simple Printing](https://www.codewars.com/kata/55cd156ead636caae3000099/python)
 1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/python)
 1. [Sum and Rest the  Number with its Reversed and See What Happens](https://www.codewars.com/kata/5603a9585480c94bd5000073/python)
@@ -90,7 +90,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Features of a Given Array](https://www.codewars.com/kata/569ff2622f71816610000048/python)
 1. [Find Amount of Certain Combinations than its Sum of Elements Are Within a Given Range](https://www.codewars.com/kata/5713338968e0cf779b00096e/python)
 1. [Find Product Partitions With Maximum or Minimum Score](https://www.codewars.com/kata/571dd22c2b97f2ce400010d4/python)
-1. [Find The  Minimum Number Divisible by Integers of an Array II](https://www.codewars.com/kata/56f1b3c94d0c330e4a000e95/python)
 1. [Find the Longest Increasing or Decreasing  Combination in an Array](https://www.codewars.com/kata/5715508de1bf8174c1001832/python)
 1. [Find the Next Powers Higher than a Given Value  With Given Constraints](https://www.codewars.com/kata/56b8889bf188760f84000b90/python)
 1. [Find the Partition with Maximum Product Value](https://www.codewars.com/kata/5716a4c2794d305f4900156b/python)
