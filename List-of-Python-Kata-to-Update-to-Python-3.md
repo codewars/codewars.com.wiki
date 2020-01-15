@@ -35,7 +35,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate](https://www.codewars.com/kata/582fdcc039f654905400001e/python)
 1. [Speaking clock](https://www.codewars.com/kata/56d2f73854d686eb1c00062b/python)
 1. [Systems of linear Equations - Gaussian Elimination](https://www.codewars.com/kata/5601a2722d6054dd29000177/python)
-1. [Text align justify](https://www.codewars.com/kata/537e18b6147aa838f600001b/python)
 1. [The cross-stitch Kata](https://www.codewars.com/kata/556c138a49403cb0b30000c8/python)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/python)
 1. [Trailing zeros in factorials, in any given integer base](https://www.codewars.com/kata/544483c6435206617a00012c/python)
