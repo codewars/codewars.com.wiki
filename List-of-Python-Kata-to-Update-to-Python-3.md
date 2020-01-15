@@ -97,22 +97,15 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [How Many Numbers?](https://www.codewars.com/kata/55d8aa568dec9fb9e200004a/python)
 1. [Maximum and Minimum Numbers as a Result of all  Possible Concatenations and Fulfilling Certain Constraints](https://www.codewars.com/kata/57180ffc1c27346abd0011ee/python)
 1. [Maximum Subarray Sum II](https://www.codewars.com/kata/56e3cbb5a28956899400073f/python)
-1. [Next Featured Number Higher than a Given Value](https://www.codewars.com/kata/56abc5e63c91630882000057/python)
 1. [Non Decomposable Primes as Sums of Perfect Squares](https://www.codewars.com/kata/561c34b31dbb1b11640000de/python)
 1. [Numbers With a Certain Amount of Permutable Powers ](https://www.codewars.com/kata/5646226a784d9e4301000039/python)
 1. [Pandigital Powers](https://www.codewars.com/kata/572a0fd8984419070e000491/python)
-1. [Polynomials I: String Format](https://www.codewars.com/kata/56917304360b39073f00003b/python)
 1. [Remainder of Z](https://www.codewars.com/kata/570e606fe5c9a0418300153d/python)
-1. [Resultant Moment I](https://www.codewars.com/kata/57a125e772292dadcb0005f5/python)
 1. [Select The Wanted Products](https://www.codewars.com/kata/568866dfc9062227ae00004d/python)
 1. [Some Tips For Quality Control I](https://www.codewars.com/kata/570f3e06c983eb5d390008b8/python)
-1. [Something similar to RokuLiuYeoseot- Nacci](https://www.codewars.com/kata/5683838837b2d1db32000021/python)
 1. [Sort a massive list of strings (hard)](https://www.codewars.com/kata/5820e17770ca28df760012d7/python)
-1. [The Sum and The Rest of Certain Pairs of Numbers have to be Perfect Squares](https://www.codewars.com/kata/561e1e2e6b2e78407d000011/python)
-1. [When Sigma1 Function Has Equals Values For an Integer and Its Reversed One](https://www.codewars.com/kata/5619dbc22e69620e5a000010/python)
 1. [When The Sum of The Divisors Is A Multiple Of The Prime Factors Sum](https://www.codewars.com/kata/562c04fc8546d8147b000039/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
-1. [Working with Dictionaries](https://www.codewars.com/kata/5639302a802494696d000077/python)
 
 ---
 
