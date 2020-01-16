@@ -31,7 +31,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Sharpen up](https://www.codewars.com/kata/563ba37e1f518cf5d2000032/python)
 1. [Simple AKS Primality Test](https://www.codewars.com/kata/5416d02d932c1df3a3000492/python)
 1. [Simple CSS selector comparison](https://www.codewars.com/kata/5379fdfad08fab63c6000a63/python)
-1. [SKRZAT!!!](https://www.codewars.com/kata/528a0762f51e7a4f1800072a/python)
 1. [Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate](https://www.codewars.com/kata/582fdcc039f654905400001e/python)
 1. [Speaking clock](https://www.codewars.com/kata/56d2f73854d686eb1c00062b/python)
 1. [Systems of linear Equations - Gaussian Elimination](https://www.codewars.com/kata/5601a2722d6054dd29000177/python)
