@@ -59,7 +59,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Loose Change (Part 2)](https://www.codewars.com/kata/55722d67355421ab510001ac/python)
 1. [Maximum Area in Histogram](https://www.codewars.com/kata/55c8a81424d93e8f4000001f/python)
 1. [Minimal Cost Binary Search Trees](https://www.codewars.com/kata/571a7c0cf24bdf99a8000df5/python)
-1. [Morse Encoding](https://www.codewars.com/kata/536602df5d0266e7b0000d31/python)
 1. [Polynomial coefficients](https://www.codewars.com/kata/552c0b1e324dc0d4450000b3/python)
 1. [Primes with  Two, Even and  Double  Even Jumps](https://www.codewars.com/kata/55df9798b87f0f87d100019a/python)
 1. [Ratio of Bouncy Numbers](https://www.codewars.com/kata/562b099becfe844f3800000a/python)
