@@ -82,7 +82,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Find Product Partitions With Maximum or Minimum Score](https://www.codewars.com/kata/571dd22c2b97f2ce400010d4/python)
 1. [Find the Longest Increasing or Decreasing  Combination in an Array](https://www.codewars.com/kata/5715508de1bf8174c1001832/python)
 1. [Find the Next Powers Higher than a Given Value  With Given Constraints](https://www.codewars.com/kata/56b8889bf188760f84000b90/python)
-1. [Find the Partition with Maximum Product Value](https://www.codewars.com/kata/5716a4c2794d305f4900156b/python)
 1. [Finding the Closest Maximum Values of a Function to an Upper Limit](https://www.codewars.com/kata/56085481f82c1672d000001f/python)
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python)
 1. [Helpers For a 3DGame I: Biggest Triangle in a Sphere](https://www.codewars.com/kata/57deba2e8a8b8db0a4000ad6/python)
