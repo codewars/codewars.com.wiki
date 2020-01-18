@@ -65,7 +65,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Snakes and Camels](https://www.codewars.com/kata/5598cb0b3e1af1fbfc00002f/python)
 1. [Sum of all products](https://www.codewars.com/kata/570e236e93214be19d000e1a/python)
 1. [Total increasing or decreasing numbers up to a power of 10](https://www.codewars.com/kata/55b195a69a6cc409ba000053/python)
-1. [Translate DNA  in 6 frames](https://www.codewars.com/kata/5708ef48fe2d018413000776/python)
 1. [Vampire numbers less than 1 000 000](https://www.codewars.com/kata/558d5c71c68d1e86b000010f/python)
 1. [Video Digest](https://www.codewars.com/kata/5706aa48fb30081ebb000c21/python)
 
