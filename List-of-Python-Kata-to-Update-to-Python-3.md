@@ -67,7 +67,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 #### With `print`
 1. [ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64/python)
 1. [ Tangent Lines to a Circle from an External Point](https://www.codewars.com/kata/5602c713f75452a7c500005c/python)
-1. [[Geometry A-3] Does point belong to the vector? [DRY]](https://www.codewars.com/kata/554e5ef27daf4082f6000071/python)
 1. [Chains With Sums and Products](https://www.codewars.com/kata/566b4504595b1b2317000012/python)
 1. [Change detection decorator](https://www.codewars.com/kata/56e02d5f2ebcd50083001300/python)
 1. [Circles: Count the Circles Having a Given Internal Point.](https://www.codewars.com/kata/57b840b2a6fdc7be02000123/python)
