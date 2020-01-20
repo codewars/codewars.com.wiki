@@ -79,7 +79,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python)
 1. [Helpers For a 3DGame I: Biggest Triangle in a Sphere](https://www.codewars.com/kata/57deba2e8a8b8db0a4000ad6/python)
 1. [Histograms For All The World](https://www.codewars.com/kata/564c8f6e67e8b6323c0000a3/python)
-1. [How Many Numbers?](https://www.codewars.com/kata/55d8aa568dec9fb9e200004a/python)
 1. [Maximum and Minimum Numbers as a Result of all  Possible Concatenations and Fulfilling Certain Constraints](https://www.codewars.com/kata/57180ffc1c27346abd0011ee/python)
 1. [Maximum Subarray Sum II](https://www.codewars.com/kata/56e3cbb5a28956899400073f/python)
 1. [Numbers With a Certain Amount of Permutable Powers ](https://www.codewars.com/kata/5646226a784d9e4301000039/python)
