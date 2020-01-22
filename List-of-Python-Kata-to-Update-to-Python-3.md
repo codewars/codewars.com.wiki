@@ -27,7 +27,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Random triplets test generator](https://www.codewars.com/kata/5569a294ca3392d05200017f/python)
 1. [Remember members decorator](https://www.codewars.com/kata/571957959906af00f90012f3/python)
 1. [Rudimentary Pivot Table](https://www.codewars.com/kata/55807f415ff687ecac00005f/python)
-1. [Sharpen up](https://www.codewars.com/kata/563ba37e1f518cf5d2000032/python)
 1. [Simple AKS Primality Test](https://www.codewars.com/kata/5416d02d932c1df3a3000492/python)
 1. [Simple CSS selector comparison](https://www.codewars.com/kata/5379fdfad08fab63c6000a63/python)
 1. [Systems of linear Equations - Gaussian Elimination](https://www.codewars.com/kata/5601a2722d6054dd29000177/python)
