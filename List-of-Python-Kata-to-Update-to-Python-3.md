@@ -1,18 +1,35 @@
 Python 2 will reach its EOL on [2020-01-01](https://pythonclock.org/).
 
-The following kata seems to require manual updates to enable Python 3. The most common reason is the use of `xrange` and/or `print` statement.
+The following kata seems to require manual updates to enable Python 3.
 
-#### Breaking, buggy, difficult or pointless updates (needs a boss and/or collective advice)
-1. [CIS 122 #1 Simple Printing](https://www.codewars.com/kata/55cd156ead636caae3000099/python) (2/3 of the (so verbose) description to remove, and half of the code, is that ok?)
+#### Needs a collective advice and/or a boss decision
+
+##### _Pointless updates_
+1. [CIS 122 #1 Simple Printing](https://www.codewars.com/kata/55cd156ead636caae3000099/python)
 1. [CIS 122 #3 Simple Operations](https://www.codewars.com/kata/55e2279fe6beae2d3700007b/python)
 1. [CIS 122 #4 Modules and Parameters](https://www.codewars.com/kata/55e8ec4f6e59675b2f0000f7/python)
 1. [CIS 122 #5 Functions and Return Values](https://www.codewars.com/kata/55ea0bbbf6d229c1c90000ff/python)
 1. [CIS 122 #8 Input Validation](https://www.codewars.com/kata/55edf0b81cda99e1ea00007f/python)
-1. [CIS 122 #9 Arrays](https://www.codewars.com/kata/55ee31aa0bfe247cbe000046/python) (the whole "CIS 122" series is a disaster specifically designed to be a disaster (Voile has written a great sum-up [in this discourse section](https://www.codewars.com/kata/55f6200006a7c854a0000093/discuss/python)) + with such low satisfaction rating they will never get approved; IMO, it would be much better to retire the whole series, including the katas compatible with Python 3 - FArekkusu)
-1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/python) (issue from new runner, is a complete refactoring possible/desirable?)
-1. [Sum and Rest the  Number with its Reversed and See What Happens](https://www.codewars.com/kata/5603a9585480c94bd5000073/python) (a single print to replace but when I publish, I get a "You do not have permissions to view this page" message)
-1. [Receiving integers as bytes](https://www.codewars.com/kata/56df605f2ebcd54c4d000335/python) (str/bytes spaghetti)
-1. [Sierpinski's Gasket](https://www.codewars.com/kata/53ea3ad17b5dfe1946000278/python) (uses StringIO and print >>out to handle string…)
+1. [CIS 122 #9 Arrays](https://www.codewars.com/kata/55ee31aa0bfe247cbe000046/python)  
+    bidouille: 2/3 of the (so verbose) description to remove, and half of the code, is that ok?  
+    FArekkusu:  the whole "CIS 122" series is a disaster specifically designed to be a disaster (Voile has written a great sum-up [in this discourse section](https://www.codewars.com/kata/55f6200006a7c854a0000093/discuss/python)) + with such low satisfaction rating they will never get approved; IMO, it would be much better to retire the whole series, including the katas compatible with Python 3  
+    bidouille: agree with that :)
+
+##### _Broken before update_
+1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/python)  
+    bidouille: new runner issue
+1. [Querysets](https://www.codewars.com/kata/572a03a8ca1f70a005000b84/python)  
+    bidouille: new runner issue
+
+##### _Buggy updates_
+1. [Sum and Rest the  Number with its Reversed and See What Happens](https://www.codewars.com/kata/5603a9585480c94bd5000073/python)  
+    bidouille: a single `print` to replace but when I publish, I get a "You do not have permissions to view this page" message
+
+##### _Tricky updates_
+1. [Receiving integers as bytes](https://www.codewars.com/kata/56df605f2ebcd54c4d000335/python)  
+    bidouille: `str`/`bytes` spaghettis…
+1. [Sierpinski's Gasket](https://www.codewars.com/kata/53ea3ad17b5dfe1946000278/python)  
+    bidouille: uses `StringIO` and `print >>out` to handle string…
 
 #### Without `xrange`/`print`
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
@@ -23,7 +40,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Multiply Two Numbers Without Integers](https://www.codewars.com/kata/55429103e302cfd97500004e/python)
 1. [Prime or not. [Hard mode] JK](https://www.codewars.com/kata/5ae9933f783bb40ae800008a/python)
 1. [Pyramid Slide Down](https://www.codewars.com/kata/551f23362ff852e2ab000037/python)
-1. [Querysets](https://www.codewars.com/kata/572a03a8ca1f70a005000b84/python)
 1. [Random triplets test generator](https://www.codewars.com/kata/5569a294ca3392d05200017f/python)
 1. [Remember members decorator](https://www.codewars.com/kata/571957959906af00f90012f3/python)
 1. [Rudimentary Pivot Table](https://www.codewars.com/kata/55807f415ff687ecac00005f/python)
@@ -81,12 +97,8 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Sort a massive list of strings (hard)](https://www.codewars.com/kata/5820e17770ca28df760012d7/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
 
----
-
-The following has Python 3.4 enabled, but not 3.6:
+#### Python 3.4 enabled, but not 3.6 (3.4 will be removed once these are updated)
 
 1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
 1. [Exact p](https://www.codewars.com/kata/59baf6676a9b6053950007b1/python)
 1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)
-
-Python 3.4 will be removed once these are updated.
