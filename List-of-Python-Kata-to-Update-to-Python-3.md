@@ -77,7 +77,6 @@ The following kata seems to require manual updates to enable Python 3. The most 
 1. [Maximum Subarray Sum II](https://www.codewars.com/kata/56e3cbb5a28956899400073f/python)
 1. [Numbers With a Certain Amount of Permutable Powers ](https://www.codewars.com/kata/5646226a784d9e4301000039/python)
 1. [Pandigital Powers](https://www.codewars.com/kata/572a0fd8984419070e000491/python)
-1. [Select The Wanted Products](https://www.codewars.com/kata/568866dfc9062227ae00004d/python)
 1. [Some Tips For Quality Control I](https://www.codewars.com/kata/570f3e06c983eb5d390008b8/python)
 1. [Sort a massive list of strings (hard)](https://www.codewars.com/kata/5820e17770ca28df760012d7/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
