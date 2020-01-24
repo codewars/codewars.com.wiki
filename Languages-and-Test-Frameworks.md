@@ -55,6 +55,7 @@ The following languages are supported. Click on one to learn more about the envi
 
 ### Upcoming
 
+- [CFML](https://github.com/Codewars/codewars.com/wiki/Language-CFML)
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
 
 ### Languages without Test Support
