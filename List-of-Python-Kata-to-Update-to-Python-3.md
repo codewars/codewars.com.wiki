@@ -39,7 +39,6 @@ The following kata seems to require manual updates to enable Python 3.
 1. [Map and Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a/python)
 1. [Multiply Two Numbers Without Integers](https://www.codewars.com/kata/55429103e302cfd97500004e/python)
 1. [Prime or not. [Hard mode] JK](https://www.codewars.com/kata/5ae9933f783bb40ae800008a/python)
-1. [Pyramid Slide Down](https://www.codewars.com/kata/551f23362ff852e2ab000037/python)
 1. [Remember members decorator](https://www.codewars.com/kata/571957959906af00f90012f3/python)
 1. [Systems of linear Equations - Gaussian Elimination](https://www.codewars.com/kata/5601a2722d6054dd29000177/python)
 
