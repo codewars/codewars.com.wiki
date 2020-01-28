@@ -48,9 +48,6 @@ The following kata seems to require manual updates to enable Python 3.
 1. [Systems of linear Equations - Gaussian Elimination](https://www.codewars.com/kata/5601a2722d6054dd29000177/python)
 1. [The cross-stitch Kata](https://www.codewars.com/kata/556c138a49403cb0b30000c8/python)
 1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/python)
-1. [Trailing zeros in factorials, in any given integer base](https://www.codewars.com/kata/544483c6435206617a00012c/python)
-1. [Triangulate a konvex polygon](https://www.codewars.com/kata/5620ff7c5a045d448c000059/python)
-1. [Using the Codewars API - Kata Rank](https://www.codewars.com/kata/57165aa9347e65fa28001923/python)
 
 #### With both `xrange` and `print`
 1. [Polydivisible Numbers](https://www.codewars.com/kata/556206664efbe6376700005c/python)
