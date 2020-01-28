@@ -2,7 +2,7 @@ Python 2 will reach its EOL on [2020-01-01](https://pythonclock.org/).
 
 The following kata seems to require manual updates to enable Python 3.
 
-#### Needs a collective advice and/or a boss decision
+#### Needs collective advice and/or a boss decision
 
 ##### _Pointless updates_
 1. [CIS 122 #1 Simple Printing](https://www.codewars.com/kata/55cd156ead636caae3000099/python)
@@ -42,12 +42,7 @@ The following kata seems to require manual updates to enable Python 3.
 1. [Pyramid Slide Down](https://www.codewars.com/kata/551f23362ff852e2ab000037/python)
 1. [Random triplets test generator](https://www.codewars.com/kata/5569a294ca3392d05200017f/python)
 1. [Remember members decorator](https://www.codewars.com/kata/571957959906af00f90012f3/python)
-1. [Rudimentary Pivot Table](https://www.codewars.com/kata/55807f415ff687ecac00005f/python)
-1. [Simple AKS Primality Test](https://www.codewars.com/kata/5416d02d932c1df3a3000492/python)
-1. [Simple CSS selector comparison](https://www.codewars.com/kata/5379fdfad08fab63c6000a63/python)
 1. [Systems of linear Equations - Gaussian Elimination](https://www.codewars.com/kata/5601a2722d6054dd29000177/python)
-1. [The cross-stitch Kata](https://www.codewars.com/kata/556c138a49403cb0b30000c8/python)
-1. [Tiny Three-Pass Compiler](https://www.codewars.com/kata/5265b0885fda8eac5900093b/python)
 
 #### With both `xrange` and `print`
 1. [Polydivisible Numbers](https://www.codewars.com/kata/556206664efbe6376700005c/python)
