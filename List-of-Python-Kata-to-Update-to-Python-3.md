@@ -24,6 +24,9 @@ The following kata seems to require manual updates to enable Python 3.
 ##### _Buggy updates_
 1. [Sum and Rest the  Number with its Reversed and See What Happens](https://www.codewars.com/kata/5603a9585480c94bd5000073/python)  
     bidouille: a single `print` to replace but when I publish, I get a "You do not have permissions to view this page" message
+1. [Map and Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a/python)    
+    bidouille: just a map() to list(), but the original solution times out (even in python 2.7) (solution to refactor or tests to alleviate)
+
 
 ##### _Tricky updates_
 1. [Receiving integers as bytes](https://www.codewars.com/kata/56df605f2ebcd54c4d000335/python)  
@@ -36,7 +39,6 @@ The following kata seems to require manual updates to enable Python 3.
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python)
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/python)
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
-1. [Map and Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a/python)
 1. [Multiply Two Numbers Without Integers](https://www.codewars.com/kata/55429103e302cfd97500004e/python)
 1. [Prime or not. [Hard mode] JK](https://www.codewars.com/kata/5ae9933f783bb40ae800008a/python)
 1. [Remember members decorator](https://www.codewars.com/kata/571957959906af00f90012f3/python)
