@@ -55,6 +55,10 @@ For example, if the kata is of a "Bugfix" type, the problem may not be applicabl
 
 The translation must use the naming, language and syntax conventions of the language it is translated to.
 
+### Shared Descriptions
+
+Please note, the description for a kata is *shared* for all translations.  Do not remove or add anything specific to your language.  The exception to this is if the description uses [sequenced code blocks](https://github.com/Codewars/codewars.com/wiki/Markdown-Formatting#sequenced-code-blocks) (which is at the discretion of the kata author).  In that case, add a new code block using the formatter for your language and it will be the code block chosen to display when warriors take this kata using your language translation.
+
 ## How to announce your translation
 
 When you publish your translation the original kata sensei will be automatically notified that your effort is pending his/her approval. But it is also good practice to write a comment in the kata "Discourse" to announce what you have done.
