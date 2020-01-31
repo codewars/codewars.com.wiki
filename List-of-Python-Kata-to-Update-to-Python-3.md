@@ -39,7 +39,6 @@ The following kata seems to require manual updates to enable Python 3.
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python)
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/python)
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
-1. [Prime or not. [Hard mode] JK](https://www.codewars.com/kata/5ae9933f783bb40ae800008a/python)
 1. [Remember members decorator](https://www.codewars.com/kata/571957959906af00f90012f3/python)
 1. [Systems of linear Equations - Gaussian Elimination](https://www.codewars.com/kata/5601a2722d6054dd29000177/python)
 
