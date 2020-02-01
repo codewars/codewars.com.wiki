@@ -24,7 +24,7 @@ component {
 ```
 
 ```javascript
-component extends="testbox.system.BaseSpec" {
+component extends="CodewarsBaseSpec" {
   function beforeAll(){
     SUT = createObject( 'Solution' );
   }
@@ -38,11 +38,11 @@ component extends="testbox.system.BaseSpec" {
   }
 }
 ```
-
+[`CodewarsBaseSpec`](https://github.com/Codewars/testbox-codewars/blob/master/CodewarsBaseSpec.cfc) allows grouping debugging outputs under the relevant test case.
 
 ### Timeout
 
-12 seconds
+16 seconds
 
 ### Packages
 
