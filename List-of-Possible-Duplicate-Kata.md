@@ -322,6 +322,21 @@ _Suggestion: retire the beta (ruby only) version._
 - [ ] https://www.codewars.com/kata/sieve-of-eratosthenes
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/sieve-of-eratosthenes-1
 
+## BFS Path finding
+
+- [ ] https://www.codewars.com/kata/5765870e190b1472ec0022a2
+- [ ] https://www.codewars.com/kata/56bb9b7838dd34d7d8001b3c
+- [ ] https://www.codewars.com/kata/5877027d885d4f6144000404
+- [ ] https://www.codewars.com/kata/57658bfa28ed87ecfa00058a
+- [ ] https://www.codewars.com/kata/549ee8b47111a81214000941
+- [ ] https://www.codewars.com/kata/5573f28798d3a46a4900007a
+- [ ] https://www.codewars.com/kata/52bd4ee7182a1f82720001e3
+- [ ] https://www.codewars.com/kata/5abeaf0fee5c575ff20000e4
+- [ ] https://www.codewars.com/kata/576986639772456f6f00030c
+- [ ] https://www.codewars.com/kata/58f4cc4e43251b1be6000082
+- [ ] https://www.codewars.com/kata/59669eba1b229e32a300001a
+
+
 ## Sudoku Board Validation
 
 - [ ] https://www.codewars.com/kata/did-i-finish-my-sudoku
