@@ -12,7 +12,7 @@ See also: [#2001](https://github.com/Codewars/codewars.com/issues/2001)
 | [Google Interview                                              ](https://www.codewars.com/kata/5c85201e20f73f08df4216b1) | `4 kyu`      | `8 kyu`        | `8 kyu`   | `8 kyu` | N |
 | [Magic is Commutative                                          ](https://www.codewars.com/kata/5c8f5d3a542ce10001c284c3) | `5 kyu`      | `7 kyu`        | `5 kyu`   | `5 kyu` | N |
 | [DNE equivalent to PEM? Prove it!                              ](https://www.codewars.com/kata/5c36e827348b3e15a56edcbf) | `2 kyu`      | `7 kyu`        | `6 kyu`   | `6 kyu` | N |
-| [Transitivity                                                  ](https://www.codewars.com/kata/5cbb64270840280001bb730b) | `5 kyu`      | `7 kyu`        | `6 kyu`   | `6 kyu` | N |
+| [Transitivity                                                  ](https://www.codewars.com/kata/5cbb64270840280001bb730b) | `5 kyu`      | `7 kyu`        | `6 kyu`   | `6 kyu` | Y |
 | [Introduction to bijection, cardinality and infinite sets      ](https://www.codewars.com/kata/5ca3fcc8f7fb0800201ba88f) | `2 kyu`      | `5 kyu`        | `4 kyu`   | `4 kyu` | N |
 | [Simplifying conditional statements                            ](https://www.codewars.com/kata/5cdae5caf00ea9000e98dc27) | `5 kyu`      | `6 kyu`        | `6 kyu`   | `6 kyu` | Y |
 | [Simplifying conditional statements, again                     ](https://www.codewars.com/kata/5cdbe45dc50527001d55af5f) | `4 kyu`      | `5 kyu`        | `5 kyu`   | `5 kyu` | Y |
