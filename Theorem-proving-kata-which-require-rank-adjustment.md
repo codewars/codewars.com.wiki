@@ -20,7 +20,7 @@ See also: [#2001](https://github.com/Codewars/codewars.com/issues/2001)
 | [Finding the maximal program                                   ](https://www.codewars.com/kata/5cdcdefdf00ea9001ca2e8fa) | `4 kyu`      | `5 kyu`        | `5 kyu`   | `5 kyu` | Y | |
 | [EM implies LPO, LPO implies LLPO                              ](https://www.codewars.com/kata/5cc29e3128b420000c85cc19) | `2 kyu`      | `5 kyu`        | `5 kyu`   | `5 kyu` | N | |
 | [Multiples of 3, you say?                                      ](https://www.codewars.com/kata/5cc47f8c4b8fea001de6d226) | `4 kyu`      | `5 kyu`        | `5 kyu`   | `5 kyu` | Y | |
-| [A random fact about filtering                                 ](https://www.codewars.com/kata/5cb9dc6f98b230001cbe2cea) | `5 kyu`      | `7 kyu`        | `7 kyu`   | `7 kyu` | N | |
+| [A random fact about filtering                                 ](https://www.codewars.com/kata/5cb9dc6f98b230001cbe2cea) | `5 kyu`      | `7 kyu`        | `7 kyu`   | `7 kyu` | Y | |
 | [Running around in circles, optimizing the Double Negation     ](https://www.codewars.com/kata/5cf73c3c97d5f8001b935546) | `4 kyu`      | `6 kyu`        | `5 kyu`   | `5 kyu` | N | |
 | [Exploring ways to evaluate and compile a trivial language     ](https://www.codewars.com/kata/5cc10885658d6f001281038a) | `2 kyu`      | `5 kyu`        | `5 kyu`   | `5 kyu` | N | |
 | [Rewriting on any binary equivalence relation                  ](https://www.codewars.com/kata/5cdce6056d6a44002999a062) | `3 kyu`      | `5 kyu`        | `4 kyu`   | `4 kyu` | N | |
