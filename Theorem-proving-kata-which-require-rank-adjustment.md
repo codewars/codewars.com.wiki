@@ -7,7 +7,7 @@ See also: [#2001](https://github.com/Codewars/codewars.com/issues/2001)
 | [Program Verification #1 - The sum of an arithmetic progression](https://www.codewars.com/kata/5c8b332197eb04000887fd63) | `2 kyu`      | `6 kyu`        | `6 kyu`   | `6 kyu` | Y | |
 | [Program Verification #2 - Fibonacci Numbers                   ](https://www.codewars.com/kata/5c8b3e55b9d1190016bd3cca) | `3 kyu`      | `6 kyu`        | `6 kyu`   | `6 kyu` | Y | |
 | [Program Verification #4 - Exponentiation by Squaring          ](https://www.codewars.com/kata/5c8b4799133e6c0009c7b096) | `2 kyu`      | `4 kyu`        | `4 kyu`   | `4 kyu` | Y | |
-| [This square is perfect                                        ](https://www.codewars.com/kata/5c8dda57b0a26000015f1a7a) | `6 kyu`      | `7 kyu`        | `7 kyu`   | `7 kyu` | N | |
+| [This square is perfect                                        ](https://www.codewars.com/kata/5c8dda57b0a26000015f1a7a) | `6 kyu`      | `7 kyu`        | `7 kyu`   | `7 kyu` | Y | |
 | [A + A = B + B so A = B? Prove it!                             ](https://www.codewars.com/kata/5c8531a820089d04385a7faa) | `2 kyu`      | `8 kyu`        | `7 kyu`   | `7 kyu` | N | |
 | [Google Interview                                              ](https://www.codewars.com/kata/5c85201e20f73f08df4216b1) | `4 kyu`      | `8 kyu`        | `8 kyu`   | `8 kyu` | N | |
 | [Magic is Commutative                                          ](https://www.codewars.com/kata/5c8f5d3a542ce10001c284c3) | `5 kyu`      | `7 kyu`        | `5 kyu`   | `5 kyu` | Y | |
