@@ -11,7 +11,7 @@ See also: [#2001](https://github.com/Codewars/codewars.com/issues/2001)
 | [A + A = B + B so A = B? Prove it!                             ](https://www.codewars.com/kata/5c8531a820089d04385a7faa) | `2 kyu`      | `8 kyu`        | `7 kyu`   | `7 kyu` | N | |
 | [Google Interview                                              ](https://www.codewars.com/kata/5c85201e20f73f08df4216b1) | `4 kyu`      | `8 kyu`        | `8 kyu`   | `8 kyu` | N | |
 | [Magic is Commutative                                          ](https://www.codewars.com/kata/5c8f5d3a542ce10001c284c3) | `5 kyu`      | `7 kyu`        | `5 kyu`   | `5 kyu` | Y | |
-| [DNE equivalent to PEM? Prove it!                              ](https://www.codewars.com/kata/5c36e827348b3e15a56edcbf) | `2 kyu`      | `7 kyu`        | `6 kyu`   | `6 kyu` | N | Not considered suitable for re-approval due to existence of Haskell version |
+| [DNE equivalent to PEM? Prove it!                              ](https://www.codewars.com/kata/5c36e827348b3e15a56edcbf) | `2 kyu`      | `7 kyu`        | `6 kyu`   | `6 kyu` | N | https://github.com/Codewars/codewars.com/issues/2001#issuecomment-583239317 : @monadius suggested to re-rank this at `5 kyu` |
 | [Transitivity                                                  ](https://www.codewars.com/kata/5cbb64270840280001bb730b) | `5 kyu`      | `7 kyu`        | `6 kyu`   | `6 kyu` | Y | |
 | [Introduction to bijection, cardinality and infinite sets      ](https://www.codewars.com/kata/5ca3fcc8f7fb0800201ba88f) | `2 kyu`      | `5 kyu`        | `4 kyu`   | `4 kyu` | Y | |
 | [Simplifying conditional statements                            ](https://www.codewars.com/kata/5cdae5caf00ea9000e98dc27) | `5 kyu`      | `6 kyu`        | `6 kyu`   | `6 kyu` | Y | |
