@@ -18,7 +18,7 @@ See also: [#2001](https://github.com/Codewars/codewars.com/issues/2001)
 | [Simplifying conditional statements, again                     ](https://www.codewars.com/kata/5cdbe45dc50527001d55af5f) | `4 kyu`      | `5 kyu`        | `5 kyu`   | `5 kyu` | Y | |
 | [Yet another introduction to bisimulation, Chicken's style     ](https://www.codewars.com/kata/5cbd5a3d9f1a4e0018503301) | `4 kyu`      | `6 kyu`        | `5 kyu`   | `5 kyu` | Y | |
 | [Finding the maximal program                                   ](https://www.codewars.com/kata/5cdcdefdf00ea9001ca2e8fa) | `4 kyu`      | `5 kyu`        | `5 kyu`   | `5 kyu` | Y | |
-| [EM implies LPO, LPO implies LLPO                              ](https://www.codewars.com/kata/5cc29e3128b420000c85cc19) | `2 kyu`      | `5 kyu`        | `5 kyu`   | `5 kyu` | N | |
+| [EM implies LPO, LPO implies LLPO                              ](https://www.codewars.com/kata/5cc29e3128b420000c85cc19) | `2 kyu`      | `5 kyu`        | `5 kyu`   | `5 kyu` | Y | |
 | [Multiples of 3, you say?                                      ](https://www.codewars.com/kata/5cc47f8c4b8fea001de6d226) | `4 kyu`      | `5 kyu`        | `5 kyu`   | `5 kyu` | Y | |
 | [A random fact about filtering                                 ](https://www.codewars.com/kata/5cb9dc6f98b230001cbe2cea) | `5 kyu`      | `7 kyu`        | `7 kyu`   | `7 kyu` | Y | |
 | [Running around in circles, optimizing the Double Negation     ](https://www.codewars.com/kata/5cf73c3c97d5f8001b935546) | `4 kyu`      | `6 kyu`        | `5 kyu`   | `5 kyu` | Y | |
