@@ -8,7 +8,7 @@ See also: [#2001](https://github.com/Codewars/codewars.com/issues/2001)
 | [Program Verification #2 - Fibonacci Numbers                   ](https://www.codewars.com/kata/5c8b3e55b9d1190016bd3cca) | `3 kyu`      | `6 kyu`        | `6 kyu`   | `6 kyu` | Y | |
 | [Program Verification #4 - Exponentiation by Squaring          ](https://www.codewars.com/kata/5c8b4799133e6c0009c7b096) | `2 kyu`      | `4 kyu`        | `4 kyu`   | `4 kyu` | Y | |
 | [This square is perfect                                        ](https://www.codewars.com/kata/5c8dda57b0a26000015f1a7a) | `6 kyu`      | `7 kyu`        | `7 kyu`   | `7 kyu` | Y | |
-| [A + A = B + B so A = B? Prove it!                             ](https://www.codewars.com/kata/5c8531a820089d04385a7faa) | `2 kyu`      | `8 kyu`        | `7 kyu`   | `7 kyu` | N | |
+| [A + A = B + B so A = B? Prove it!                             ](https://www.codewars.com/kata/5c8531a820089d04385a7faa) | `2 kyu`      | `8 kyu`        | `7 kyu`   | `7 kyu` | Y | Re-ranked at `6 kyu` |
 | [Google Interview                                              ](https://www.codewars.com/kata/5c85201e20f73f08df4216b1) | `4 kyu`      | `8 kyu`        | `8 kyu`   | `8 kyu` | Y | Re-ranked at `7 kyu` |
 | [Magic is Commutative                                          ](https://www.codewars.com/kata/5c8f5d3a542ce10001c284c3) | `5 kyu`      | `7 kyu`        | `5 kyu`   | `5 kyu` | Y | |
 | [DNE equivalent to PEM? Prove it!                              ](https://www.codewars.com/kata/5c36e827348b3e15a56edcbf) | `2 kyu`      | `7 kyu`        | `6 kyu`   | `6 kyu` | N | [Codewars/codewars.com#2001 (comment)](https://github.com/Codewars/codewars.com/issues/2001#issuecomment-583239317): @monadius suggested to re-rank this at `5 kyu` |
