@@ -4,6 +4,16 @@ Ranks are used to indicate progression and difficulty. Code Warriors complete Ka
 
 Why the names Kyu and Dan? The terms are borrowed from a system in Japanese martial arts, which is in turn borrowed from the game of Go. Kyu (or Kyū) indicates the number of degrees away from master level (Dan). This is why they count downward. Once you reach master level, we count upward. Black belts in martial arts are Dan level.
 
+### Leveling Your Rank
+
+When you visit your profile on the site, you can see that you have an Overall rank for the site as well as individual ranks for each language you have completed kata in.  
+
+https://www.codewars.com/users/USERNAME
+
+Every time time you complete a kata, the rank score for the corresponding language of completion will increase.  However, if you complete the same kata in more than one language, only the FIRST completion will improve your Overall rank score.  Each rank has a percentage which represents how close you are to leveling to the next rank.  For example, if your overall rank is `5 kyu / 50.0%` that means you have progressed halfway to reaching a rank of 4 kyu.
+
+When a kata is completed, you always received a set amount of honor points based on the level of the kata as well as an internal score that counts toward your next rank.  Since every rank requires a higher score than the last, Completing an easy kata well below your current rank will result in little progress.  However completing a hard kata above your current rank will give you much more progress towards leveling up.  As such, completing a lot of low level katas will give you a lot of honor, but will not increase your rank very quickly.  Completing more hard katas will level your rank faster.
+
 ## Honor
 
 Honor represents the level of respect a user has earned from the community, based on their skill and contributions. While ranks are an indication of your skill only, honor is an indication mostly of your activity and contributions.
