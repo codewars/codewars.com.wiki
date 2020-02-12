@@ -32,3 +32,9 @@ Why the names Kyu and Dan? The terms are borrowed from a system in Japanese mart
 Honor represents the level of respect a user has earned from the community, based on their skill and contributions. While ranks are an indication of your skill only, honor is an indication mostly of your activity and contributions. 
 
 You can learn more about Ranks and Honor [here](https://github.com/Codewars/codewars.com/wiki/Honor-&-Ranks).
+
+### Privileges
+
+Your privileges are what control the actions you can take on the Codewars site.  The longer you use the site, the more privileges you are given.  For example, being able to create kata or higher voting power.  You gain privileges as a result of how many honor you have.  Privileges are not based on rank, however, users with a higher rank are more likely to have more honor points.  
+
+You can learn more about Privileges [here](https://github.com/Codewars/codewars.com/wiki/Privileges).
