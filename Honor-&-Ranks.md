@@ -24,10 +24,12 @@ There is a score for each language as well as an overall score that drive your p
 | 7 kyu                 |     20 |
 | 6 kyu                 |     76 |
 | 5 kyu                 |    229 |
-| 4 kyu                 |    543 |
+| 4 kyu                 |    643 |
 | 3 kyu                 |  1,768 |
 | 2 kyu                 |  4,829 |
 | 1 kyu                 | 13,147 |
+| 1 dan                 | 35,759 |
+| 2 dan                 | 97,225 |
 
 When a kata is completed, you always received a set amount of honor points based on the level of the kata as well as an internal score that counts toward your next rank.  Since every rank requires a higher score than the last, Completing an easy kata well below your current rank will result in little progress.  However completing a hard kata above your current rank will give you much more progress towards leveling up.  As such, completing a lot of low level katas will give you a lot of honor, but will not increase your rank very quickly.  Completing more hard katas will level your rank faster.
 
