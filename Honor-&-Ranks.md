@@ -12,7 +12,37 @@ https://www.codewars.com/users/USERNAME
 
 Every time time you complete a kata, the rank score for the corresponding language of completion will increase.  However, if you complete the same kata in more than one language, only the FIRST completion will improve your Overall rank score.  Each rank has a percentage which represents how close you are to leveling to the next rank.  For example, if your overall rank is `5 kyu / 50.0%` that means you have progressed halfway to reaching a rank of 4 kyu.
 
+The "score" used to decide your rank is not the same as honor. You can't see your score on your profile, but it is visible here in the API:  
+
+https://www.codewars.com/api/v1/users/USERNAME
+
+There is a score for each language as well as an overall score that drive your per-language rank and your overall rank respectively.  This table shows the score required for you to reach each rank.  You can see each rank is progressively harder to each than the last.
+
+|       User Rank       | Required Score  |
+| :-------------------- | -----: |
+| 8 kyu                 |      0 |
+| 7 kyu                 |     20 |
+| 6 kyu                 |     76 |
+| 5 kyu                 |    229 |
+| 4 kyu                 |    543 |
+| 3 kyu                 |  1,768 |
+| 2 kyu                 |  4,829 |
+| 1 kyu                 | 13,147 |
+
 When a kata is completed, you always received a set amount of honor points based on the level of the kata as well as an internal score that counts toward your next rank.  Since every rank requires a higher score than the last, Completing an easy kata well below your current rank will result in little progress.  However completing a hard kata above your current rank will give you much more progress towards leveling up.  As such, completing a lot of low level katas will give you a lot of honor, but will not increase your rank very quickly.  Completing more hard katas will level your rank faster.
+
+This table shows the amount of score you gain every time you complete a kata of a given level.  Remember, every kata completion counts toward the rank of that language, but only the first completion of a given kata counts toward your overall rank/score.
+
+|       Kata Rank       | Score Awarded |
+| :-------------------- | -----: |
+| Complete an 8 kyu kata                |      2 |
+| Complete a 7 kyu kata                 |      3 |
+| Complete a 6 kyu kata                 |      8 |
+| Complete a 5 kyu kata                 |     21 |
+| Complete a 4 kyu  kata                |     55 |
+| Complete a 3 kyu kata                 |    149 |
+| Complete a 2 kyu kata                 |    404 |
+| Complete a 1 kyu kata                 |  1,097 |
 
 ## Honor
 
