@@ -1,4 +1,6 @@
-# Theorem proving kata which require rank adjustment
+# Coq Kata which require rank adjustment
+
+*N.B. The rank adjustments for Coq Kata are considered complete as of 13/02/2020.*
 
 See also: [#2001](https://github.com/Codewars/codewars.com/issues/2001)
 
