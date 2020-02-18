@@ -1,6 +1,6 @@
 ## What is the Beta Process?
 
-After a kata is published and before it gets approved, it has to go through community approval (and difficulty ranking) in our beta process. The feedback during this process is vital to making sure all kata are of the highest quality. 
+After a kata is published and before it gets approved, it has to go through community approval (and difficulty ranking) in our beta process. The feedback during this process is vital to making sure all kata are of the highest quality.
 
 ## Beta Process Voting
 
@@ -86,6 +86,4 @@ This feature needs improvement and any feedback is appreciated. Please comment o
 
 ## Earning Honor on Beta Kata
 
-Taking beta kata earns you an additional +2 Honor per kata,
-for contributing to the process and the challenge of taking kata with potential issues.
-Then once a kata is ranked and approved you will also receive the honor and rank credit for official kata.
+You earn an _additional_ +2 honor for every Beta Kata you solve, in order to reward you for taking the risk of solving a Kata with potential issues. Then, leaving a satisfaction vote and rank assessment on said Beta Kata rewards you with +1 _extra_ honor _each_, in order to reward you for taking the time to leave valuable feedback on said Kata. Finally, if the Kata is approved, you will also receive the honor and rank progress for official Kata.
