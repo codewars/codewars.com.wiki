@@ -10,7 +10,7 @@ If you are new to Codewars, you will want to checkout some of the following arti
 - [[Kata|kata]]
 - [Honor and Ranks](https://github.com/Codewars/codewars.com/wiki/Honor-&-Ranks)
 
-If you enjoy Codewars and would like to contribute to the community, these resources are a good place to get started:
+If you enjoy Codewars and would like to contribute to the community in return, these resources are a good place to get started:
 
 - [[Beta Process|Kata-Beta-Process]]
 - [[Creating your first kata|Tutorial:-Create-Your-First-Kata]]
