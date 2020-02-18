@@ -10,8 +10,9 @@ If you are new to Codewars, you will want to checkout some of the following arti
 - [[Kata|kata]]
 - [Honor and Ranks](https://github.com/Codewars/codewars.com/wiki/Honor-&-Ranks)
 
-If you are looking to create kata or translate them into a new language, these resources are a good place to get started:
+If you enjoy Codewars and would like to contribute to the community, these resources are a good place to get started:
 
+- [[Beta Process|Kata-Beta-Process]]
 - [[Creating your first kata|Tutorial:-Create-Your-First-Kata]]
 - [[Languages & Test Frameworks|languages-and-test-frameworks]]
 - [[Kata Best Practices |Kata-Best-Practices]]
