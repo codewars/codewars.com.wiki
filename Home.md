@@ -4,7 +4,7 @@ This wiki is editable by the community and meant to be a resource for learning m
 
 ## Getting Started
 
-If you are new to Codewars, you will want to checkout some of the following articles to help get you started: 
+If you are new to Codewars, you will want to check out some of the following articles to help get you started: 
 
 - [[Codewars & Key Concepts|about-codewars]]
 - [[Kata|kata]]
