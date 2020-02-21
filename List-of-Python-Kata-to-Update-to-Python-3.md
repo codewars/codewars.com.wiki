@@ -48,10 +48,6 @@ The following kata seems to require manual updates to enable Python 3.
 1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python)
 
 #### With `xrange`
-1. [(m, k)-Perfect Number](https://www.codewars.com/kata/5597ca93d5b5b37db8000066/python)
-1. [8 Squares Puzzle](https://www.codewars.com/kata/5589f9148b759e52fd0000f5/python)
-1. [Cable Matching Problem](https://www.codewars.com/kata/5549dea83e7e6cda420000c4/python)
-1. [Consecutive Digit Constraints](https://www.codewars.com/kata/5700f27ec15557962000058c/python)
 1. [Implementing SHA-1](https://www.codewars.com/kata/56f2f3dfe40b70a005001389/python)
 1. [Intro to Statistics - Part 2: Boxplots](https://www.codewars.com/kata/55636d7b9cc0d8a79e00009b/python)
 1. [List of pairs instead of dictionary](https://www.codewars.com/kata/56fba2a707cff40aa800078a/python)
