@@ -24,9 +24,6 @@ The following kata seems to require manual updates to enable Python 3.
 ##### _Buggy updates_
 1. [Sum and Rest the  Number with its Reversed and See What Happens](https://www.codewars.com/kata/5603a9585480c94bd5000073/python)  
     bidouille: a single `print` to replace but when I publish, I get a "You do not have permissions to view this page" message
-1. [Map and Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a/python)    
-    bidouille: just a map() to list(), but the original solution times out (even in python 2.7) (solution to refactor or tests to alleviate)
-
 
 ##### _Tricky updates_
 1. [Receiving integers as bytes](https://www.codewars.com/kata/56df605f2ebcd54c4d000335/python)  
