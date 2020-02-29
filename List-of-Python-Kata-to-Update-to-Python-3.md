@@ -21,10 +21,6 @@ The following kata seems to require manual updates to enable Python 3.
 1. [Querysets](https://www.codewars.com/kata/572a03a8ca1f70a005000b84/python)  
     bidouille: new runner issue
 
-##### _Tricky updates_
-1. [Receiving integers as bytes](https://www.codewars.com/kata/56df605f2ebcd54c4d000335/python)  
-    bidouille: `str`/`bytes` spaghettis…
-
 #### Without `xrange`/`print`
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python)
