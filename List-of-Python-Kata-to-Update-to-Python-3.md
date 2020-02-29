@@ -24,8 +24,6 @@ The following kata seems to require manual updates to enable Python 3.
 ##### _Tricky updates_
 1. [Receiving integers as bytes](https://www.codewars.com/kata/56df605f2ebcd54c4d000335/python)  
     bidouille: `str`/`bytes` spaghettis…
-1. [Sierpinski's Gasket](https://www.codewars.com/kata/53ea3ad17b5dfe1946000278/python)  
-    bidouille: uses `StringIO` and `print >>out` to handle string…
 
 #### Without `xrange`/`print`
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
