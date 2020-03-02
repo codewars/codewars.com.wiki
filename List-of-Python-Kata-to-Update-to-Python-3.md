@@ -52,7 +52,6 @@ The following kata seems to require manual updates to enable Python 3.
 #### With `print`
 1. [ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64/python)
 1. [ Tangent Lines to a Circle from an External Point](https://www.codewars.com/kata/5602c713f75452a7c500005c/python)
-1. [Change detection decorator](https://www.codewars.com/kata/56e02d5f2ebcd50083001300/python)
 1. [Circles: Count the Circles Having a Given Internal Point.](https://www.codewars.com/kata/57b840b2a6fdc7be02000123/python)
 1. [Conway's Game of Life](https://www.codewars.com/kata/525fbff0594da0665c0003a3/python)
 1. [Counting Cuts](https://www.codewars.com/kata/56c5803a27be2ca2b8000931/python)
