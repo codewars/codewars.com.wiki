@@ -23,10 +23,6 @@ The following kata seems to require manual updates to enable Python 3.
 1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)  
     bidouille: this one seems to be broken. It was solved by 2 people only, probably the author and stɛffan153. The author failed to update it to 3.6.
 
-##### _Fragile updates_
-1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)  
-    bidouille: I feel like this one may break in any future version… 
-
 #### Without `xrange`/`print`
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python)
