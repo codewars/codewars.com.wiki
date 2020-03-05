@@ -20,6 +20,12 @@ The following kata seems to require manual updates to enable Python 3.
     bidouille: new runner issue
 1. [Querysets](https://www.codewars.com/kata/572a03a8ca1f70a005000b84/python)  
     bidouille: new runner issue
+1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)  
+    bidouille: this one seems to be broken. It was solved by 2 people only, probably the author and stɛffan153. The author failed to update it to 3.6.
+
+##### _Fragile updates_
+1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)  
+    bidouille: I feel like this one may break in any future version… 
 
 #### Without `xrange`/`print`
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
@@ -71,6 +77,4 @@ The following kata seems to require manual updates to enable Python 3.
 
 #### Python 3.4 enabled, but not 3.6 (3.4 will be removed once these are updated)
 
-1. [Bad Exception Handling](https://www.codewars.com/kata/5950eec3a100d72be100003f/python)
 1. [Exact p](https://www.codewars.com/kata/59baf6676a9b6053950007b1/python)
-1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)
