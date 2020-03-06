@@ -5,8 +5,6 @@ The following kata seems to require manual updates to enable Python 3.
 #### Needs collective advice and/or a boss decision
 
 ##### _Broken before update_
-1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/python)  
-    bidouille: new runner issue
 1. [Querysets](https://www.codewars.com/kata/572a03a8ca1f70a005000b84/python)  
     bidouille: new runner issue
 1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)  
