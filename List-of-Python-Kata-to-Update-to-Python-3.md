@@ -4,17 +4,6 @@ The following kata seems to require manual updates to enable Python 3.
 
 #### Needs collective advice and/or a boss decision
 
-##### _Pointless updates_
-1. [CIS 122 #1 Simple Printing](https://www.codewars.com/kata/55cd156ead636caae3000099/python)
-1. [CIS 122 #3 Simple Operations](https://www.codewars.com/kata/55e2279fe6beae2d3700007b/python)
-1. [CIS 122 #4 Modules and Parameters](https://www.codewars.com/kata/55e8ec4f6e59675b2f0000f7/python)
-1. [CIS 122 #5 Functions and Return Values](https://www.codewars.com/kata/55ea0bbbf6d229c1c90000ff/python)
-1. [CIS 122 #8 Input Validation](https://www.codewars.com/kata/55edf0b81cda99e1ea00007f/python)
-1. [CIS 122 #9 Arrays](https://www.codewars.com/kata/55ee31aa0bfe247cbe000046/python)  
-    bidouille: 2/3 of the (so verbose) description to remove, and half of the code, is that ok?  
-    FArekkusu:  the whole "CIS 122" series is a disaster specifically designed to be a disaster (Voile has written a great sum-up [in this discourse section](https://www.codewars.com/kata/55f6200006a7c854a0000093/discuss/python)) + with such low satisfaction rating they will never get approved; IMO, it would be much better to retire the whole series, including the katas compatible with Python 3  
-    bidouille: agree with that :)
-
 ##### _Broken before update_
 1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/python)  
     bidouille: new runner issue
