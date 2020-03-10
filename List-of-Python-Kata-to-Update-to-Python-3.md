@@ -57,7 +57,3 @@ The following kata seems to require manual updates to enable Python 3.
 1. [Some Tips For Quality Control I](https://www.codewars.com/kata/570f3e06c983eb5d390008b8/python)
 1. [Sort a massive list of strings (hard)](https://www.codewars.com/kata/5820e17770ca28df760012d7/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
-
-#### Python 3.4 enabled, but not 3.6 (3.4 will be removed once these are updated)
-
-1. [Exact p](https://www.codewars.com/kata/59baf6676a9b6053950007b1/python)
