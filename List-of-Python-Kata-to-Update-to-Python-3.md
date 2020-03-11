@@ -7,8 +7,6 @@ The following kata seems to require manual updates to enable Python 3.
 ##### _Broken before update_
 1. [Querysets](https://www.codewars.com/kata/572a03a8ca1f70a005000b84/python)  
     bidouille: new runner issue
-1. [Terrible Exception Handling](https://www.codewars.com/kata/5b277a1e9212cb27f10000bd/python)  
-    bidouille: this one seems to be broken. It was solved by 2 people only, the author and ZED.CWT. The author failed to update it to 3.6.
 
 #### Without `xrange`/`print`
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python)
