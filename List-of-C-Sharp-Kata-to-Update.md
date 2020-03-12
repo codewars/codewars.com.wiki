@@ -1,11 +1,11 @@
-The following kata needs to fixed to enable C# 7.3. Any help will be appreciated.
+The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreciated.
 
-1. [2-Sum Sums](https://www.codewars.com/kata/5804acd4e053562b5f00004d/csharp)
 1. [5 without numbers !!](https://www.codewars.com/kata/59441520102eaa25260000bf/csharp)
 1. [Aurecchia Mathematical question chapter 1](https://www.codewars.com/kata/5a84335ffd57772b44000078/csharp)
 1. [Basics 07: Calculate Sin(x) - too easy?](https://www.codewars.com/kata/56bc5f83e8936f3d200009ac/csharp)
 1. [Between Extremes](https://www.codewars.com/kata/56d19b2ac05aed1a20000430/csharp)
 1. [change for pizza](https://www.codewars.com/kata/55e56e5b2f71cee88f00004f/csharp)
+1. [Combinatorics Series#1 The problem of giving fruits](https://www.codewars.com/kata/5b714cc569826c7f2e000028/csharp)
 1. [Count the likes](https://www.codewars.com/kata/5532686f0408dfe458000117/csharp)
 1. [Create a simple Class at Runtime](https://www.codewars.com/kata/589394ae1a880832e2000092/csharp)
 1. [Dictionary Merge](https://www.codewars.com/kata/5ae840b8783bb4ef79000094/csharp)
@@ -16,9 +16,7 @@ The following kata needs to fixed to enable C# 7.3. Any help will be appreciated
 1. [Leap year](https://www.codewars.com/kata/55dc11836a85e06d310000a5/csharp)
 1. [Linear equations N x M, complete solution space,  fraction representation](https://www.codewars.com/kata/56464cf3f982b2e10d000015/csharp)
 1. [Number Zoo Patrol](https://www.codewars.com/kata/5276c18121e20900c0000235/csharp)
-1. [Padovan numbers](https://www.codewars.com/kata/5803ee0ed5438edcc9000087/csharp)
 1. [Palindrome chain length](https://www.codewars.com/kata/525f039017c7cd0e1a000a26/csharp)
-1. [Pell Numbers](https://www.codewars.com/kata/5818d00a559ff57a2f000082/csharp)
 1. [Polygon Orientation](https://www.codewars.com/kata/557ac2ba9b55bbfb76000051/csharp)
 1. [Reflection #2 - Give me all methods](https://www.codewars.com/kata/5770e4a5f7d4d2e0e4000073/csharp)
 1. [Reflection #3  - Add the member-results](https://www.codewars.com/kata/57722700c37fc4cc99000033/csharp)
@@ -26,5 +24,6 @@ The following kata needs to fixed to enable C# 7.3. Any help will be appreciated
 1. [RunTime Compiler](https://www.codewars.com/kata/56b27f35c616d3b889000043/csharp)
 1. [Simple Fun #174: Unlucky Number](https://www.codewars.com/kata/58b65c5e8b98b2e4fa000034/csharp)
 1. [Simplexer](https://www.codewars.com/kata/54b8204dcd7f514bf2000348/csharp)
+1. [String -> N iterations -> String](https://www.codewars.com/kata/5ae43ed6252e666a6b0000a4/csharp)
 1. [To buy or not to buy](https://www.codewars.com/kata/569a3221d69a2b6ee4000060/csharp)
 1. [Whos the TIC TAC TOE champion?](https://www.codewars.com/kata/5781287679cdb3366700007b/csharp)
