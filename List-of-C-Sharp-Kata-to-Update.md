@@ -2,9 +2,6 @@ The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreci
 
 1. [Aurecchia Mathematical question chapter 1](https://www.codewars.com/kata/5a84335ffd57772b44000078/csharp)
 1. [Basics 07: Calculate Sin(x) - too easy?](https://www.codewars.com/kata/56bc5f83e8936f3d200009ac/csharp)
-1. [Between Extremes](https://www.codewars.com/kata/56d19b2ac05aed1a20000430/csharp)
-1. [change for pizza](https://www.codewars.com/kata/55e56e5b2f71cee88f00004f/csharp)
-1. [Combinatorics Series#1 The problem of giving fruits](https://www.codewars.com/kata/5b714cc569826c7f2e000028/csharp)
 1. [Count the likes](https://www.codewars.com/kata/5532686f0408dfe458000117/csharp)
 1. [Create a simple Class at Runtime](https://www.codewars.com/kata/589394ae1a880832e2000092/csharp)
 1. [Dictionary Merge](https://www.codewars.com/kata/5ae840b8783bb4ef79000094/csharp)
