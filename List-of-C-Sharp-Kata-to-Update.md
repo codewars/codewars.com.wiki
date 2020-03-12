@@ -5,7 +5,6 @@ The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreci
 1. [Count the likes](https://www.codewars.com/kata/5532686f0408dfe458000117/csharp)
 1. [Create a simple Class at Runtime](https://www.codewars.com/kata/589394ae1a880832e2000092/csharp)
 1. [Dictionary Merge](https://www.codewars.com/kata/5ae840b8783bb4ef79000094/csharp)
-1. [Fibonacci](https://www.codewars.com/kata/57a1d5ef7cb1f3db590002af/csharp)
 1. [Fibonacci sequence with Linq](https://www.codewars.com/kata/5819c6c05d2358a3dc000096/csharp)
 1. [Graphics 04: Complete Function Grapher (~15 Lines of Code?!)](https://www.codewars.com/kata/56bb0aa60e8b298832000bfa/csharp)
 1. [Is number a palindrome?](https://www.codewars.com/kata/5643a38eee5d5719d5000077/csharp)
@@ -21,5 +20,4 @@ The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreci
 1. [Simple Fun #174: Unlucky Number](https://www.codewars.com/kata/58b65c5e8b98b2e4fa000034/csharp)
 1. [Simplexer](https://www.codewars.com/kata/54b8204dcd7f514bf2000348/csharp)
 1. [String -> N iterations -> String](https://www.codewars.com/kata/5ae43ed6252e666a6b0000a4/csharp)
-1. [To buy or not to buy](https://www.codewars.com/kata/569a3221d69a2b6ee4000060/csharp)
 1. [Whos the TIC TAC TOE champion?](https://www.codewars.com/kata/5781287679cdb3366700007b/csharp)
