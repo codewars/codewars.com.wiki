@@ -1,6 +1,5 @@
 The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreciated.
 
-1. [5 without numbers !!](https://www.codewars.com/kata/59441520102eaa25260000bf/csharp)
 1. [Aurecchia Mathematical question chapter 1](https://www.codewars.com/kata/5a84335ffd57772b44000078/csharp)
 1. [Basics 07: Calculate Sin(x) - too easy?](https://www.codewars.com/kata/56bc5f83e8936f3d200009ac/csharp)
 1. [Between Extremes](https://www.codewars.com/kata/56d19b2ac05aed1a20000430/csharp)
