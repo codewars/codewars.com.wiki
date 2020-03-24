@@ -52,7 +52,6 @@ The following have Python 3.4 enabled, but not 3.6. Python 3.4 will be removed o
 1. [Challenge Fun #20: Edge Detection](https://www.codewars.com/kata/58bfa40c43fadb4edb0000b5/python)
 1. [Give me the Corresponding Proper Fraction!](https://www.codewars.com/kata/5cb758d83e6dce00149bb5cd/python)
     - Timeouts
-1. [Greatest  value of a power that divides into a factorial](https://www.codewars.com/kata/5e7295543e2b370020aba6a9/python)
 1. [Learning Remote Control](https://www.codewars.com/kata/56c4a2c803a14dd036000976/python)
     - Broken. Relied on file concatenation.
     - Beta with only 1 completion.
