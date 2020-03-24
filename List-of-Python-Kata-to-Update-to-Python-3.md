@@ -43,3 +43,24 @@ The following kata seems to require manual updates to enable Python 3.
 1. [Some Tips For Quality Control I](https://www.codewars.com/kata/570f3e06c983eb5d390008b8/python)
 1. [Sort a massive list of strings (hard)](https://www.codewars.com/kata/5820e17770ca28df760012d7/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
+
+
+## Python 3.4
+
+The following have Python 3.4 enabled, but not 3.6. Python 3.4 will be removed once these are updated.
+
+1. [Challenge Fun #20: Edge Detection](https://www.codewars.com/kata/58bfa40c43fadb4edb0000b5/python)
+1. [Exception Handling (with restrictions)](https://www.codewars.com/kata/586fa9ddc66d18e2e10000ce/python)
+    - Broken. Relied on file concatenation.
+1. [Get recursion limit](https://www.codewars.com/kata/5a1e1b69697598459d000057/python)
+    - Crashes in 3.6
+1. [Give me the Corresponding Proper Fraction!](https://www.codewars.com/kata/5cb758d83e6dce00149bb5cd/python)
+    - Timeouts
+1. [Greatest  value of a power that divides into a factorial](https://www.codewars.com/kata/5e7295543e2b370020aba6a9/python)
+1. [Learning Remote Control](https://www.codewars.com/kata/56c4a2c803a14dd036000976/python)
+    - Broken. Relied on file concatenation.
+    - Beta with only 1 completion.
+1. [Lexicographic Permutations](https://www.codewars.com/kata/55baa55cf332e67eb000000a/python)
+    - Test fails only in 3.6
+1. [Numbers Having  Digits Occurring Only Once](https://www.codewars.com/kata/582581ac61e3a83da2000010/python)
+1. [Raise Me to The Third Power, Search My Divisors... .....Could You Believe that?](https://www.codewars.com/kata/56060ba7b02b967eb1000013/python)
