@@ -39,6 +39,7 @@ The following languages are supported. Click on one to learn more about the envi
 - [Idris](https://github.com/Codewars/codewars.com/wiki/Language-Idris)
 - [Julia](https://github.com/Codewars/codewars.com/wiki/Language-Julia)
 - [Kotlin](https://github.com/Codewars/codewars.com/wiki/Language-Kotlin)
+- [Lean](https://github.com/Codewars/codewars.com/wiki/Language-Lean)
 - [Lua](https://github.com/Codewars/codewars.com/wiki/Language-Lua)
 - [NASM](https://github.com/Codewars/codewars.com/wiki/Language-NASM)
 - [Nim](https://github.com/Codewars/codewars.com/wiki/Language-Nim)
@@ -57,7 +58,6 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
-- [Lean](https://github.com/Codewars/codewars.com/wiki/Language-Lean)
 
 ### Languages without Test Support
 
