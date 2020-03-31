@@ -6,4 +6,4 @@
 6. ~~[Real Fibonacci](https://www.codewars.com/kata/5d2b89d4b90c0a001f4a6456)~~
 7. [Tricks with Identity Coercions](https://www.codewars.com/kata/5e193501bbc85d002c6a6d52)
 8. ~~[Verified Sorting Algorithms - Bubblesort](https://www.codewars.com/kata/5d208ab62cf48200299d55c2)~~
-9. [Verified Sorting Algorithms - Mergesort](https://www.codewars.com/kata/5d309eab3d9880002265aeed)
+9. ~~[Verified Sorting Algorithms - Mergesort](https://www.codewars.com/kata/5d309eab3d9880002265aeed)~~
