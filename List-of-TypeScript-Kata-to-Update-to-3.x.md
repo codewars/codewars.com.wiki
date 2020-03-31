@@ -1,12 +1,12 @@
 ## Background
 
-TypeScript 3.3 was added and it's not fully compatible with 2.4 on Codewars because we've decided to use `--strict` and avoid concatenation.
+TypeScript 3.3/3.8 was added and it's not fully compatible with 2.4 on Codewars because we've decided to use `--strict` and avoid concatenation.
 
 After running a script to automatically update existing kata, we found that most of them contains implicit `any` in reference solutions or test helpers. Also, many of them doesn't follow best practices (e.g., unnecessary class with static method is exported).
 
-## How to Enable 3.3
+## How to Enable 3.3/3.8
 
-To enable `3.3`, the errors need to be fixed by editing kata. See [Privileges](https://github.com/Codewars/codewars.com/wiki/Privileges) for what you need to be able to edit kata.
+To enable `3.3`/`3.8`, the errors need to be fixed by editing kata. See [Privileges](https://github.com/Codewars/codewars.com/wiki/Privileges) for what you need to be able to edit kata.
 For most errors, solutions shouldn't be invalidated if it's written properly.
 
 If a kata uses preloaded code, it needs to be imported explicitly (`import { foo } from "./preloaded"`) to enable `3.3`. This might invalidate solutions depending on the usage.
@@ -19,17 +19,13 @@ Also, consider fixing unidiomatic TypeScript:
 
 The following kata needs to be updated. Any help will be appreciated.
 
-1. [Advanced Typescript Types 1: Range of numbers](https://www.codewars.com/kata/5d4b7afe8bbcfd7bb8173cbf/typescript)
+1. [altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557/typescript)
 1. [Check and Mate?](https://www.codewars.com/kata/52fcc820f7214727bc0004b7/typescript)
-1. [Coordinates Validator](https://www.codewars.com/kata/5269452810342858ec000951/typescript)
 1. [Correct the time-string](https://www.codewars.com/kata/57873ab5e55533a2890000c7/typescript)
-1. [Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044/typescript)
+1. [Count Odd Numbers below n](https://www.codewars.com/kata/59342039eb450e39970000a6/typescript)
 1. [Count the Digit](https://www.codewars.com/kata/566fc12495810954b1000030/typescript)
-1. [Count the smiley faces!](https://www.codewars.com/kata/583203e6eb35d7980400002a/typescript)
-1. [Counting power sets](https://www.codewars.com/kata/54381f0b6f032f933c000108/typescript)
 1. [Counting sheep...](https://www.codewars.com/kata/54edbc7200b811e956000556/typescript)
 1. [Crazy Arrays](https://www.codewars.com/kata/5d433acd863362001d310749/typescript)
-1. [Credit card issuer checking](https://www.codewars.com/kata/5701e43f86306a615c001868/typescript)
 1. [Dashatize it](https://www.codewars.com/kata/58223370aef9fc03fd000071/typescript)
 1. [Dead Ants](https://www.codewars.com/kata/57d5e850bfcdc545870000b7/typescript)
 1. [Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/typescript)
@@ -50,6 +46,7 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Driving Licence](https://www.codewars.com/kata/586a1af1c66d18ad81000134/typescript)
 1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/typescript)
 1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/typescript)
+1. [Encrypt this!](https://www.codewars.com/kata/5848565e273af816fb000449/typescript)
 1. [Equalize the array!](https://www.codewars.com/kata/580a1a4af195dbc9ed00006c/typescript)
 1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/typescript)
 1. [Evaluate mathematical expression](https://www.codewars.com/kata/52a78825cdfc2cfc87000005/typescript)
@@ -61,6 +58,7 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Fake Binary](https://www.codewars.com/kata/57eae65a4321032ce000002d/typescript)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/typescript)
 1. [File Path Operations](https://www.codewars.com/kata/5844e0890d3bedc5c5000e54/typescript)
+1. [Filter out the geese](https://www.codewars.com/kata/57ee4a67108d3fd9eb0000e7/typescript)
 1. [First Variation on Caesar Cipher](https://www.codewars.com/kata/5508249a98b3234f420000fb/typescript)
 1. [Fold an array](https://www.codewars.com/kata/57ea70aa5500adfe8a000110/typescript)
 1. [Framed Reflection](https://www.codewars.com/kata/581331293788bc1702001fa6/typescript)
@@ -150,6 +148,7 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Playing with passphrases](https://www.codewars.com/kata/559536379512a64472000053/typescript)
 1. [Pong! [Basics]](https://www.codewars.com/kata/5b432bdf82417e3f39000195/typescript)
 1. [Possiblities Array](https://www.codewars.com/kata/59b710ed70a3b7dd8f000027/typescript)
+1. [Potion Class 101](https://www.codewars.com/kata/5981ff1daf72e8747d000091/typescript)
 1. [Predict your age!](https://www.codewars.com/kata/5aff237c578a14752d0035ae/typescript)
 1. [Primes in numbers](https://www.codewars.com/kata/54d512e62a5e54c96200019e/typescript)
 1. [Printer Errors](https://www.codewars.com/kata/56541980fa08ab47a0000040/typescript)
@@ -174,6 +173,8 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/typescript)
 1. [Reverse words](https://www.codewars.com/kata/5259b20d6021e9e14c0010d4/typescript)
 1. [Reversed sequence ](https://www.codewars.com/kata/5a00e05cc374cb34d100000d/typescript)
+1. [Reversed Strings](https://www.codewars.com/kata/5168bb5dfe9a00b126000018/typescript)
+1. [Reversed Words](https://www.codewars.com/kata/51c8991dee245d7ddf00000e/typescript)
 1. [Roman Numerals Encoder](https://www.codewars.com/kata/51b62bf6a9c58071c600001b/typescript)
 1. [Rotate a square matrix like a vortex](https://www.codewars.com/kata/58d3cf477a4ea9bb2f000103/typescript)
 1. [Rotate for a Max](https://www.codewars.com/kata/56a4872cbb65f3a610000026/typescript)
@@ -222,23 +223,18 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [Sum without highest and lowest number](https://www.codewars.com/kata/576b93db1129fcf2200001e6/typescript)
 1. [Switch it Up!](https://www.codewars.com/kata/5808dcb8f0ed42ae34000031/typescript)
 1. [Tank Truck](https://www.codewars.com/kata/55f3da49e83ca1ddae0000ad/typescript)
-1. [Target Date](https://www.codewars.com/kata/569218bc919ccba77000000b/typescript)
 1. [The 12 Days of Christmas](https://www.codewars.com/kata/57dd3a06eb0537b899000a64/typescript)
 1. [The Book of Mormon](https://www.codewars.com/kata/58373ba351e3b615de0001c3/typescript)
 1. [The Coupon Code](https://www.codewars.com/kata/539de388a540db7fec000642/typescript)
 1. [The Feast of Many Beasts](https://www.codewars.com/kata/5aa736a455f906981800360d/typescript)
 1. [The Rhinestone Cowboy  ~ Count the dollars in his boots!](https://www.codewars.com/kata/58a2a561f749ed763c00000b/typescript)
 1. [The search for Primes! Twin Primes!](https://www.codewars.com/kata/596549c7743cf369b900021b/typescript)
-1. [Thinkful - String Drills: Repeater](https://www.codewars.com/kata/585a1a227cb58d8d740001c3/typescript)
-1. [Third Angle of a Triangle](https://www.codewars.com/kata/5a023c426975981341000014/typescript)
 1. [To square(root) or not to square(root)](https://www.codewars.com/kata/57f6ad55cca6e045d2000627/typescript)
 1. [Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/typescript)
 1. [Transpose two strings in an array](https://www.codewars.com/kata/581f4ac139dc423f04000b99/typescript)
 1. [Truthy and Falsy](https://www.codewars.com/kata/595c2988d946a13298000157/typescript)
 1. [Turn the Mars rover to take pictures](https://www.codewars.com/kata/588e68aed4cff457d300002e/typescript)
 1. [Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/typescript)
-1. [Unflatten a list (Easy)](https://www.codewars.com/kata/57e2dd0bec7d247e5600013a/typescript)
-1. [Unflatten a list (Harder than easy)](https://www.codewars.com/kata/57e5aa1d7fbcc988800001ae/typescript)
 1. [Upstream/Downstream](https://www.codewars.com/kata/58162692c2a518f03a000189/typescript)
 1. [Vowel Count](https://www.codewars.com/kata/54ff3102c1bad923760001f3/typescript)
 1. [Vowel Shifting](https://www.codewars.com/kata/577e277c9fb2a5511c00001d/typescript)
@@ -248,4 +244,5 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [What doesn't belong to these?](https://www.codewars.com/kata/583dee7395a0632356000a0f/typescript)
 1. [What's your running pace?](https://www.codewars.com/kata/578b8c0e84ac69a4d20004c8/typescript)
 1. [Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58/typescript)
+1. [Which x for that sum?](https://www.codewars.com/kata/5b1cd19fcd206af728000056/typescript)
 1. [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6/typescript)
