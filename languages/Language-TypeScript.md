@@ -1,8 +1,8 @@
 ### Versions
-- 2.4/ES3 (`--target es3`)
-- 2.4/ES6 (`--target es6`)
-- 3.3 (`--target es2017 --strict`)
-- 3.8 (`--target es2017 --strict`)
+- 2.4/ES3 (`--target es3`) Node 8
+- 2.4/ES6 (`--target es6`) Node 8
+- 3.3 (`--target es2017 --strict`) Node 10
+- 3.8 (`--target es2017 --strict`) Node 12
 
 ### Test Frameworks
 [Mocha](http://mochajs.org/)
