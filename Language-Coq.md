@@ -17,7 +17,7 @@ Unfortunately, the Codewars environment does not support the interactive develop
 
 ### Timeout
 
-12 seconds
+16 seconds
 
 ### Packages
 
