@@ -42,7 +42,7 @@ Unfortunately, the Codewars environment does not support the interactive develop
 
 ### Packages
 
-- [mathlib](https://github.com/leanprover-community/mathlib)
+- [mathlib](https://github.com/leanprover-community/mathlib) ([ecdb13831d4671eb304c41e78adb5b280c2fc365](https://github.com/leanprover-community/mathlib/tree/ecdb13831d4671eb304c41e78adb5b280c2fc365))
 
 ### Services
 
