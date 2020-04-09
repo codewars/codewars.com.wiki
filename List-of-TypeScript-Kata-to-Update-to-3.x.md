@@ -19,9 +19,6 @@ Also, consider fixing unidiomatic TypeScript:
 
 The following kata needs to be updated. Any help will be appreciated.
 
-1. [Correct the time-string](https://www.codewars.com/kata/57873ab5e55533a2890000c7/typescript)
-1. [Count Odd Numbers below n](https://www.codewars.com/kata/59342039eb450e39970000a6/typescript)
-1. [Count the Digit](https://www.codewars.com/kata/566fc12495810954b1000030/typescript)
 1. [Counting sheep...](https://www.codewars.com/kata/54edbc7200b811e956000556/typescript)
 1. [Crazy Arrays](https://www.codewars.com/kata/5d433acd863362001d310749/typescript)
 1. [Dashatize it](https://www.codewars.com/kata/58223370aef9fc03fd000071/typescript)
