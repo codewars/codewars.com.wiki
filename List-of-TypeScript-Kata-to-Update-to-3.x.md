@@ -19,9 +19,7 @@ Also, consider fixing unidiomatic TypeScript:
 
 The following kata needs to be updated. Any help will be appreciated.
 
-1. [Counting sheep...](https://www.codewars.com/kata/54edbc7200b811e956000556/typescript)
 1. [Crazy Arrays](https://www.codewars.com/kata/5d433acd863362001d310749/typescript)
-1. [Dashatize it](https://www.codewars.com/kata/58223370aef9fc03fd000071/typescript)
 1. [Dead Ants](https://www.codewars.com/kata/57d5e850bfcdc545870000b7/typescript)
 1. [Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/typescript)
 1. [Decipher this! ](https://www.codewars.com/kata/581e014b55f2c52bb00000f8/typescript)
