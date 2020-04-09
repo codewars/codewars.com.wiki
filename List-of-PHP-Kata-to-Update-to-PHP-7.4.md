@@ -8,8 +8,10 @@ Any help is appreciated!
   - Runner detects the appropriate file name to be loaded with `psr-4` convention.
   - If the file does not declare a class, it's written to `_solution.php` or `_preloaded.php` which is autoloaded
 - The name of the test class now required to end with `Test`
-- Each file _should_ have `<?php`
+- Solution and Preloaded file _should_ have `<?php`
   - Runner prepends this if missing for backwards compatibility, but any new code should include it
+- Test file should have `<?php use PHPUnit\Framework\TestCase;`
+  - Runner prepends this if `<?php` is missing for backwards compatibility, but any new code should include it
 
 ### List of Kata
 
