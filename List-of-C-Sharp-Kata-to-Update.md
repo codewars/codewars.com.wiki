@@ -10,4 +10,3 @@ The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreci
 1. [RunTime Compiler](https://www.codewars.com/kata/56b27f35c616d3b889000043/csharp)
 1. [Simple Fun #174: Unlucky Number](https://www.codewars.com/kata/58b65c5e8b98b2e4fa000034/csharp)
 1. [Simplexer](https://www.codewars.com/kata/54b8204dcd7f514bf2000348/csharp)
-1. [Whos the TIC TAC TOE champion?](https://www.codewars.com/kata/5781287679cdb3366700007b/csharp)
