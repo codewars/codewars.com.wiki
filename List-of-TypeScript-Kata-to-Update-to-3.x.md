@@ -19,8 +19,6 @@ Also, consider fixing unidiomatic TypeScript:
 
 The following kata needs to be updated. Any help will be appreciated.
 
-1. [altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557/typescript)
-1. [Check and Mate?](https://www.codewars.com/kata/52fcc820f7214727bc0004b7/typescript)
 1. [Correct the time-string](https://www.codewars.com/kata/57873ab5e55533a2890000c7/typescript)
 1. [Count Odd Numbers below n](https://www.codewars.com/kata/59342039eb450e39970000a6/typescript)
 1. [Count the Digit](https://www.codewars.com/kata/566fc12495810954b1000030/typescript)
