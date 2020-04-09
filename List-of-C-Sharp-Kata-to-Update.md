@@ -8,5 +8,4 @@ The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreci
 1. [Reflection #3  - Add the member-results](https://www.codewars.com/kata/57722700c37fc4cc99000033/csharp)
 1. [Reflection #4 - Complete-Invoke](https://www.codewars.com/kata/57853f88a1b8d5c4030001de/csharp)
 1. [RunTime Compiler](https://www.codewars.com/kata/56b27f35c616d3b889000043/csharp)
-1. [Simple Fun #174: Unlucky Number](https://www.codewars.com/kata/58b65c5e8b98b2e4fa000034/csharp)
 1. [Simplexer](https://www.codewars.com/kata/54b8204dcd7f514bf2000348/csharp)
