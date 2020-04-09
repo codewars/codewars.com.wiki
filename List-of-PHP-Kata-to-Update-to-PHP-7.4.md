@@ -18,7 +18,6 @@ Any help is appreciated!
 
 1. [ Need to be grouped ](https://www.codewars.com/kata/5cc697fa9a6e760018a26c01/php)
 1. ['Magic' recursion call depth number](https://www.codewars.com/kata/5c1b23aa34fb628f2e000043/php)
-1. [#~For Kids~#  d/m/Y  -> Day of the week.](https://www.codewars.com/kata/5885b5d2b632089dc30000cc/php)
 1. [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/php)
 1. [101 Dalmatians - squash the bugs, not the dogs!](https://www.codewars.com/kata/56f6919a6b88de18ff000b36/php)
 1. [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/php)
@@ -44,7 +43,6 @@ Any help is appreciated!
 1. [Are we alternate?](https://www.codewars.com/kata/59325dc15dbb44b2440000af/php)
 1. [Array Deep Count](https://www.codewars.com/kata/596f72bbe7cd7296d1000029/php)
 1. [Array Leaders (Array Series #3)](https://www.codewars.com/kata/5a651865fd56cb55760000e0/php)
-1. [Array.diff](https://www.codewars.com/kata/523f5d21c841566fde000009/php)
 1. [Automorphic Number (Special Numbers Series  #6)](https://www.codewars.com/kata/5a58d889880385c2f40000aa/php)
 1. [Average Array](https://www.codewars.com/kata/596f6385e7cd727fff0000d6/php)
 1. [Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/php)
