@@ -1,5 +1,6 @@
-PHP 7.4 with PHPUnit 9 was added. The kata on this page needs to be updated manually.
-Most of them should be easy to fix.
+PHP 7.4 with PHPUnit 9 was added.
+The kata on this page needs to be updated manually.
+Any help is appreciated!
 
 ### Summary of Changes
 
@@ -12,10 +13,9 @@ Most of them should be easy to fix.
 
 ### List of Kata
 
-1. [ Baby shark lyrics generator](https://www.codewars.com/kata/5d076515e102162ac0dc514e/php)
 1. [ Need to be grouped ](https://www.codewars.com/kata/5cc697fa9a6e760018a26c01/php)
 1. ['Magic' recursion call depth number](https://www.codewars.com/kata/5c1b23aa34fb628f2e000043/php)
-1. [#\~For Kids\~#  d/m/Y  -> Day of the week.](https://www.codewars.com/kata/5885b5d2b632089dc30000cc/php)
+1. [#~For Kids~#  d/m/Y  -> Day of the week.](https://www.codewars.com/kata/5885b5d2b632089dc30000cc/php)
 1. [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/php)
 1. [101 Dalmatians - squash the bugs, not the dogs!](https://www.codewars.com/kata/56f6919a6b88de18ff000b36/php)
 1. [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/php)
@@ -346,7 +346,6 @@ Most of them should be easy to fix.
 1. [Mutual Recursion](https://www.codewars.com/kata/53a1eac7e0afd3ad3300008b/php)
 1. [My head is at the wrong end!](https://www.codewars.com/kata/56f699cd9400f5b7d8000b55/php)
 1. [Mystery Class](https://www.codewars.com/kata/5d7169ce7bf8d000180c7fe9/php)
-1. [Negation of a Value](https://www.codewars.com/kata/58f6f87a55d759439b000073/php)
 1. [New Cashier Does Not Know About Space or Shift ](https://www.codewars.com/kata/5d23d89906f92a00267bb83d/php)
 1. [Nice Array](https://www.codewars.com/kata/59b844528bcb7735560000a0/php)
 1. [Not very secure](https://www.codewars.com/kata/526dbd6c8c0eb53254000110/php)
