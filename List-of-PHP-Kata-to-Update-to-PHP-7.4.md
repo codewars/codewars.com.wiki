@@ -16,18 +16,7 @@ Any help is appreciated!
 
 ### List of Kata
 
-1. [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/php)
 1. [Alphabet war](https://www.codewars.com/kata/59377c53e66267c8f6000027/php)
-1. [Alphabetical Addition](https://www.codewars.com/kata/5d50e3914861a500121e1958/php)
-1. [Alternate capitalization](https://www.codewars.com/kata/59cfc000aeb2844d16000075/php)
-1. [Alternating Operators](https://www.codewars.com/kata/59f95cc432b8b97d94000086/php)
-1. [Apply offset to subtitles](https://www.codewars.com/kata/5e454bf176551c002ee36486/php)
-1. [Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/php)
-1. [Are we alternate?](https://www.codewars.com/kata/59325dc15dbb44b2440000af/php)
-1. [Array Deep Count](https://www.codewars.com/kata/596f72bbe7cd7296d1000029/php)
-1. [Array Leaders (Array Series #3)](https://www.codewars.com/kata/5a651865fd56cb55760000e0/php)
-1. [Automorphic Number (Special Numbers Series  #6)](https://www.codewars.com/kata/5a58d889880385c2f40000aa/php)
-1. [Average Array](https://www.codewars.com/kata/596f6385e7cd727fff0000d6/php)
 1. [Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/php)
 1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/php)
 1. [Ball and Cups ](https://www.codewars.com/kata/5b715fd11db5ce5912000019/php)
