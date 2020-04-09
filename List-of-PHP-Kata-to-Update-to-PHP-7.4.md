@@ -16,23 +16,6 @@ Any help is appreciated!
 
 ### List of Kata
 
-1. [ Need to be grouped ](https://www.codewars.com/kata/5cc697fa9a6e760018a26c01/php)
-1. ['Magic' recursion call depth number](https://www.codewars.com/kata/5c1b23aa34fb628f2e000043/php)
-1. [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/php)
-1. [101 Dalmatians - squash the bugs, not the dogs!](https://www.codewars.com/kata/56f6919a6b88de18ff000b36/php)
-1. [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/php)
-1. [A Needle in the Haystack](https://www.codewars.com/kata/56676e8fabd2d1ff3000000c/php)
-1. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/php)
-1. [A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/php)
-1. [Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/php)
-1. [Add numbers](https://www.codewars.com/kata/5926d7494b2b1843780001e6/php)
-1. [Adding words - Part I](https://www.codewars.com/kata/592eaf848c91f248ca000012/php)
-1. [Adding words - Part II](https://www.codewars.com/kata/592eccf7d6a5403edf000aa1/php)
-1. [Address Book by State](https://www.codewars.com/kata/59d0ee709f0cbcf65400003b/php)
-1. [Age Range Compatibility Equation](https://www.codewars.com/kata/5803956ddb07c5c74200144e/php)
-1. [All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/php)
-1. [All Star Code Challenge #18](https://www.codewars.com/kata/5865918c6b569962950002a1/php)
-1. [All Star Code Challenge #28](https://www.codewars.com/kata/5866e6992e8d9cdbcd00040a/php)
 1. [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/php)
 1. [Alphabet war](https://www.codewars.com/kata/59377c53e66267c8f6000027/php)
 1. [Alphabetical Addition](https://www.codewars.com/kata/5d50e3914861a500121e1958/php)
