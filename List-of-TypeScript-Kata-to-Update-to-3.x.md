@@ -21,7 +21,6 @@ The following kata needs to be updated. Any help will be appreciated.
 
 1. [Crazy Arrays](https://www.codewars.com/kata/5d433acd863362001d310749/typescript)
 1. [Dead Ants](https://www.codewars.com/kata/57d5e850bfcdc545870000b7/typescript)
-1. [Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/typescript)
 1. [Decipher this! ](https://www.codewars.com/kata/581e014b55f2c52bb00000f8/typescript)
 1. [Decode the Morse code ](https://www.codewars.com/kata/54b724efac3d5402db00065e/typescript)
 1. [Decode the Morse code, advanced](https://www.codewars.com/kata/54b72c16cd7f5154e9000457/typescript)
