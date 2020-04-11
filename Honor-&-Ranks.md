@@ -7,7 +7,7 @@ This is the amount of points you can see in the top right corner of the page, wh
 You gain honor points for a lot of things (completing katas, translating them, voting, from votes your comments or solutions earned, positive votes received on the katas you authored, ... See details below).
 
 * **_Rank progress_** : 
-This scale is the one defining your current kyu/dan badge and the purcentage of progress in the stat page of your profile (overall % or % per language).
+This scale is the one defining your current kyu/dan badge and the percentage of progress in the stat page of your profile (overall % or % per language).
 You can level up your rank doing only one thing: solving katas.
 
 
