@@ -1,3 +1,86 @@
+## Overview
+
+On Codewars, there are two different scales you can level up by doing different things:
+
+* **_Honor_** : 
+This is the amount of points you can see in the top right corner of the page, when you're connected to Codewars.
+You gain honor points for a lot of things (completing katas, translating them, voting, from votes your comments or solutions earned, positive votes received on the katas you authored, ... See details below).
+
+* **_Rank progress_** : 
+This scale is the one defining your current kyu/dan badge and the purcentage of progress in the stat page of your profile (overall % or % per language).
+You can level up your rank doing only one thing: solving katas.
+
+
+
+## Honor
+
+Honor represents the level of respect a user has earned from the community, based on their skill and contributions. While ranks are an indication of your skill only, honor is an indication mostly of your activity and contributions.
+
+### Honor Points
+
+You earn honor when you accomplish certain goals on Codewars.
+
+|           Solving katas                | Honor |       Description       |
+| :---------------------------- | ----: | :---------------------- |
+| Completed Kata (White)        |     2 | completion of a "beginner" level kata (8kyu and 7kyu) |
+| Completed Kata (Yellow)       |     8 | completion of a "novice" level kata (6kyu and 5kyu) |
+| Completed Kata (Blue)         |    32 | completion of a "competent" level kata (4kyu and 3kyu) |
+| Completed Kata (Purple)       |   128 | completion of a "proficient" level kata (2kyu and 1 kyu) |
+| Completed Kata (Beta)         |     2 | when the kata is approved, you get the points missing according to its actual approved rank |
+
+
+|  Achieving rank progress         | Honor | Description  |
+| :---------------------------- | ----: | :---------------------- |
+| Reached 7 kyu                 |    20 | you have reached 7kyu (beginner)! |
+| Reached 6 kyu                 |    30 | you have reached 6kyu (novice)! |
+| Reached 5 kyu                 |    45 | you have reached 5kyu (novice)! |
+| Reached 4 kyu                 |    70 | you have reached 4kyu (competent)! |
+| Reached 3 kyu                 |   100 | you have reached 3kyu (competent)! |
+| Reached 2 kyu                 |   150 | you have reached 2kyu (proficient)! |
+| Reached 1 kyu                 |   225 | you have reached 1kyu (proficient)! |
+| Reached 1 dan                 |   450 | you have reached 1dan (master)! |
+| Reached 2 dan                 |   900 | you have reached 2dan (master)! |
+| Reached 3 dan                 |  1800 | you have reached 3dan (master)! |
+| Reached 4 dan                 |  3600 | you have reached 4dan (master)! |
+
+
+| Contributing in various ways  | Honor |       Description       |
+| :---------------------------- | ----: | :---------------------- |
+| Translation Approved (White)  |     4 |                         |
+| Translation Approved (Yellow) |    16 |                         |
+| Translation Approved (Blue)   |    64 |                         |
+| Translation Approved (Purple) |   256 |                         |
+| Assessed Beta Kata Rank       |     1 | after a beta kata completion |
+| Assessed Kata Satisfaction    |     1 | after a kata completion |
+| Published Kumite or Fork      |     2 | fork a solution of yours or another warrior's one, or create a new kumite |
+| Kata Solution Up Voted        |     1 | your solution gets a 'best practices' or 'clever' up vote |
+| Comment       Up Voted        |     1 |                         |
+| Comment       Down Voted      |    -1 |                         |
+| Referral Signup (first 5)     |     3 |                         |
+| Referral Signup (6+)          |     1 |                         |
+| Added GitHub Account          |     1 |                         |
+
+
+| Through authored katas        | Honor |       Description       |
+| :---------------------------- | ----: | :---------------------- |
+| Published Kata                |     3 | creation of a new beta Kata |
+| Kata Approved (White)         |     3 |                         |
+| Kata Approved (Yellow)        |    15 |                         |
+| Kata Approved (Blue)          |    75 |                         |
+| Kata Approved (Purple)        |   375 |                         |
+| Authored Kata Up Voted        |     2 | a warrior who completed one of your katas up voted it |
+
+
+
+**Placeholders**
+
+|           Name                | Honor |       Description       |
+| :---------------------------- | ----: | :---------------------- |
+| Solved Kata First             |     5 |                         |
+
+
+
+
 ## Ranks
 
 Ranks are used to indicate progression and difficulty. Code Warriors complete Kata which are assigned a rank, which in turn earns them a higher rank once they complete enough of them. There are two classes of ranks, Kyu and Dan. You begin with Kyu at level 8 and work your way down to level 1. Then you progress to Dan, where you work your way up from level 1 to level 8.
@@ -45,60 +128,3 @@ This table shows the amount of score you gain every time you complete a kata of 
 | Complete a 3 kyu kata                 |    149 |
 | Complete a 2 kyu kata                 |    404 |
 | Complete a 1 kyu kata                 |  1,097 |
-
-## Honor
-
-Honor represents the level of respect a user has earned from the community, based on their skill and contributions. While ranks are an indication of your skill only, honor is an indication mostly of your activity and contributions.
-
-### Honor Points
-
-You earn honor when you accomplish certain goals on Codewars.
-
-> **TODO:** Provide a basic description of each.
-
-|           Name                | Honor |       Description       |
-| :---------------------------- | ----: | :---------------------- |
-| Reached 7 kyu                 |    20 | you have reached 7kyu (beginner)! |
-| Reached 6 kyu                 |    30 | you have reached 6kyu (novice)! |
-| Reached 5 kyu                 |    45 | you have reached 5kyu (novice)! |
-| Reached 4 kyu                 |    70 | you have reached 4kyu (competent)! |
-| Reached 3 kyu                 |   100 | you have reached 3kyu (competent)! |
-| Reached 2 kyu                 |   150 | you have reached 2kyu (proficient)! |
-| Reached 1 kyu                 |   225 | you have reached 1kyu (proficient)! |
-| Reached 1 dan                 |   450 | you have reached 1dan (master)! |
-| Reached 2 dan                 |   900 | you have reached 2dan (master)! |
-| Reached 3 dan                 |  1800 | you have reached 3dan (master)! |
-| Reached 4 dan                 |  3600 | you have reached 4dan (master)! |
-| Completed Kata (White)        |     2 | completion of a "beginner" level kata (8kyu and 7kyu) |
-| Completed Kata (Yellow)       |     8 | completion of a "novice" level kata (6kyu and 5kyu) |
-| Completed Kata (Blue)         |    32 | completion of a "competent" level kata (4kyu and 3kyu) |
-| Completed Kata (Purple)       |   128 | completion of a "proficient" level kata (2kyu and 1 kyu) |
-| Completed Kata (Beta)         |     2 | when the kata is approved, you get the points missing according to its actual approved rank |
-| Assessed Beta Kata Rank       |     1 | after a beta kata completion |
-| Assessed Kata Satisfaction    |     1 | after a kata completion |
-| Published Kumite or Fork      |     2 | fork a solution of yours or another warrior's one, or create a new kumite |
-| Published Kata                |     3 | creation of a new beta Kata |
-| Kata        Approved (White)  |     3 |                         |
-| Kata        Approved (Yellow) |    15 |                         |
-| Kata        Approved (Blue)   |    75 |                         |
-| Kata        Approved (Purple) |   375 |                         |
-| Translation Approved (White)  |     4 |                         |
-| Translation Approved (Yellow) |    16 |                         |
-| Translation Approved (Blue)   |    64 |                         |
-| Translation Approved (Purple) |   256 |                         |
-| Kumite Fork Published         |     1 |                         |
-| Authored Kata Up Voted        |     2 | a warrior who completed one of your katas up voted it |
-| Kata Solution Up Voted        |     1 | your solution gets a 'best practices' or 'clever' up vote |
-| Comment       Up Voted        |     1 |                         |
-| Comment       Down Voted      |    -1 |                         |
-| Referral Signup (first 5)     |     3 |                         |
-| Referral Signup (6+)          |     1 |                         |
-| Added GitHub Account          |     1 |                         |
-
-
-
-**Placeholders**
-
-|           Name                | Honor |       Description       |
-| :---------------------------- | ----: | :---------------------- |
-| Solved Kata First             |     5 |                         |
