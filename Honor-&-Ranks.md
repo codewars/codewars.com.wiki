@@ -72,7 +72,7 @@ You earn honor when you accomplish certain goals on Codewars.
 
 
 
-**Placeholders**
+**Placeholders** (_obsolete?_)
 
 |           Name                | Honor |       Description       |
 | :---------------------------- | ----: | :---------------------- |
