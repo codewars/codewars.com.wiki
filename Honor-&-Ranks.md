@@ -7,7 +7,7 @@ This is the amount of points you can see in the top right corner of the page, wh
 You gain honor points for a lot of things (completing katas, translating them, voting, from votes your comments or solutions earned, positive votes received on the katas you authored, ... See details below).
 
 * **_Rank_** : 
-This scale is the one defining your current kyu/dan badge and the percentage of progress in the stat page of your profile (overall % or % per language).
+This scale is the one defining your current kyu/dan badge and the percentage of progress in the stats page of your profile (overall % or % per language).
 You can level up your rank doing only one thing: solving katas.
 
 
@@ -44,6 +44,19 @@ You earn honor when you accomplish certain goals on Codewars.
 | Reached 4 dan                 |  3600 | you have reached 4dan (master)! |
 
 
+
+| Through authored katas        | Honor |       Description       |
+| :---------------------------- | ----: | :---------------------- |
+| Published Kata                |     3 | creation of a new beta Kata |
+| Kata Approved (White)         |     3 |                         |
+| Kata Approved (Yellow)        |    15 |                         |
+| Kata Approved (Blue)          |    75 |                         |
+| Kata Approved (Purple)        |   375 |                         |
+| Authored Kata Up Voted        |     2 | a warrior who completed one of your katas up voted it |
+| Authored Kata Down Voted      |    -2 |                         |
+
+
+
 | Contributing in various ways  | Honor |       Description       |
 | :---------------------------- | ----: | :---------------------- |
 | Translation Approved (White)  |     4 |                         |
@@ -59,17 +72,6 @@ You earn honor when you accomplish certain goals on Codewars.
 | Referral Signup (first 5)     |     3 |                         |
 | Referral Signup (6+)          |     1 |                         |
 | Added GitHub Account          |     1 |                         |
-
-
-| Through authored katas        | Honor |       Description       |
-| :---------------------------- | ----: | :---------------------- |
-| Published Kata                |     3 | creation of a new beta Kata |
-| Kata Approved (White)         |     3 |                         |
-| Kata Approved (Yellow)        |    15 |                         |
-| Kata Approved (Blue)          |    75 |                         |
-| Kata Approved (Purple)        |   375 |                         |
-| Authored Kata Up Voted        |     2 | a warrior who completed one of your katas up voted it |
-
 
 
 **Placeholders** (_obsolete?_)
@@ -93,13 +95,13 @@ When you visit your profile on the site, you can see that you have an Overall ra
 
 https://www.codewars.com/users/USERNAME
 
-Every time time you complete a kata, the rank score for the corresponding language of completion will increase.  However, if you complete the same kata in more than one language, only the FIRST completion will improve your Overall rank score.  Each rank has a percentage which represents how close you are to leveling to the next rank.  For example, if your overall rank is `5 kyu / 50.0%` that means you have progressed halfway to reaching a rank of 4 kyu.
+Every time time you complete a kata, the rank score for the corresponding language of completion will increase.  However, if you complete the same kata in more than one language, only the FIRST completion will improve your Overall rank score.  Each rank has a percentage which represents how close you are to leveling to the next rank.  For example, if your overall rank is `5 kyu / 25.0%` that means you have earned 25% of the progress that is needed to reach the rank of 4 kyu.
 
 The "score" used to decide your rank is not the same as honor. You can't see your score on your profile, but it is visible here in the API:  
 
 https://www.codewars.com/api/v1/users/USERNAME
 
-There is a score for each language as well as an overall score that drive your per-language rank and your overall rank respectively.  This table shows the score required for you to reach each rank.  You can see each rank is progressively harder to each than the last.
+There is a score for the overall score as well as for each language that drive your overall rank and per-language rank respectively.  The table below shows the score required for you to reach each rank. You can see each rank is progressively harder to reach than the previous one.
 
 |       User Rank       | Required Score  |
 | :-------------------- | -----: |
