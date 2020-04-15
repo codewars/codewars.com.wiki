@@ -49,7 +49,6 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 1. [Possibilities of throwing a coin n times](https://www.codewars.com/kata/5ad6266b673f2f067b000004/cpp)
 1. [Queue time counter](https://www.codewars.com/kata/5b538734beb8654d6b00016d/cpp)
 1. [Relatively Prime Numbers](https://www.codewars.com/kata/56b0f5f84de0afafce00004e/cpp)
-1. [Scramblies](https://www.codewars.com/kata/55c04b4cc56a697bb0000048/cpp)
 1. [Screen Locking Patterns](https://www.codewars.com/kata/585894545a8a07255e0002f1/cpp)
 1. [Smallest possible sum ](https://www.codewars.com/kata/52f677797c461daaf7000740/cpp)
 1. [Smooth numbers](https://www.codewars.com/kata/5b2f6ad842b27ea689000082/cpp)
@@ -57,9 +56,7 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 1. [String subpattern recognition I](https://www.codewars.com/kata/5a49f074b3bfa89b4c00002b/cpp)
 1. [Sub-array elements sum](https://www.codewars.com/kata/5b5e0ef007a26632c400002a/cpp)
 1. [Sweet Dreams are Made of Cheese](https://www.codewars.com/kata/5ab7ee556a176b1043000047/cpp)
-1. [The Clockwise Spiral](https://www.codewars.com/kata/536a155256eb459b8700077e/cpp)
 1. [The Feast of Many Beasts](https://www.codewars.com/kata/5aa736a455f906981800360d/cpp)
-1. [The Fool's day](https://www.codewars.com/kata/59a3f82749ae65de2c000050/cpp)
 1. [The wheat/rice and chessboard problem](https://www.codewars.com/kata/5b0d67c1cb35dfa10b0022c7/cpp)
 1. [Tic-Tac-Toe-like table Generator](https://www.codewars.com/kata/5b817c2a0ce070ace8002be0/cpp)
 
