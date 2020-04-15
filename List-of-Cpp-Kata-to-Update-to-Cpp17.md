@@ -44,37 +44,24 @@ auto randint(int min, int max) {
 ```
 from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 
-1. [Number of measurements to spot the counterfeit coin](https://www.codewars.com/kata/59530d2401d6039f8600001f/cpp)
 1. [Odd Not Prime](https://www.codewars.com/kata/5a9996fa8e503f2b4a002e7a/cpp)
-1. [Ore Numbers](https://www.codewars.com/kata/55ba95a17970ff3e80000064/cpp)
 1. [ORing arrays](https://www.codewars.com/kata/5ac5e9aa3853da25d9000102/cpp)
 1. [Possibilities of throwing a coin n times](https://www.codewars.com/kata/5ad6266b673f2f067b000004/cpp)
 1. [Queue time counter](https://www.codewars.com/kata/5b538734beb8654d6b00016d/cpp)
-1. [Queue time counter [hard core version]](https://www.codewars.com/kata/5b56fdf94c82f1f1c3000cd3/cpp)
 1. [Relatively Prime Numbers](https://www.codewars.com/kata/56b0f5f84de0afafce00004e/cpp)
-1. [Saint Petersburg Paradox Model](https://www.codewars.com/kata/5b830cce4a6acaddf90000b8/cpp)
 1. [Scramblies](https://www.codewars.com/kata/55c04b4cc56a697bb0000048/cpp)
 1. [Screen Locking Patterns](https://www.codewars.com/kata/585894545a8a07255e0002f1/cpp)
-1. [Simple string indices](https://www.codewars.com/kata/5a24254fe1ce0ec2eb000078/cpp)
-1. [Simple time difference](https://www.codewars.com/kata/5b76a34ff71e5de9db0000f2/cpp)
 1. [Smallest possible sum ](https://www.codewars.com/kata/52f677797c461daaf7000740/cpp)
 1. [Smooth numbers](https://www.codewars.com/kata/5b2f6ad842b27ea689000082/cpp)
 1. [Sort](https://www.codewars.com/kata/59562411b6819f7fe3000611/cpp)
 1. [String subpattern recognition I](https://www.codewars.com/kata/5a49f074b3bfa89b4c00002b/cpp)
-1. [String subpattern recognition II](https://www.codewars.com/kata/5a4a391ad8e145cdee0000c4/cpp)
-1. [String subpattern recognition III](https://www.codewars.com/kata/5a4a2973d8e14586c700000a/cpp)
 1. [Sub-array elements sum](https://www.codewars.com/kata/5b5e0ef007a26632c400002a/cpp)
-1. [Sums of Parts](https://www.codewars.com/kata/5ce399e0047a45001c853c2b/cpp)
 1. [Sweet Dreams are Made of Cheese](https://www.codewars.com/kata/5ab7ee556a176b1043000047/cpp)
-1. [Take a Ten Minute Walk](https://www.codewars.com/kata/54da539698b8a2ad76000228/cpp)
-1. [Testing the Porges hypothesis](https://www.codewars.com/kata/5adf3cd70774db8e8c000007/cpp)
 1. [The Clockwise Spiral](https://www.codewars.com/kata/536a155256eb459b8700077e/cpp)
 1. [The Feast of Many Beasts](https://www.codewars.com/kata/5aa736a455f906981800360d/cpp)
 1. [The Fool's day](https://www.codewars.com/kata/59a3f82749ae65de2c000050/cpp)
 1. [The wheat/rice and chessboard problem](https://www.codewars.com/kata/5b0d67c1cb35dfa10b0022c7/cpp)
 1. [Tic-Tac-Toe-like table Generator](https://www.codewars.com/kata/5b817c2a0ce070ace8002be0/cpp)
-1. [Two Sum](https://www.codewars.com/kata/52c31f8e6605bcc646000082/cpp)
-1. [Unique In Order](https://www.codewars.com/kata/54e6533c92449cc251001667/cpp)
 
 #### Ambiguity
 
