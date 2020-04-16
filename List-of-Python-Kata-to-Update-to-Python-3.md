@@ -56,4 +56,3 @@ The following have Python 3.4 enabled, but not 3.6. Python 3.4 will be removed o
     - Broken. Relied on file concatenation.
     - Beta with only 1 completion.
 1. [Numbers Having  Digits Occurring Only Once](https://www.codewars.com/kata/582581ac61e3a83da2000010/python)
-1. [Raise Me to The Third Power, Search My Divisors... .....Could You Believe that?](https://www.codewars.com/kata/56060ba7b02b967eb1000013/python)
