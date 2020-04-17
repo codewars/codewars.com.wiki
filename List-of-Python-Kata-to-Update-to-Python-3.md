@@ -8,7 +8,7 @@ The following kata seems to require manual updates to enable Python 3.
 1. [Querysets](https://www.codewars.com/kata/572a03a8ca1f70a005000b84/python)  
     bidouille: new runner issue
 
-##### Broken due to https://github.com/codewars/codewars-runner-cli/issues/757
+##### _Broken due to https://github.com/codewars/codewars-runner-cli/issues/757_
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/python)
 1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python)
 
