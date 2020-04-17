@@ -23,7 +23,7 @@ The following kata seems to require manual updates to enable Python 3.
 1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python)
 
 #### With `xrange`
-1. [Intro to Statistics - Part 2: Boxplots](https://www.codewars.com/kata/55636d7b9cc0d8a79e00009b/python)
+_nil_
 
 #### With `print`
 1. [ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64/python)
