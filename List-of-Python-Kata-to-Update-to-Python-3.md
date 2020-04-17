@@ -32,8 +32,6 @@ _nil_
 1. [Conway's Game of Life](https://www.codewars.com/kata/525fbff0594da0665c0003a3/python)
 1. [Counting Cuts](https://www.codewars.com/kata/56c5803a27be2ca2b8000931/python)
 1. [Find Product Partitions With Maximum or Minimum Score](https://www.codewars.com/kata/571dd22c2b97f2ce400010d4/python)
-1. [Find the Longest Increasing or Decreasing  Combination in an Array](https://www.codewars.com/kata/5715508de1bf8174c1001832/python)
-1. [Finding the Closest Maximum Values of a Function to an Upper Limit](https://www.codewars.com/kata/56085481f82c1672d000001f/python)
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python)
 1. [Helpers For a 3DGame I: Biggest Triangle in a Sphere](https://www.codewars.com/kata/57deba2e8a8b8db0a4000ad6/python)
 1. [Histograms For All The World](https://www.codewars.com/kata/564c8f6e67e8b6323c0000a3/python)
