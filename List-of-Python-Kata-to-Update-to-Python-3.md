@@ -38,13 +38,9 @@ _nil_
 1. [Helpers For a 3DGame I: Biggest Triangle in a Sphere](https://www.codewars.com/kata/57deba2e8a8b8db0a4000ad6/python)
 1. [Histograms For All The World](https://www.codewars.com/kata/564c8f6e67e8b6323c0000a3/python)
 1. [Maximum and Minimum Numbers as a Result of all  Possible Concatenations and Fulfilling Certain Constraints](https://www.codewars.com/kata/57180ffc1c27346abd0011ee/python)
-1. [Maximum Subarray Sum II](https://www.codewars.com/kata/56e3cbb5a28956899400073f/python)
 1. [Numbers With a Certain Amount of Permutable Powers ](https://www.codewars.com/kata/5646226a784d9e4301000039/python)
-1. [Pandigital Powers](https://www.codewars.com/kata/572a0fd8984419070e000491/python)
 1. [Some Tips For Quality Control I](https://www.codewars.com/kata/570f3e06c983eb5d390008b8/python)
-1. [Sort a massive list of strings (hard)](https://www.codewars.com/kata/5820e17770ca28df760012d7/python)
 1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)
-
 
 ## Python 3.4
 
