@@ -14,7 +14,6 @@ Python 2.7 will be removed once following katas are updated.
 1. [ASCII Logo Basic](https://www.codewars.com/kata/592cc209912f2207330001b1/python) (beta 3×)
 1. [Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python) (beta 2×)
 1. [ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64/python) (beta 2×, `print`)
-1. [Working with arithmetic progressions](https://www.codewars.com/kata/5649b84bf237f5efa5000077/python)  (beta 2×, `print`)
 
 ##### _Broken_
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/python) (4 kyu)
