@@ -15,7 +15,6 @@ Python 2.7 will be removed once following katas are updated.
 ## Python 3.4
 Python 3.4 will be removed once following katas are updated.
 
-1. [Challenge Fun #20: Edge Detection](https://www.codewars.com/kata/58bfa40c43fadb4edb0000b5/python) (4 kyu)
 1. [Numbers Having  Digits Occurring Only Once](https://www.codewars.com/kata/582581ac61e3a83da2000010/python) (beta 6×)
 
 ##### _Broken_
