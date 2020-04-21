@@ -23,7 +23,5 @@ Python 3.4 will be removed once following katas are updated.
 1. [Numbers Having  Digits Occurring Only Once](https://www.codewars.com/kata/582581ac61e3a83da2000010/python) (beta 6×)
 
 ##### _Broken_
-1. [Give me the Corresponding Proper Fraction!](https://www.codewars.com/kata/5cb758d83e6dce00149bb5cd/python) (beta 7×)
-    - Timeouts
 1. [Learning Remote Control](https://www.codewars.com/kata/56c4a2c803a14dd036000976/python) (beta 2×)
     - Relies on file concatenation
