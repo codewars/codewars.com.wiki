@@ -3,7 +3,6 @@ Python 2 reached its EOL on 2020-01-01.
 
 Python 2.7 will be removed once following katas are updated.
 
-1. [Remember members decorator](https://www.codewars.com/kata/571957959906af00f90012f3/python) (4 kyu)
 1. [Find Product Partitions With Maximum or Minimum Score](https://www.codewars.com/kata/571dd22c2b97f2ce400010d4/python) (beta 6×, `print`)
 1. [Maximum and Minimum Numbers as a Result of all  Possible Concatenations and Fulfilling Certain Constraints](https://www.codewars.com/kata/57180ffc1c27346abd0011ee/python)  (beta 6×, `print`)
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python) (beta 5×, `print`)
