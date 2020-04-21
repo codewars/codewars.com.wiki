@@ -7,10 +7,3 @@ Python 2.7 will be removed once following katas are updated.
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python) (beta 5×, `print`)
 1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python) (beta 5×, `xrange` + `print`)
 1. [Counting Cuts](https://www.codewars.com/kata/56c5803a27be2ca2b8000931/python) (beta 4×, `print`)
-
-## Python 3.4
-Python 3.4 will be removed once following katas are updated.
-
-##### _Broken_
-1. [Learning Remote Control](https://www.codewars.com/kata/56c4a2c803a14dd036000976/python) (beta 2×)
-    - Relies on file concatenation
