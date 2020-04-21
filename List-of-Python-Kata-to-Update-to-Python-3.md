@@ -13,8 +13,6 @@ Python 2.7 will be removed once following katas are updated.
 1. [ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64/python) (beta 2×, `print`)
 
 ##### _Broken_
-1. [Ludicrous Coloured Triangles](https://www.codewars.com/kata/5b84d6d6b2f82f34d00000d7/python) (2 kyu)
-    - https://github.com/codewars/codewars-runner-cli/issues/757_
 1. [Querysets](https://www.codewars.com/kata/572a03a8ca1f70a005000b84/python) (beta 6×)
     - New runner issue
 
