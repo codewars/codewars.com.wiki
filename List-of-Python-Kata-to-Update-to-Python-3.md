@@ -6,7 +6,7 @@ Python 2.7 will be removed once following katas are updated.
 1. [Find Product Partitions With Maximum or Minimum Score](https://www.codewars.com/kata/571dd22c2b97f2ce400010d4/python) (beta 6×, `print`)
 1. [Maximum and Minimum Numbers as a Result of all  Possible Concatenations and Fulfilling Certain Constraints](https://www.codewars.com/kata/57180ffc1c27346abd0011ee/python)  (beta 6×, `print`)
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python) (beta 5×, `print`)
-1. [Systems of linear Equations - Gaussian Elimination](https://www.codewars.com/kata/5601a2722d6054dd29000177/python) (beta 5×)
+1. ~~[Systems of linear Equations - Gaussian Elimination](https://www.codewars.com/kata/5601a2722d6054dd29000177/python) (beta 5×)~~ **No need to salvage the kata since it's a duplicate**
 1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python) (beta 5×, `xrange` + `print`)
 1. [Counting Cuts](https://www.codewars.com/kata/56c5803a27be2ca2b8000931/python) (beta 4×, `print`)
 1. [Numbers With a Certain Amount of Permutable Powers ](https://www.codewars.com/kata/5646226a784d9e4301000039/python) (beta 4×, `print`)
