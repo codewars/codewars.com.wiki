@@ -10,7 +10,6 @@ Python 2.7 will be removed once following katas are updated.
 1. [Counting Cuts](https://www.codewars.com/kata/56c5803a27be2ca2b8000931/python) (beta 4×, `print`)
 1. [Numbers With a Certain Amount of Permutable Powers ](https://www.codewars.com/kata/5646226a784d9e4301000039/python) (beta 4×, `print`)
 1. [ Tangent Lines to a Circle from an External Point](https://www.codewars.com/kata/5602c713f75452a7c500005c/python)  (beta 4×, `print`)
-1. ~~[Help decide thief what to take.](https://www.codewars.com/kata/594d261da100d7855e000196/python) (beta 2×)~~ **No need to salvage the kata since it's a duplicate**
 1. [ Maximum  Possible Amount of Lattice Points That May Be Encountered By a Single Laser Beam.](https://www.codewars.com/kata/56ccc33b29aab18ca4001c64/python) (beta 2×, `print`)
 
 ##### _Broken_
