@@ -1,7 +1,4 @@
 ## Python 2.7
 Python 2 reached its EOL on 2020-01-01.
 
-Python 2.7 will be removed once following katas are updated.
-
-1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python) (beta 5×, `print`)
-1. [Counting Cuts](https://www.codewars.com/kata/56c5803a27be2ca2b8000931/python) (beta 4×, `print`)
+Update completed! Python 2.7 will be removed.
