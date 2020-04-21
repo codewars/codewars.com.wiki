@@ -7,7 +7,6 @@ Python 2.7 will be removed once following katas are updated.
 1. [Heartbeat Status Montor](https://www.codewars.com/kata/56e1818a2bb22432590013ec/python) (beta 5×, `print`)
 1. [The Enigma Machine - Part 4: A Rotor Part II](https://www.codewars.com/kata/5525507f2142d7947d001034/python) (beta 5×, `xrange` + `print`)
 1. [Counting Cuts](https://www.codewars.com/kata/56c5803a27be2ca2b8000931/python) (beta 4×, `print`)
-1. [ Tangent Lines to a Circle from an External Point](https://www.codewars.com/kata/5602c713f75452a7c500005c/python)  (beta 4×, `print`)
 
 ##### _Broken_
 1. [Querysets](https://www.codewars.com/kata/572a03a8ca1f70a005000b84/python) (beta 6×)
