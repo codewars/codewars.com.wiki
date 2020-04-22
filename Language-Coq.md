@@ -1,7 +1,3 @@
-### Status
-
-Beta
-
 ### Versions
 
 - 8.9
