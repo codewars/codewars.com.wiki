@@ -31,7 +31,5 @@ This page currently uses the following format:
 ---
 
 
-
-[ ] :small_orange_diamond: https://www.codewars.com/kata/edit-that-brochure/
-
-    * one single test / so, no random tests / bad setup of the tests (expecting a list while the input contains hashes...) / troubles with the description (code blocks missing in ruby) / no sample tests in ruby
+- [x] ~~[:small_orange_diamond: Edit That Brochure](https://www.codewars.com/kata/edit-that-brochure)~~ Retired
+  - one single test / so, no random tests / bad setup of the tests (expecting a list while the input contains hashes...) / troubles with the description (code blocks missing in ruby) / no sample tests in ruby
