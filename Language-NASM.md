@@ -1,7 +1,3 @@
-### Status
-
-Beta
-
 ### Versions
 
 2.11
