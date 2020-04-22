@@ -1,7 +1,3 @@
-### Status
-
-Beta
-
 ### Versions
 
 [v7.2](https://blog.racket-lang.org/2019/01/racket-v7-2.html)
