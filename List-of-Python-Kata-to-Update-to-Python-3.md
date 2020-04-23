@@ -3,7 +3,6 @@ The following kata timeouts in Python 3.6:
 1. [#4 Matrices: Process for a Square Matrix](https://www.codewars.com/kata/58fef91f184b6dcc07000179/python)
 1. [Distinct contiguous elements in every window of size k](https://www.codewars.com/kata/5945f0c207693bc53100006b/python)
 1. [Find a Bunch of Common Elements of Two Lists in a Certain Range](https://www.codewars.com/kata/58161c5ac7e37d17fc00002f/python)
-1. [Identifying Top Users  and their Corresponding Purchases On a Website](https://www.codewars.com/kata/5838b5eb1adeb6b7220000f5/python)
 1. [Integer triangles](https://www.codewars.com/kata/55db7b239a11ac71d600009d/python)
 1. [Kata 2019: Combine Fruits](https://www.codewars.com/kata/5c2ab63b1debff404a46bd12/python)
 1. [Packing your backpack](https://www.codewars.com/kata/5a51717fa7ca4d133f001fdf/python)
