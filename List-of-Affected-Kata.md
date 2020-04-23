@@ -11,7 +11,7 @@ The following packages are not installed at the moment.
 
 The following kata are affected:
 
-- [x] ~~[Phonewords](https://codewars.com/kata/584219caa87f764712000016)~~ **WONTFIX** because the Clojure version is not even half-finished
+- [x] ~~[Phonewords](https://codewars.com/kata/584219caa87f764712000016)~~ **WONTFIX** because the Clojure version is not even half-finished, and the task itself is an exact duplicate of another approved kata
 
 ## Python
 
