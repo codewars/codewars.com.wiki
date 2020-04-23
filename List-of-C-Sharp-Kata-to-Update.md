@@ -1,7 +1,15 @@
 The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreciated.
 
+### Preloaded shadowing `System` namespace to disable built-in functions
+
 1. [Basics 07: Calculate Sin(x) - too easy?](https://www.codewars.com/kata/56bc5f83e8936f3d200009ac/csharp)
+
+### `AppDomain.DefineDynamicAssembly` does not exist anymore
+
 1. [Create a simple Class at Runtime](https://www.codewars.com/kata/589394ae1a880832e2000092/csharp)
+
+### `CSharpCodeProvider` and `CodeDomProvider` does not exist anymore
+
 1. [Graphics 04: Complete Function Grapher (~15 Lines of Code?!)](https://www.codewars.com/kata/56bb0aa60e8b298832000bfa/csharp)
 1. [Reflection #2 - Give me all methods](https://www.codewars.com/kata/5770e4a5f7d4d2e0e4000073/csharp)
 1. [Reflection #3  - Add the member-results](https://www.codewars.com/kata/57722700c37fc4cc99000033/csharp)
