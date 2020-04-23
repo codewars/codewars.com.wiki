@@ -5,10 +5,9 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 ## List of Kata
 
-+ [[7~8 kyu|List-of-Julia-Kata-to-Update#78-kyu]]
++ [[8 kyu|List-of-Julia-Kata-to-Update#7-kyu]]
 + [[5~6 kyu|List-of-Julia-Kata-to-Update#56-kyu]]
 + [[> 4 kyu|List-of-Julia-Kata-to-Update#-4kyu]]
-+ [[beta|List-of-Julia-Kata-to-Update#beta]]
 
 
 ### 7 kyu
@@ -124,9 +123,3 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 5. [Square into Squares. Protect trees!](https://www.codewars.com/kata/54eb33e5bc1a25440d000891/julia)
 6. [Strings Mix](https://www.codewars.com/kata/5629db57620258aa9d000014/julia)
 7. [Getting along with Integer Partitions](https://www.codewars.com/kata/55cf3b567fc0e02b0b00000b/julia)
-
-
-### Beta
-
-> beta
-2. [Nth Fibonacci number [code-golf]](https://www.codewars.com/kata/5b6c0d0e51f0b3ae050000e8/julia)
