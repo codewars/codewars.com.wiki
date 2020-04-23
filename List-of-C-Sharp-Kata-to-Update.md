@@ -6,6 +6,16 @@ The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreci
 
 ### `CSharpCodeProvider` and `CodeDomProvider` does not exist anymore
 
+Error message:
+
+```
+The type name 'CodeDomProvider' could not be found in the namespace 'System.CodeDom.Compiler'. This type has been forwarded to assembly 'System.CodeDom, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51' Consider adding a reference to that assembly.
+```
+
+Looks like `System.CodeDom` assembly needs to be added as a reference.
+
+---
+
 1. [Graphics 04: Complete Function Grapher (~15 Lines of Code?!)](https://www.codewars.com/kata/56bb0aa60e8b298832000bfa/csharp)
 1. [Reflection #2 - Give me all methods](https://www.codewars.com/kata/5770e4a5f7d4d2e0e4000073/csharp)
 1. [Reflection #3  - Add the member-results](https://www.codewars.com/kata/57722700c37fc4cc99000033/csharp)
