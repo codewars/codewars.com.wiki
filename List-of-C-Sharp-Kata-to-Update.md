@@ -2,7 +2,8 @@ The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreci
 
 ### Preloaded shadowing `System` namespace to disable built-in functions
 
-1. [Basics 07: Calculate Sin(x) - too easy?](https://www.codewars.com/kata/56bc5f83e8936f3d200009ac/csharp)
+1. [Basics 07: Calculate Sin(x) - too easy?](https://www.codewars.com/kata/56bc5f83e8936f3d200009ac/csharp)  
+Looks like should be retired instead?
 
 ### `CSharpCodeProvider` and `CodeDomProvider` does not exist anymore
 
