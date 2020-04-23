@@ -880,36 +880,3 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [You're a square!](https://www.codewars.com/kata/54c27a33fb7da0db0100040e/haskell)
 1. [Your order,  please](https://www.codewars.com/kata/55c45be3b2079eccff00010f/haskell)
 1. [Your Ride Is Here](https://www.codewars.com/kata/55491e9e50f2fc92f3000074/haskell)
-
----
-
-### Superpower (10K honor?) needed
-
-*nil*
-
----
-
-### Unlocking needed
-
-Even if "allow contributors" is enabled in the kata, being a *new* contributor on an approved kata requires an open issue or suggestion for a week. This is so-called "unlocking". The katas in this section have a suggestion already raised, and are expected to be unlocked after a week (168 hours).
-
-1. [Char Code Calculation](https://www.codewars.com/kata/57f75cc397d62fc93d000059/haskell)
-1. [Check digit](https://www.codewars.com/kata/5a2e8c0955519e54bf0000bd/haskell)
-1. [Christmas mission: Distribute gifts #2](https://www.codewars.com/kata/584f6da5ddf34867fc000048/haskell)
-1. [Christmas mission: Distribute gifts #3](https://www.codewars.com/kata/584e4cfee82520410f000001/haskell)
-1. [Christmas mission: Distribute gifts #4](https://www.codewars.com/kata/5850bff5b76e6599aa00011a/haskell)
-1. [Christmas mission: Distribute gifts #5](https://www.codewars.com/kata/584f7b27d8912ab46e0000d5/haskell)
-1. [Clocky Mc Clock-Face](https://www.codewars.com/kata/59752e1f064d1261cb0000ec/haskell)
-1. [Closest and Smallest](https://www.codewars.com/kata/5868b2de442e3fb2bb000119/haskell)
-1. [Coding 3min : Count animals](https://www.codewars.com/kata/571249a0159cde165f00088a/haskell)
-1. [Fastest Code : Count animals](https://www.codewars.com/kata/57121e6fcdbf63eb94000e51/haskell)
-1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/haskell)
-1. [Collatz](https://www.codewars.com/kata/5286b2e162056fd0cb000c20/haskell)
-1. [Common array elements](https://www.codewars.com/kata/5a6225e5d8e145b540000127/haskell)
-1. [Composing squared strings](https://www.codewars.com/kata/56f253dd75e340ff670002ac/haskell)
-1. [Conference Traveller](https://www.codewars.com/kata/56f5594a575d7d3c0e000ea0/haskell)
-1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/haskell)
-1. [Consonant value](https://www.codewars.com/kata/59c633e7dcc4053512000073/haskell)
-1. [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/haskell)
-1. [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79/haskell)
-1. [Convert all the cases!](https://www.codewars.com/kata/59be8c08bf10a49a240000b1/haskell)
