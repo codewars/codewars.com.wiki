@@ -28,7 +28,7 @@ Main causes are:
 
 ---
 
-- [ ] [Recursive reverse string](https://www.codewars.com/kata/536a9f94021a76ef0f00052f)
+- [x] ~~[Recursive reverse string](https://www.codewars.com/kata/536a9f94021a76ef0f00052f)~~ Kata should be **retired** since the recursion check is too weak and the task is otherwise a duplicate to many existing katas
   - Allows non-recursive solution
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
 
