@@ -11,13 +11,7 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 ### 5~6 kyu
 
 > 6kyu
-7. [Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/julia)
-8. [Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/julia)
-9. [Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/julia)
-10. [Build a pile of Cubes](https://www.codewars.com/kata/5592e3bd57b64d00f3000047/julia)
-11. [Buying a car](https://www.codewars.com/kata/554a44516729e4d80b000012/julia)
 12. [Catalog](https://www.codewars.com/kata/59d9d8cb27ee005972000045/julia)
-13. [Color Choice](https://www.codewars.com/kata/55be10de92aad5ef28000023/julia)
 14. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/julia)
 16. [Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/julia)
 17. [Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/julia)
