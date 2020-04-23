@@ -4,10 +4,6 @@ The following kata needs to fixed to enable C# 7.3/8.0. Any help will be appreci
 
 1. [Basics 07: Calculate Sin(x) - too easy?](https://www.codewars.com/kata/56bc5f83e8936f3d200009ac/csharp)
 
-### `AppDomain.DefineDynamicAssembly` does not exist anymore
-
-1. [Create a simple Class at Runtime](https://www.codewars.com/kata/589394ae1a880832e2000092/csharp)
-
 ### `CSharpCodeProvider` and `CodeDomProvider` does not exist anymore
 
 1. [Graphics 04: Complete Function Grapher (~15 Lines of Code?!)](https://www.codewars.com/kata/56bb0aa60e8b298832000bfa/csharp)
