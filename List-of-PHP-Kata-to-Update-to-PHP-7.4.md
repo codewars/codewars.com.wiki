@@ -27,7 +27,6 @@ Any help is appreciated!
 1. [Basics 08: Find next higher number with same Bits (1's)](https://www.codewars.com/kata/56bdd0aec5dc03d7780010a5/php)
 1. [Battle of the characters (Easy)](https://www.codewars.com/kata/595519279be6c575b5000016/php)
 1. [Beginner - Lost Without a Map](https://www.codewars.com/kata/57f781872e3d8ca2a000007e/php)
-1. [Beginner Series #2 Clock](https://www.codewars.com/kata/55f9bca8ecaa9eac7100004a/php)
 1. [Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/php)
 1. [Bin to Decimal](https://www.codewars.com/kata/57a5c31ce298a7e6b7000334/php)
 1. [Binary multiple of 3](https://www.codewars.com/kata/54de279df565808f8b00126a/php)
