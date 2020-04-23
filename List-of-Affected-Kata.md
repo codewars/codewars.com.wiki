@@ -30,10 +30,6 @@ Main causes are:
 
 - [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
   - `NameError: name '__CALLS__' is not defined`
-- [ ] [Let's Play Darts: Beat The Power!](https://codewars.com/kata/58756f1054486312c5000a64)
-  - NameError: name 'get_coordinates' is not defined
-  - don't use global defined in solution/fixture from preloaded
-  - Only 3 solutions
 - [ ] [Recursive reverse string](https://www.codewars.com/kata/536a9f94021a76ef0f00052f)
   - Allows non-recursive solution
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
@@ -42,9 +38,3 @@ Main causes are:
 
 - [ ] [Implement Classes by using Functions](https://codewars.com/kata/59a6f0d3589d2a112700000e)
   - NameError: name '_class' is not defined
-- [ ] [Learning Remote Control](https://codewars.com/kata/56c4a2c803a14dd036000976)
-  - NameError: name 'on_start_learning_mode' is not defined
-- [ ] [List of pairs instead of dictionary](https://codewars.com/kata/56fba2a707cff40aa800078a)
-  - NameError: global name 'fill' is not defined
-- [ ] [Querysets](https://codewars.com/kata/572a03a8ca1f70a005000b84)
-  - NameError: global name 'ResultSet' is not defined
