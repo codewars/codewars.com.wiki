@@ -885,14 +885,7 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 
 ### Superpower (10K honor?) needed
 
-1. [Are You Playing Banjo?](https://www.codewars.com/kata/53af2b8861023f1d88000832/haskell)
-1. [Arithmetic Sequence!](https://www.codewars.com/kata/540f8a19a7d43d24ac001018/haskell)
-1. [Array.diff](https://www.codewars.com/kata/523f5d21c841566fde000009/haskell)
-1. [Categorize New Member](https://www.codewars.com/kata/5502c9e7b3216ec63c0001aa/haskell)
-1. [Arithmetic List!](https://www.codewars.com/kata/541da001259d9ca85d000688/haskell)
-1. [Complementary DNA](https://www.codewars.com/kata/554e4a2f232cdd87d9000038/haskell)
-1. [Convert a Number to a String!](https://www.codewars.com/kata/5265326f5fda8eb1160004c8/haskell)
-1. [Convert boolean values to strings 'Yes' or 'No'.](https://www.codewars.com/kata/53369039d7ab3ac506000467/haskell)
+*nil*
 
 ---
 
