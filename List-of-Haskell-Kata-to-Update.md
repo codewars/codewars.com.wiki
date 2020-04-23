@@ -39,15 +39,12 @@ main = hspec spec
 
 More work might be necessary if it depends on GHC 7.10 environment somehow.
 
-If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [`solutionShouldHide`](https://github.com/Codewars/hspec-codewars#solutionshouldhide) from [Test.Hspec.Codewars](https://github.com/Codewars/hspec-codewars). This needs to be imported explicitly in the test file.
+If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~~`solutionShouldHide`~~`solutionShouldHideAll`](https://github.com/Codewars/hspec-codewars#solutionshouldhide) from [Test.Hspec.Codewars](https://github.com/Codewars/hspec-codewars). This needs to be imported explicitly in the test file.
 
 ### List of Kata
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
-1. [ Calculate Fibonacci  return count of digit occurrences](https://www.codewars.com/kata/5779f894ec8832493f00002d/haskell)
-1. [(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell)
-1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
 1. [A Simple Postfix Language](https://www.codewars.com/kata/55a4de202949dca9bd000088/haskell)
 1. [A\*B=B\*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
 1. [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
