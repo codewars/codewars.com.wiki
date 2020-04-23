@@ -9,9 +9,8 @@ The following packages are not installed at the moment.
 - https://github.com/clojure/core.match
 - https://github.com/clojure/math.combinatorics
 
-The follwoing kata are affected:
+The following kata are affected:
 
-- [ ] [Function Composition](https://codewars.com/kata/5421c6a2dda52688f6000af8)
 - [x] ~~[Phonewords](https://codewars.com/kata/584219caa87f764712000016)~~ **WONTFIX** because the Clojure version is not even half-finished
 
 ## Python
