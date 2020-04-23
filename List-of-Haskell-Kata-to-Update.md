@@ -41,14 +41,35 @@ More work might be necessary if it depends on GHC 7.10 environment somehow.
 
 If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~~`solutionShouldHide`~~`solutionShouldHideAll`](https://github.com/Codewars/hspec-codewars#solutionshouldhide) from [Test.Hspec.Codewars](https://github.com/Codewars/hspec-codewars). This needs to be imported explicitly in the test file.
 
+### Exceptional Cases
+
+1. [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)  
+The code of this kata is already GHC 8.2 compatible, but GHC 8.2 gives a strange error:  
+```
+<no location info>: error:
+    ghc: panic! (the 'impossible' happened)
+  (GHC version 8.2.2 for x86_64-unknown-linux):
+	Simplifier ticks exhausted
+  When trying UnfoldingDone paradox
+  To increase the limit, use -fsimpl-tick-factor=N (default 100)
+  If you need to do this, let GHC HQ know, and what factor you needed
+  To see detailed counts use -ddump-simpl-stats
+  Total ticks: 49481
+  Call stack:
+      CallStack (from HasCallStack):
+        prettyCurrentCallStack, called at compiler/utils/Outputable.hs:1133:58 in ghc:Outputable
+        callStackDoc, called at compiler/utils/Outputable.hs:1137:37 in ghc:Outputable
+        pprPanic, called at compiler/simplCore/SimplMonad.hs:199:31 in ghc:SimplMonad
+
+Please report this as a GHC bug:  http://www.haskell.org/ghc/reportabug
+```
+
 ### List of Kata
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
 1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
 1. [A Simple Postfix Language](https://www.codewars.com/kata/55a4de202949dca9bd000088/haskell)
-1. [A\*B=B\*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
-1. [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
 1. [Codewars style ranking system](https://www.codewars.com/kata/51fda2d95d6efda45e00004e/haskell)
 1. [Coroutines](https://www.codewars.com/kata/547a77a6b84a1fb8bf000211/haskell)
