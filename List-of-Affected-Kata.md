@@ -28,8 +28,6 @@ Main causes are:
 
 ---
 
-- [ ] [Exception Handling (with restrictions)](https://codewars.com/kata/586fa9ddc66d18e2e10000ce)
-  - `NameError: name '__CALLS__' is not defined`
 - [ ] [Recursive reverse string](https://www.codewars.com/kata/536a9f94021a76ef0f00052f)
   - Allows non-recursive solution
   - `reverse` (the solution) used to get reassigned to a wrapper that keeps track of function calls. This no longer works since the recursive call reference the original.
