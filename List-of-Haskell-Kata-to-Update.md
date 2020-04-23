@@ -45,6 +45,7 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
+1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
 1. [A Simple Postfix Language](https://www.codewars.com/kata/55a4de202949dca9bd000088/haskell)
 1. [A\*B=B\*A? Prove it!](https://www.codewars.com/kata/5c302f562f6fe300155a1933/haskell)
 1. [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)
