@@ -8,9 +8,6 @@ The following kata timeouts in Python 3.6:
 1. [Kata 2019: Combine Fruits](https://www.codewars.com/kata/5c2ab63b1debff404a46bd12/python)
 1. [Last digit symmetry](https://www.codewars.com/kata/59a9466f589d2af4c50001d8/python)
 1. [Packing your backpack](https://www.codewars.com/kata/5a51717fa7ca4d133f001fdf/python)
-1. [Simple nearest prime](https://www.codewars.com/kata/5a9078e24a6b340b340000b8/python)
-1. [Stone bridge primes](https://www.codewars.com/kata/5a1502db46d84395ab00008a/python)
-1. [Unknown Amount of Missing Numbers  in an Unordered Array.  (Hardcore version)](https://www.codewars.com/kata/5b559899f7e38620ef000803/python)
 
 ## Python 2.7
 Python 2 reached its EOL on 2020-01-01.
