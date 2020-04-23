@@ -11,12 +11,6 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 ### 5~6 kyu
 
 > 6kyu
-1. [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/julia)
-2. [A disguised sequence (I)](https://www.codewars.com/kata/563f0c54a22b9345bf000053/julia)
-3. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/julia)
-4. [Are they the "same"?](https://www.codewars.com/kata/550498447451fbbd7600041c/julia)
-5. [Backwards Read Primes](https://www.codewars.com/kata/5539fecef69c483c5a000015/julia)
-6. [Ball Upwards](https://www.codewars.com/kata/566be96bb3174e155300001b/julia)
 7. [Banker's Plan](https://www.codewars.com/kata/56445c4755d0e45b8c00010a/julia)
 8. [Bouncing Balls](https://www.codewars.com/kata/5544c7a5cb454edb3c000047/julia)
 9. [Braking well](https://www.codewars.com/kata/565c0fa6e3a7d39dee000125/julia)
