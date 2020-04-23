@@ -918,11 +918,3 @@ Even if "allow contributors" is enabled in the kata, being a *new* contributor o
 1. [Constrained GCD](https://www.codewars.com/kata/59f61aada01431e8c200008d/haskell)
 1. [Convert a String to a Number!](https://www.codewars.com/kata/544675c6f971f7399a000e79/haskell)
 1. [Convert all the cases!](https://www.codewars.com/kata/59be8c08bf10a49a240000b1/haskell)
-
----
-
-### Translation submitted
-
-1. [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/haskell)
-1. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/haskell)
-1. [A small difference](https://www.codewars.com/kata/580b746830f829e46400001e/haskell)
