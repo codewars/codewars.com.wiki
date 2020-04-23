@@ -5,20 +5,8 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 ## List of Kata
 
-+ [[8 kyu|List-of-Julia-Kata-to-Update#7-kyu]]
 + [[5~6 kyu|List-of-Julia-Kata-to-Update#56-kyu]]
 + [[> 4 kyu|List-of-Julia-Kata-to-Update#-4kyu]]
-
-
-### 7 kyu
-
-> 7kyu
-13. [Hero's root](https://www.codewars.com/kata/55efecb8680f47654c000095/julia)
-15. [Keep the Order](https://www.codewars.com/kata/582aafca2d44a4a4560000e7/julia)
-16. [Looking for a benefactor](https://www.codewars.com/kata/569b5cec755dd3534d00000f/julia)
-23. [Scaling Squared Strings](https://www.codewars.com/kata/56ed20a2c4e5d69155000301/julia)
-26. [Target Date](https://www.codewars.com/kata/569218bc919ccba77000000b/julia)
-
 
 ### 5~6 kyu
 
