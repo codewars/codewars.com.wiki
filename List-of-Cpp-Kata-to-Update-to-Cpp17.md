@@ -60,8 +60,6 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
     - Exit code not zero
 1. [Decode the Morse code, for real](https://www.codewars.com/kata/54acd76f7207c6a2880012bb/cpp)
     - Sometimes fails
-1. [Matrix Square Up,  B!](https://www.codewars.com/kata/5a972f30ba1bb5a2590000a0/cpp)
-    - `std::bad_alloc`
 1. [Passing through jugglers](https://www.codewars.com/kata/5db0c48c7eb433000ee7b6fc/cpp)
     - Non-constant-expression cannot be narrowed from type 'unsigned long' to 'int' in initializer list
 1. [Simple assembler interpreter](https://www.codewars.com/kata/58e24788e24ddee28e000053/cpp)
