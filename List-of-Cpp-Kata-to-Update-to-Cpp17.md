@@ -56,8 +56,6 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 #### Others
 
 1. [[wiz] [problem 1]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)
-1. [ASCII Games: Warning: Ice!](https://www.codewars.com/kata/58f4cc4e43251b1be6000082/cpp)
-    - Non-constant-expression cannot be narrowed from type 'unsigned long' to 'int' in initializer list
 1. [Correct my English - Series #1 - Capitalization and Full-Stops](https://www.codewars.com/kata/5ae94e64783bb4b6a300007b/cpp)
     - Exit code not zero
 1. [Decode the Morse code, for real](https://www.codewars.com/kata/54acd76f7207c6a2880012bb/cpp)
