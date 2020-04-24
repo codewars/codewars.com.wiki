@@ -69,7 +69,5 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 1. [Solve the equation: ( N * x) % M == 1.](https://www.codewars.com/kata/5b26780042b27e6bf0000061/cpp)
     - Timeouts
     - Shift count >= width of type
-1. [Sums of Perfect Squares](https://www.codewars.com/kata/5a3af5b1ee1aaeabfe000084/cpp)
-    - Sometimes fails?
 1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/cpp)
     - Crashes
