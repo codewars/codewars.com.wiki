@@ -44,7 +44,7 @@ auto randint(int min, int max) {
 ```
 from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 
-1. ~~[Sort](https://www.codewars.com/kata/59562411b6819f7fe3000611/cpp) ~~ _Should be retired instead because there are plenty of workarounds and it's not a good idea anyway_
+1. ~~[Sort](https://www.codewars.com/kata/59562411b6819f7fe3000611/cpp)~~ _Should be retired instead because there are plenty of workarounds and it's not a good idea anyway_
 
 #### `static_assert`
 
