@@ -1,6 +1,5 @@
 ### Versions
 
-- 0.17.0
 - 1.0
 
 ### Test Frameworks
