@@ -90,7 +90,7 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 1. [up AND down](https://www.codewars.com/kata/56cac350145912e68b0006f0/julia)
 
 
-### 4kyu
+### 4 kyu
 
 > 4kyu
 1. [Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/julia)
