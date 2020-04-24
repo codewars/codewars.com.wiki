@@ -1,1 +1,0 @@
-All Scala 2.12 kata have been updated.
