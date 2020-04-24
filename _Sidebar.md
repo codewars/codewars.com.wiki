@@ -41,6 +41,7 @@
 - [List of C++ Kata to Update to C++17](https://github.com/Codewars/codewars.com/wiki/List-of-Cpp-Kata-to-Update-to-Cpp17)
 - [List of C# Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-C-Sharp-Kata-to-Update)
 - [List of Coq Kata to update to Coq 8.11.0](https://github.com/codewars/codewars.com/wiki/List-of-Coq-Kata-to-update-to-Coq-8.11.0)
+- [List of Fortran kata to Update](https://github.com/codewars/codewars.com/wiki/List-of-Fortran-Kata-to-Update)
 - [List of Haskell Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Haskell-Kata-to-Update)
 - [List of Java Kata to Update](https://github.com/codewars/codewars.com/wiki/List-of-Java-Kata-to-Update)
 - [List of Julia Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Julia-Kata-to-Update)
