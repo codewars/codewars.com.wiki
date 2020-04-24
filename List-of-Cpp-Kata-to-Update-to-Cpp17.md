@@ -55,7 +55,7 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 
 #### Others
 
-1. [[wiz] [problem 1]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)
+1. ~~[[wiz] [problem 1]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)~~Should be **retired** since the specs are unknown, tests are very weak and it has no hopes of being salvageable to acceptable kata quality
 1. [Correct my English - Series #1 - Capitalization and Full-Stops](https://www.codewars.com/kata/5ae94e64783bb4b6a300007b/cpp)
     - Exit code not zero
 1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/cpp)
