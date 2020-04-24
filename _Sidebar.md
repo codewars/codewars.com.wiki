@@ -43,5 +43,6 @@
 - [List of Coq Kata to update to Coq 8.11.0](https://github.com/codewars/codewars.com/wiki/List-of-Coq-Kata-to-update-to-Coq-8.11.0)
 - [List of Haskell Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Haskell-Kata-to-Update)
 - [List of Julia Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Julia-Kata-to-Update)
+- [List of Kotlin Kata to Update to 1.3](https://github.com/codewars/codewars.com/wiki/List-of-Kotlin-Kata-to-Update-to-1.3)
 - [List of PHP Kata to Update to PHP 7.4](https://github.com/codewars/codewars.com/wiki/List-of-PHP-Kata-to-Update-to-PHP-7.4)
 - [List of TypeScript Kata to Update to 3.x](https://github.com/Codewars/codewars.com/wiki/List-of-TypeScript-Kata-to-Update-to-3.x)
