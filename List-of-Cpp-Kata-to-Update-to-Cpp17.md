@@ -60,7 +60,5 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
     - Exit code not zero
 1. [Decode the Morse code, for real](https://www.codewars.com/kata/54acd76f7207c6a2880012bb/cpp)
     - Sometimes fails
-1. [Passing through jugglers](https://www.codewars.com/kata/5db0c48c7eb433000ee7b6fc/cpp)
-    - Non-constant-expression cannot be narrowed from type 'unsigned long' to 'int' in initializer list
 1. [Wave Sorting](https://www.codewars.com/kata/596f28fd9be8ebe6ec0000c1/cpp)
     - Crashes
