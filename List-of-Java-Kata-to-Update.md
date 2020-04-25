@@ -1,7 +1,6 @@
 The following kata doesn't support Java 11.
 
 1. [Bagels](https://www.codewars.com/kata/54bd6b4c956834c9870001a1/java)
-1. [Beginner friendly: remove the letter o](https://www.codewars.com/kata/58d3dd53b0fe8c9ac10000b3/java)
 1. [Class Loader Bomb](https://www.codewars.com/kata/5d48eed05d7d3c001e8bc2e3/java)
 1. [Count Empty Triangles in the Future](https://www.codewars.com/kata/5c7701fbb9e5260001c6eaec/java)
 1. [Count Empty Triangles in the Past](https://www.codewars.com/kata/5c76d04fdee0db3043b3c8f8/java)
