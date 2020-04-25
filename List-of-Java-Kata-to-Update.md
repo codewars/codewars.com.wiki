@@ -9,7 +9,6 @@ The following kata doesn't support Java 11.
 1. [Hack-22](https://www.codewars.com/kata/5510caecaacf801f820002ac/java)
 1. [Load value from system variable](https://www.codewars.com/kata/5b18ff8e7500be2d7f00003c/java)
 1. [One-Semicolon Java 8 Stream Zipping](https://www.codewars.com/kata/59ea2372772999e9fa001b25/java)
-1. [Reversed Words](https://www.codewars.com/kata/51c8991dee245d7ddf00000e/java)
 1. [String -> N iterations -> String](https://www.codewars.com/kata/5ae43ed6252e666a6b0000a4/java)
 1. [What is your country's currency symbol?](https://www.codewars.com/kata/5957996dbe7b4fef30000061/java)
 1. ~~[Where's the field?](https://www.codewars.com/kata/55dfb7be3a3603f32100005a/java)~~_Should be **retired**_
