@@ -14,7 +14,7 @@ The following kata doesn't support Java 11.
 1. [String -> N iterations -> String](https://www.codewars.com/kata/5ae43ed6252e666a6b0000a4/java)
 1. [Sum by Factors](https://www.codewars.com/kata/54d496788776e49e6b00052f/java)
 1. [What is your country's currency symbol?](https://www.codewars.com/kata/5957996dbe7b4fef30000061/java)
-1. [Where's the field?](https://www.codewars.com/kata/55dfb7be3a3603f32100005a/java)
+1. ~~[Where's the field?](https://www.codewars.com/kata/55dfb7be3a3603f32100005a/java)~~_Should be **retired**_
 
 ---
 
