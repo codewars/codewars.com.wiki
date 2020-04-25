@@ -43,26 +43,7 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~
 
 ### Exceptional Cases
 
-1. [Algebraic Isomorphism](https://www.codewars.com/kata/5917f22dd2563a36a200009c/haskell)  
-The code of this kata is already GHC 8.2 compatible, but GHC 8.2 gives a strange error:  
-```
-<no location info>: error:
-    ghc: panic! (the 'impossible' happened)
-  (GHC version 8.2.2 for x86_64-unknown-linux):
-	Simplifier ticks exhausted
-  When trying UnfoldingDone paradox
-  To increase the limit, use -fsimpl-tick-factor=N (default 100)
-  If you need to do this, let GHC HQ know, and what factor you needed
-  To see detailed counts use -ddump-simpl-stats
-  Total ticks: 49481
-  Call stack:
-      CallStack (from HasCallStack):
-        prettyCurrentCallStack, called at compiler/utils/Outputable.hs:1133:58 in ghc:Outputable
-        callStackDoc, called at compiler/utils/Outputable.hs:1137:37 in ghc:Outputable
-        pprPanic, called at compiler/simplCore/SimplMonad.hs:199:31 in ghc:SimplMonad
-
-Please report this as a GHC bug:  http://www.haskell.org/ghc/reportabug
-```
+*nil, put stuff here when applicable*
 
 ### List of Kata
 
