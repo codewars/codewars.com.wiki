@@ -433,7 +433,6 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Naughty or Nice?](https://www.codewars.com/kata/52a6b34e43c2484ac10000cd/haskell)
 1. [Next Featured Number Higher than a Given Value](https://www.codewars.com/kata/56abc5e63c91630882000057/haskell)
 1. [Next Palindromic Number.](https://www.codewars.com/kata/56a6ce697c05fb4667000029/haskell)
-1. [Next Prime](https://www.codewars.com/kata/58e230e5e24dde0996000070/haskell)
 1. [Next Version](https://www.codewars.com/kata/56c0ca8c6d88fdb61b000f06/haskell)
 1. [NIM the game](https://www.codewars.com/kata/54120de842dff35232000195/haskell)
 1. [NMEA checksum](https://www.codewars.com/kata/54249c6bf132dcc661000495/haskell)
