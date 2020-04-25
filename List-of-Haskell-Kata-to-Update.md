@@ -69,15 +69,7 @@ Please report this as a GHC bug:  http://www.haskell.org/ghc/reportabug
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
 1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
-1. [A Simple Postfix Language](https://www.codewars.com/kata/55a4de202949dca9bd000088/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-1. [Codewars style ranking system](https://www.codewars.com/kata/51fda2d95d6efda45e00004e/haskell)
-1. [Coroutines](https://www.codewars.com/kata/547a77a6b84a1fb8bf000211/haskell)
-1. [Correct movie title](https://www.codewars.com/kata/57a34e2b53ba33994d000668/haskell)
-1. [Correct the mistakes of the character recognition software](https://www.codewars.com/kata/577bd026df78c19bca0002c0/haskell)
-1. [Count by X](https://www.codewars.com/kata/5513795bd3fafb56c200049e/haskell)
-1. [Count consonants](https://www.codewars.com/kata/564e7fc20f0b53eb02000106/haskell)
-1. [Count Odd Numbers below n](https://www.codewars.com/kata/59342039eb450e39970000a6/haskell)
 1. [Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044/haskell)
 1. [Count ones in a segment](https://www.codewars.com/kata/596d34df24a04ee1e3000a25/haskell)
 1. [Count the Digit](https://www.codewars.com/kata/566fc12495810954b1000030/haskell)
