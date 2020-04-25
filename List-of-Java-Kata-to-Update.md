@@ -6,7 +6,6 @@ The following kata doesn't support Java 11.
 1. [Count Empty Triangles in the Past](https://www.codewars.com/kata/5c76d04fdee0db3043b3c8f8/java)
 1. [Count Empty Triangles in the Present](https://www.codewars.com/kata/5c76ff740ff3cc0001fd21ea/java)
 1. [Gigabyte Streaming](https://www.codewars.com/kata/5a861de7ba1bb560580001c9/java)
-1. [Hack-22](https://www.codewars.com/kata/5510caecaacf801f820002ac/java)
 1. [Load value from system variable](https://www.codewars.com/kata/5b18ff8e7500be2d7f00003c/java)
 1. [String -> N iterations -> String](https://www.codewars.com/kata/5ae43ed6252e666a6b0000a4/java)
 1. [What is your country's currency symbol?](https://www.codewars.com/kata/5957996dbe7b4fef30000061/java)
