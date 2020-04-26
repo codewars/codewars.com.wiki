@@ -13,13 +13,6 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 > 6-kyu
 1. [Catalog](https://www.codewars.com/kata/59d9d8cb27ee005972000045/julia)
-1. [Consecutive strings](https://www.codewars.com/kata/56a5d994ac971f1ac500003e/julia)
-1. [Disease Spread](https://www.codewars.com/kata/566543703c72200f0b0000c9/julia)
-1. [Disguised sequences (II)](https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/julia)
-1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/julia)
-1. [Easy Balance Checking](https://www.codewars.com/kata/59d727d40e8c9dd2dd00009f/julia)
-1. [Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/julia)
-1. [Easy Line](https://www.codewars.com/kata/56e7d40129035aed6c000632/julia)
 1. [Errors : histogram](https://www.codewars.com/kata/59f44c7bd4b36946fd000052/julia)
 1. [Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069/julia)
 1. [Financing a purchase](https://www.codewars.com/kata/59c68ea2aeb2843e18000109/julia)
