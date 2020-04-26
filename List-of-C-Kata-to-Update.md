@@ -2,4 +2,4 @@ The following kata doesn't work with Clang 8. Please help updating them.
 
 ### `memory clobbered before allocated block` (See https://github.com/codewars/codewars-runner-cli/issues/813)
 
-1. [Simple Finite State Machine Compiler](https://www.codewars.com/kata/59923f1301726f5430000059/c)
+*nil*
