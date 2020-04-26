@@ -46,11 +46,6 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 
 1. ~~[Sort](https://www.codewars.com/kata/59562411b6819f7fe3000611/cpp)~~ _Should be retired instead because there are plenty of workarounds and it's not a good idea anyway_
 
-#### `static_assert`
-
-1. [Compile time #3 itoa (number to string)](https://www.codewars.com/kata/5a79713d373c2e3b4a000199/cpp)
-    - `static_assert` expression is not an integral constant expression
-
 #### Others
 
 1. ~~[\[wiz\] \[problem 1\]  Find Value  in Text Data](https://www.codewars.com/kata/581d9655fafc8580110000ab/cpp)~~ _Should be **retired** since the specs are unknown, tests are very weak and it has no hopes of being salvageable to acceptable kata quality_
