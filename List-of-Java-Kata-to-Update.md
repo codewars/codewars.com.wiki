@@ -4,8 +4,8 @@ Since Java 9 [new security features are added to prevent cross-module reflection
 
 ```
 WARNING: An illegal reflective access operation has occurred
-WARNING: Illegal reflective access by UserClass (file:/home/codewarrior/java/classes/) to field java.lang.reflect.Field.modifiers
-WARNING: Please consider reporting this to the maintainers of UserClass
+WARNING: Illegal reflective access by $PERPETRATOR (file:/home/codewarrior/java/classes/) to $VICTIM
+WARNING: Please consider reporting this to the maintainers of $PERPETRATOR
 WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
 WARNING: All illegal access operations will be denied in a future release
 ```
