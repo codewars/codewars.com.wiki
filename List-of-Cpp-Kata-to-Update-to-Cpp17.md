@@ -50,8 +50,6 @@ from https://stackoverflow.com/a/19728404. Feel free to update/add snippets.
 
 1. [Compile time #3 itoa (number to string)](https://www.codewars.com/kata/5a79713d373c2e3b4a000199/cpp)
     - `static_assert` expression is not an integral constant expression
-1. [Compile time #3.1 Make string](https://www.codewars.com/kata/5a7ab27bfd57772f4d001301/cpp)
-    - `static_assert` expression is not an integral constant expression
 
 #### Others
 
