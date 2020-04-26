@@ -5,7 +5,6 @@ The following kata doesn't support Java 11.
 1. [Count Empty Triangles in the Future](https://www.codewars.com/kata/5c7701fbb9e5260001c6eaec/java)
 1. [Count Empty Triangles in the Past](https://www.codewars.com/kata/5c76d04fdee0db3043b3c8f8/java)
 1. [Count Empty Triangles in the Present](https://www.codewars.com/kata/5c76ff740ff3cc0001fd21ea/java)
-1. [Gigabyte Streaming](https://www.codewars.com/kata/5a861de7ba1bb560580001c9/java)
 1. ~~[Where's the field?](https://www.codewars.com/kata/55dfb7be3a3603f32100005a/java)~~ _Should be **retired**_
 
 ---
