@@ -32,13 +32,6 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 1. [Salesman's Travel](https://www.codewars.com/kata/56af1a20509ce5b9b000001e/julia)
 1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d/julia)
 1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/julia)
-1. [Steps in k-primes](https://www.codewars.com/kata/5a48948e145c46820b00002f/julia)
-1. [Steps in Primes](https://www.codewars.com/kata/5613d06cee1e7da6d5000055/julia)
-1. [Tank Truck](https://www.codewars.com/kata/55f3da49e83ca1ddae0000ad/julia)
-1. [The Walker](https://www.codewars.com/kata/5b40b666dfb4291ad9000049/julia)
-1. [Tortoise racing](https://www.codewars.com/kata/55e2adece53b4cdcb900006c/julia)
-1. [Weight for weight](https://www.codewars.com/kata/55c6126177c9441a570000cc/julia)
-1. [Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58/julia)
 
 ### 5 kyu
 
