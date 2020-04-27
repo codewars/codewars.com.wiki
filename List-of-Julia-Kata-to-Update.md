@@ -6,7 +6,6 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 ## List of Kata
 
 + [Multiply](https://www.codewars.com/kata/50654ddff44f800200000004/julia)
-
 + [[6 kyu|List-of-Julia-Kata-to-Update#6-kyu]]
 + [[5 kyu|List-of-Julia-Kata-to-Update#5-kyu]]
 + [[4 kyu|List-of-Julia-Kata-to-Update#4-kyu]]
