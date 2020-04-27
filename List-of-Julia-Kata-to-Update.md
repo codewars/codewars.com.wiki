@@ -12,19 +12,7 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 ## List of Kata
 
-+ [[6 kyu|List-of-Julia-Kata-to-Update#6-kyu]]
 + [[5 kyu|List-of-Julia-Kata-to-Update#5-kyu]]
-
-### 6 kyu
-
-> 6-kyu
-
-1. [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/julia)
-1. [PI approximation ](https://www.codewars.com/kata/550527b108b86f700000073f/julia)
-1. [Playing on a chessboard](https://www.codewars.com/kata/55ab4f980f2d576c070000f4/julia)
-1. [Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050/julia)
-1. [Playing with passphrases](https://www.codewars.com/kata/559536379512a64472000053/julia)
-1. [Positions Average](https://www.codewars.com/kata/59f4a0acbee84576800000af/julia)
 
 ### 5 kyu
 
