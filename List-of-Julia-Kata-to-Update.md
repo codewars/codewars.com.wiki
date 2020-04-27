@@ -6,7 +6,7 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 - Add `.` before the `UserModule` in `using UserModule` in the tests
 - Import the missing modules (e.g `Printf`)
-- Things are renamed (e.g `shift!` -> `popleft!`, `IntSet` -> `BitSet`, `contains` -> `occursin`)
+- Things are renamed (e.g `shift!` -> `popleft!`, `IntSet` -> `BitSet`, `contains` -> `occursin` (with arguments swapped))
 - Method signature changes (e.g `replace`, `split`)
 - For all `printf`s that uses user returned values, the user returned value should be wrapped with `repr()` to prevent `printf`-ing `nothing` which is an error since Julia 0.7
 
@@ -18,7 +18,7 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 ### 6 kyu
 
 > 6-kyu
-1. [Catalog](https://www.codewars.com/kata/59d9d8cb27ee005972000045/julia)
+
 1. [Help the bookseller !](https://www.codewars.com/kata/54dc6f5a224c26032800005c/julia)
 1. [Hidden "Cubic" numbers](https://www.codewars.com/kata/55031bba8cba40ada90011c4/julia)
 1. [How Much?](https://www.codewars.com/kata/55b4d87a3766d9873a0000d4/julia)
@@ -53,6 +53,7 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 ### 5 kyu
 
 > 5kyu
+
 1. [Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/julia)
 1. [Buddy Pairs](https://www.codewars.com/kata/59ccf051dcc4050f7800008f/julia)
 1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/julia)
