@@ -19,11 +19,4 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 > 5kyu
 
 1. [Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/julia)
-1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/julia)
-1. [Find the smallest](https://www.codewars.com/kata/573992c724fc289553000e95/julia)
-1. [Gap in Primes](https://www.codewars.com/kata/561e9c843a2ef5a40c0000a4/julia)
-1. [Getting along with Bernoulli's numbers](https://www.codewars.com/kata/5a02cf76c9fc0ee71d0000d5/julia)
-1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/julia)
-1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/julia)
-1. [Integers: Recreation One](https://www.codewars.com/kata/55aa075506463dac6600010d/julia)
 1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/julia)
