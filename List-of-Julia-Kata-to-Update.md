@@ -5,10 +5,8 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 ## List of Kata
 
-+ [Multiply](https://www.codewars.com/kata/50654ddff44f800200000004/julia)
 + [[6 kyu|List-of-Julia-Kata-to-Update#6-kyu]]
 + [[5 kyu|List-of-Julia-Kata-to-Update#5-kyu]]
-+ [[4 kyu|List-of-Julia-Kata-to-Update#4-kyu]]
 
 ### 6 kyu
 
@@ -82,14 +80,3 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/julia)
 1. [Which x for that sum?](https://www.codewars.com/kata/5b1cd19fcd206af728000056/julia)
 1. [up AND down](https://www.codewars.com/kata/56cac350145912e68b0006f0/julia)
-
-
-### 4 kyu
-
-> 4kyu
-1. [Twice linear](https://www.codewars.com/kata/5672682212c8ecf83e000050/julia)
-1. [Magnet particules in boxes](https://www.codewars.com/kata/56c04261c3fcf33f2d000534/julia)
-1. [Sum by Factors](https://www.codewars.com/kata/54d496788776e49e6b00052f/julia)
-1. [Square into Squares. Protect trees!](https://www.codewars.com/kata/54eb33e5bc1a25440d000891/julia)
-1. [Strings Mix](https://www.codewars.com/kata/5629db57620258aa9d000014/julia)
-1. [Getting along with Integer Partitions](https://www.codewars.com/kata/55cf3b567fc0e02b0b00000b/julia)
