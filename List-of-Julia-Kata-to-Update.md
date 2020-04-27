@@ -6,7 +6,7 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 - Add `.` before the `UserModule` in `using UserModule` in the tests
 - Import the missing modules (e.g `Printf`)
-- Things are renamed (e.g `shift!` -> `popleft!`, `IntSet` -> `BitSet`, `contains` -> `occursin` (with arguments swapped))
+- Things are renamed (e.g `shift!` -> `popfirst!`, `IntSet` -> `BitSet`, `contains` -> `occursin` (with arguments swapped))
 - Method signature changes (e.g `replace`, `split`)
 - For all `printf`s that uses user returned values, the user returned value should be wrapped with `repr()` to prevent `printf`-ing `nothing` which is an error since Julia 0.7
 
@@ -38,4 +38,7 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 1. [Is  my friend cheating?](https://www.codewars.com/kata/5547cc7dcad755e480000004/julia)
 1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/julia)
 1. [k-Primes](https://www.codewars.com/kata/5726f813c8dcebf5ed000a6b/julia)
+1. [Matching And Substituting](https://www.codewars.com/kata/59de1e2fe50813a046000124/julia)
+1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/julia)
+1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/julia)
 1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/julia)
