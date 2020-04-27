@@ -18,5 +18,4 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 > 5kyu
 
-1. [Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/julia)
 1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/julia)
