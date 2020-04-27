@@ -51,10 +51,6 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 
 1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-1. [Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044/haskell)
-1. [Count ones in a segment](https://www.codewars.com/kata/596d34df24a04ee1e3000a25/haskell)
-1. [Count the Digit](https://www.codewars.com/kata/566fc12495810954b1000030/haskell)
-1. [Count the Monkeys!](https://www.codewars.com/kata/56f69d9f9400f508fb000ba7/haskell)
 1. [Count vowels](https://www.codewars.com/kata/57a1dd9fcf1fa5d0d100005f/haskell)
 1. [Counting Change Combinations](https://www.codewars.com/kata/541af676b589989aed0009e7/haskell)
 1. [Counting Duplicates](https://www.codewars.com/kata/54bf1c2cd5b56cc47f0007a1/haskell)
