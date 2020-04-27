@@ -26,7 +26,4 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 1. [Going to zero or to infinity?](https://www.codewars.com/kata/55a29405bc7d2efaff00007c/julia)
 1. [Help your granny!](https://www.codewars.com/kata/5536a85b6ed4ee5a78000035/julia)
 1. [Integers: Recreation One](https://www.codewars.com/kata/55aa075506463dac6600010d/julia)
-1. [Is  my friend cheating?](https://www.codewars.com/kata/5547cc7dcad755e480000004/julia)
-1. [John and Ann sign up for Codewars](https://www.codewars.com/kata/57591ef494aba64d14000526/julia)
-1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/julia)
 1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/julia)
