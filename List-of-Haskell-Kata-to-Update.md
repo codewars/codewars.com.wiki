@@ -51,13 +51,6 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 
 1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-1. [Count vowels](https://www.codewars.com/kata/57a1dd9fcf1fa5d0d100005f/haskell)
-1. [Counting Change Combinations](https://www.codewars.com/kata/541af676b589989aed0009e7/haskell)
-1. [Counting Duplicates](https://www.codewars.com/kata/54bf1c2cd5b56cc47f0007a1/haskell)
-1. [Counting power sets](https://www.codewars.com/kata/54381f0b6f032f933c000108/haskell)
-1. [Counting sheep...](https://www.codewars.com/kata/54edbc7200b811e956000556/haskell)
-1. [Create Phone Number](https://www.codewars.com/kata/525f50e3b73515a6db000b83/haskell)
-1. [Credit card issuer checking](https://www.codewars.com/kata/5701e43f86306a615c001868/haskell)
 1. [Credit Card Mask](https://www.codewars.com/kata/5412509bd436bd33920011bc/haskell)
 1. [Curing Arachnophobia](https://www.codewars.com/kata/5bc73331797b005d18000255/haskell)
 1. [Custom sort function](https://www.codewars.com/kata/52105fab0bd0ce9dd00000fe/haskell)
