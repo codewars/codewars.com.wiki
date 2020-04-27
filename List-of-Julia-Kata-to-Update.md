@@ -19,16 +19,6 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 > 6-kyu
 
-1. [Help the bookseller !](https://www.codewars.com/kata/54dc6f5a224c26032800005c/julia)
-1. [Hidden "Cubic" numbers](https://www.codewars.com/kata/55031bba8cba40ada90011c4/julia)
-1. [How Much?](https://www.codewars.com/kata/55b4d87a3766d9873a0000d4/julia)
-1. [Integers: Recreation Two](https://www.codewars.com/kata/55e86e212fce2aae75000060/julia)
-1. [Irreducible Sum of Rationals](https://www.codewars.com/kata/5517fcb0236c8826940003c9/julia)
-1. [Meeting](https://www.codewars.com/kata/59df2f8f08c6cec835000012/julia)
-1. [Moduli number system](https://www.codewars.com/kata/54db15b003e88a6a480000b9/julia)
-1. [Moves in squared strings (II)](https://www.codewars.com/kata/56dbe7f113c2f63570000b86/julia)
-1. [Moves in squared strings (III)](https://www.codewars.com/kata/56dbeec613c2f63be4000be6/julia)
-1. [Moves in squared strings (IV)](https://www.codewars.com/kata/56dbf59b0a10feb08c000227/julia)
 1. [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/julia)
 1. [PI approximation ](https://www.codewars.com/kata/550527b108b86f700000073f/julia)
 1. [Playing on a chessboard](https://www.codewars.com/kata/55ab4f980f2d576c070000f4/julia)
