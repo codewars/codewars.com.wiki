@@ -25,9 +25,6 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 1. [Playing with digits](https://www.codewars.com/kata/5552101f47fc5178b1000050/julia)
 1. [Playing with passphrases](https://www.codewars.com/kata/559536379512a64472000053/julia)
 1. [Positions Average](https://www.codewars.com/kata/59f4a0acbee84576800000af/julia)
-1. [Prize Draw](https://www.codewars.com/kata/5616868c81a0f281e500005c/julia)
-1. [Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006/julia)
-1. [Rectangle into Squares](https://www.codewars.com/kata/55466989aeecab5aac00003e/julia)
 
 ### 5 kyu
 
