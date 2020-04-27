@@ -18,12 +18,6 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 > 6-kyu
 1. [Catalog](https://www.codewars.com/kata/59d9d8cb27ee005972000045/julia)
-1. [Errors : histogram](https://www.codewars.com/kata/59f44c7bd4b36946fd000052/julia)
-1. [Experimenting with a sequence of complex numbers](https://www.codewars.com/kata/5b06c990908b7eea73000069/julia)
-1. [Financing a purchase](https://www.codewars.com/kata/59c68ea2aeb2843e18000109/julia)
-1. [Financing Plan on Planet XY140Z-n](https://www.codewars.com/kata/559ce00b70041bc7b600013d/julia)
-1. [Floating-point Approximation (I)](https://www.codewars.com/kata/58184387d14fc32f2b0012b2/julia)
-1. [Floating-point Approximation (II)](https://www.codewars.com/kata/581ee0db1bbdd04e010002fd/julia)
 1. [Help the bookseller !](https://www.codewars.com/kata/54dc6f5a224c26032800005c/julia)
 1. [Hidden "Cubic" numbers](https://www.codewars.com/kata/55031bba8cba40ada90011c4/julia)
 1. [How Much?](https://www.codewars.com/kata/55b4d87a3766d9873a0000d4/julia)
