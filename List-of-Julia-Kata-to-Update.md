@@ -18,16 +18,8 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 
 > 5kyu
 
-1. [Best travel](https://www.codewars.com/kata/55e7280b40e1c4a06d0000aa/julia)
-1. [Buddy Pairs](https://www.codewars.com/kata/59ccf051dcc4050f7800008f/julia)
-1. [Coding with Squared Strings](https://www.codewars.com/kata/56fcc393c5957c666900024d/julia)
-1. [Common Denominators](https://www.codewars.com/kata/54d7660d2daf68c619000d95/julia)
 1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/julia)
 1. [Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/julia)
-1. [Diophantine Equation](https://www.codewars.com/kata/554f76dca89983cc400000bb/julia)
-1. [Directions Reduction](https://www.codewars.com/kata/550f22f4d758534c1100025a/julia)
-1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/julia)
-1. [Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/julia)
 1. [Fibo akin](https://www.codewars.com/kata/5772382d509c65de7e000982/julia)
 1. [Find the smallest](https://www.codewars.com/kata/573992c724fc289553000e95/julia)
 1. [Gap in Primes](https://www.codewars.com/kata/561e9c843a2ef5a40c0000a4/julia)
