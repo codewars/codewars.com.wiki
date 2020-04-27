@@ -41,8 +41,4 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 1. [Matching And Substituting](https://www.codewars.com/kata/59de1e2fe50813a046000124/julia)
 1. [Perimeter of squares in a rectangle](https://www.codewars.com/kata/559a28007caad2ac4e000083/julia)
 1. [Phone Directory](https://www.codewars.com/kata/56baeae7022c16dd7400086e/julia)
-1. [Primes in numbers](https://www.codewars.com/kata/54d512e62a5e54c96200019e/julia)
-1. [Product of consecutive Fib numbers](https://www.codewars.com/kata/5541f58a944b85ce6d00006a/julia)
 1. [Some Egyptian fractions](https://www.codewars.com/kata/54f8693ea58bce689100065f/julia)
-1. [Which x for that sum?](https://www.codewars.com/kata/5b1cd19fcd206af728000056/julia)
-1. [up AND down](https://www.codewars.com/kata/56cac350145912e68b0006f0/julia)
