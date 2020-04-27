@@ -28,10 +28,6 @@ Julia 1.0 was added, existing Julia kata should be updated to work with 1.0.
 1. [Prize Draw](https://www.codewars.com/kata/5616868c81a0f281e500005c/julia)
 1. [Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006/julia)
 1. [Rectangle into Squares](https://www.codewars.com/kata/55466989aeecab5aac00003e/julia)
-1. [Reverse or rotate?](https://www.codewars.com/kata/56b5afb4ed1f6d5fb0000991/julia)
-1. [Salesman's Travel](https://www.codewars.com/kata/56af1a20509ce5b9b000001e/julia)
-1. [Simpson's Rule - Approximate Integration](https://www.codewars.com/kata/565abd876ed46506d600000d/julia)
-1. [Statistics for an Athletic Association](https://www.codewars.com/kata/55b3425df71c1201a800009c/julia)
 
 ### 5 kyu
 
