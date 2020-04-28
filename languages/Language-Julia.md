@@ -4,7 +4,6 @@ Beta
 
 ### Versions
 
-- 0.6
 - 1.0
 
 ### Test Frameworks
@@ -30,7 +29,7 @@ end
 #### With Random Tests
 ```julia
 using FactCheck
-using Solution
+using .Solution
 
 facts("multiply") do
   context("fixed tests") do
