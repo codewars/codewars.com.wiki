@@ -36,6 +36,7 @@ The following languages are supported. Click on one to learn more about the envi
 - [Agda](https://github.com/Codewars/codewars.com/wiki/Language-Agda)
 - [BF](https://github.com/Codewars/codewars.com/wiki/Language-BF)
 - [CFML](https://github.com/Codewars/codewars.com/wiki/Language-CFML)
+- [COBOL](https://github.com/codewars/codewars.com/wiki/Language-COBOL)
 - [Elm](https://github.com/Codewars/codewars.com/wiki/Language-Elm)
 - [Erlang](https://github.com/Codewars/codewars.com/wiki/Language-Erlang)
 - [Factor](https://github.com/Codewars/codewars.com/wiki/Language-Factor)
@@ -58,7 +59,6 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
-- [COBOL](https://github.com/codewars/codewars.com/wiki/Language-COBOL)
 
 ### Languages without Test Support
 
