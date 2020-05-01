@@ -855,8 +855,3 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Write Number in Expanded Form](https://www.codewars.com/kata/5842df8ccbd22792a4000245/haskell)
 1. [Write your own multiplication function](https://www.codewars.com/kata/55988922d24a02ccd0000063/haskell)
 1. [Writing applicative parsers from scratch](https://www.codewars.com/kata/54f1fdb7f29358dd1f00015d/haskell)
-1. [You Can't Code Under Pressure #1](https://www.codewars.com/kata/53ee5429ba190077850011d4/haskell)
-1. [You Shall Not Parse!](https://www.codewars.com/kata/547b51dcd587f852e4000ad6/haskell)
-1. [You're a square!](https://www.codewars.com/kata/54c27a33fb7da0db0100040e/haskell)
-1. [Your order,  please](https://www.codewars.com/kata/55c45be3b2079eccff00010f/haskell)
-1. [Your Ride Is Here](https://www.codewars.com/kata/55491e9e50f2fc92f3000074/haskell)
