@@ -436,7 +436,6 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Numbers that are a power  of their  sum of  digits](https://www.codewars.com/kata/55f4e56315a375c1ed000159/haskell)
 1. [Numbers Which Sum of Powers of Its Digits Is The Same Number](https://www.codewars.com/kata/560a4962c0cc5c2a16000068/haskell)
 1. [Numbers with this digit inside](https://www.codewars.com/kata/57ad85bb7cb1f3ae7c000039/haskell)
-1. [Open Knight's Tour problem](https://www.codewars.com/kata/58599c35994864e9ee00017f/haskell)
 1. [Operator Parser](https://www.codewars.com/kata/5842777813ee50ef38000020/haskell)
 1. [Padovan numbers](https://www.codewars.com/kata/5803ee0ed5438edcc9000087/haskell)
 1. [PaginationHelper](https://www.codewars.com/kata/515bb423de843ea99400000a/haskell)
