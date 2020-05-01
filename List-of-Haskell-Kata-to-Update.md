@@ -43,18 +43,13 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~
 
 ### Exceptional Cases
 
-*nil, put stuff here when applicable*
+1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)  
+Blocked by https://github.com/codewars/codewars.com/issues/2112
 
 ### List of Kata
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
-1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
-1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
-1. [Credit Card Mask](https://www.codewars.com/kata/5412509bd436bd33920011bc/haskell)
-1. [Curing Arachnophobia](https://www.codewars.com/kata/5bc73331797b005d18000255/haskell)
-1. [Custom sort function](https://www.codewars.com/kata/52105fab0bd0ce9dd00000fe/haskell)
-1. [Cycle a list of values](https://www.codewars.com/kata/5456812629ccbf311b000078/haskell)
 1. [Daggerlang](https://www.codewars.com/kata/543adc5dc921a46f3e000029/haskell)
 1. [Data compression using run-length encoding](https://www.codewars.com/kata/578bf2d8daa01a4ee8000046/haskell)
 1. [Data Structure #0 True or False](https://www.codewars.com/kata/5bba2a9940196db222000022/haskell)
