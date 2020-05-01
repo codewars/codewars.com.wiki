@@ -670,7 +670,6 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Sorted Union](https://www.codewars.com/kata/5729c30961cecadc4f001878/haskell)
 1. [Sorted? yes? no? how?](https://www.codewars.com/kata/580a4734d6df748060000045/haskell)
 1. [Sorting Dictionaries](https://www.codewars.com/kata/53da6a7e112bd15cbc000012/haskell)
-1. ~~[Sorting lists by length and lexicographically](https://www.codewars.com/kata/542712c3a16825621e000b65/haskell)~~ Updated
 1. [Sorting on planet Twisted-3-7](https://www.codewars.com/kata/58068479c27998b11900056e/haskell)
 1. [Special Multiples](https://www.codewars.com/kata/55e785dfcb59864f200000d9/haskell)
 1. [Speed Control](https://www.codewars.com/kata/56484848ba95170a8000004d/haskell)
