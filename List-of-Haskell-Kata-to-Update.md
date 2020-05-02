@@ -52,6 +52,31 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~
 
 1. [BECOME IMMORTAL](https://www.codewars.com/kata/59568be9cc15b57637000054/haskell)
 
+##### [I Liked the SQL Better...](https://www.codewars.com/kata/53d2c97d7152a59b64001033/haskell)  
+Haskell version should be **removed** because it's not even working at GHC 7.10, while GHC 8.2 gives this message:
+```
+src/Movies.hs:5:1: error:
+    Could not find module ‘Database.Persist’
+    Use -v to see a list of the files searched for.
+  |
+5 | import Database.Persist (insertMany)
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+src/Movies.hs:6:1: error:
+    Could not find module ‘Database.Persist.Sqlite’
+    Use -v to see a list of the files searched for.
+  |
+6 | import Database.Persist.Sqlite (runSqlite, runMigration)
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+src/Movies.hs:7:1: error:
+    Could not find module ‘Database.Persist.TH’
+    Use -v to see a list of the files searched for.
+  |
+7 | import Database.Persist.TH (mkPersist, mkMigrate, persistUpperCase, share, sqlSettings)
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+```
+
 ### List of Kata
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
@@ -187,7 +212,6 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Hungry Sequence](https://www.codewars.com/kata/59842c635dacec84e500001d/haskell)
 1. [Hutton's Razor](https://www.codewars.com/kata/543833d86f032f0942000264/haskell)
 1. [Hyper Sphere](https://www.codewars.com/kata/52de9bd621c71b919c000592/haskell)
-1. [I Liked the SQL Better...](https://www.codewars.com/kata/53d2c97d7152a59b64001033/haskell)
 1. [I love Lisp](https://www.codewars.com/kata/598a82f07bad362e1d000003/haskell)
 1. [I love you,  a little ,  a lot,  passionately ... not at all](https://www.codewars.com/kata/57f24e6a18e9fad8eb000296/haskell)
 1. [Image Processing](https://www.codewars.com/kata/5239078120eeabe18f0000da/haskell)
