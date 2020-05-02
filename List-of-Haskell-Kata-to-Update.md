@@ -112,8 +112,6 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Find the unique number](https://www.codewars.com/kata/585d7d5adb20cf33cb000235/haskell)
 1. [Find the unique number](https://www.codewars.com/kata/55f81f9aa51f9b72a200002f/haskell)
 1. [Find the vowels](https://www.codewars.com/kata/5680781b6b7c2be860000036/haskell)
-1. [Finding an appointment](https://www.codewars.com/kata/525f277c7103571f47000147/haskell)
-1. [Finding the Closest Maximum Values of a Function to an Upper Limit](https://www.codewars.com/kata/56085481f82c1672d000001f/haskell)
 1. [Hamming Distance](https://www.codewars.com/kata/5410c0e6a0e736cf5b000e69/haskell)
 1. [Hamming Distance - Part 1: Binary codes](https://www.codewars.com/kata/5624e574ec6034c3a20000e6/haskell)
 1. [Hamming Numbers](https://www.codewars.com/kata/526d84b98f428f14a60008da/haskell)
