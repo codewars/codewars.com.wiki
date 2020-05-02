@@ -43,8 +43,11 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~
 
 ### Exceptional Cases
 
-1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)  
-Blocked by https://github.com/codewars/codewars.com/issues/2112
+##### Blocked by https://github.com/codewars/codewars.com/issues/2112
+
+1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
+1. [Escape the Mines or die !](https://www.codewars.com/kata/5933d213cff4acb19300006c)
+
 
 ### List of Kata
 
@@ -94,36 +97,6 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Dropcaps](https://www.codewars.com/kata/559e5b717dd758a3eb00005a/haskell)
 1. [Drying Potatoes](https://www.codewars.com/kata/58ce8725c835848ad6000007/haskell)
 1. [Dubstep](https://www.codewars.com/kata/551dc350bf4e526099000ae5/haskell)
-1. [Ease the StockBroker](https://www.codewars.com/kata/54de3257f565801d96001200/haskell)
-1. [Easy Cyclist's Training](https://www.codewars.com/kata/5879f95892074d769f000272/haskell)
-1. [Easy Diagonal](https://www.codewars.com/kata/559b8e46fa060b2c6a0000bf/haskell)
-1. [Easy Line](https://www.codewars.com/kata/56e7d40129035aed6c000632/haskell)
-1. [Easy wallpaper](https://www.codewars.com/kata/567501aec64b81e252000003/haskell)
-1. [Emirps](https://www.codewars.com/kata/55de8eabd9bef5205e0000ba/haskell)
-1. [Encrypt this!](https://www.codewars.com/kata/5848565e273af816fb000449/haskell)
-1. [Equal Sides Of An Array](https://www.codewars.com/kata/5679aa472b8f57fb8c000047/haskell)
-1. [Equation Discovery](https://www.codewars.com/kata/59dfa63727ee00ac4700023d/haskell)
-1. [Escape the Mines !](https://www.codewars.com/kata/5326ef17b7320ee2e00001df/haskell)
-1. [Escape the Mines or die !](https://www.codewars.com/kata/5933d213cff4acb19300006c/haskell)
-1. [Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)](https://www.codewars.com/kata/586dd26a69b6fd46dd0000c0/haskell)
-1. [Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7/haskell)
-1. [Esolang Interpreters #3 - Custom Paintf**k Interpreter](https://www.codewars.com/kata/5868a68ba44cfc763e00008d/haskell)
-1. [Esolang: InfiniTick](https://www.codewars.com/kata/58817056e7a31c2ceb000052/haskell)
-1. [Esolang: MiniBitMove](https://www.codewars.com/kata/587c0138110b20624e000253/haskell)
-1. [Esolang: Tick](https://www.codewars.com/kata/587edac2bdf76ea23500011a/haskell)
-1. [Esolang: Ticker](https://www.codewars.com/kata/5876e24130b45aaa0c00001d/haskell)
-1. [esreveR](https://www.codewars.com/kata/5413759479ba273f8100003d/haskell)
-1. [Estimating Amounts of Subsets](https://www.codewars.com/kata/584703d76f6cf6ffc6000275/haskell)
-1. [Euler's method for a first-order ODE](https://www.codewars.com/kata/56347fcfd086de8f11000014/haskell)
-1. [Even numbers in an array](https://www.codewars.com/kata/5a431c0de1ce0ec33a00000c/haskell)
-1. [Even or Odd](https://www.codewars.com/kata/53da3dbb4a5168369a0000fe/haskell)
-1. [Excel sheet column numbers](https://www.codewars.com/kata/55ee3ebff71e82a30000006a/haskell)
-1. [Excessively Abundant Numbers](https://www.codewars.com/kata/56a75b91688b49ad94000015/haskell)
-1. [Exclusive "or" (xor) Logical Operator](https://www.codewars.com/kata/56fa3c5ce4d45d2a52001b3c/haskell)
-1. [Exercise in Summing](https://www.codewars.com/kata/52cd0d600707d0abcd0003eb/haskell)
-1. [Exes and Ohs](https://www.codewars.com/kata/55908aad6620c066bc00002a/haskell)
-1. [Exponentials as fractions](https://www.codewars.com/kata/54f5f22a00ecc4184c000034/haskell)
-1. [Expression Transpiler](https://www.codewars.com/kata/597ccf7613d879c4cb00000f/haskell)
 1. [Fabergè Easter Eggs crush test](https://www.codewars.com/kata/54cb771c9b30e8b5250011d4/haskell)
 1. [Faberge easter eggs crush test [linear]](https://www.codewars.com/kata/5976c5a5cd933a7bbd000029/haskell)
 1. [Factorial](https://www.codewars.com/kata/57a049e253ba33ac5e000212/haskell)
