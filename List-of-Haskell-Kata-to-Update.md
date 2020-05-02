@@ -53,11 +53,6 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
-1. [Daggerlang](https://www.codewars.com/kata/543adc5dc921a46f3e000029/haskell)
-1. [Data compression using run-length encoding](https://www.codewars.com/kata/578bf2d8daa01a4ee8000046/haskell)
-1. [Data Structure #0 True or False](https://www.codewars.com/kata/5bba2a9940196db222000022/haskell)
-1. [Data Types à la Carte](https://www.codewars.com/kata/54808fc8ab03a23e82000a1f/haskell)
-1. [Data Types à la Carte [fork]](https://www.codewars.com/kata/592a1c156d6c5a56c800001f/haskell)
 1. [Decimal to Factorial and Back](https://www.codewars.com/kata/54e320dcebe1e583250008fd/haskell)
 1. [Decipher this! ](https://www.codewars.com/kata/581e014b55f2c52bb00000f8/haskell)
 1. [Decode the Morse code ](https://www.codewars.com/kata/54b724efac3d5402db00065e/haskell)
