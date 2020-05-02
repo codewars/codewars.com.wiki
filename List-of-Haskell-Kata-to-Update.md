@@ -773,4 +773,3 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Two Joggers](https://www.codewars.com/kata/5274d9d3ebc3030802000165/haskell)
 1. [Two to One](https://www.codewars.com/kata/5656b6906de340bd1b0000ac/haskell)
 1. [Type Transpiler](https://www.codewars.com/kata/59a6949d398b5d6aec000007/haskell)
-1. [Waring's problem](https://www.codewars.com/kata/54c9fa0c7120b55bb500021b/haskell)
