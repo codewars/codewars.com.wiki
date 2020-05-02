@@ -140,7 +140,6 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Functional Addition](https://www.codewars.com/kata/538835ae443aae6e03000547/haskell)
 1. [Functional streams](https://www.codewars.com/kata/5512ec4bbe2074421d00028c/haskell)
 1. [Functions of Integers on Cartesian Plane](https://www.codewars.com/kata/559e3224324a2b6e66000046/haskell)
-1. [Generalizing the N-Queens problem](https://www.codewars.com/kata/587401831c6060881c0004fa/haskell)
 1. [Hamming Distance](https://www.codewars.com/kata/5410c0e6a0e736cf5b000e69/haskell)
 1. [Hamming Distance - Part 1: Binary codes](https://www.codewars.com/kata/5624e574ec6034c3a20000e6/haskell)
 1. [Hamming Numbers](https://www.codewars.com/kata/526d84b98f428f14a60008da/haskell)
