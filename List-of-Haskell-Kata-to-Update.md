@@ -56,7 +56,6 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
-1. [Dice rolls threshold](https://www.codewars.com/kata/55d18ceefdc5aba4290000e5/haskell)
 1. [Fabergè Easter Eggs crush test](https://www.codewars.com/kata/54cb771c9b30e8b5250011d4/haskell)
 1. [Faberge easter eggs crush test [linear]](https://www.codewars.com/kata/5976c5a5cd933a7bbd000029/haskell)
 1. [Factorial](https://www.codewars.com/kata/57a049e253ba33ac5e000212/haskell)
