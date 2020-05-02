@@ -46,8 +46,11 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~
 ##### Blocked by https://github.com/codewars/codewars.com/issues/2112
 
 1. [4 By 4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/haskell)
-1. [Escape the Mines or die !](https://www.codewars.com/kata/5933d213cff4acb19300006c)
+1. [Escape the Mines or die !](https://www.codewars.com/kata/5933d213cff4acb19300006c/haskell)
 
+##### https://github.com/codewars/codewars-runner-cli/issues/655
+
+1. [BECOME IMMORTAL](https://www.codewars.com/kata/59568be9cc15b57637000054/haskell)
 
 ### List of Kata
 
