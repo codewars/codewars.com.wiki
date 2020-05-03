@@ -84,7 +84,6 @@ src/Movies.hs:7:1: error:
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
-1. [I love Lisp](https://www.codewars.com/kata/598a82f07bad362e1d000003/haskell)
 1. [Operator Parser](https://www.codewars.com/kata/5842777813ee50ef38000020/haskell)
 1. [Padovan numbers](https://www.codewars.com/kata/5803ee0ed5438edcc9000087/haskell)
 1. [PaginationHelper](https://www.codewars.com/kata/515bb423de843ea99400000a/haskell)
