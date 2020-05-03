@@ -84,12 +84,6 @@ src/Movies.hs:7:1: error:
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
-1. [Parse nice int from char problem](https://www.codewars.com/kata/557cd6882bfa3c8a9f0000c1/haskell)
-1. [Partial Word Searching](https://www.codewars.com/kata/54b81566cd7f51408300022d/haskell)
-1. [Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/haskell)
-1. [Pascal's Triangle](https://www.codewars.com/kata/5226eb40316b56c8d500030f/haskell)
-1. [Paths in the Grid](https://www.codewars.com/kata/56a127b14d9687bba200004d/haskell)
-1. [Peano and Church](https://www.codewars.com/kata/5922530af9c157651d0000aa/haskell)
 1. [Peano numbers](https://www.codewars.com/kata/5779b0f0ec883247b2000117/haskell)
 1. [Pentabonacci](https://www.codewars.com/kata/55c9172ee4bb15af9000005d/haskell)
 1. [Penultimate](https://www.codewars.com/kata/54162d1333c02486a700011d/haskell)
