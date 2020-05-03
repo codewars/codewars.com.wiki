@@ -84,16 +84,6 @@ src/Movies.hs:7:1: error:
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
-1. [Operator Parser](https://www.codewars.com/kata/5842777813ee50ef38000020/haskell)
-1. [Padovan numbers](https://www.codewars.com/kata/5803ee0ed5438edcc9000087/haskell)
-1. [PaginationHelper](https://www.codewars.com/kata/515bb423de843ea99400000a/haskell)
-1. [Pairs of integers from 0 to n](https://www.codewars.com/kata/588e27b7d1140d31cb000060/haskell)
-1. [Palindrome chain length](https://www.codewars.com/kata/525f039017c7cd0e1a000a26/haskell)
-1. [Palindrome for your Dome](https://www.codewars.com/kata/53046ceefe87e4905e00072a/haskell)
-1. [Palindromic Numbers](https://www.codewars.com/kata/52a0f488852a85c723000aca/haskell)
-1. [Parabolic Arc Length](https://www.codewars.com/kata/562e274ceca15ca6e70000d3/haskell)
-1. [Parse float](https://www.codewars.com/kata/57a386117cb1f31890000039/haskell)
-1. [Parse HTML/CSS Colors](https://www.codewars.com/kata/58b57ae2724e3c63df000006/haskell)
 1. [Parse nice int from char problem](https://www.codewars.com/kata/557cd6882bfa3c8a9f0000c1/haskell)
 1. [Partial Word Searching](https://www.codewars.com/kata/54b81566cd7f51408300022d/haskell)
 1. [Parts of a list](https://www.codewars.com/kata/56f3a1e899b386da78000732/haskell)
