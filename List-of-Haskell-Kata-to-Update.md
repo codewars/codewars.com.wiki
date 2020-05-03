@@ -232,4 +232,3 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Sum of list of Integer Just's](https://www.codewars.com/kata/57da7ca63150b02e6400026b/haskell)
 1. [Sum of list values](https://www.codewars.com/kata/57a0515f53ba33ac5e000245/haskell)
 1. [Sum of many ints](https://www.codewars.com/kata/54c2fc0552791928c9000517/haskell)
-1. [Sum of Multiples](https://www.codewars.com/kata/57241e0f440cd279b5000829/haskell)
