@@ -84,9 +84,6 @@ src/Movies.hs:7:1: error:
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
-1. [SafeSqrt](https://www.codewars.com/kata/57ecdd3d2559761b60000403/haskell)
-1. [Salesman's Travel](https://www.codewars.com/kata/56af1a20509ce5b9b000001e/haskell)
-1. [Say `Hi` - Person type](https://www.codewars.com/kata/57a852c353ba334961001480/haskell)
 1. [Scaling Squared Strings](https://www.codewars.com/kata/56ed20a2c4e5d69155000301/haskell)
 1. [Scheduling (Shortest Job First or SJF)](https://www.codewars.com/kata/550cc572b9e7b563be00054f/haskell)
 1. [Scoring Tests](https://www.codewars.com/kata/55d2aee99f30dbbf8b000001/haskell)
@@ -104,11 +101,6 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [SequenceSum](https://www.codewars.com/kata/5436f26c4e3d6c40e5000282/haskell)
 1. [Series of integers from 0 to n](https://www.codewars.com/kata/5841f4fb673ea2a2ae000111/haskell)
 1. [SevenAte9](https://www.codewars.com/kata/559f44187fa851efad000087/haskell)
-1. [Share prices](https://www.codewars.com/kata/5603a4dd3d96ef798f000068/haskell)
-1. [Shop Inventory Manager](https://www.codewars.com/kata/55d1d06def244b18c100007c/haskell)
-1. [shorter concat [reverse longer]](https://www.codewars.com/kata/54557d61126a00423b000a45/haskell)
-1. [Shortest list, lazily](https://www.codewars.com/kata/585a8bd717cc9027e3000274/haskell)
-1. [Shortest Word](https://www.codewars.com/kata/57cebe1dc6fdc20c57000ac9/haskell)
 1. [Sierpinski's Gasket](https://www.codewars.com/kata/53ea3ad17b5dfe1946000278/haskell)
 1. [Sieve of Eratosthenes](https://www.codewars.com/kata/55f0b69fe3ef582c4100008a/haskell)
 1. [SillyCASE](https://www.codewars.com/kata/552ab0a4db0236ff1a00017a/haskell)
