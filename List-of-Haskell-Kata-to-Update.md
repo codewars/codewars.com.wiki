@@ -366,4 +366,3 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Swap the head and the tail](https://www.codewars.com/kata/5a34f087c5e28462d9000082/haskell)
 1. [Swapping values (Revamped!)](https://www.codewars.com/kata/5956a69343e2a8e67b00000a/haskell)
 1. [Symbols counted ](https://www.codewars.com/kata/59ddeeb2fc3c49186f00009c/haskell)
-1. [Type Transpiler](https://www.codewars.com/kata/59a6949d398b5d6aec000007/haskell)
