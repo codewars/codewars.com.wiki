@@ -84,7 +84,6 @@ src/Movies.hs:7:1: error:
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
-1. [Poker Hands](https://www.codewars.com/kata/5465e8447b8c38c6b20007b9/haskell)
 1. [Rainfall](https://www.codewars.com/kata/56a32dd6e4f4748cc3000006/haskell)
 1. [Raise Me to The Third Power, Search My Divisors... .....Could You Believe that?](https://www.codewars.com/kata/56060ba7b02b967eb1000013/haskell)
 1. [Range Extraction](https://www.codewars.com/kata/51ba717bb08c1cd60f00002f/haskell)
