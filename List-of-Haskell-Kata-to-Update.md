@@ -122,4 +122,3 @@ We have the following kata with default version set to GHC 7.10. Any help updati
 1. [Simple Fun #239: Permutation Cycle](https://www.codewars.com/kata/5909467de494bbf3d40000d1/haskell)
 1. [Simple Fun #261: Whose Move](https://www.codewars.com/kata/59126992f9f87fd31600009b/haskell)
 1. [Simple Fun #27: Rectangle Rotation](https://www.codewars.com/kata/5886e082a836a691340000c3/haskell)
-1. [Simple Fun #299: Look And Say And Sum](https://www.codewars.com/kata/5922828c80a27c049c000078/haskell)
