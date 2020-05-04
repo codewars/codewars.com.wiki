@@ -15,7 +15,6 @@ WARNING: All illegal access operations will be denied in a future release
 The following kata doesn't support Java 11.
 
 1. [Class Loader Bomb](https://www.codewars.com/kata/5d48eed05d7d3c001e8bc2e3/java)
-1. [Count Empty Triangles in the Future](https://www.codewars.com/kata/5c7701fbb9e5260001c6eaec/java)
 1. ~~[Where's the field?](https://www.codewars.com/kata/55dfb7be3a3603f32100005a/java)~~ _Should be **retired**_
 
 ---
