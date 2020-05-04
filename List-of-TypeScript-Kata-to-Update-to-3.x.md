@@ -234,4 +234,3 @@ The following kata needs to be updated. Any help will be appreciated.
 1. [What's your running pace?](https://www.codewars.com/kata/578b8c0e84ac69a4d20004c8/typescript)
 1. [Which are  in?](https://www.codewars.com/kata/550554fd08b86f84fe000a58/typescript)
 1. [Which x for that sum?](https://www.codewars.com/kata/5b1cd19fcd206af728000056/typescript)
-1. [Whitespace Interpreter](https://www.codewars.com/kata/52dc4688eca89d0f820004c6/typescript)
