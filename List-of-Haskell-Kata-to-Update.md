@@ -84,14 +84,6 @@ src/Movies.hs:7:1: error:
 
 We have the following kata with default version set to GHC 7.10. Any help updating them will be appreciated.
 
-1. [Scaling Squared Strings](https://www.codewars.com/kata/56ed20a2c4e5d69155000301/haskell)
-1. [Scheduling (Shortest Job First or SJF)](https://www.codewars.com/kata/550cc572b9e7b563be00054f/haskell)
-1. [Scoring Tests](https://www.codewars.com/kata/55d2aee99f30dbbf8b000001/haskell)
-1. [Scott Encoding](https://www.codewars.com/kata/59c132fb70a3b7efd3000024/haskell)
-1. [Scrabble best word](https://www.codewars.com/kata/563f960e3c73813942000015/haskell)
-1. [Scrabble Score](https://www.codewars.com/kata/558fa34727c2d274c10000ae/haskell)
-1. [Scramblies](https://www.codewars.com/kata/55c04b4cc56a697bb0000048/haskell)
-1. [Screen Locking Patterns](https://www.codewars.com/kata/585894545a8a07255e0002f1/haskell)
 1. [Second Variation on Caesar Cipher](https://www.codewars.com/kata/55084d3898b323f0aa000546/haskell)
 1. [Selective fear of numbers](https://www.codewars.com/kata/55b1fd84a24ad00b32000075/haskell)
 1. [Sentence Smash](https://www.codewars.com/kata/53dc23c68a0c93699800041d/haskell)
