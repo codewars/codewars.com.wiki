@@ -12,8 +12,8 @@ Unreleased
 
 #### Example
 
+`src/Example.hx`
 ```haxe
-// src/Example.hx
 class Example {
   public static function add(a:Int, b:Int):Int {
     return a + b;
@@ -21,8 +21,8 @@ class Example {
 }
 ```
 
+`tests/ExampleTest.hx`
 ```haxe
-// tests/ExampleTest.hx
 import utest.Assert;
 
 class ExampleTest extends utest.Test {
