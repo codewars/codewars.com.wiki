@@ -42,6 +42,7 @@ The following languages are supported. Click on one to learn more about the envi
 - [Factor](https://github.com/Codewars/codewars.com/wiki/Language-Factor)
 - [Forth](https://github.com/Codewars/codewars.com/wiki/Language-Forth)
 - [Fortran](https://github.com/Codewars/codewars.com/wiki/Language-Fortran)
+- [Haxe](https://github.com/codewars/codewars.com/wiki/Language-Haxe)
 - [Idris](https://github.com/Codewars/codewars.com/wiki/Language-Idris)
 - [Julia](https://github.com/Codewars/codewars.com/wiki/Language-Julia)
 - [Lean](https://github.com/Codewars/codewars.com/wiki/Language-Lean)
@@ -59,7 +60,6 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
-- [Haxe](https://github.com/codewars/codewars.com/wiki/Language-Haxe)
 
 ### Languages without Test Support
 
