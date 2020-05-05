@@ -111,7 +111,6 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Sort Out The Men  From Boys ](https://www.codewars.com/kata/5af15a37de4c7f223e00012d/haskell)
 1. [Star Triangle](https://www.codewars.com/kata/57a0f354e298a77602000159/haskell)
 1. [Summation Of Primes](https://www.codewars.com/kata/59ab0ca4243eae9fec000088/haskell)
-1. [Tidy Number (Special Numbers Series  #9)](https://www.codewars.com/kata/5a87449ab1710171300000fd/haskell)
 
 ### List of Kata with `import System.Random`
 
