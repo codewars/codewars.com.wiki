@@ -83,10 +83,6 @@ The following kata doesn't have GHC 8.2 supported:
 
 ### List of Kata with `quickCheck`/`quickCheckWith`
 
-1. [Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/haskell)
-1. [Find Nearest square number](https://www.codewars.com/kata/5a805d8cafa10f8b930005ba/haskell)
-1. [Find The Duplicated Number in a Consecutive Unsorted List - Tougher Version](https://www.codewars.com/kata/558f0553803bc3c4720000af/haskell)
-1. [Form The Minimum](https://www.codewars.com/kata/5ac6932b2f317b96980000ca/haskell)
 1. [Get all array elements except those with specified indexes](https://www.codewars.com/kata/58694d1c2e8d9c6d9b000296/haskell)
 1. [Hungarian Vowel Harmony (easy)](https://www.codewars.com/kata/57fd696e26b06857eb0011e7/haskell)
 1. [Jumping  Number (Special Numbers Series  #4)](https://www.codewars.com/kata/5a54e796b3bfa8932c0000ed/haskell)
@@ -98,10 +94,6 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Numerical Palindrome #2 ](https://www.codewars.com/kata/58de819eb76cf778fe00005c/haskell)
 1. [Numerical Palindrome #3 ](https://www.codewars.com/kata/58df62fe95923f7a7f0000cc/haskell)
 1. [Numerical Palindrome #4](https://www.codewars.com/kata/58df8b4d010a9456140000c7/haskell)
-1. [Product  Array (Array Series #5)](https://www.codewars.com/kata/5a905c2157c562994900009d/haskell)
-1. [Progressive Spiral Number Position](https://www.codewars.com/kata/5a254114e1ce0ecf6a000168/haskell)
-1. [Quick (n choose k) calculator](https://www.codewars.com/kata/55b22ef242ad87345c0000b2/haskell)
-1. [Row Weights](https://www.codewars.com/kata/5abd66a5ccfd1130b30000a9/haskell)
 1. [Simple Fun #136: Missing Values](https://www.codewars.com/kata/58a66c208b88b2de660000c3/haskell)
 1. [Simple Fun #138: Similarity](https://www.codewars.com/kata/58a6841442fd72aeb4000080/haskell)
 1. [Simple Fun #144: Distinct Digit Year](https://www.codewars.com/kata/58aa68605aab54a26c0001a6/haskell)
