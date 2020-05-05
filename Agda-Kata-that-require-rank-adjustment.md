@@ -2,9 +2,9 @@ See also: [Codewars/codewars.com#2030](https://github.com/codewars/codewars.com/
 
 | Kata | Current Rank | @donaldsebleung | @ice1000 | @monadius | @dramforever | @Bubbler-4 | @Voileexperiments | Re-ranked? (Y/N) | Additional Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [OddsAndEvens: Multiplication](https://www.codewars.com/kata/5c86f708f545a031075e6b2a) | `5 kyu` | `7 kyu` | `7 kyu` | | | | | N | |
-| [OddsAndEvens: Addition](https://www.codewars.com/kata/5c86de12bc56292fb465c77f) | `5 kyu` | `7 kyu` | `7 kyu` | | | | | N | |
-| [Pattern in the mirror and bisimulation for real](https://www.codewars.com/kata/5c867173a2fc6d5263f4b4ea) | `3 kyu` | `6 kyu` | `6 kyu` | | | | | N | |
-| [List concatenation is injective? Prove it!](https://www.codewars.com/kata/5c8689c6a2fc6d518df4b59c) | `1 kyu` | `5 kyu` | `5 kyu` | | | | | N | |
-| [Heterogenous Equality on sized vectors](https://www.codewars.com/kata/5c87786accafc44db95eb8cc) | `2 kyu` | `6 kyu` | `6 kyu` | | | | | N | |
-| [I'm now 360 degree different from the past](https://www.codewars.com/kata/5c7fdf0b00718714fd002bd2) | `4 kyu` | `7 kyu` | `7 kyu` | | | | | N | |
+| [OddsAndEvens: Multiplication](https://www.codewars.com/kata/5c86f708f545a031075e6b2a) | `5 kyu` | `7 kyu` | `7 kyu` | `7 kyu` | | | | N | |
+| [OddsAndEvens: Addition](https://www.codewars.com/kata/5c86de12bc56292fb465c77f) | `5 kyu` | `7 kyu` | `7 kyu` | `7 kyu` | | | | N | |
+| [Pattern in the mirror and bisimulation for real](https://www.codewars.com/kata/5c867173a2fc6d5263f4b4ea) | `3 kyu` | `6 kyu` | `6 kyu` | `6 kyu` | | | | N | |
+| [List concatenation is injective? Prove it!](https://www.codewars.com/kata/5c8689c6a2fc6d518df4b59c) | `1 kyu` | `5 kyu` | `5 kyu` | `6 kyu` | | | | N | |
+| [Heterogenous Equality on sized vectors](https://www.codewars.com/kata/5c87786accafc44db95eb8cc) | `2 kyu` | `6 kyu` | `6 kyu` | `6 kyu` | | | | N | |
+| [I'm now 360 degree different from the past](https://www.codewars.com/kata/5c7fdf0b00718714fd002bd2) | `4 kyu` | `7 kyu` | `7 kyu` | `7 kyu` | | | | N | |
