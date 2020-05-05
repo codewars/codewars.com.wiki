@@ -99,7 +99,6 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Convexity of a polygon](https://www.codewars.com/kata/59d513169f0cbce39b0000c8/haskell)
 1. [Count ones in a segment](https://www.codewars.com/kata/596d34df24a04ee1e3000a25/haskell)
 1. [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/haskell)
-1. [DNE equivalent to PEM? Prove It!](https://www.codewars.com/kata/5c36e827348b3e15a56edcbf/haskell)
 1. [Element  equals its index](https://www.codewars.com/kata/5b7176768adeae9bc9000056/haskell)
 1. [Equational reasoning with scanl](https://www.codewars.com/kata/5de2b8238c47250016ab5dee/haskell)
 1. [Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7/haskell)
