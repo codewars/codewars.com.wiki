@@ -83,15 +83,6 @@ The following kata doesn't have GHC 8.2 supported:
 
 ### List of Kata with `quickCheck`/`quickCheckWith`
 
-1. [Allergy to Palindromes.](https://www.codewars.com/kata/5b33452ab6989d2407000100/haskell)
-1. [Automorphic Number (Special Numbers Series  #6)](https://www.codewars.com/kata/5a58d889880385c2f40000aa/haskell)
-1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/haskell)
-1. [BECOME IMMORTAL](https://www.codewars.com/kata/59568be9cc15b57637000054/haskell)
-1. [Bouncing Ball](https://www.codewars.com/kata/5a40c250c5e284a76400008c/haskell)
-1. [Challenge Fun #12: Visible Points](https://www.codewars.com/kata/58a6b5f28c08b1e9c40001e7/haskell)
-1. [Disarium Number (Special Numbers Series  #3)](https://www.codewars.com/kata/5a53a17bfd56cb9c14000003/haskell)
-1. [Duck Shoot - Easy Version](https://www.codewars.com/kata/57d27a0a26427672b900046f/haskell)
-1. [Extra Perfect Numbers (Special Numbers Series  #7)](https://www.codewars.com/kata/5a662a02e626c54e87000123/haskell)
 1. [Factorial decomposition](https://www.codewars.com/kata/5a045fee46d843effa000070/haskell)
 1. [Find Nearest square number](https://www.codewars.com/kata/5a805d8cafa10f8b930005ba/haskell)
 1. [Find The Duplicated Number in a Consecutive Unsorted List - Tougher Version](https://www.codewars.com/kata/558f0553803bc3c4720000af/haskell)
