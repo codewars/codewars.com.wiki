@@ -121,8 +121,6 @@ The following kata doesn't have GHC 8.2 supported:
 1. [How many days are we represented in a foreign country?](https://www.codewars.com/kata/58e93b4706db4d24ee000096/haskell)
 1. [How Many Differences of Squares?](https://www.codewars.com/kata/5afa08f23e971553170001e0/haskell)
 1. [Image Processing](https://www.codewars.com/kata/5239078120eeabe18f0000da/haskell)
-1. [Infinite list of 1's](https://www.codewars.com/kata/57d0695142e44e65e8001346/haskell)
-1. [Last digits of N^2 == N](https://www.codewars.com/kata/584dee06fe9c9aef810001e8/haskell)
 1. [Lucky Tickets](https://www.codewars.com/kata/5843f66613ee50e56c0000b9/haskell)
 1. [Maze Runner](https://www.codewars.com/kata/58663693b359c4a6560001d6/haskell)
 1. [Number of Proper Fractions with Denominator d](https://www.codewars.com/kata/55b7bb74a0256d4467000070/haskell)
