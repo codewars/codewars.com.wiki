@@ -83,9 +83,6 @@ The following kata doesn't have GHC 8.2 supported:
 
 ### List of Kata with `quickCheck`/`quickCheckWith`
 
-1. [Get all array elements except those with specified indexes](https://www.codewars.com/kata/58694d1c2e8d9c6d9b000296/haskell)
-1. [Hungarian Vowel Harmony (easy)](https://www.codewars.com/kata/57fd696e26b06857eb0011e7/haskell)
-1. [Jumping  Number (Special Numbers Series  #4)](https://www.codewars.com/kata/5a54e796b3bfa8932c0000ed/haskell)
 1. [Maximum Gap (Array Series #4)](https://www.codewars.com/kata/5a7893ef0025e9eb50000013/haskell)
 1. [Maximum Product ](https://www.codewars.com/kata/5a4138acf28b82aa43000117/haskell)
 1. [Maximum Triplet Sum (Array Series #7) ](https://www.codewars.com/kata/5aa1bcda373c2eb596000112/haskell)
