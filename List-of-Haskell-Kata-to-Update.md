@@ -83,23 +83,7 @@ The following kata doesn't have GHC 8.2 supported:
 
 ### List of Kata with `quickCheck`/`quickCheckWith`
 
-1. [Maximum Gap (Array Series #4)](https://www.codewars.com/kata/5a7893ef0025e9eb50000013/haskell)
-1. [Maximum Product ](https://www.codewars.com/kata/5a4138acf28b82aa43000117/haskell)
-1. [Maximum Triplet Sum (Array Series #7) ](https://www.codewars.com/kata/5aa1bcda373c2eb596000112/haskell)
-1. [Minimum Steps  (Array Series #6)](https://www.codewars.com/kata/5a91a7c5fd8c061367000002/haskell)
-1. [Number of Digit d in m-based Number Converted to Base n](https://www.codewars.com/kata/57c18a16c82ce75f4b000020/haskell)
-1. [Numerical Palindrome #2 ](https://www.codewars.com/kata/58de819eb76cf778fe00005c/haskell)
-1. [Numerical Palindrome #3 ](https://www.codewars.com/kata/58df62fe95923f7a7f0000cc/haskell)
-1. [Numerical Palindrome #4](https://www.codewars.com/kata/58df8b4d010a9456140000c7/haskell)
-1. [Simple Fun #136: Missing Values](https://www.codewars.com/kata/58a66c208b88b2de660000c3/haskell)
-1. [Simple Fun #138: Similarity](https://www.codewars.com/kata/58a6841442fd72aeb4000080/haskell)
-1. [Simple Fun #144: Distinct Digit Year](https://www.codewars.com/kata/58aa68605aab54a26c0001a6/haskell)
-1. [Simple Fun #359: Cut The Number](https://www.codewars.com/kata/59cf17a9a25c8c08f400000b/haskell)
-1. [Simple Fun #79: Delete a Digit](https://www.codewars.com/kata/5894318275f2c75695000146/haskell)
-1. [Sort by Last Char](https://www.codewars.com/kata/57eba158e8ca2c8aba0002a0/haskell)
-1. [Sort Out The Men  From Boys ](https://www.codewars.com/kata/5af15a37de4c7f223e00012d/haskell)
-1. [Star Triangle](https://www.codewars.com/kata/57a0f354e298a77602000159/haskell)
-1. [Summation Of Primes](https://www.codewars.com/kata/59ab0ca4243eae9fec000088/haskell)
+*nil*
 
 ### List of Kata with `import System.Random`
 
