@@ -84,7 +84,7 @@ src/Movies.hs:7:1: error:
 
 The following kata doesn't have GHC 8.2 supported:
 
-1. [Buddy Pairs](https://www.codewars.com/kata/59ccf051dcc4050f7800008f/haskell)
+*nil*
 
 ### List of Kata with `quickCheck`/`quickCheckWith`
 
