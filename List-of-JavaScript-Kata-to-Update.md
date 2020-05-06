@@ -46,7 +46,7 @@ The following kata does not have 8.x/10.x supported. Some of these can be retire
     - Random tests are failing
 1. [Lists and Objects - Top Trump Optimizer](https://www.codewars.com/kata/56a103884e10643fa5000003/javascript)
     - `TypeError: compose is not a function`
-1. [ONE ONe One one](https://www.codewars.com/kata/588ac50727eb94c87700001f/javascript)
+1. ~~[ONE ONe One one](https://www.codewars.com/kata/588ac50727eb94c87700001f/javascript)~~ _Should be **retired** because the kata relies on an optimization specific for Node 6._
     - Timeouts
 1. [Parse all my XML please - Angular #1](https://www.codewars.com/kata/56d3a1413323a852590000df/javascript)
     - `TypeError: Cannot read property 'player1' of undefined`
