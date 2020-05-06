@@ -10,8 +10,7 @@ Let's start by deprecating Node 6.x.
 
 The following kata does not have 8.x/10.x supported. Some of these can be retired if it's not possible (or not worth the effort) to fix.
 
-1. [Algebraic Data Types](https://www.codewars.com/kata/546d245dddbcbd291c00106e/javascript)
-    - `RangeError: Maximum call stack size exceeded`
+1. ~~[Algebraic Data Types](https://www.codewars.com/kata/546d245dddbcbd291c00106e/javascript)~~ _Should be **retired** because Church numbers have already been done too many times. Moreover, the restrictions in the kata (no use of arithmetic operators) isn't working._
 1. [Anakin's Colorful Protocol Droids](https://www.codewars.com/kata/562086bbaacc2b4d13000047/javascript)
     - Relies on specific version of Babel that no longer exists
     - Preloaded defines `Droid` constructor function, solution defines its methods
