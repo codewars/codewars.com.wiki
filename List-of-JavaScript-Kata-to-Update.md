@@ -4,6 +4,10 @@
 
 `arguments.callee.caller` can be replaced by using named functions `f` and then access `f.caller`. Getters cannot have a function name, so `Object.defineProperty` should be used instead. Note that the use of `Function.caller` is *still* extremely discouraged since it is deprecated, and it doesn't work in strict mode either.
 
+### Native `BigInt`s in Node
+
+Native `BigInt`s are available in Node 10.x. JS versions of all BigInt katas should be **removed** once Node 8.x is deprecated in the future.
+
 ---
 
 Let's start by deprecating Node 6.x.
