@@ -29,7 +29,7 @@ The following kata does not have 8.x/10.x supported. Some of these can be retire
 1. ~~[Fast Stats on an Array](https://www.codewars.com/kata/5240e3a98d333f81950001ad/javascript)~~ _Should be **retired** because it is made obsolete by ES6's addition of `Proxy`_
 1. [Green Glass Roof- Puzzles #6](https://www.codewars.com/kata/564bf0d0121a3e4116000070/javascript)
     - `SyntaxError: Unexpected token (`
-1. ~~[Helper Functions and Recursion - Factorials, Permutations and Combinations](https://www.codewars.com/kata/56f7996c5d7c121fd6000511/javascript)~~ _Should be **retired** because it's just a combination of 3 overly done tasks which 2 have duplicates ([this](https://www.codewars.com/kata/factorial) and [this](https://www.codewars.com/kata/permutations)), and the recursion check can never be realized in JS_
+1. ~~[Helper Functions and Recursion - Factorials, Permutations and Combinations](https://www.codewars.com/kata/56f7996c5d7c121fd6000511/javascript)~~ _Should be **retired** because it's a duplicate of 3 existing katas ([this](https://www.codewars.com/kata/factorial), [this](https://www.codewars.com/kata/permutations) and [this](https://www.codewars.com/kata/combinations/)), and the recursion check can never be realized in JS_
 1. [Implement Debounce](https://www.codewars.com/kata/5841bfd463b25e48ee000037/javascript)
     - Overrides `require`
 1. [Insert into xml object - xml #3](https://www.codewars.com/kata/56cf504761603455580012ab/javascript)
