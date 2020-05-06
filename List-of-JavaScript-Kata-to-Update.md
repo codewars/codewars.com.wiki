@@ -37,9 +37,6 @@ The following kata does not have 8.x/10.x supported. Some of these can be retire
     - `SyntaxError: Unexpected token (`
 1. [Helper Functions and Recursion - Factorials, Permutations and Combinations](https://www.codewars.com/kata/56f7996c5d7c121fd6000511/javascript)
     - `Oops, it seems that you have not used recursion in your function.  Please try again.`
-1. [Honey to the Bee](https://www.codewars.com/kata/52437f32636a67edb00002f7/javascript)
-    - `the bee does not have the expected capacity`
-    - `ReferenceError: hive is not defined`
 1. [Implement Debounce](https://www.codewars.com/kata/5841bfd463b25e48ee000037/javascript)
     - Overrides `require`
 1. [Insert into xml object - xml #3](https://www.codewars.com/kata/56cf504761603455580012ab/javascript)
