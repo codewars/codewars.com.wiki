@@ -31,8 +31,6 @@ The following kata does not have 8.x/10.x supported. Some of these can be retire
 1. [Find the hidden object](https://www.codewars.com/kata/56a02ed89fc5c7dc3600003b/javascript)
     - `TypeError: Cannot read property 'message' of undefined`
     - No sample tests
-1. [Get All Possible Anagrams from a Hash](https://www.codewars.com/kata/543e926d38603441590021dd/javascript)
-    - Timeouts
 1. [Green Glass Roof- Puzzles #6](https://www.codewars.com/kata/564bf0d0121a3e4116000070/javascript)
     - `SyntaxError: Unexpected token (`
 1. [Helper Functions and Recursion - Factorials, Permutations and Combinations](https://www.codewars.com/kata/56f7996c5d7c121fd6000511/javascript)
