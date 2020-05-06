@@ -26,8 +26,7 @@ The following kata does not have 8.x/10.x supported. Some of these can be retire
       it=anticheatqwru9124808124.it;
       })();
       ```
-1. [Fast Stats on an Array](https://www.codewars.com/kata/5240e3a98d333f81950001ad/javascript)
-    - `TypeError: Cannot delete property '3' of [object Object]`
+1. ~~[Fast Stats on an Array](https://www.codewars.com/kata/5240e3a98d333f81950001ad/javascript)~~ _Should be **retired** because it is made obsolete by ES6's addition of `Proxy`_
 1. [Green Glass Roof- Puzzles #6](https://www.codewars.com/kata/564bf0d0121a3e4116000070/javascript)
     - `SyntaxError: Unexpected token (`
 1. [Helper Functions and Recursion - Factorials, Permutations and Combinations](https://www.codewars.com/kata/56f7996c5d7c121fd6000511/javascript)
