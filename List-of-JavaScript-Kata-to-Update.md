@@ -45,8 +45,6 @@ The following kata does not have 8.x/10.x supported. Some of these can be retire
     - Timeouts
 1. [Parse all my XML please - Angular #1](https://www.codewars.com/kata/56d3a1413323a852590000df/javascript)
     - `TypeError: Cannot read property 'player1' of undefined`
-1. [Random Sequence Generator](https://www.codewars.com/kata/5302b069ad5217ce2d0000f1/javascript)
-    - `Value is not what was expected`
 1. [Shorten Me: Array Declaration I (Console)](https://www.codewars.com/kata/5a54a692d8e145bc7100000e/javascript)
     - Test fails
 1. ~~[Token passing - Hack this code #2](https://www.codewars.com/kata/56f0b3b449cd0c9432001ecf/javascript)~~ _Should be **retired** because it does not conform to beta kata standard: the task is unspecified, with kata author insisting that, paraphrased, "it is the puzzle of the kata"._
