@@ -1,3 +1,11 @@
+### Strict mode and `arguments.callee.caller`
+
+`arguments.callee.caller` should not be used even if it succeeds, 
+
+
+
+---
+
 Let's start by deprecating Node 6.x.
 
 The following kata does not have 8.x/10.x supported. Some of these can be retired if it's not possible (or not worth the effort) to fix.
@@ -46,6 +54,5 @@ The following kata does not have 8.x/10.x supported. Some of these can be retire
     - `Value is not what was expected`
 1. [Shorten Me: Array Declaration I (Console)](https://www.codewars.com/kata/5a54a692d8e145bc7100000e/javascript)
     - Test fails
-1. [Token passing - Hack this code #2](https://www.codewars.com/kata/56f0b3b449cd0c9432001ecf/javascript)
-    - `TypeError: 'caller', 'callee', and 'arguments' properties may not be accessed on strict mode functions or the arguments objects for calls to them`
-1. ~~[Type Aware - Advanced Test Fixture #1](https://www.codewars.com/kata/564b9e311ab574ebaf000032/javascript)~~ _Should be **retired** because the test suite is reinventing the testing framework in an extremely hacky, fragile and hostile way_
+1. ~~[Token passing - Hack this code #2](https://www.codewars.com/kata/56f0b3b449cd0c9432001ecf/javascript)~~ _Should be **retired** because it does not conform to beta kata standard: the task is unspecified, with kata author insisting that, paraphrased, "it is the puzzle of the kata"._
+1. ~~[Type Aware - Advanced Test Fixture #1](https://www.codewars.com/kata/564b9e311ab574ebaf000032/javascript)~~ _Should be **retired** because the test suite is reinventing the testing framework in an extremely hacky, fragile and hostile way._
