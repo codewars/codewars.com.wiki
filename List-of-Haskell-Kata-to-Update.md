@@ -87,7 +87,6 @@ The following kata doesn't have GHC 8.2 supported:
 
 ### List of Kata with `import System.Random`
 
-1. [Array Product (Sans n)](https://www.codewars.com/kata/5b3e609cd58499284100007a/haskell)
 1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
 1. [Bifid cipher](https://www.codewars.com/kata/5c4a0fe93c3cc13c8b23d802/haskell)
 1. [CamelCase Method](https://www.codewars.com/kata/587731fda577b3d1b0001196/haskell)
