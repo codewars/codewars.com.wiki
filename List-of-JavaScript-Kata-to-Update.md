@@ -38,8 +38,6 @@ The following kata does not have 8.x/10.x supported. Some of these can be retire
     - Random tests are failing
 1. [Lists and Objects - Top Trump Optimizer](https://www.codewars.com/kata/56a103884e10643fa5000003/javascript)
     - `TypeError: compose is not a function`
-1. [Parse all my XML please - Angular #1](https://www.codewars.com/kata/56d3a1413323a852590000df/javascript)
-    - `TypeError: Cannot read property 'player1' of undefined`
 1. ~~[Shorten Me: Array Declaration I (Console)](https://www.codewars.com/kata/5a54a692d8e145bc7100000e/javascript)~~ _Should be **retired** because the requirement itself is coupled to the specific Node version (it's the property key list of Node 6.x's `console` implementation), there is no point maintaining compatibility for this kata_
 1. ~~[Token passing - Hack this code #2](https://www.codewars.com/kata/56f0b3b449cd0c9432001ecf/javascript)~~ _Should be **retired** because it does not conform to beta kata standard: the task is unspecified, with kata author insisting that, paraphrased, "it is the puzzle of the kata"._
 1. ~~[Type Aware - Advanced Test Fixture #1](https://www.codewars.com/kata/564b9e311ab574ebaf000032/javascript)~~ _Should be **retired** because the test suite is reinventing the testing framework in an extremely hacky, fragile and hostile way._
