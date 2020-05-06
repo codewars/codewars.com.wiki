@@ -14,15 +14,6 @@ The following kata does not have 8.x/10.x supported. Some of these can be retire
 1. [Anakin's Colorful Protocol Droids](https://www.codewars.com/kata/562086bbaacc2b4d13000047/javascript)
     - Relies on specific version of Babel that no longer exists
     - Preloaded defines `Droid` constructor function, solution defines its methods
-1. [Don't rely on luck HARDCORE](https://www.codewars.com/kata/54f6e7a62e2c167e29000112/javascript)
-    - `TypeError: describe is not a function`
-    - Relies on how files are concatenated by the runner. Test starts with the following lines:
-      ```javascript
-      myguess=guess;
-      describe=anticheatqwru9124808124.describe;
-      it=anticheatqwru9124808124.it;
-      })();
-      ```
 1. ~~[Fast Stats on an Array](https://www.codewars.com/kata/5240e3a98d333f81950001ad/javascript)~~ _Should be **retired** because it is made obsolete by ES6's addition of `Proxy`_
 1. [Green Glass Roof- Puzzles #6](https://www.codewars.com/kata/564bf0d0121a3e4116000070/javascript)
     - `SyntaxError: Unexpected token (`
