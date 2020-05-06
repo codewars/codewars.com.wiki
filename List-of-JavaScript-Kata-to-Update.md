@@ -20,8 +20,6 @@ The following kata does not have 8.x/10.x supported. Some of these can be retire
 1. ~~[Helper Functions and Recursion - Factorials, Permutations and Combinations](https://www.codewars.com/kata/56f7996c5d7c121fd6000511/javascript)~~ _Should be **retired** because it's a duplicate of 3 existing katas ([this](https://www.codewars.com/kata/factorial), [this](https://www.codewars.com/kata/permutations) and [this](https://www.codewars.com/kata/combinations/)), and the recursion check can never be realized in JS_
 1. [Implement Debounce](https://www.codewars.com/kata/5841bfd463b25e48ee000037/javascript)
     - Overrides `require`
-1. [Insert into xml object - xml #3](https://www.codewars.com/kata/56cf504761603455580012ab/javascript)
-    - Random tests are failing
 1. [Lists and Objects - Top Trump Optimizer](https://www.codewars.com/kata/56a103884e10643fa5000003/javascript)
     - `TypeError: compose is not a function`
 1. ~~[Shorten Me: Array Declaration I (Console)](https://www.codewars.com/kata/5a54a692d8e145bc7100000e/javascript)~~ _Should be **retired** because the requirement itself is coupled to the specific Node version (it's the property key list of Node 6.x's `console` implementation), there is no point maintaining compatibility for this kata_
