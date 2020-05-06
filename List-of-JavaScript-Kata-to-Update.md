@@ -2,7 +2,7 @@
 
 `arguments.callee` should not be used even if it succeeds (which happens in user solution), because it doesn't work in strict mode and the test fixture runs in strict mode.
 
-`arguments.callee.caller` should be replaced by using named functions `FunctionName` and then access `{FunctionName}.caller`. Getters cannot have a function name, so `Object.defineProperty` should be used instead. Note that the use of `Function.caller` is *still* extremely discouraged since it is deprecated, and it doesn't work in strict mode either.
+`arguments.callee.caller` can be replaced by using named functions `f` and then access `f.caller`. Getters cannot have a function name, so `Object.defineProperty` should be used instead. Note that the use of `Function.caller` is *still* extremely discouraged since it is deprecated, and it doesn't work in strict mode either.
 
 ---
 
