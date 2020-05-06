@@ -14,8 +14,6 @@ The following kata does not have 8.x/10.x supported. Some of these can be retire
 1. [Anakin's Colorful Protocol Droids](https://www.codewars.com/kata/562086bbaacc2b4d13000047/javascript)
     - Relies on specific version of Babel that no longer exists
     - Preloaded defines `Droid` constructor function, solution defines its methods
-1. [Currying vs. Partial Application](https://www.codewars.com/kata/53cf7e37e9876c35a60002c9/javascript)
-    - Preloaded defines `Function.prototype.bind` to throw error.
 1. [Don't rely on luck HARDCORE](https://www.codewars.com/kata/54f6e7a62e2c167e29000112/javascript)
     - `TypeError: describe is not a function`
     - Relies on how files are concatenated by the runner. Test starts with the following lines:
