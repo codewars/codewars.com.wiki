@@ -87,7 +87,7 @@ The following kata doesn't have GHC 8.2 supported:
 
 ### List of Kata with `import System.Random`
 
-1. [Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)
+1. ~~[Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)~~ _Required for the task (one instruction chooses a random direction to move)_
 1. [Bifid cipher](https://www.codewars.com/kata/5c4a0fe93c3cc13c8b23d802/haskell)
 1. [CamelCase Method](https://www.codewars.com/kata/587731fda577b3d1b0001196/haskell)
 1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/haskell)
@@ -132,7 +132,7 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Spies!  Expose the dirty  double crossers](https://www.codewars.com/kata/58b5e8e0c7500953100000f2/haskell)
 1. [Sum of Odd Cubed Numbers](https://www.codewars.com/kata/580dda86c40fa6c45f00028a/haskell)
 1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae/haskell)
-1. [The 5 Love Languages](https://www.codewars.com/kata/5aa7a581fd8c06b552000177/haskell)
+1. ~~[The 5 Love Languages](https://www.codewars.com/kata/5aa7a581fd8c06b552000177/haskell)~~ _Required for the task (random sampling)_
 1. [The position of a digital string in a infinite digital string](https://www.codewars.com/kata/582c1092306063791c000c00/haskell)
 1. [Transform To Prime](https://www.codewars.com/kata/5a946d9fba1bb5135100007c/haskell)
 1. [Two cube sums](https://www.codewars.com/kata/55fd4919ce2a1d7c0d0000f3/haskell)
