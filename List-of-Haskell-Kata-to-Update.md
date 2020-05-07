@@ -123,12 +123,7 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Point in Polygon](https://www.codewars.com/kata/530265044b7e23379d00076a/haskell)
 1. [Range Extraction](https://www.codewars.com/kata/51ba717bb08c1cd60f00002f/haskell)
 1. [Recurrence relations](https://www.codewars.com/kata/550756a881b8bdba99000348/haskell)
-1. [Scoring Tests](https://www.codewars.com/kata/55d2aee99f30dbbf8b000001/haskell)
-1. [Screen Locking Patterns](https://www.codewars.com/kata/585894545a8a07255e0002f1/haskell)
-1. [Simple Encryption #1 - Alternating Split](https://www.codewars.com/kata/57814d79a56c88e3e0000786/haskell)
-1. [Sorted? yes? no? how?](https://www.codewars.com/kata/580a4734d6df748060000045/haskell)
 1. [Spies!  Expose the dirty  double crossers](https://www.codewars.com/kata/58b5e8e0c7500953100000f2/haskell)
-1. [Sum of Odd Cubed Numbers](https://www.codewars.com/kata/580dda86c40fa6c45f00028a/haskell)
 1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae/haskell)
 1. ~~[The 5 Love Languages](https://www.codewars.com/kata/5aa7a581fd8c06b552000177/haskell)~~ _Required for the task (random sampling)_
 1. [The position of a digital string in a infinite digital string](https://www.codewars.com/kata/582c1092306063791c000c00/haskell)
