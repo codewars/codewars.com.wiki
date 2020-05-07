@@ -26,7 +26,7 @@ import utest.Assert;
 
 class ExampleTest extends utest.Test {
   function testExample() {
-    Assert.equals(Example.add(1, 1), 2);
+    Assert.equals(2, Example.add(1, 1));
   }
 }
 ```
