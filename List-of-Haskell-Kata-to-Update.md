@@ -110,7 +110,6 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Exclamation marks series #6: Remove n exclamation marks in the sentence from left to right](https://www.codewars.com/kata/57faf7275c991027af000679/haskell)
 1. [Fabergè Easter Eggs crush test](https://www.codewars.com/kata/54cb771c9b30e8b5250011d4/haskell)
 1. [Faberge easter eggs crush test [linear]](https://www.codewars.com/kata/5976c5a5cd933a7bbd000029/haskell)
-1. [False coin](https://www.codewars.com/kata/576461331643f4a8b2001274/haskell)
 1. [Fold an array](https://www.codewars.com/kata/57ea70aa5500adfe8a000110/haskell)
 1. [Fruit Machine](https://www.codewars.com/kata/590adadea658017d90000039/haskell)
 1. [Guess the array](https://www.codewars.com/kata/59392ff00203d9686a0000c6/haskell)
