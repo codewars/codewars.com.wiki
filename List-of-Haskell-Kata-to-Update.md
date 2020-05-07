@@ -112,7 +112,6 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Faberge easter eggs crush test [linear]](https://www.codewars.com/kata/5976c5a5cd933a7bbd000029/haskell)
 1. [Fold an array](https://www.codewars.com/kata/57ea70aa5500adfe8a000110/haskell)
 1. [Fruit Machine](https://www.codewars.com/kata/590adadea658017d90000039/haskell)
-1. [Guess the array](https://www.codewars.com/kata/59392ff00203d9686a0000c6/haskell)
 1. [Hanabi: Giving Information](https://www.codewars.com/kata/5dcae2ed8a71fb000f7d2b74/haskell)
 1. [Highest Scoring Word](https://www.codewars.com/kata/57eb8fcdf670e99d9b000272/haskell)
 1. [How many days are we represented in a foreign country?](https://www.codewars.com/kata/58e93b4706db4d24ee000096/haskell)
