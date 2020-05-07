@@ -121,8 +121,6 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Maze Runner](https://www.codewars.com/kata/58663693b359c4a6560001d6/haskell)
 1. [Number of Proper Fractions with Denominator d](https://www.codewars.com/kata/55b7bb74a0256d4467000070/haskell)
 1. [Point in Polygon](https://www.codewars.com/kata/530265044b7e23379d00076a/haskell)
-1. [Range Extraction](https://www.codewars.com/kata/51ba717bb08c1cd60f00002f/haskell)
-1. [Recurrence relations](https://www.codewars.com/kata/550756a881b8bdba99000348/haskell)
 1. [Spies!  Expose the dirty  double crossers](https://www.codewars.com/kata/58b5e8e0c7500953100000f2/haskell)
 1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae/haskell)
 1. ~~[The 5 Love Languages](https://www.codewars.com/kata/5aa7a581fd8c06b552000177/haskell)~~ _Required for the task (random sampling)_
