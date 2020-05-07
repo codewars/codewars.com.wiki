@@ -133,7 +133,6 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Sum it continuously](https://www.codewars.com/kata/59b44d00bf10a439dd00006f/haskell)
 1. [Sum of Odd Cubed Numbers](https://www.codewars.com/kata/580dda86c40fa6c45f00028a/haskell)
 1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae/haskell)
-1. [T.T.T.27: Four piles of apples](https://www.codewars.com/kata/57aae4facf1fa57b3300005d/haskell)
 1. [Tarot Score](https://www.codewars.com/kata/5868022b36959fa4a4000527/haskell)
 1. [The 5 Love Languages](https://www.codewars.com/kata/5aa7a581fd8c06b552000177/haskell)
 1. [The position of a digital string in a infinite digital string](https://www.codewars.com/kata/582c1092306063791c000c00/haskell)
