@@ -14,7 +14,6 @@ some text, not even JS code
 ````
 in this case, just remove `js`.
 
-1. [✪ Merge your Gantt chart bars](https://www.codewars.com/kata/5c484258de6714599e6f732f)
 1. [1 unique common number in every pair](https://www.codewars.com/kata/5e335f9712b02a001a874eef)
 1. [A Crazy Robot? Who's is behind the scenes to make that?](https://www.codewars.com/kata/56a313a0538696bcab000004)
 1. [Abbreviate last names](https://www.codewars.com/kata/583c9f438bbc04a63700021c)
