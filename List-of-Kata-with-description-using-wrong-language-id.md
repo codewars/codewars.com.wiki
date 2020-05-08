@@ -4,7 +4,6 @@ This page lists kata using wrong ids in the description. Please help with fixing
 
 The following kata is using `js` as language id for code block. Some of them are not even JS code and the id should be removed.
 
-1. ["string".forEachMatch(regex, callback, [context]);](https://www.codewars.com/kata/52a4545199b32d4074000176)
 1. [✪ Merge your Gantt chart bars](https://www.codewars.com/kata/5c484258de6714599e6f732f)
 1. [1 unique common number in every pair](https://www.codewars.com/kata/5e335f9712b02a001a874eef)
 1. [A Crazy Robot? Who's is behind the scenes to make that?](https://www.codewars.com/kata/56a313a0538696bcab000004)
