@@ -85,12 +85,6 @@ in this case, just remove `js`.
 1. [HTML DOM: Part 2 - Attributes](https://www.codewars.com/kata/5b3f207a6be5d8b2d20000b5)
 1. [htmlify my text](https://www.codewars.com/kata/55efee33bd91ae75ac00003c)
 1. ~~[Is Array?](https://www.codewars.com/kata/5728fd7ea1f69f234c00000a)~~ _Should be **retired** because it's a duplicate of [this](https://www.codewars.com/kata/525a4cab1650d76b8000084d), which should also be **retired** because it doesn't work with `Proxy`_
-1. [Lambda Calculus Evaluator](https://www.codewars.com/kata/57c4a31f0a32cae2a800065b)
-1. [Largest Numeric Palindrome](https://www.codewars.com/kata/556f4a5baa4ea7afa1000046)
-1. [Lazy evaluation](https://www.codewars.com/kata/53c2502d1dfa43f6420001e6)
-1. [Library Opening Times](https://www.codewars.com/kata/56898ff4c115980dd8000051)
-1. [Lock and Key](https://www.codewars.com/kata/53c2a84a1dfa43a7e40005ba)
-1. [Lowercase strings in array](https://www.codewars.com/kata/5729fa716c7d26dc84000040)
 1. [Magic Highschool: Sorting spell](https://www.codewars.com/kata/5cd9d386f446b072a8c130f5)
 1. [Making Change](https://www.codewars.com/kata/5365bb5d5d0266cd010009be)
 1. [Manhattan Distance](https://www.codewars.com/kata/52998bf8caa22d98b800003a)
