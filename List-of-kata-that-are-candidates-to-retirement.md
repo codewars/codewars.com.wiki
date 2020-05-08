@@ -33,3 +33,5 @@ This page currently uses the following format:
 
 - [x] ~~[:small_orange_diamond: Edit That Brochure](https://www.codewars.com/kata/edit-that-brochure)~~ Retired
   - one single test / so, no random tests / bad setup of the tests (expecting a list while the input contains hashes...) / troubles with the description (code blocks missing in ruby) / no sample tests in ruby
+
+- [ ] [Template Strings](https://www.codewars.com/kata/55a14f75ceda999ced000048) - the requirements are not enforced, and nobody will waste their time on fixing such low-effort task; concatenating strings is not something worth being a kata (at least in high-level languages), and doing so using template strings is not worthwhile either
