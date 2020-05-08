@@ -205,4 +205,4 @@ in this case, just remove `js`.
 1. [Word a10n (abbreviation)](https://www.codewars.com/kata/5375f921003bf62192000746)
 1. [Work out is it falsy or truthy?](https://www.codewars.com/kata/583310c5dbeb310c34000352)
 1. [Write Your Own Non-Templating Engine](https://www.codewars.com/kata/551c0af759aab23d8700017c)
-1. [时间格式化](https://www.codewars.com/kata/577728b236ec6aed750000e8)
+1. ~~[时间格式化](https://www.codewars.com/kata/577728b236ec6aed750000e8)~~ _Should be **retired**_
