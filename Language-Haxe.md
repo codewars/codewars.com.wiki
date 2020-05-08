@@ -11,7 +11,7 @@ Beta
 
 #### Example
 
-`src/Example.hx`
+`src/Solution.hx`
 ```haxe
 class Example {
   public static function add(a:Int, b:Int):Int {
@@ -20,18 +20,20 @@ class Example {
 }
 ```
 
-`tests/ExampleTest.hx`
+`tests/SolutionTest.hx`
 ```haxe
 import utest.Assert;
+import Solution;
 
-class ExampleTest extends utest.Test {
+class SolutionTest extends utest.Test {
   function testExample() {
     Assert.equals(2, Example.add(1, 1));
   }
 }
 ```
+The name of the test class must be `SolutionTest`.
 
-The optional preloaded code is a separate module that you can import.
+The optional preloaded code is a separate module (`src/Preloaded.hx`) that you can import.
 
 ### Timeout
 
