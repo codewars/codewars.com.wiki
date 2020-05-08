@@ -118,13 +118,5 @@ in this case, just remove `js`.
 1. [Subnetting Hero](https://www.codewars.com/kata/5c07fd745cf1cd7a3000013f)
 1. [Subsequence Product Sum](https://www.codewars.com/kata/5d653190d94b3b0021ec8f2b)
 1. [Synchronous Promise](https://www.codewars.com/kata/597a095b43cd2c367c00006b)
-1. [Tail Call Optimization](https://www.codewars.com/kata/59e1ee463d09a75a4400003b)
-1. [Tail recursion with trampoline](https://www.codewars.com/kata/53d045892578b1be8b0001c4)
-1. [The Greatest Warrior](https://www.codewars.com/kata/5941c545f5c394fef900000c)
-1. [The Sum and The Rest of Certain Pairs of Numbers have to be Perfect Squares (more Challenging)](https://www.codewars.com/kata/57aaaada72292d3b8f0001b4)
-1. [The Valley of the Green Glass Doors](https://www.codewars.com/kata/5643f2351ebdb0ef16000035)
-1. [Throwing Darts](https://www.codewars.com/kata/525dfedb5b62f6954d000006)
 1. [To BrainFuck Transpiler](https://www.codewars.com/kata/59f9cad032b8b91e12000035)
-1. [Tracking Sums in a Process](https://www.codewars.com/kata/56dbb6603e5dd6543c00098d)
-1. [Troll Mystery Encoding](https://www.codewars.com/kata/5a79fb17e7bdcde9ad000c3f)
 1. ~~[时间格式化](https://www.codewars.com/kata/577728b236ec6aed750000e8)~~ _Should be **retired**_
