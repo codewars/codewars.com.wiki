@@ -3,6 +3,16 @@ The language identifiers on Codewars is what is used in the URL.
 This page lists kata using wrong ids in the description. Please help with fixing them.
 
 The following kata is using `js` as language id for code block. Some of them are not even JS code and the id should be removed.
+For example, if we "fix" the following by changing to "javascript", the first code block will be filtered:
+````markdown
+```js
+some text, not even JS code
+```
+```python
+# python example
+```
+````
+in this case, just remove `js`.
 
 1. [✪ Merge your Gantt chart bars](https://www.codewars.com/kata/5c484258de6714599e6f732f)
 1. [1 unique common number in every pair](https://www.codewars.com/kata/5e335f9712b02a001a874eef)
