@@ -22,5 +22,4 @@ in this case, just remove `js`.
 1. [Power 2](https://www.codewars.com/kata/585a39677cb58d7f8e000078)
 1. [Ramda #2 - Counting stars](https://www.codewars.com/kata/5a539360145c465f8b00030f)
 1. [Subnetting Hero](https://www.codewars.com/kata/5c07fd745cf1cd7a3000013f)
-1. [Subsequence Product Sum](https://www.codewars.com/kata/5d653190d94b3b0021ec8f2b)
 1. ~~[时间格式化](https://www.codewars.com/kata/577728b236ec6aed750000e8)~~ _Should be **retired**_
