@@ -99,7 +99,6 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Count ones in a segment](https://www.codewars.com/kata/596d34df24a04ee1e3000a25/haskell)
 1. [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/haskell)
 1. [Element  equals its index](https://www.codewars.com/kata/5b7176768adeae9bc9000056/haskell)
-1. [Equational reasoning with scanl](https://www.codewars.com/kata/5de2b8238c47250016ab5dee/haskell)
 1. [Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7/haskell)
 1. [Esolang Interpreters #3 - Custom Paintf**k Interpreter](https://www.codewars.com/kata/5868a68ba44cfc763e00008d/haskell)
 1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/haskell)
