@@ -112,9 +112,5 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Spies!  Expose the dirty  double crossers](https://www.codewars.com/kata/58b5e8e0c7500953100000f2/haskell)
 1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae/haskell)
 1. ~~[The 5 Love Languages](https://www.codewars.com/kata/5aa7a581fd8c06b552000177/haskell)~~ _Required for the task (random sampling)_
-1. [The position of a digital string in a infinite digital string](https://www.codewars.com/kata/582c1092306063791c000c00/haskell)
-1. [Transform To Prime](https://www.codewars.com/kata/5a946d9fba1bb5135100007c/haskell)
-1. [Two cube sums](https://www.codewars.com/kata/55fd4919ce2a1d7c0d0000f3/haskell)
-1. [Type Transpiler](https://www.codewars.com/kata/59a6949d398b5d6aec000007/haskell)
 1. [Vonhyou's Math Class!](https://www.codewars.com/kata/5a5191208803859da10001a7/haskell)
 1. [Word Mesh](https://www.codewars.com/kata/5c1ae703ba76f438530000a2/haskell)
