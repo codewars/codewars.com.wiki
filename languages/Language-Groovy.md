@@ -7,7 +7,7 @@
 - Spock
 
 ### Timeout
-12 seconds
+16 seconds
 
 ### Packages
 None
