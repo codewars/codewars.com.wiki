@@ -43,10 +43,6 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~
 
 ### Exceptional Cases
 
-##### https://github.com/codewars/codewars-runner-cli/issues/655
-
-1. [BECOME IMMORTAL](https://www.codewars.com/kata/59568be9cc15b57637000054/haskell)
-
 ##### [Multiplying numbers as strings](https://www.codewars.com/kata/55911ef14065454c75000062/haskell)  
 Haskell version should be **removed** because this kata is pointless in Haskell (limitation cannot be enforced by virtue).
 
