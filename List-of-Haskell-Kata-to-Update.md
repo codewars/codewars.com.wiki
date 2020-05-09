@@ -101,10 +101,6 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Esolang: MiniBitMove](https://www.codewars.com/kata/587c0138110b20624e000253/haskell)
 1. [Esolang: Tick](https://www.codewars.com/kata/587edac2bdf76ea23500011a/haskell)
 1. [Esolang: Ticker](https://www.codewars.com/kata/5876e24130b45aaa0c00001d/haskell)
-1. [Hanabi: Giving Information](https://www.codewars.com/kata/5dcae2ed8a71fb000f7d2b74/haskell)
-1. [Highest Scoring Word](https://www.codewars.com/kata/57eb8fcdf670e99d9b000272/haskell)
-1. [How many days are we represented in a foreign country?](https://www.codewars.com/kata/58e93b4706db4d24ee000096/haskell)
-1. [How Many Differences of Squares?](https://www.codewars.com/kata/5afa08f23e971553170001e0/haskell)
 1. [Spies!  Expose the dirty  double crossers](https://www.codewars.com/kata/58b5e8e0c7500953100000f2/haskell)
 1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae/haskell)
 1. ~~[The 5 Love Languages](https://www.codewars.com/kata/5aa7a581fd8c06b552000177/haskell)~~ _Required for the task (random sampling)_
