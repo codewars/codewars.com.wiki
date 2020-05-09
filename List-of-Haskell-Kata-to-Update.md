@@ -47,7 +47,7 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~
 Haskell version should be **removed** because this kata is pointless in Haskell (limitation cannot be enforced by virtue).
 
 ##### [I Liked the SQL Better...](https://www.codewars.com/kata/53d2c97d7152a59b64001033/haskell)  
-Haskell version should be **removed** because it's not even working at GHC 7.10, while GHC 8.2 gives this message:
+Haskell version in GHC 8.2 gives this message because [persistent](https://hackage.haskell.org/package/persistent) is not installed:
 ```
 src/Movies.hs:5:1: error:
     Could not find module ‘Database.Persist’
