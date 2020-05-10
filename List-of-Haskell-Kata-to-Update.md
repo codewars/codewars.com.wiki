@@ -87,4 +87,3 @@ The following kata doesn't have GHC 8.2 supported:
 1. [Bifid cipher](https://www.codewars.com/kata/5c4a0fe93c3cc13c8b23d802/haskell)
 1. [Spies!  Expose the dirty  double crossers](https://www.codewars.com/kata/58b5e8e0c7500953100000f2/haskell)
 1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae/haskell)
-1. [Vonhyou's Math Class!](https://www.codewars.com/kata/5a5191208803859da10001a7/haskell)
