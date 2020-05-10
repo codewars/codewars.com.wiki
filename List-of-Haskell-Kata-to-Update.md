@@ -85,13 +85,6 @@ The following kata doesn't have GHC 8.2 supported:
 
 1. ~~[Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)~~ _Required for the task (one instruction chooses a random direction to move)_
 1. [Bifid cipher](https://www.codewars.com/kata/5c4a0fe93c3cc13c8b23d802/haskell)
-1. [Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7/haskell)
-1. [Esolang Interpreters #3 - Custom Paintf**k Interpreter](https://www.codewars.com/kata/5868a68ba44cfc763e00008d/haskell)
-1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/haskell)
-1. [Esolang: InfiniTick](https://www.codewars.com/kata/58817056e7a31c2ceb000052/haskell)
-1. [Esolang: MiniBitMove](https://www.codewars.com/kata/587c0138110b20624e000253/haskell)
-1. [Esolang: Tick](https://www.codewars.com/kata/587edac2bdf76ea23500011a/haskell)
-1. [Esolang: Ticker](https://www.codewars.com/kata/5876e24130b45aaa0c00001d/haskell)
 1. [Spies!  Expose the dirty  double crossers](https://www.codewars.com/kata/58b5e8e0c7500953100000f2/haskell)
 1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae/haskell)
 1. ~~[The 5 Love Languages](https://www.codewars.com/kata/5aa7a581fd8c06b552000177/haskell)~~ _Required for the task (random sampling)_
