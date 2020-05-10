@@ -85,15 +85,6 @@ The following kata doesn't have GHC 8.2 supported:
 
 1. ~~[Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)~~ _Required for the task (one instruction chooses a random direction to move)_
 1. [Bifid cipher](https://www.codewars.com/kata/5c4a0fe93c3cc13c8b23d802/haskell)
-1. [CamelCase Method](https://www.codewars.com/kata/587731fda577b3d1b0001196/haskell)
-1. [Cartesian neighbors](https://www.codewars.com/kata/58989a079c70093f3e00008d/haskell)
-1. [Church numbers](https://www.codewars.com/kata/546dbd81018e956b51000077/haskell)
-1. [Coloured Triangles](https://www.codewars.com/kata/5a25ac6ac5e284cfbe000111/haskell)
-1. [Compute a convex hull](https://www.codewars.com/kata/5657d8bdafec0a27c800000f/haskell)
-1. [Consecutive k-Primes](https://www.codewars.com/kata/573182c405d14db0da00064e/haskell)
-1. [Convexity of a polygon](https://www.codewars.com/kata/59d513169f0cbce39b0000c8/haskell)
-1. [Count ones in a segment](https://www.codewars.com/kata/596d34df24a04ee1e3000a25/haskell)
-1. [Cut the cake](https://www.codewars.com/kata/586214e1ef065414220000a8/haskell)
 1. [Esolang Interpreters #2 - Custom Smallfuck Interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7/haskell)
 1. [Esolang Interpreters #3 - Custom Paintf**k Interpreter](https://www.codewars.com/kata/5868a68ba44cfc763e00008d/haskell)
 1. [Esolang Interpreters #4 - Boolfuck Interpreter](https://www.codewars.com/kata/5861487fdb20cff3ab000030/haskell)
