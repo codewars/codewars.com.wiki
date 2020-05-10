@@ -83,10 +83,9 @@ The following kata doesn't have GHC 8.2 supported:
 
 ### List of Kata with `import System.Random`
 
-1. ~~[Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)~~ _Required for the task (one instruction chooses a random direction to move)_
+1. ~~[Befunge Interpreter](https://www.codewars.com/kata/526c7b931666d07889000a3c/haskell)~~ _Required_
 1. [Bifid cipher](https://www.codewars.com/kata/5c4a0fe93c3cc13c8b23d802/haskell)
 1. [Spies!  Expose the dirty  double crossers](https://www.codewars.com/kata/58b5e8e0c7500953100000f2/haskell)
 1. [Symbolic differentiation of prefix expressions](https://www.codewars.com/kata/584daf7215ac503d5a0001ae/haskell)
-1. ~~[The 5 Love Languages](https://www.codewars.com/kata/5aa7a581fd8c06b552000177/haskell)~~ _Required for the task (random sampling)_
 1. [Vonhyou's Math Class!](https://www.codewars.com/kata/5a5191208803859da10001a7/haskell)
 1. [Word Mesh](https://www.codewars.com/kata/5c1ae703ba76f438530000a2/haskell)
