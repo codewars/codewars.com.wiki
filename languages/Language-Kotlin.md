@@ -1,6 +1,5 @@
 ### Versions
 
-- 1.2
 - 1.3
 
 ### Test Frameworks
