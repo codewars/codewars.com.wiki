@@ -1,6 +1,6 @@
 Lean v3.11.0 with mathlib [51e2b4c](https://github.com/leanprover-community/mathlib/commit/51e2b4ccef20e49bc24ef86a6afe6e48196abbcf) will be added.
 
-The following kata is not compatible. Fixing these to be compatible with 3.11.0 will allow automatically enabling 3.11.0 when it's added to Codewars.
+The following kata is not compatible. Fixing these to be compatible with 3.11.0 will allow enabling 3.11.0 when it's added to Codewars.
 
 1. [0.999... = 1? Prove it!](https://www.codewars.com/kata/5ea4167a676dc90033f0b5f3)
     ```
