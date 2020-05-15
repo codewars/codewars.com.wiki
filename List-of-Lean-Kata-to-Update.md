@@ -1,6 +1,6 @@
-Lean v3.11.0 with mathlib [51e2b4c](https://github.com/leanprover-community/mathlib/commit/51e2b4ccef20e49bc24ef86a6afe6e48196abbcf) will be added.
+Lean v3.11.0 with mathlib [51e2b4c](https://github.com/leanprover-community/mathlib/commit/51e2b4ccef20e49bc24ef86a6afe6e48196abbcf) was added.
 
-The following kata are not compatible. Fixing these to be compatible with 3.11.0 will allow enabling 3.11.0 when it's added to Codewars.
+The following kata are not compatible.
 
 1. [0.999... = 1? Prove it!](https://www.codewars.com/kata/5ea4167a676dc90033f0b5f3)
     ```
@@ -15,6 +15,7 @@ The following kata are not compatible. Fixing these to be compatible with 3.11.0
     ```
     <ERROR::>/workspace/src/Solution.lean:1:0<:LF:>file 'data/zmod/quadratic_reciprocity' not found in the LEAN_PATH
     ```
+1. [An undesirable property of the category of rings](https://www.codewars.com/kata/5ebd8f0b31c2d8003287ef2e/lean)
 1. [Divisibility by 19](https://www.codewars.com/kata/5eb801967cd701001e52d668)
     ```
     <ERROR::>/workspace/src/Solution.lean:8:9<:LF:>unknown identifier 'eq_zero_iff_dvd_int'<:LF:>state:<:LF:>a : ℤ<:LF:>⊢ 19 ∣ a ↔ 19 ∣ 4 * a
@@ -43,6 +44,8 @@ The following kata are not compatible. Fixing these to be compatible with 3.11.0
     ```
     <ERROR::>/workspace/src/Solution.lean:165:27<:LF:>unknown identifier 'irr_sqrt_two.lt_neg_of_not_lt'
     ```
+1. [Powerset monad (Part 1)](https://www.codewars.com/kata/5ebd59422398390033476bc0/lean)
+1. [Powerset monad (Part 2)](https://www.codewars.com/kata/5ebdab4b287b83000117f99e/lean)
 1. [Real Chebyshev](https://www.codewars.com/kata/5d2bd8e414a6ef001a0421d2)
     ```
     <ERROR::>/workspace/src/Solution.lean:1:0<:LF:>file 'analysis/complex/exponential' not found in the LEAN_PATH
