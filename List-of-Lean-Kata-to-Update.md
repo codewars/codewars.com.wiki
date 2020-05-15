@@ -15,11 +15,6 @@ The following kata are not compatible.
     ```
     <ERROR::>/workspace/src/Solution.lean:1:0<:LF:>file 'data/zmod/quadratic_reciprocity' not found in the LEAN_PATH
     ```
-1. [An undesirable property of the category of rings](https://www.codewars.com/kata/5ebd8f0b31c2d8003287ef2e/lean)
-1. [Divisibility by 19](https://www.codewars.com/kata/5eb801967cd701001e52d668)
-    ```
-    <ERROR::>/workspace/src/Solution.lean:8:9<:LF:>unknown identifier 'eq_zero_iff_dvd_int'<:LF:>state:<:LF:>a : ℤ<:LF:>⊢ 19 ∣ a ↔ 19 ∣ 4 * a
-    ```
 
 1. [Easy Fermat](https://www.codewars.com/kata/5e8aa432792ce30025db012e)
     ```
@@ -29,16 +24,6 @@ The following kata are not compatible.
 1. [Every group of order 4 is commutative](https://www.codewars.com/kata/5e8eb40a802e03001ba0733a)
     ```
     <ERROR::>/workspace/test/SolutionTest.lean:1:0<:LF:>file 'data/fintype' not found in the LEAN_PATH
-    ```
-1. [Finite group action](https://www.codewars.com/kata/5e92b1ab0a365a0029b25911)
-    ```
-    <ERROR::>/workspace/src/Solution.lean:84:23<:LF:>invalid field notation, 'to_set' is not a valid "field" because environment does not contain 'finset.to_set'<:LF:>  a<:LF:>which has type<:LF:>  finset M<:LF:>state:<:LF:>G : Type,<:LF:>_inst_1 : group G,<:LF:>M : Type,<:LF:>_inst_2 : mul_action G M,<:LF:>_inst_3 : fintype G,<:LF:>_inst_4 : fintype M,<:LF:>m : M,<:LF:>a : finset M := finset.univ \ set.to_finset (orbit G m),<:LF:>this : finset.card a = fintype.card M - fintype.card ↥(orbit G m)<:LF:>⊢ fintype.card ↥(set.univ \ orbit G m) = fintype.card M - fintype.card ↥(orbit G m)
-    <ERROR::>/workspace/src/Solution.lean:50:8<:LF:>invalid type ascription, term has type<:LF:>  ¬∀ (x : G), x • k.val = k.val<:LF:>but is expected to have type<:LF:>  x • k.val = k.val<:LF:>state:<:LF:>G : Type,<:LF:>_inst_1 : group G,<:LF:>M : Type,<:LF:>_inst_2 : mul_action G M,<:LF:>_inst_3 : fintype G,<:LF:>_inst_4 : fintype M,<:LF:>m : M,<:LF:>a : ∀ (m : M), ¬fintype.card ↥(orbit G m) = 1,<:LF:>k : ↥-orbit G m,<:LF:>h : ∀ (x : G), x • k = k,<:LF:>this : ¬∀ (x : G), x • k.val = k.val,<:LF:>x : G,<:LF:>this_1 : (x • k).val = k.val<:LF:>⊢ x • k.val = k.val
-    <ERROR::>/workspace/src/Solution.lean:197:11<:LF:>unknown identifier 'gt_from_lt'<:LF:>state:<:LF:>G : Type,<:LF:>_inst_1 : fintype G,<:LF:>_inst_2 : group G,<:LF:>hG65 : fintype.card G = 65,<:LF:>n : ℕ,<:LF:>h : 6 < n,<:LF:>h' : n < 13,<:LF:>hg : good G hG65 (n - 5),<:LF:>M : Type,<:LF:>i1 : fintype M,<:LF:>i2 : mul_action G M,<:LF:>a : ∀ (m : M), ¬fintype.card ↥(orbit G m) = 1,<:LF:>hMn : fintype.card M = n,<:LF:>m : M := classical.choice _,<:LF:>h_1 : fintype.card ↥(orbit G m) = 13<:LF:>⊢ 13 > n
-    ```
-1. [If N divides 2^N - 1, then N is zero or one](https://www.codewars.com/kata/5eb5f3c14f583200017a8134)
-    ```
-    <ERROR::>/workspace/src/Solution.lean:1:0<:LF:>file 'data/zmod/quadratic_reciprocity' not found in the LEAN_PATH
     ```
 1. [Order-preserving bijection from rationals to non-zero rationals](https://www.codewars.com/kata/5e8f2337e8e292002f80a1ca)
     ```
