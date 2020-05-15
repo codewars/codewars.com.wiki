@@ -30,9 +30,9 @@ Install [`elan`](https://github.com/Kha/elan) and then run `sudo pip3 install ma
 1. In a text editor of your choice (e.g. [VSCode](https://code.visualstudio.com) or [Atom](https://atom.io)), open your `leanpkg.toml` file: ![original `leanpkg.toml`](https://i.imgur.com/ZFYWKKF.png) Remember we selected "3.7.2 ecdb138" on Codewars for the Lean language version. This means that our desired Lean version is v3.7.2, with a mathlib commit whose id starts with "ecdb138". In this case, the full id of the mathlib commit is [ecdb13831d4671eb304c41e78adb5b280c2fc365](https://github.com/leanprover-community/mathlib/tree/ecdb13831d4671eb304c41e78adb5b280c2fc365). So on line 4 in the screenshot above, edit the `lean_version` to 3.7.2, and on line 8 in the screenshot above, edit the `rev` field of `mathlib` to "ecdb13831d4671eb304c41e78adb5b280c2fc365" and save your changes: ![new `leanpkg.toml`](https://i.imgur.com/hMMx5Ft.png)
 1. Using your text editor or otherwise, populate `kata/src/` with the following files:
 
-  - `Preloaded.lean`: The Preloaded section of the kata, if exists. Usually, kata authors will display the full source code of the Preloaded section in the kata description so just copy-paste that into `Preloaded.lean`
-  - `Solution.lean`: Your solution to this kata
-  - `SolutionTest.lean`: The (Sample) Test Cases for this kata
+   - `Preloaded.lean`: The Preloaded section of the kata, if exists. Usually, kata authors will display the full source code of the Preloaded section in the kata description so just copy-paste that into `Preloaded.lean`
+   - `Solution.lean`: Your solution to this kata
+   - `SolutionTest.lean`: The (Sample) Test Cases for this kata
 1. On your command line, run `leanproject build`.
 
 Now you should be good to go. When solving the kata locally, remember _not_ to modify `Preloaded.lean` or `SolutionTest.lean` - the only file you should be working on is `Solution.lean`. Then, once your project builds without any errors or sorries, copy-paste the full text of `Solution.lean` back to the kata trainer and hit the "Attempt" button. Given that your solution does not take more than 20s to compile, you should see the blue "Attempt" button turn into a green "Submit" button. Hit the green button and you've solved the kata!
