@@ -6,12 +6,6 @@ The following kata are not compatible.
     ```
     <ERROR::>/workspace/src/Solution.lean:1:0<:LF:>file 'data/zmod/quadratic_reciprocity' not found in the LEAN_PATH
     ```
-
-1. [Easy Fermat](https://www.codewars.com/kata/5e8aa432792ce30025db012e)
-    ```
-    <ERROR::>/workspace/src/Solution.lean:63:2<:LF:>ambiguous overload, possible interpretations<:LF:>  add_mod<:LF:>  nat.add_mod<:LF:>Additional information:<:LF:>/workspace/src/Solution.lean: context: switched to basic overload resolution where arguments are elaborated without any information about the expected type because expected type was not available<:LF:>state:<:LF:>a b c : ℕ,<:LF:>h : a ^ 3 + b ^ 3 = c ^ 3,<:LF:>hp : (a ^ 3 + b ^ 3) % 9 = c ^ 3 % 9,<:LF:>ha : a ^ 3 % 9 = 1 ∨ a ^ 3 % 9 = 8,<:LF:>hb : b ^ 3 % 9 = 1 ∨ b ^ 3 % 9 = 8,<:LF:>hc : c ^ 3 % 9 = 1 ∨ c ^ 3 % 9 = 8<:LF:>⊢ false
-    <ERROR::>/workspace/src/Solution.lean:26:45<:LF:>unknown identifier 'lh'<:LF:>state:<:LF:>a : ℕ,<:LF:>ha : ¬3 ∣ a,<:LF:>ha1 : a % 3 + 3 * (a / 3) = a,<:LF:>ha3 : a % 3 < 3,<:LF:>h : a % 3 = 0<:LF:>⊢ a ^ 3 % 9 = 1 ∨ a ^ 3 % 9 = 8
-    ```
 1. [Every group of order 4 is commutative](https://www.codewars.com/kata/5e8eb40a802e03001ba0733a)
     ```
     <ERROR::>/workspace/test/SolutionTest.lean:1:0<:LF:>file 'data/fintype' not found in the LEAN_PATH
