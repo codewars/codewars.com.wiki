@@ -2,10 +2,6 @@ Lean v3.11.0 with mathlib [51e2b4c](https://github.com/leanprover-community/math
 
 The following kata are not compatible.
 
-1. [a^2=b^3+11](https://www.codewars.com/kata/5e97af00b13ab700244eaae9) (buzzard has just fixed this)
-    ```
-    <ERROR::>/workspace/src/Solution.lean:1:0<:LF:>file 'data/zmod/quadratic_reciprocity' not found in the LEAN_PATH
-    ```
 1. [Every group of order 4 is commutative](https://www.codewars.com/kata/5e8eb40a802e03001ba0733a) (buzzard has just fixed this and sent the code to Kenny who will upload it)
     ```
     <ERROR::>/workspace/test/SolutionTest.lean:1:0<:LF:>file 'data/fintype' not found in the LEAN_PATH
