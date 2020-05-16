@@ -33,7 +33,7 @@ Install [`elan`](https://github.com/Kha/elan) and then run `sudo pip3 install ma
    - `Preloaded.lean`: The Preloaded section of the kata, if exists. Usually, kata authors will display the full source code of the Preloaded section in the kata description so just copy-paste that into `Preloaded.lean`
    - `Solution.lean`: Your solution to this kata
    - `SolutionTest.lean`: The (Sample) Test Cases for this kata
-1. On your command line, run `leanproject build`.
+1. On your command line, run `leanproject get-mathlib-cache`.
 
 Now you should be good to go. When solving the kata locally, remember _not_ to modify `Preloaded.lean` or `SolutionTest.lean` - the only file you should be working on is `Solution.lean`. Then, once your project builds without any errors or sorries, copy-paste the full text of `Solution.lean` back to the kata trainer and hit the "Attempt" button. Given that your solution does not take more than 20s to compile, you should see the blue "Attempt" button turn into a green "Submit" button. Hit the green button and you've solved the kata!
 
