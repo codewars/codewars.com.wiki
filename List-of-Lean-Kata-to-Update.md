@@ -2,10 +2,6 @@ Lean v3.11.0 with mathlib [51e2b4c](https://github.com/leanprover-community/math
 
 The following kata are not compatible.
 
-1. [0.999... = 1? Prove it!](https://www.codewars.com/kata/5ea4167a676dc90033f0b5f3)
-    ```
-    <ERROR::>/workspace/src/Solution.lean:1:0<:LF:>file 'analysis/complex/exponential' not found in the LEAN_PATH
-    ```
 1. [A sum of consecutive odd primes is extra composite](https://www.codewars.com/kata/5eb0c7163c435d002f65666e)
     ```
     <ERROR::>/workspace/src/Solution.lean:13:6<:LF:>invalid definition, a declaration named 'nat.add_mod' has already been declared
