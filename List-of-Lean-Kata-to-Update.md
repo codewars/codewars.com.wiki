@@ -24,5 +24,3 @@ The following kata are not compatible.
     ```
     <ERROR::>/workspace/src/Solution.lean:24:22<:LF:>rewrite tactic failed, did not find instance of the pattern in the target expression<:LF:>  d * ?m_1 = d * ?m_2<:LF:>state:<:LF:>3 goals<:LF:>d : ℕ,<:LF:>hd : ¬d = 0,<:LF:>n a₁ a₂ : ℕ,<:LF:>ha₁ : a₁ ∈ finset.range (nat.succ (n / d)),<:LF:>ha₂ : a₂ ∈ finset.range (nat.succ (n / d)),<:LF:>h : a₁ * d = a₂ * d<:LF:>⊢ a₁ = a₂<:LF:><:LF:>d : ℕ,<:LF:>hd : ¬d = 0,<:LF:>n a₁ a₂ : ℕ,<:LF:>ha₁ : a₁ ∈ finset.range (nat.succ (n / d)),<:LF:>ha₂ : a₂ ∈ finset.range (nat.succ (n / d)),<:LF:>h : a₁ * d = a₂ * d<:LF:>⊢ ℕ<:LF:><:LF:>d : ℕ,<:LF:>hd : ¬d = 0,<:LF:>n a₁ a₂ : ℕ,<:LF:>ha₁ : a₁ ∈ finset.range (nat.succ (n / d)),<:LF:>ha₂ : a₂ ∈ finset.range (nat.succ (n / d)),<:LF:>h : a₁ * d = a₂ * d<:LF:>⊢ ℕ
     ```
-1. [Uniqueness of limits in a metric space](https://www.codewars.com/kata/5ea1f341014f0c0001ec7c5e)
-    - Timeouts
