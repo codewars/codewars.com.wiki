@@ -24,9 +24,5 @@ The following kata are not compatible.
     ```
     <ERROR::>/workspace/src/Solution.lean:24:22<:LF:>rewrite tactic failed, did not find instance of the pattern in the target expression<:LF:>  d * ?m_1 = d * ?m_2<:LF:>state:<:LF:>3 goals<:LF:>d : ℕ,<:LF:>hd : ¬d = 0,<:LF:>n a₁ a₂ : ℕ,<:LF:>ha₁ : a₁ ∈ finset.range (nat.succ (n / d)),<:LF:>ha₂ : a₂ ∈ finset.range (nat.succ (n / d)),<:LF:>h : a₁ * d = a₂ * d<:LF:>⊢ a₁ = a₂<:LF:><:LF:>d : ℕ,<:LF:>hd : ¬d = 0,<:LF:>n a₁ a₂ : ℕ,<:LF:>ha₁ : a₁ ∈ finset.range (nat.succ (n / d)),<:LF:>ha₂ : a₂ ∈ finset.range (nat.succ (n / d)),<:LF:>h : a₁ * d = a₂ * d<:LF:>⊢ ℕ<:LF:><:LF:>d : ℕ,<:LF:>hd : ¬d = 0,<:LF:>n a₁ a₂ : ℕ,<:LF:>ha₁ : a₁ ∈ finset.range (nat.succ (n / d)),<:LF:>ha₂ : a₂ ∈ finset.range (nat.succ (n / d)),<:LF:>h : a₁ * d = a₂ * d<:LF:>⊢ ℕ
     ```
-1. [Times Three, Plus Five](https://www.codewars.com/kata/5e59626530e9d00028bbe569)
-    ```
-    <ERROR::>/workspace/src/Solution.lean:55:6<:LF:>unknown identifier 'lh'<:LF:>state:<:LF:>n m : ℕ,<:LF:>hm : times_3_plus_5 m,<:LF:>ihm : decide._match_1 m (m % 5) = tt,<:LF:>hm5 : m % 5 < 5,<:LF:>h : m % 5 = 0<:LF:>⊢ decide._match_1 (m * 3) (m * 3 % 5) = tt
-    ```
 1. [Uniqueness of limits in a metric space](https://www.codewars.com/kata/5ea1f341014f0c0001ec7c5e)
     - Timeouts
