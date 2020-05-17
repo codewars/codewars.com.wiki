@@ -10,8 +10,6 @@ The following kata are not compatible.
     ```
     <ERROR::>/workspace/src/Solution.lean:165:27<:LF:>unknown identifier 'irr_sqrt_two.lt_neg_of_not_lt'
     ```
-1. [Powerset monad (Part 1)](https://www.codewars.com/kata/5ebd59422398390033476bc0/lean)
-1. [Powerset monad (Part 2)](https://www.codewars.com/kata/5ebdab4b287b83000117f99e/lean)
 1. [Real Chebyshev](https://www.codewars.com/kata/5d2bd8e414a6ef001a0421d2)
     ```
     <ERROR::>/workspace/src/Solution.lean:1:0<:LF:>file 'analysis/complex/exponential' not found in the LEAN_PATH
