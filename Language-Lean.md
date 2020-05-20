@@ -1,7 +1,3 @@
-### Status
-
-Beta
-
 ### Versions
 
 - 3.7.2 with mathlib ([ecdb138](https://github.com/leanprover-community/mathlib/tree/ecdb13831d4671eb304c41e78adb5b280c2fc365))
