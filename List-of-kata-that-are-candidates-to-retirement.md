@@ -35,3 +35,9 @@ This page currently uses the following format:
   - one single test / so, no random tests / bad setup of the tests (expecting a list while the input contains hashes...) / troubles with the description (code blocks missing in ruby) / no sample tests in ruby
 
 - [ ] [Template Strings](https://www.codewars.com/kata/55a14f75ceda999ced000048) - the requirements are not enforced, and nobody will waste their time on fixing such low-effort task; concatenating strings is not something worth being a kata (at least in high-level languages), and doing so using template strings is not worthwhile either
+
+- [ ] [Number toString](https://www.codewars.com/kata/53934feec44762736c00044b) - assigning a variable is not a task deserving to be a kata
+
+- [ ] [You Can't Code Under Pressure #1](https://www.codewars.com/kata/53ee5429ba190077850011d4) - duplicate of the "Multiply" kata
+
+- [ ] [Function 1 - hello world](https://www.codewars.com/kata/523b4ff7adca849afe000035) - returning a fixed value is not a task deserving to be a kata
