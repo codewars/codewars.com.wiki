@@ -41,3 +41,5 @@ This page currently uses the following format:
 - [ ] [You Can't Code Under Pressure #1](https://www.codewars.com/kata/53ee5429ba190077850011d4) - duplicate of the "Multiply" kata
 
 - [ ] [Function 1 - hello world](https://www.codewars.com/kata/523b4ff7adca849afe000035) - returning a fixed value is not a task deserving to be a kata
+
+- [ ] [Function 3 - multiplying two numbers](https://www.codewars.com/kata/523b66342d0c301ae400003b) - somebody authored their own "Multiply" kata
