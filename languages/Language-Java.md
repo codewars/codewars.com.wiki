@@ -4,9 +4,11 @@
 - Java 11
 
 ### Test Frameworks
-JUnit
+
+JUnit 4
 
 ### Timeout
+
 16 seconds
 
 ### Packages
@@ -28,6 +30,6 @@ JUnit
 - `org.jsoup:jsoup`
 - `org.dom4j:dom4j`
 
-
 ### Services
+
 None
