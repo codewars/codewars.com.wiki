@@ -1,6 +1,6 @@
 ### Versions
 
-- Clang 8 C++17 (`-std=c++17 -pthread -lm -lcrypto -ldl -O2 -Wall -Wextra`) with `libstdc++-9`
+- Clang 8 C++17 (`-std=c++17 -pthread -lm -lcrypto -ldl -O2 -Wall -Wextra -fsanitize=return`) with `libstdc++-9`
 
 ### Test Frameworks
 
