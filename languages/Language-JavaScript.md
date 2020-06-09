@@ -1,6 +1,5 @@
 ### Versions
 
-- Node 6.x, 6.x/Babel
 - Node 8.x
 - Node 10.x
 
