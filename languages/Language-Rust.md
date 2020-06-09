@@ -1,6 +1,5 @@
 ### Versions
 
-- 1.36 (Rust 2018)
 - 1.44 (Rust 2018)
 
 ### Test Frameworks
@@ -26,21 +25,6 @@ mod tests {
 12 seconds
 
 ### Packages
-
-#### 1.36
-
-- `chrono`: `0.4.6`
-- `itertools`: `0.8.0`
-- `lazy_static`: `1.2.0`
-- `num`: `0.2.0`
-- `quickcheck`: `0.8`
-  - `quickcheck_macros`: `0.8`
-- `rand`: `0.7.0`
-- `regex`: `1.1.0`
-- `serde`: `1.0.88`
-  - `serde_derive`: `1.0.88`
-  - `serde_json`: `1.0.38`
-- `text_io`: `0.1.7`
 
 #### 1.44
 
