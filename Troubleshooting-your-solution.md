@@ -7,6 +7,7 @@
 * [I get Execution Timeout. Why?](#timeout)
 * [When I run test all test cases pass, and only the last one fails. Why?](#last-fail)
 * [Tests fail and assertion message is confusing and not helpful at all. Why?](#assert-confusing)
+* [When I print my answer it looks exactly the same as the expected value given by assertion message, yet some/all tests fail. Why?](#expected-the-same)
 * [I think there is a bug in the kata and/or its tests. What should I do?](#kata-bug)
 * [How do I post to a kata discourse?](#post-discourse)
 * [I am stuck. I tried everything and nothing helped. What now?](#more-help)
@@ -24,6 +25,7 @@
 No one knows, and it’s difficult to tell without knowing what your solution is. Read on through this FAQ to see if anything helps, or you can try following (in given order):
 * Read through this FAQ once again and search for a point which describes your problem better than “it does not work”.
 * Check what input causes your solution to fail ([see here](#print-input)), recreate it locally, and debug your solution.
+* Check if your solution passes two successive calls with different inputs. It's sometimes the case that solution contains some global variables or static members and stale state is carried over from one invocation to another.
 * Check version of the language you have installed locally and what language version (or runtime) is used in CodeWars runner. Maybe version installed on CodeWars does not support some functions?
 * Ask a question ([see here](#post-discourse)).
 
@@ -49,7 +51,7 @@ Sometimes test suite crashes or is forcibly aborted by test runner, and in such 
 
 </a>
 
-It’s because your solution does not pass the tests. Remember that when you press “TEST”, only sample tests are run - the ones you see under the kata code editor. There’s usually only a couple of sample tests, they are easy, execute fast, and they do not cover too many edge cases. Only when you press “ATTEMPT” the full test suite is run, potentially with tests for edge cases, large inputs, performance, random tests, etc. You cannot see full test suite (and its test cases) if you haven’t solved the kata. Only when full test suite is run and passes, your solution can be accepted and kata can be considered solved.
+It’s because your solution does not pass the tests. Remember that when you press **“TEST”**, only sample tests are run - the ones you see under the kata code editor. There’s usually only a couple of sample tests, they are easy, execute fast, and they do not cover too many edge cases. Only when you press **“ATTEMPT”**, the full test suite is run, potentially with tests for edge cases, large inputs, performance, random tests, etc. You cannot see full test suite (and its test cases) if you haven’t solved the kata. Only when full test suite is run and passes, your solution can be accepted and kata can be considered solved.
 
 <a name="timeout">
 
@@ -59,7 +61,7 @@ It’s because your solution does not pass the tests. Remember that when you pre
 
 There are a few possible causes:
 * Your solution is too slow, especially for more difficult/larger inputs. Complexity of some problems grows rapidly with input size and sometimes trivial, naive solutions pass for small inputs, but are not sufficient for more challenging scenarios. You probably need to think of better approach. Some optimizations might help, but also might not. You probably need to think of some better algorithm.
-* If you are pretty sure your approach is correct, make sure that some additional time complexity does not creep in with some library functions you use. For example, calling contains on a hashset is cheap and does not increase time complexity significantly, but calling contains on a list or array introduces additional O(n) time complexity factor.
+* If you are pretty sure your approach is correct, make sure that some additional time complexity does not creep in with some library functions you use. For example, calling `contains` on a hashset is cheap and does not increase time complexity significantly, but calling `contains` on a list or array introduces additional O(n) time complexity factor.
 * Your solution falls into infinite loop of some kind.
 * There are some kata which sometimes randomize random tests which are too large to pass. Fortunately it does not happen often, and not every time. Try to resubmit your solution and see if it helps. If you get timeouts spuriously it means that kata tests are inconsistent when it comes to difficulty, and you can raise it as an issue ([see here](#post-discourse)).
 * There is a known issue with CW runner for Python, which makes random tests much slower than they used to be some time ago. Read through the kata discourse and see if anyone mentions some problems with timeouts for Python.
@@ -79,6 +81,18 @@ For some kata (but not for all!), test suite is built in such a way that tests a
 </a>
 
 This question often applies to C and C++ kata, but not only. Some test or assertion libraries used by CodeWars do not have a nice way to specify additional assertion messages for failed test cases, or authors did not think or care about adding these. If this is a case, you unfortunately need to debug the kata in other way (for example by [printing test input](#print-output)), and eventually [raise an issue](#post-discourse) about confusing assertion messages.
+
+<a name="expected-the-same">
+
+### When I print my answer it looks exactly the same as the expected value given by assertion message, yet some/all tests fail. Why?
+
+</a>
+
+There is a couple of possible reasons for such behavior:
+* Your answer contains some unexpected characters which are not easily visible when printed. These might be leading or trailing spaces, missing or superfluous new line characters, etc. One especially nasty case is that CodeWars test output panel seems to coalesce adjacent whitespace characters into single space (just like HTML rendering does), so even if you copy expected and actual values from test output and compare them character by character, they appear exactly the same! To detect such cases, you could, for example, replace all whitespace characters with some printable one just before sending it to stdout.
+* Check the type of value returned by your solutions. When printed, expected and actual might look the same, but their types might be different - for example you return a number, but it should be a numeric string.
+* When the answer is expected to be a floating point number, it might to be not precise enough to compare equal with expected value, but assertion message rounds both so they look the same. Check for possible rounding errors or floating point accuracy issues.
+* If all tests fail with some message similar to `"Expected 'Something' but got None"` or something along the lines (depending on language and assertions library used) it might mean that you only print your answer to the stdout instead of returning it from your function. This problem happens especially often for people who do not understand the difference between printing value and returning it, or when someone comes from some other competitive programming website, which actually requires values to be printed and not returned.
 
 <a name="kata-bug">
 
