@@ -8,3 +8,5 @@ clojure.test
 None 
 ### Services
 None
+### Language ID
+`clojure`

@@ -79,3 +79,7 @@ Feel free to [open issues](https://github.com/Codewars/codewars-runner-cli/issue
 ### Services
 
 None
+
+### Language ID
+
+`purescript`

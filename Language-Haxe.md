@@ -46,3 +46,7 @@ None
 ### Services
 
 None
+
+### Language ID
+
+`haxe`

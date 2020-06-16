@@ -20,3 +20,7 @@
 ### Services
 
 None
+
+### Language ID
+
+`scala`

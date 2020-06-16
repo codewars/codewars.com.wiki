@@ -76,3 +76,7 @@ suite =
 ### Services
 
 None
+
+### Language ID
+
+`elm`

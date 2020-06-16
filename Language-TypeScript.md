@@ -30,3 +30,6 @@
 
 ### Services
 None
+
+### Language ID
+`typescript`

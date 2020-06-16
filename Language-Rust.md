@@ -46,3 +46,7 @@ mod tests {
 ### Services
 
 None
+
+### Language ID
+
+`rust`

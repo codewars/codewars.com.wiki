@@ -66,3 +66,7 @@ cat(sprintf('\n<LOG::Plot><img src="data:image/png;base64,%s" width="100%%">\n',
 ### Services
 
 None
+
+### Language ID
+
+`r`

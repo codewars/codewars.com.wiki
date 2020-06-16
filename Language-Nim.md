@@ -43,3 +43,5 @@ suite "add(x, y, z) using preloaded f(x, y)":
 None
 ### Services
 None
+### Language ID
+`nim`

@@ -18,3 +18,7 @@
 ### Services
 
 None
+
+### Language ID
+
+`solidity`

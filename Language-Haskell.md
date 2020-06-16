@@ -79,3 +79,7 @@ The common convention is: If the solution's module name is e.g. `YourKata.SomeTa
 ### Services
 
 None
+
+### Language ID
+
+`haskell`

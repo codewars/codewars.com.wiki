@@ -23,3 +23,7 @@ Unfortunately, the Codewars environment does not support the interactive develop
 ### Services
 
 None
+
+### Language ID
+
+`coq`

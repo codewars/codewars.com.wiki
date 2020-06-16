@@ -127,3 +127,8 @@ Prefixing with `<LOG::-LABEL>` will put the message inside a container with `LAB
 
 
 [mocha]: https://mochajs.org/
+
+
+### Language ID
+
+`javascript`

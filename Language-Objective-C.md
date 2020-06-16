@@ -8,3 +8,5 @@ GNUStep 1.8.1/Clang
 None
 ### Services
 None
+### Language ID
+`objc`

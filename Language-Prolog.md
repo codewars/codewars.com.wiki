@@ -41,3 +41,7 @@ None
 ### Services
 
 None
+
+### Language ID
+
+`prolog`

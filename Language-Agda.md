@@ -22,3 +22,7 @@ None. Make the program type check.
 ### Services
 
 None
+
+### Language ID
+
+`agda`

@@ -33,3 +33,7 @@ JUnit (both JUnit 4 and 5 are supported)
 ### Services
 
 None
+
+### Language ID
+
+`java`

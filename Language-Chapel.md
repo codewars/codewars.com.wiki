@@ -8,3 +8,5 @@ Codewars
 None
 ### Services
 None
+### Language ID
+`chapel`
