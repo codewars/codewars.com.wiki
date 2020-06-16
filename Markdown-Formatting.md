@@ -66,7 +66,7 @@ console.log("This is Javascript code");
 console.log("This is Javascript code");
 ```
 
-At Codewars.com this works for clojure, coffeescript, csharp, haskell, java, javascript, python and ruby, fsharp, c, cpp, etc.
+Valid language tags are the language ids found in URLs. For example, `clojure`, `coffeescript`, `csharp`, `haskell`, `java`, `javascript`, `python`, `ruby`, `fsharp`, `c`, `cpp`, etc.
 
 #### Sequenced Code Blocks
 This feature is completely unique to Codewars. If you include multiple code blocks in sequence when creating a kata, then only the relevant code block will be shown to users. This means that you can create a kata description for all languages, include code blocks for each language within sequence of each other and when a code warrior takes the challenge, they will only be shown the code block that is relevant to the active language they are training on. 
