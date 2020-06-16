@@ -1,0 +1,116 @@
+## _"It does not work!"_ - Troubleshooting your solution
+
+* [My solution works on my machine, but fails when I submit it to CodeWars. Why?](#my-machine)
+* [How can I see what input causes my solution to fail?](#print-input)
+* [I want to print something to the console but it does not appear there. Why?](#no-print)
+* [When I run tests against my solution then all tests pass, but when I press “Attempt”, my solution fails. Why?](#test-attempt)
+* [I get Execution Timeout. Why?](#timeout)
+* [When I run test all test cases pass, and only the last one fails. Why?](#last-fail)
+* [Tests fail and assertion message is confusing and not helpful at all. Why?](#assert-confusing)
+* [I think there is a bug in the kata and/or its tests. What should I do?](#kata-bug)
+* [How do I post to a kata discourse?](#post-discourse)
+* [I am stuck. I tried everything and nothing helped. What now?](#more-help)
+
+
+***
+
+
+<a name="my-machine">
+
+### My solution works on my machine, but fails when I submit it to CodeWars. Why?
+
+</a>
+
+No one knows, and it’s difficult to tell without knowing what your solution is. Read on through this FAQ to see if anything helps, or you can try following (in given order):
+* Read through this FAQ once again and search for a point which describes your problem better than “it does not work”.
+* Check what input causes your solution to fail ([see here](#print-input)), recreate it locally, and debug your solution.
+* Check version of the language you have installed locally and what language version (or runtime) is used in CodeWars runner. Maybe version installed on CodeWars does not support some functions?
+* Ask a question ([see here](#post-discourse)).
+
+<a name="print-input">
+
+### How can I see what input causes my solution to fail?
+
+</a>
+
+Most (all?) languages on CodeWars support writing to standard output. You can use stdout functions of your language to print function arguments (or anything else) and it will be visible in test output panel.
+
+<a name="no-print">
+
+### I want to print something to the console but it does not appear there. Why?
+
+</a>
+
+Sometimes test suite crashes or is forcibly aborted by test runner, and in such case the output you want to print does not appear or is truncated. It usually  happens because standard output was not flushed when crash occurred. Make sure that stdout is flushed after each of your write operations, so you won’t lose any part of it.
+
+<a name="test-attempt">
+
+### When I run tests against my solution then all tests pass, but when I press “Attempt”, my solution fails. Why?
+
+</a>
+
+It’s because your solution does not pass the tests. Remember that when you press “TEST”, only sample tests are run - the ones you see under the kata code editor. There’s usually only a couple of sample tests, they are easy, execute fast, and they do not cover too many edge cases. Only when you press “ATTEMPT” the full test suite is run, potentially with tests for edge cases, large inputs, performance, random tests, etc. You cannot see full test suite (and its test cases) if you haven’t solved the kata. Only when full test suite is run and passes, your solution can be accepted and kata can be considered solved.
+
+<a name="timeout">
+
+### I get Execution Timeout. Why?
+
+</a>
+
+There are a few possible causes:
+* Your solution is too slow, especially for more difficult/larger inputs. Complexity of some problems grows rapidly with input size and sometimes trivial, naive solutions pass for small inputs, but are not sufficient for more challenging scenarios. You probably need to think of better approach. Some optimizations might help, but also might not. You probably need to think of some better algorithm.
+* If you are pretty sure your approach is correct, make sure that some additional time complexity does not creep in with some library functions you use. For example, calling contains on a hashset is cheap and does not increase time complexity significantly, but calling contains on a list or array introduces additional O(n) time complexity factor.
+* Your solution falls into infinite loop of some kind.
+* There are some kata which sometimes randomize random tests which are too large to pass. Fortunately it does not happen often, and not every time. Try to resubmit your solution and see if it helps. If you get timeouts spuriously it means that kata tests are inconsistent when it comes to difficulty, and you can raise it as an issue ([see here](#post-discourse)).
+* There is a known issue with CW runner for Python, which makes random tests much slower than they used to be some time ago. Read through the kata discourse and see if anyone mentions some problems with timeouts for Python.
+
+<a name="last-fail">
+
+### When I run test all test cases pass, and only the last one fails. Why?
+
+</a>
+
+For some kata (but not for all!), test suite is built in such a way that tests are stopped on first failure. When you see only one failed test and it’s the last one, it might mean that it’s the first one which your solution failed, and when you fix it, there are more to come.
+
+<a name="assert-confusing">
+
+### Tests fail and assertion message is confusing and not helpful at all. Why?
+
+</a>
+
+This question often applies to C and C++ kata, but not only. Some test or assertion libraries used by CodeWars do not have a nice way to specify additional assertion messages for failed test cases, or authors did not think or care about adding these. If this is a case, you unfortunately need to debug the kata in other way (for example by [printing test input](#print-output)), and eventually [raise an issue](#post-discourse) about confusing assertion messages.
+
+<a name="kata-bug">
+
+### I think there is a bug in the kata and/or its tests. What should I do?
+
+</a>
+
+Probably nothing. Go through following checklist and see which applies to you:
+* Do not raise kata issue (yet)
+* Check what input causes your solution to fail ([see here](#print-input)) and recreate the test case locally. Check if it your fails on your machine too.
+* See how many solutions were accepted for the language version you are trying to solve. If there are many accepted solutions it’s very probable there’s no serious bug in the kata.
+* Read through kata discourse to see if similar issue or question was already raised.
+* Raise kata issue ([see here](#post-discourse)), but only if you are really, REALLY sure that it’s indeed problem with the kata.
+
+<a name="post-discourse">
+
+### How do I post to a kata discourse?
+
+</a>
+
+* Use [code formatting](https://github.com/codewars/codewars.com/wiki/Markdown-Formatting) when posting blocks of code.
+* Use **spoiler flag** when your posts contain parts of solution (even not working one), or if it mentions anything what might reveal details of solution.
+* Say what language version you are referring to.
+* Mark your post with **Question** label if you have some problems solving the kata and want to ask for help.
+* Mark your post with **Suggestion** label if you want to propose some changes or improvements to discussed kata.
+* Mark your post with **Issue** label only if you are perfectly sure that kata is in some way broken, and needs to be edited and fixed. If you have difficulties with solving the kata, raise a **Question**, and not an **Issue**.
+* Read [this CodeWars wiki page](https://github.com/codewars/codewars.com/wiki/Kata-Discourse) for some more details on labels.
+
+<a name="more-help">
+
+### I am stuck. I tried everything and nothing helped. What now?
+
+</a>
+
+You can search for additional help on CodeWars gitter chats: [general](https://gitter.im/Codewars/codewars.com) or [kata solving help](https://gitter.im/Codewars/codewars.com/kata-solving-help). There’s always someone hanging out there, and usually users are very willing to help. Usually.
