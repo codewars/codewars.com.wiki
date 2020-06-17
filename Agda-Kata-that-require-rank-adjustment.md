@@ -10,4 +10,4 @@ N/A means that the Codewarrior has not solved the Kata yet and is therefore unab
 | [List concatenation is injective? Prove it!](https://www.codewars.com/kata/5c8689c6a2fc6d518df4b59c) | `1 kyu` | `6 kyu` | `5 kyu` | `6 kyu` | Y | Re-ranked at `5 kyu` |
 | [Heterogenous Equality on sized vectors](https://www.codewars.com/kata/5c87786accafc44db95eb8cc) | `2 kyu` | `6 kyu` | `6 kyu` | `6 kyu` | Y | Re-ranked at `5 kyu` |
 | [I'm now 360 degree different from the past](https://www.codewars.com/kata/5c7fdf0b00718714fd002bd2) | `4 kyu` | `7 kyu` | `7 kyu` | `7 kyu` | Y | Re-ranked at `6 kyu` |
-| [Typeclass is garbage](https://www.codewars.com/kata/5c87e641a2fc6d2b42f4b610/agda) | `2 kyu` | N/A | | `6 kyu` | N | |
+| [Typeclass is garbage](https://www.codewars.com/kata/5c87e641a2fc6d2b42f4b610/agda) | `2 kyu` | N/A | `6 kyu` | `6 kyu` | N | |
