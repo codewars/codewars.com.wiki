@@ -27,7 +27,7 @@
 No one knows, and it’s difficult to tell without knowing what your solution is. Read on through this FAQ to see if anything helps, or you can try following (in given order):
 * Read through this FAQ once again and search for a point which describes your problem better than “it does not work”.
 * Carefully read through the kata description **again**. It's true that sometimes descriptions are far from perfect, but it's also very probable that you missed some requirement, did not account for some edge case, or that there's some helpful hint or advice there.
-* Check what input causes your solution to fail ([see here](#print-input)), recreate it locally, and debug your solution.
+* **Debug your solution.** Check what input causes your solution to fail ([see here](#print-input)), recreate it locally, and debug it in your IDE.
 * Check if your solution passes two successive calls with different inputs. It's sometimes the case that solution contains some global variables or static members and stale state is carried over from one invocation to another.
 * Check version of the language you have installed locally and what language version (or runtime) is used in CodeWars runner. Maybe version installed on CodeWars does not support some functions?
 * Ask a question ([see here](#post-discourse)).
@@ -54,7 +54,7 @@ Sometimes test suite crashes or is forcibly aborted by test runner, and in such 
 
 </a>
 
-It’s because your solution does not pass the tests. Remember that when you press **“TEST”**, only sample tests are run - the ones you see under the kata code editor. There’s usually only a couple of sample tests, they are easy, execute fast, and they do not cover too many edge cases. Only when you press **“ATTEMPT”**, the full test suite is run, potentially with tests for edge cases, large inputs, performance, random tests, etc. You cannot see full test suite (and its test cases) if you haven’t solved the kata. Only when full test suite is run and passes, your solution can be accepted and kata can be considered solved.
+It’s because your solution does not pass the tests. Remember that when you press **“TEST”**, only sample tests are run - the ones you see under the kata code editor. There’s usually only a couple of sample tests, they are easy, execute fast, and they do not cover too many edge cases. Only when you press **“ATTEMPT”**, the full test suite is run, potentially with tests for edge cases, large inputs, performance, random tests, etc. You cannot see full test suite (and its test cases) if you haven’t solved the kata. Only when full test suite is run and passes, your solution can be accepted and kata can be considered solved. See [this point](#works-but-no) for possible hints how to proceed.
 
 <a name="timeout">
 
@@ -121,7 +121,7 @@ Probably nothing. Go through following checklist and see which applies to you:
 * Say what language version you are referring to.
 * Mark your post with **Question** label if you have some problems solving the kata and want to ask for help.
 * Mark your post with **Suggestion** label if you want to propose some changes or improvements to discussed kata. It's also customary when posting a translation to post a link as a suggestion as well, in case the notification gets lost.
-* Mark your post with **Issue** label only if you are perfectly sure that kata is in some way broken, and needs to be edited and fixed. If you have difficulties with solving the kata, and have only su raise a **Question**, and not an **Issue**.
+* Mark your post with **Issue** label only if you are perfectly sure that kata is in some way broken, and needs to be edited and fixed. If you have difficulties with solving the kata, raise a **Question**, and not an **Issue**.
 * Read [this CodeWars wiki page](https://github.com/codewars/codewars.com/wiki/Kata-Discourse) for some more details on labels.
 * Note that because of this three-label system, the standard of issues is *likely more strict* on Codewars than on other platforms you might be familiar with. So for example many GitHub issues would be questions or suggestions by this standard.
 * Remember that by posting a comment you're communicating with *real humans*, and by labelling (or not labelling) you're requesting the corresponding level of attention from *real humans*. We understand that you may be utterly frustrated about the fact that the answer should be 1064 not 1074, but it needs to be understood that these guidelines provide crucial information that help the community, and will also help yourself understand the problem better.
