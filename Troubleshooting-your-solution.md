@@ -1,6 +1,7 @@
 ## _"It does not work!"_ - Troubleshooting your solution
 
 * [My solution works on my machine, but fails when I submit it to CodeWars. Why?](#my-machine)
+* [My solution seems to work OK, but some tests fail when I attempt it. Why?](#works-but-no)
 * [How can I see what input causes my solution to fail?](#print-input)
 * [I want to print something to the console but it does not appear there. Why?](#no-print)
 * [When I run tests against my solution then all tests pass, but when I press “Attempt”, my solution fails. Why?](#test-attempt)
@@ -16,14 +17,16 @@
 ***
 
 
-<a name="my-machine">
+<a name="my-machine"> <a name="works-but-no">
 
-### My solution works on my machine, but fails when I submit it to CodeWars. Why?
+### My solution works on my machine, but fails when I submit it to CodeWars. Why? -or- My solution seems to work OK, but some tests fail when I attempt it. Why?
 
 </a>
 
+
 No one knows, and it’s difficult to tell without knowing what your solution is. Read on through this FAQ to see if anything helps, or you can try following (in given order):
 * Read through this FAQ once again and search for a point which describes your problem better than “it does not work”.
+* Carefully read through the kata description **again**. It's true that sometimes descriptions are far from perfect, but it's also very probable that you missed some requirement, did not account for some edge case, or that there's some helpful hint or advice there.
 * Check what input causes your solution to fail ([see here](#print-input)), recreate it locally, and debug your solution.
 * Check if your solution passes two successive calls with different inputs. It's sometimes the case that solution contains some global variables or static members and stale state is carried over from one invocation to another.
 * Check version of the language you have installed locally and what language version (or runtime) is used in CodeWars runner. Maybe version installed on CodeWars does not support some functions?
