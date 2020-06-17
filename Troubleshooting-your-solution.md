@@ -3,7 +3,7 @@
 * [My solution works on my machine, but fails when I submit it to CodeWars. Why?](#my-machine)
 * [My solution seems to work OK, but some tests fail when I attempt it. Why?](#works-but-no)
 * [How can I see what input causes my solution to fail?](#print-input)
-* [I want to print something to the console but it does not appear there. Why?](#no-print)
+* [I want to print something to the console but it does not appear there. Why? (C/C++ related)](#no-print)
 * [When I run tests against my solution then all tests pass, but when I press “Attempt”, my solution fails. Why?](#test-attempt)
 * [I get Execution Timeout. Why?](#timeout)
 * [When I run test all test cases pass, and only the last one fails. Why?](#last-fail)
@@ -42,7 +42,7 @@ Most (all?) languages on CodeWars support writing to standard output. You can us
 
 <a name="no-print">
 
-### I want to print something to the console but it does not appear there. Why?
+### I want to print something to the console but it does not appear there. Why? (C/C++ related)
 
 </a>
 
