@@ -63,9 +63,9 @@ It’s because your solution does not pass the tests. Remember that when you pre
 </a>
 
 There are a few possible causes:
-* Your solution is too slow, especially for more difficult/larger inputs. Complexity of some problems grows rapidly with input size and sometimes trivial, naive solutions pass for small inputs, but are not sufficient for more challenging scenarios. You probably need to think of better approach. Some optimizations might help, but also might not. You probably need to think of some better algorithm.
+* Your solution is too slow, especially for more difficult/larger inputs. Computational complexity of some problems grows rapidly with input size and sometimes trivial, naive solutions pass for small inputs, but are not sufficient for more challenging scenarios. You probably need to think of a better approach: some optimizations might help, but also might not. In the latter case, you probably need to think of some better algorithm.
 * If you are pretty sure your approach is correct, make sure that some additional time complexity does not creep in with some library functions you use. For example, calling `contains` on a hashset is cheap and does not increase time complexity significantly, but calling `contains` on a list or array introduces additional O(n) time complexity factor.
-* Your solution falls into infinite loop of some kind.
+* Your solution falls into infinite loop of some kind. You can try to spot that on your own by printing to the console from the inside of your loops. If you print enough to the console, you'll run into the `Max buffer limit` exception before your code times out, so you'll get feedback about what you did wrong rather than the simple `Execution timed out` thing.
 * There are some kata which sometimes randomize random tests which are too large to pass. Fortunately it does not happen often, and not every time. Try to resubmit your solution and see if it helps. If you get timeouts spuriously it means that kata tests are inconsistent when it comes to difficulty, and you can raise it as an issue ([see here](#post-discourse)).
 * There is a known issue with CW runner for Python, which makes random tests much slower than they used to be some time ago. Read through the kata discourse and see if anyone mentions some problems with timeouts for Python.
 
