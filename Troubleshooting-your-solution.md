@@ -105,7 +105,7 @@ There is a couple of possible reasons for such behavior:
 
 Probably nothing. Go through following checklist and see which applies to you:
 * Do not raise kata issue (yet)
-* Check what input causes your solution to fail ([see here](#print-input)) and recreate the test case locally. Check if it your fails on your machine too.
+* Check what input causes your solution to fail ([see here](#print-input)) and recreate the test case locally in your IDE. Check if it fails on your machine too.
 * See how many solutions were accepted for the language version you are trying to solve. If there are many accepted solutions it’s very probable there’s no serious bug in the kata.
 * Read through kata discourse to see if similar issue or question was already raised.
 * Raise kata issue ([see here](#post-discourse)), but only if you are really, REALLY sure that it’s indeed problem with the kata.
