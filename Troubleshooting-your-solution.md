@@ -120,9 +120,11 @@ Probably nothing. Go through following checklist and see which applies to you:
 * Use **spoiler flag** when your posts contain parts of solution (even not working one), or if it mentions anything what might reveal details of solution.
 * Say what language version you are referring to.
 * Mark your post with **Question** label if you have some problems solving the kata and want to ask for help.
-* Mark your post with **Suggestion** label if you want to propose some changes or improvements to discussed kata.
-* Mark your post with **Issue** label only if you are perfectly sure that kata is in some way broken, and needs to be edited and fixed. If you have difficulties with solving the kata, raise a **Question**, and not an **Issue**.
+* Mark your post with **Suggestion** label if you want to propose some changes or improvements to discussed kata. It's also customary when posting a translation to post a link as a suggestion as well, in case the notification gets lost.
+* Mark your post with **Issue** label only if you are perfectly sure that kata is in some way broken, and needs to be edited and fixed. If you have difficulties with solving the kata, and have only su raise a **Question**, and not an **Issue**.
 * Read [this CodeWars wiki page](https://github.com/codewars/codewars.com/wiki/Kata-Discourse) for some more details on labels.
+* Note that because of this three-label system, the standard of issues is *likely more strict* on Codewars than on other platforms you might be familiar with. So for example many GitHub issues would be questions or suggestions by this standard.
+* Remember that by posting a comment you're communicating with *real humans*, and by labelling (or not labelling) you're requesting the corresponding level of attention from *real humans*. We understand that you may be utterly frustrated about the fact that the answer should be 1064 not 1074, but it needs to be understood that these guidelines provide crucial information that help the community, and will also help yourself understand the problem better.
 
 <a name="more-help">
 
