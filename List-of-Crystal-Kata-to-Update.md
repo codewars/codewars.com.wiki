@@ -1,6 +1,5 @@
 Crystal 0.34 was added, but the following are not compatible. Please help to update them.
 
-1. [ Baby shark lyrics generator](https://www.codewars.com/kata/5d076515e102162ac0dc514e/crystal)
 1. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/crystal)
 1. [Alex & snooker: points earned.](https://www.codewars.com/kata/58b96d99404be9187c000003/crystal)
 1. [Alex & snooker: scores.](https://www.codewars.com/kata/58b28e5830473070e5000007/crystal)
