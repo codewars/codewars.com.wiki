@@ -28,7 +28,7 @@ Here you may find some usual problems you may face while solving katas on codewa
 
 * [I get Execution Timeout. Why?](#timeout)
 * [I get Max Buffer Size Reached (x.x MiB). Why?](#maxbuffer)   (TODO)
-* [I get an empty output panel with "nothing was written to STDOUT or STDERR". Why?](#memorysaturation)   (TODO)
+* [I get an empty output panel with "nothing was written to STDOUT or STDERR". Why?](#memorysaturation)
 
 ### When... all of the previous aren't enough...
 
