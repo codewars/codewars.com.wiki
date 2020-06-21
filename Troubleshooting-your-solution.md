@@ -28,7 +28,7 @@ Here you may find some usual problems you may face while solving katas on codewa
 
 * [I get Execution Timeout. Why?](#timeout)
 * [I get Max Buffer Size Reached (x.x MiB). Why?](#maxbuffer)   (TODO)
-* [I get an empty output panel with "nothing was printed to STDOUT or STDERR". Why?](#memorysaturation)   (TODO)
+* [I get an empty output panel with "nothing was written to STDOUT or STDERR". Why?](#memorysaturation)   (TODO)
 
 ### When... all of the previous aren't enough...
 
@@ -204,11 +204,12 @@ There are a few possible causes:
 
 <a name="memorysaturation">
 
-### I get an empty output panel with "nothing was printed to STDOUT or STDERR". Why?  (TODO)
+### I get an empty output panel with "nothing was written to STDOUT or STDERR". Why?  (TODO)
 
 </a>
 
-
+This happens when your code is consuming all the memory the runner/docker allowed it to use during the tests. It's pretty inconvinient when this happens because it just makes crash the sandbox inwhich your code is executed and ends up giving you no feedback at all.  
+Facing this error means either that your code ran into an infinite loop where it creates too many objects/data structures, or that the kata is really heavy about the amount of data and that you need to mircootpimize further the way you handle them. In any case, that means you need to change a bit (at least) your approach to solve the problem.
 
 
 
