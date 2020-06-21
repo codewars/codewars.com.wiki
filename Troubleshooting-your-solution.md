@@ -204,7 +204,7 @@ There are a few possible causes:
 
 <a name="memorysaturation">
 
-### I get an empty output panel with "nothing was written to STDOUT or STDERR". Why?  (TODO)
+### I get an empty output panel with "nothing was written to STDOUT or STDERR". Why?
 
 </a>
 
