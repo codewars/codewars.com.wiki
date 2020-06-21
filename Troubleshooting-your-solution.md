@@ -1,5 +1,4 @@
-## _"It does not work!"_ - Troubleshooting your solution
-
+> ### _"It does not work!"_
 Here you may find some usual problems you may face while solving katas on codewars. Those are mistakes that newcomers tend to do a lot. No arm with that, we all were beginners at some point. But we thought it might be useful to gather some general information about those cases.
 
 
