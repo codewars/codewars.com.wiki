@@ -27,8 +27,6 @@ Here you may find some usual problems you may face while solving katas on codewa
 
 ### When the tests just crash one way or another
 
-(Execution Time Limit / Max Buffer Limit / nothing _at all_ in the output panel / ...)
-
 * [I get Execution Timeout. Why?](#timeout)
 * [I get Max Buffer Size Reached (x.x MiB). Why?](#maxbuffer)   (TODO)
 * [I get an empty output panel with "nothing was printed to STDOUT or STDERR". Why?](#memorysaturation)   (TODO)
@@ -172,7 +170,6 @@ This question often applies to C and C++ kata, but not only. Some test or assert
 ***
 
 ## When the tests just crashed one way or another  
-(Execution Time Limit / Max Buffer Limit / nothing _at all_ in the output panel / ...)
 
 <br>
 
