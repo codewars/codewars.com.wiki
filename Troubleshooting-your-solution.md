@@ -1,20 +1,55 @@
 ## _"It does not work!"_ - Troubleshooting your solution
 
-* [My solution works on my machine, but fails when I submit it to CodeWars. Why?](#my-machine)
-* [My solution seems to work OK, but some tests fail when I attempt it. Why?](#works-but-no)
+Here you may find some usual problems you may face while solving katas on codewars. Those are mistakes that newcomers tend to do a lot. No arm with that, we all were beginners at some point. But we thought it might be useful to gather some general information about those cases.
+
+
+
+
+***
+
+
+
+# Table of contents
+
+### When your solution seems to work or is close to work, but something still gets wrong...
+
+* [My solution works "on my machine", but fails when I submit it to CodeWars. Why?](#my-machine)
+* [My solution seems to work fine, but some tests are failing when I attempt it. Why?](#works-but-no)
+* [When I run "Tests" against my solution then all tests pass, but when I press “Attempt”, my solution fails. Why?](#test-attempt)
+* [When I run test all test cases pass, and only the last one fails. Why?](#last-fail)
+* [When I print my answer it looks exactly the same as the expected value given by assertion message, yet some/all tests fail. Why?](#expected-the-same)
+
+### When you need more feedback, one way or another...
+
 * [How can I see what input causes my solution to fail?](#print-input)
 * [I want to print something to the console but it does not appear there. Why? (C/C++ related)](#no-print)
-* [When I run tests against my solution then all tests pass, but when I press “Attempt”, my solution fails. Why?](#test-attempt)
-* [I get Execution Timeout. Why?](#timeout)
-* [When I run test all test cases pass, and only the last one fails. Why?](#last-fail)
 * [Tests fail and assertion message is confusing and not helpful at all. Why?](#assert-confusing)
-* [When I print my answer it looks exactly the same as the expected value given by assertion message, yet some/all tests fail. Why?](#expected-the-same)
+
+### When the tests just crash one way or another
+
+(Execution Time Limit / Max Buffer Limit / nothing _at all_ in the output panel / ...)
+
+* [I get Execution Timeout. Why?](#timeout)
+* [I get Max Buffer Size Reached (x.x MiB). Why?](#maxbuffer)   (TODO)
+* [I get an empty output panel with "nothing was printed to STDOUT or STDERR". Why?](#memorysaturation)   (TODO)
+
+### When... all of the previous aren't enough...
+
 * [I think there is a bug in the kata and/or its tests. What should I do?](#kata-bug)
 * [How do I post to a kata discourse?](#post-discourse)
 * [I am stuck. I tried everything and nothing helped. What now?](#more-help)
 
 
+
+
+
+<br><br>
+
 ***
+
+## When your solution seems to work or is close to work, but something still gets wrong...
+
+<br>
 
 
 <a name="my-machine"> <a name="works-but-no">
@@ -23,7 +58,6 @@
 
 </a>
 
-
 No one knows, and it’s difficult to tell without knowing what your solution is. Read on through this FAQ to see if anything helps, or you can try following (in given order):
 * Read through this FAQ once again and search for a point which describes your problem better than “it does not work”.
 * Carefully read through the kata description **again**. It's true that sometimes descriptions are far from perfect, but it's also very probable that you missed some requirement, did not account for some edge case, or that there's some helpful hint or advice there.
@@ -31,6 +65,64 @@ No one knows, and it’s difficult to tell without knowing what your solution is
 * Check if your solution passes two successive calls with different inputs. It's sometimes the case that solution contains some global variables or static members and stale state is carried over from one invocation to another.
 * Check version of the language you have installed locally and what language version (or runtime) is used in CodeWars runner. Maybe version installed on CodeWars does not support some functions?
 * Ask a question ([see here](#post-discourse)).
+
+
+<br><br>
+
+
+<a name="test-attempt">
+
+### When I run "Tests" against my solution then all tests pass, but when I press “Attempt”, my solution fails. Why?
+
+</a>
+
+It’s because your solution does not pass the tests. Remember that when you press **“TEST”**, only sample tests are run - the ones you see under the kata code editor. There’s usually only a couple of sample tests, they are easy, execute fast, and they do not cover too many edge cases. Only when you press **“ATTEMPT”**, the full test suite is run, potentially with tests for edge cases, large inputs, performance, random tests, etc. You cannot see full test suite (and its test cases) if you haven’t solved the kata. Only when full test suite is run and passes, your solution can be accepted and kata can be considered solved. See [this point](#works-but-no) for possible hints how to proceed.
+
+
+
+<br><br>
+
+
+<a name="last-fail">
+
+### When I run test all test cases pass, and only the last one fails. Why?
+
+</a>
+
+For some kata (but not for all!), test suite is built in such a way that tests are stopped on first failure. When you see only one failed test and it’s the last one, it might mean that it’s the first one which your solution failed, and when you fix it, there are more to come.
+
+
+
+<br><br>
+
+
+<a name="expected-the-same">
+
+### When I print my answer it looks exactly the same as the expected value given by assertion message, yet some/all tests fail. Why?
+
+</a>
+
+There is a couple of possible reasons for such behavior:
+* Your answer contains some unexpected characters which are not easily visible when printed. These might be leading or trailing spaces, missing or superfluous new line characters, etc. One especially nasty case is that for some languages, CodeWars test output panel seems to coalesce adjacent whitespace characters into single space (just like HTML rendering does), so even if you copy expected and actual values from test output and compare them character by character, they appear exactly the same! To detect such cases, you could, for example, replace all whitespace characters with some printable one just before sending it to stdout.
+* Check the type of value returned by your solutions. When printed, expected and actual might look the same, but their types might be different - for example you return a number, but it should be a numeric string.
+* When the answer is expected to be a floating point number, it might to be not precise enough to compare equal with expected value, but assertion message rounds both so they look the same. Check for possible rounding errors or floating point accuracy issues.
+* If all tests fail with some message similar to `"Expected 'Something' but got None"` or something along the lines (depending on language and assertions library used) it might mean that you only print your answer to the stdout instead of returning it from your function. This problem happens especially often for people who do not understand the difference between printing value and returning it, or when someone comes from some other competitive programming website, which actually requires values to be printed and not returned.
+
+
+
+
+<br><br>
+
+***
+
+## When you need more feedback, one way or another...
+
+<br>
+
+
+
+
+
 
 <a name="print-input">
 
@@ -44,6 +136,10 @@ Most (all?) languages on CodeWars support writing to standard output. You can us
 
 ![ConsoleOutputExample](https://i.imgur.com/Uf3cZgz.png)
 
+
+
+<br><br>
+
 <a name="no-print">
 
 ### I want to print something to the console but it does not appear there. Why? (C/C++ related)
@@ -52,13 +148,35 @@ Most (all?) languages on CodeWars support writing to standard output. You can us
 
 Sometimes test suite crashes or is forcibly aborted by test runner, and in such case the output you want to print does not appear or is truncated. It usually  happens because standard output was not flushed when crash occurred. Make sure that stdout is flushed after each of your write operations, so you won’t lose any part of it.
 
-<a name="test-attempt">
 
-### When I run tests against my solution then all tests pass, but when I press “Attempt”, my solution fails. Why?
+
+<br><br>
+
+
+
+<a name="assert-confusing">
+
+### Tests fail and assertion message is confusing and not helpful at all. Why?
 
 </a>
 
-It’s because your solution does not pass the tests. Remember that when you press **“TEST”**, only sample tests are run - the ones you see under the kata code editor. There’s usually only a couple of sample tests, they are easy, execute fast, and they do not cover too many edge cases. Only when you press **“ATTEMPT”**, the full test suite is run, potentially with tests for edge cases, large inputs, performance, random tests, etc. You cannot see full test suite (and its test cases) if you haven’t solved the kata. Only when full test suite is run and passes, your solution can be accepted and kata can be considered solved. See [this point](#works-but-no) for possible hints how to proceed.
+This question often applies to C and C++ kata, but not only. Some test or assertion libraries used by CodeWars do not have a nice way to specify additional assertion messages for failed test cases, or authors did not think or care about adding these. If this is a case, you unfortunately need to debug the kata in other way (for example by [printing test input](#print-output)), and eventually [raise an issue](#post-discourse) about confusing assertion messages.
+
+
+
+
+
+
+<br><br>
+
+***
+
+## When the tests just crashed one way or another  
+(Execution Time Limit / Max Buffer Limit / nothing _at all_ in the output panel / ...)
+
+<br>
+
+
 
 <a name="timeout">
 
@@ -73,33 +191,42 @@ There are a few possible causes:
 * There are some kata which sometimes randomize random tests which are too large to pass. Fortunately it does not happen often, and not every time. Try to resubmit your solution and see if it helps. If you get timeouts spuriously it means that kata tests are inconsistent when it comes to difficulty, and you can raise it as an issue ([see here](#post-discourse)).
 * There is a known issue with CW runner for Python, which makes random tests much slower than they used to be some time ago. Read through the kata discourse and see if anyone mentions some problems with timeouts for Python.
 
-<a name="last-fail">
 
-### When I run test all test cases pass, and only the last one fails. Why?
 
-</a>
+<br><br>
 
-For some kata (but not for all!), test suite is built in such a way that tests are stopped on first failure. When you see only one failed test and it’s the last one, it might mean that it’s the first one which your solution failed, and when you fix it, there are more to come.
 
-<a name="assert-confusing">
+<a name="maxbuffer">
 
-### Tests fail and assertion message is confusing and not helpful at all. Why?
+### I get Max Buffer Size Reached (x.x MiB). Why?  (TODO)
 
 </a>
 
-This question often applies to C and C++ kata, but not only. Some test or assertion libraries used by CodeWars do not have a nice way to specify additional assertion messages for failed test cases, or authors did not think or care about adding these. If this is a case, you unfortunately need to debug the kata in other way (for example by [printing test input](#print-output)), and eventually [raise an issue](#post-discourse) about confusing assertion messages.
 
-<a name="expected-the-same">
+<br><br>
 
-### When I print my answer it looks exactly the same as the expected value given by assertion message, yet some/all tests fail. Why?
+
+<a name="memorysaturation">
+
+### I get an empty output panel with "nothing was printed to STDOUT or STDERR". Why?  (TODO)
 
 </a>
 
-There is a couple of possible reasons for such behavior:
-* Your answer contains some unexpected characters which are not easily visible when printed. These might be leading or trailing spaces, missing or superfluous new line characters, etc. One especially nasty case is that for some languages, CodeWars test output panel seems to coalesce adjacent whitespace characters into single space (just like HTML rendering does), so even if you copy expected and actual values from test output and compare them character by character, they appear exactly the same! To detect such cases, you could, for example, replace all whitespace characters with some printable one just before sending it to stdout.
-* Check the type of value returned by your solutions. When printed, expected and actual might look the same, but their types might be different - for example you return a number, but it should be a numeric string.
-* When the answer is expected to be a floating point number, it might to be not precise enough to compare equal with expected value, but assertion message rounds both so they look the same. Check for possible rounding errors or floating point accuracy issues.
-* If all tests fail with some message similar to `"Expected 'Something' but got None"` or something along the lines (depending on language and assertions library used) it might mean that you only print your answer to the stdout instead of returning it from your function. This problem happens especially often for people who do not understand the difference between printing value and returning it, or when someone comes from some other competitive programming website, which actually requires values to be printed and not returned.
+
+
+
+
+
+
+
+<br><br>
+
+***
+
+## When... all of the previous aren't enough...
+
+<br>
+
 
 <a name="kata-bug">
 
@@ -113,6 +240,13 @@ Probably nothing. Go through following checklist and see which applies to you:
 * See how many solutions were accepted for the language version you are trying to solve. If there are many accepted solutions it’s very probable there’s no serious bug in the kata.
 * Read through kata discourse to see if similar issue or question was already raised.
 * Raise kata issue ([see here](#post-discourse)), but only if you are really, REALLY sure that it’s indeed problem with the kata.
+
+
+
+<br><br>
+
+
+
 
 <a name="post-discourse">
 
@@ -129,6 +263,14 @@ Probably nothing. Go through following checklist and see which applies to you:
 * Read [this CodeWars wiki page](https://github.com/codewars/codewars.com/wiki/Kata-Discourse) for some more details on labels.
 * Note that because of this three-label system, the standard of issues is *likely more strict* on Codewars than on other platforms you might be familiar with. So for example many GitHub issues would be questions or suggestions by this standard.
 * Remember that by posting a comment you're communicating with *real humans*, and by labelling (or not labelling) you're requesting the corresponding level of attention from *real humans*. We understand that you may be utterly frustrated about the fact that the answer should be 1064 not 1074, but it needs to be understood that these guidelines provide crucial information that help the community help you and/or improve the kata, and will also help yourself understand the problem better.
+
+
+
+
+<br><br>
+
+
+
 
 <a name="more-help">
 
