@@ -28,6 +28,7 @@ Here you may find some usual problems you may face while solving katas on codewa
 
 * [I get Execution Timeout. Why?](#timeout)
 * [I get Max Buffer Size Reached (x.x MiB). Why?](#maxbuffer)   (TODO)
+* [I get `Exit code: some number`, or a message about some strange signal with some number. What  does it mean?](#exitcode)
 * [I get an empty output panel with "nothing was written to STDOUT or STDERR". Why?](#memorysaturation)
 
 ### When... all of the previous aren't enough...
@@ -36,7 +37,9 @@ Here you may find some usual problems you may face while solving katas on codewa
 * [How do I post to a kata discourse?](#post-discourse)
 * [I am stuck. I tried everything and nothing helped. What now?](#more-help)
 
+### Appendices and other
 
+* [Appendix A: Exit codes, signals, and other strange numbers](#appendix-errorcodes)
 
 
 
@@ -201,6 +204,16 @@ There are a few possible causes:
 
 <br><br>
 
+<a name="exitcode">
+
+### I get `Exit code: some number`, or a message about some strange signal with some number. What  does it mean?
+
+</a>
+
+It usually means that the test run either crashed, or was forcibly terminated by the runner. Unfortunately it's not always easy to exactly tell why, because exit codes are often cryptic, differ between languages and test frameworks, and they usually are not very clear by themselves. However in majority of cases the crash is caused by invalid solution and it should be gone when you fix it. [Appendix A](#appendix-errorcodes) collects some often encountered error codes, but is by no means exhaustive. If you cannot find the problem in your solution and tests still crash, ask a question ([see here](#post-discourse)).
+
+
+<br><br>
 
 <a name="memorysaturation">
 
@@ -276,3 +289,21 @@ Probably nothing. Go through following checklist and see which applies to you:
 </a>
 
 You can search for additional help on CodeWars gitter chats: [general](https://gitter.im/Codewars/codewars.com) or [kata solving help](https://gitter.im/Codewars/codewars.com/kata-solving-help). There’s always someone hanging out there, and usually users are very willing to help. Usually.
+
+
+
+***
+
+<a name="appendix-errorcodes">
+
+# Appendix A: Exit codes, signals, and other strange numbers
+
+</a>
+
+### [C, C++] Signal 6
+
+TBD
+
+### [C, C++] Signal 11
+
+TBD
