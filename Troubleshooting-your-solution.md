@@ -56,13 +56,14 @@ Here you may find some usual problems you may face while solving katas on codewa
 
 ### My solution works on my machine, but fails when I submit it to CodeWars. Why? -or- My solution seems to work OK, but some tests fail when I attempt it. Why?
 
-</a>
+</a></a>
 
 No one knows, and it’s difficult to tell without knowing what your solution is. Read on through this FAQ to see if anything helps, or you can try following (in given order):
 * Read through this FAQ once again and search for a point which describes your problem better than “it does not work”.
 * Carefully read through the kata description **again**. It's true that sometimes descriptions are far from perfect, but it's also very probable that you missed some requirement, did not account for some edge case, or that there's some helpful hint or advice there.
 * **Debug your solution.** Check what input causes your solution to fail ([see here](#print-input)), recreate it locally, and debug it in your IDE.
 * Check if your solution passes two successive calls with different inputs. It's sometimes the case that solution contains some global variables or static members and stale state is carried over from one invocation to another.
+* Some tests are susceptible to mutation of input parameters and fail if solution changes input objects passed to it. If kata does not ask you explicitly to change input arguments, make sure you do not do it. If you find a kata which fails when input is mutated by solution, raise it as an issue ([see here](#post-discourse)).
 * Check version of the language you have installed locally and what language version (or runtime) is used in CodeWars runner. Maybe version installed on CodeWars does not support some functions?
 * Ask a question ([see here](#post-discourse)).
 
@@ -189,7 +190,7 @@ There are a few possible causes:
 * Your solution falls into infinite loop of some kind. You can try to spot that on your own by printing to the console from the inside of your loops. If you print enough to the console, you'll run into the `Max buffer limit` exception before your code times out, so you'll get feedback about what you did wrong rather than the simple `Execution timed out` thing.
 * There are some kata which sometimes randomize random tests which are too large to pass. Fortunately it does not happen often, and not every time. Try to resubmit your solution and see if it helps. If you get timeouts spuriously it means that kata tests are inconsistent when it comes to difficulty, and you can raise it as an issue ([see here](#post-discourse)).
 * There is a known issue with CW runner for Python, which makes random tests much slower than they used to be some time ago. Read through the kata discourse and see if anyone mentions some problems with timeouts for Python.
-
+* Some languages have multiple versions available on CodeWars, and versions can differ when it comes to performance. For example, C# currently has 3 versions: 7.3, 8.0 and Mono 4.3.2 and it was observed that solutions run with Mono runtime sometimes take 2 to 3 times longer to execute (but not always). Similar thing with C++ 14 vs C++ 17: There is no `-O2` in C++14, so solutions run MUCH slower. C++ 17 uses `-O2` and solutions run significantly faster, but compilation is much longer and can timeout with large hardcoded arrays, strings etc. This point usually applies only to performance related kata where tests were tuned to take most of available time quota, and when you get timeouts with one language version, try another one if available.
 
 
 <br><br>
