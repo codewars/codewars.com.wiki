@@ -209,13 +209,13 @@ If you see "STDERR, Max Buffer Size Reached (x.x MiB)" at the bottom of it, that
 
 Several things may cause this:
 
-* Your code did too many steps printing (loop rounds or recursive calls) or got trapped into an infinite loop where you print to the console.
+* Your code printed too many steps (loop rounds or recursive calls) or got trapped in an infinite loop where you print to the console.
 * You're only printing the input at the beginning of your function, but you forgot that some inputs are ___huge___ (on performances intensive katas, printing one single input array can already overflow the buffer).
-* In some rare cases, some katas may be pretty "printing intensive", either because there are a lot of assertions printed to the console (those infos and all things related to test output formatting are part of the buffer!), or because they are generating code that is used to display hmtl/JS stuff to the console (_thinking about myjinxin2015's ["play game series"](https://www.codewars.com/kata/search/my-languages?q=play%20game%20series&) or his ["canvas Fun" series](https://www.codewars.com/kata/search/my-languages?q=canvas&), for instance_) and you may reach the buffer limit even if you dont print much to the console.
+* In some rare cases, some kata may be pretty "printing intensive", either because there are a lot of assertions printed to the console (those infos and all things related to test output formatting are part of the buffer!), or because they are generating code that is used to display hmtl/JS stuff to the console (_thinking about myjinxin2015's ["play game series"](https://www.codewars.com/kata/search/my-languages?q=play%20game%20series&) or his ["canvas Fun" series](https://www.codewars.com/kata/search/my-languages?q=canvas&), for instance_) and you may reach the buffer limit even if you don't print much to the console.
 
-In any case, to bypass that problem, you need to remove the statements printing to the console in your code.
+In any case, to bypass that problem, you need to reduce the statements printing to the console in your code.
 
-_Note: this buffer error can actually become usefull in some cases. See ["I get Execution Timeout. Why?"](#timeout) just above._
+_Note: this buffer error can actually become useful in some cases. See ["I get Execution Timeout. Why?"](#timeout) just above._
 
 
 <br><br>
@@ -323,8 +323,8 @@ If you encounter such signal when solving a kata, it means that your solution co
  - accessing an array outside of its bounds, often caused by off-by-one errors, or character buffers missing space for a null terminator
  - modification of string literals. Note that not every input parameter passed as `char[]` or `char*` can be modified. Program will probably crash if you modify an argument which is a string literal.
  - returning a string literal or pointer to static/global array from your solution. While it's very often not mentioned explicitly in kata descriptions, kata tests **usually** require you to return freeable buffers and they attempt to deallocate them when tests end. When you return a pointer to statically allocated buffer, test suite will crash trying to free it.
- - returning a pointer to stack variable from your solution - this happens especially when you return a pointer to VLA array. As your function returns, all stack variables are destroyed and pointers returned by your solution become immediately invalid. Test suite attempts to perform some assertions on such invalid pointers and crashes.
- - returning `NULL` when it's not expected - when you return `NULL` while your function is expected to return a valid pointer, it may happen that the test suite doesn't check the validity of the pointer before trying to use it to do a memory access. In such case the test suite will will probably crash, possibly raising SIGSEGV. (Note: if you encounter this case and you can confirm this is the problem, you can [raise an issue](#post-discourse) in the discourse, giving all the needed information)
+ - returning a pointer to stack variable from your solution - this happens especially when you return a pointer to VLA (stack-allocated variable length array). As your function returns, all stack variables are destroyed and pointers returned by your solution become immediately invalid. Test suite attempts to perform some assertions on such invalid pointers and crashes.
+ - returning `NULL` when it's not expected - when you return `NULL` while your function is expected to return a valid pointer, it may happen that the test suite doesn't check the validity of the pointer before trying to use it to do a memory access. In such case the test suite will probably crash, possibly raising SIGSEGV. (Note: if you encounter this case and you can confirm this is the problem, you can [raise an issue](#post-discourse) in the discourse, giving all the needed information)
  - dereferencing a `NULL` pointer - `NULL` was passed in as input parameter, or some library function (e.g. `malloc`) returned `NULL` and your solution did not check the return value but directly accessed memory assuming a valid pointer was returned.
  - missing null terminator in returned string - test suite cannot find the end of a string buffer returned by you and reaches past its end.
  - infinite/too deep recursion
@@ -335,8 +335,8 @@ If you encounter such signal when solving a kata, it means that your solution co
  - out-of-bounds writes to arrays or memory buffers, which happen to overwrite important control structures of the program located in neighborhood of such buffer. For example off-by-one writes, modification of memory located *before* some array, writing past the end of a string buffer, etc.
  - double `free`
 
-### [Python] Exit code 137
+### Exit code 137
 
-TBD
+Exit code 137 usually means that too much output was printed to console. You can find more details on this problem [here](#i-get-max-buffer-size-reached-xx-mib-why).
 
 
