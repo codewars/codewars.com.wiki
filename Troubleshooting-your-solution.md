@@ -205,7 +205,7 @@ There are a few possible causes:
 Sometimes, you see all the tests green, 0 failed tests and then "exit code 137" in red at the top of the output panel.  
 If you see "STDERR, Max Buffer Size Reached (x.x MiB)" at the bottom of it, that means too much things were printed to the console during the tests and they were interrupted.
 
-![BufferLimitImageExample]()
+![BufferLimitImageExample](https://i.imgur.com/MoulSek.png)
 
 Several things may cause this:
 
