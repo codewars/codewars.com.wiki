@@ -44,7 +44,6 @@ Crystal 0.34 was added, but the following are not compatible. Please help to upd
 1. [How many e-mails we sent today?](https://www.codewars.com/kata/58a369fa5b3daf464200006c/crystal)
 1. [How many numbers III?](https://www.codewars.com/kata/5877e7d568909e5ff90017e6/crystal)
 1. [Integers: Recreation One](https://www.codewars.com/kata/55aa075506463dac6600010d/crystal)
-1. [Irreducible Sum of Rationals](https://www.codewars.com/kata/5517fcb0236c8826940003c9/crystal)
 1. [Is  my friend cheating?](https://www.codewars.com/kata/5547cc7dcad755e480000004/crystal)
 1. [isEven? - Bitwise Series](https://www.codewars.com/kata/592a33e549fe9840a8000ba1/crystal)
 1. [Jumping  Number (Special Numbers Series  #4)](https://www.codewars.com/kata/5a54e796b3bfa8932c0000ed/crystal)
