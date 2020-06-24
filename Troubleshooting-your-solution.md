@@ -1,70 +1,74 @@
-> ### _"It does not work!"_
-Here you may find some usual problems you may face while solving katas on codewars. Those are mistakes that newcomers tend to do a lot. No harm with that, we all were beginners at some point. But we thought it might be useful to gather some general information about those cases.
-
-
-
+> ### _"It doesn't work!"_
+This guide covers common problems you may run into as a newcomer solving kata on Codewars, outlining common mistakes and their typical solutions. We thought it would be useful to put a lot of the common questions we see in one place!
 
 ***
 
-
-
 # Table of contents
 
-### When your solution seems to work or is close to work, but something still gets wrong...
+**Scenarios:**
 
-* [My solution works "on my machine", but fails when I submit it to CodeWars. Why?](#my-machine)
-* [My solution seems to work fine, but some tests are failing when I attempt it. Why?](#works-but-no)
-* [When I run "Tests" against my solution then all tests pass, but when I press “Attempt”, my solution fails. Why?](#test-attempt)
-* [When I run test all test cases pass, and only the last one fails. Why?](#last-fail)
-* [When I print my answer it looks exactly the same as the expected value given by assertion message, yet some/all tests fail. Why?](#expected-the-same)
+### Your solution seems to work or is close to working, but still fails tests:
 
-### When you need more feedback, one way or another...
+* [My solution works on my machine, but not on Codewars](#my-machine)
+* [My solution seems to work fine, but some tests fail](#works-but-no)
+* [When I run "Tests", everything passes, but when I hit “Attempt” tests fail](#test-attempt)
+* [All tests except the last one pass](#last-fail)
+* [When I print my answer it looks exactly the same as the expected output, yet tests fail](#expected-the-same)
 
-* [How can I see what input causes my solution to fail?](#print-input)
-* [I want to print something to the console but it does not appear there. Why? (C/C++ related)](#no-print)
-* [Tests fail and assertion message is confusing and not helpful at all. Why?](#assert-confusing)
 
-### When the tests just crash one way or another
+### Error messages and printing your output
 
-* [I get Execution Timeout. Why?](#timeout)
-* [I get Max Buffer Size Reached (x.x MiB). Why?](#maxbuffer)
-* [I get `Exit code: some number`, or a message about some strange signal with some number. What  does it mean?](#exitcode)
-* [I get an empty output panel with "nothing was written to STDOUT or STDERR". Why?](#memorysaturation)
+* [How can I see which input causes my solution to fail?](#print-input)
+* [I want to print something to the console but it's not showing up! (C/C++ related)](#no-print)
+* [Tests fail and assertion message is confusing and unhelpful](#assert-confusing)
 
-### When... all of the previous aren't enough...
+
+### When the tests crash or don't complete
+
+* [I get Execution Timeout](#timeout)
+* [I get Max Buffer Size Reached (1.5 MiB)](#maxbuffer)
+* [I get `Exit code: some number`, or a message about some strange signal with some number](#exitcode)
+* [I get an empty output panel with "nothing was written to STDOUT or STDERR"](#memorysaturation)
+
+
+### Miscellaneous
 
 * [I think there is a bug in the kata and/or its tests. What should I do?](#kata-bug)
 * [How do I post to a kata discourse?](#post-discourse)
 * [I am stuck. I tried everything and nothing helped. What now?](#more-help)
 
+
 ### Appendices and other
 
 * [Appendix A: Exit codes, signals, and other strange numbers](#appendix-errorcodes)
-
-
 
 <br><br>
 
 ***
 
-## When your solution seems to work or is close to work, but something still gets wrong...
+## Your solution seems to work or is close to working, but still fails tests
 
 <br>
 
-
 <a name="my-machine"> <a name="works-but-no">
-
-### My solution works on my machine, but fails when I submit it to CodeWars. Why? -or- My solution seems to work OK, but some tests fail when I attempt it. Why?
-
+### My solution works on my machine, but not on Codewars, ***OR*** My solution seems correct, but some tests fail when I attempt it.
 </a></a>
 
-No one knows, and it’s difficult to tell without knowing what your solution is. Read on through this FAQ to see if anything helps, or you can try following (in given order):
-* Read through this FAQ once again and search for a point which describes your problem better than “it does not work”.
-* Carefully read through the kata description **again**. It's true that sometimes descriptions are far from perfect, but it's also very probable that you missed some requirement, did not account for some edge case, or that there's some helpful hint or advice there.
-* **Debug your solution.** Check what input causes your solution to fail ([see here](#print-input)), recreate it locally, and debug it in your IDE.
-* Check if your solution passes two successive calls with different inputs. It's sometimes the case that solution contains some global variables or static members and stale state is carried over from one invocation to another.
+There are a number of things it could be. Try following (in given order):
+* Make sure you didn't miss anything in the the kata description. It's true that some descriptions are far from perfect, but it's also very likely you missed some requirement, did not account for some edge case, or that there's some helpful hint or advice there.
+
+* Make sure your solution is efficient enough. If you're setting a timeout error, you may need to rethink your approach (or check for infinite loops on edge cases!).
+
 * Some tests are susceptible to mutation of input parameters and fail if solution changes input objects passed to it. If kata does not ask you explicitly to change input arguments, make sure you do not do it. If you find a kata which fails when input is mutated by solution, raise it as an issue ([see here](#post-discourse)).
+
+* **Debug your solution.** Check what input causes your solution to fail ([see here](#print-input)), recreate it locally, and debug it in your IDE.
+
+* Check if your solution passes two successive calls with different inputs. It's sometimes the case that solution contains some global variables or static members and stale state is carried over from one invocation to another.
+
 * Check version of the language you have installed locally and what language version (or runtime) is used in CodeWars runner. Maybe version installed on CodeWars does not support some functions?
+
+* Read through this FAQ once again and search for a point which describes your problem better than “it does not work”.
+
 * Ask a question ([see here](#post-discourse)).
 
 
@@ -73,12 +77,11 @@ No one knows, and it’s difficult to tell without knowing what your solution is
 
 <a name="test-attempt">
 
-### When I run "Tests" against my solution then all tests pass, but when I press “Attempt”, my solution fails. Why?
+### When I run "Tests", everything passes, but when I hit “Attempt” tests fail
 
 </a>
 
 It’s because your solution does not pass the tests. Remember that when you press **“TEST”**, only sample tests are run - the ones you see under the kata code editor. There’s usually only a couple of sample tests, they are easy, execute fast, and they do not cover too many edge cases. Only when you press **“ATTEMPT”**, the full test suite is run, potentially with tests for edge cases, large inputs, performance, random tests, etc. You cannot see full test suite (and its test cases) if you haven’t solved the kata. Only when full test suite is run and passes, your solution can be accepted and kata can be considered solved. See [this point](#works-but-no) for possible hints how to proceed.
-
 
 
 <br><br>
@@ -86,7 +89,7 @@ It’s because your solution does not pass the tests. Remember that when you pre
 
 <a name="last-fail">
 
-### When I run test all test cases pass, and only the last one fails. Why?
+### All tests except the last one pass
 
 </a>
 
@@ -99,7 +102,7 @@ For some kata (but not for all!), test suite is built in such a way that tests a
 
 <a name="expected-the-same">
 
-### When I print my answer it looks exactly the same as the expected value given by assertion message, yet some/all tests fail. Why?
+### When I print my answer it looks exactly the same as the expected output, yet tests fail
 
 </a>
 
@@ -110,24 +113,18 @@ There is a couple of possible reasons for such behavior:
 * If all tests fail with some message similar to `"Expected 'Something' but got None"` or something along the lines (depending on language and assertions library used) it might mean that you only print your answer to the stdout instead of returning it from your function. This problem happens especially often for people who do not understand the difference between printing value and returning it, or when someone comes from some other competitive programming website, which actually requires values to be printed and not returned.
 
 
-
-
 <br><br>
 
 ***
 
-## When you need more feedback, one way or another...
+## Error messages and printing your output
 
 <br>
 
 
-
-
-
-
 <a name="print-input">
 
-### How can I see what input causes my solution to fail?
+### How can I see which input causes my solution to fail?
 
 </a>
 
@@ -138,45 +135,34 @@ Most (all?) languages on CodeWars support writing to standard output. You can us
 ![ConsoleOutputExample](https://i.imgur.com/Uf3cZgz.png)
 
 
-
 <br><br>
 
 <a name="no-print">
 
-### I want to print something to the console but it does not appear there. Why? (C/C++ related)
+### I want to print something to the console but it's not showing up! (C/C++ related)
 
 </a>
 
 Sometimes test suite crashes or is forcibly aborted by test runner, and in such case the output you want to print does not appear or is truncated. It usually  happens because standard output was not flushed when crash occurred. Make sure that stdout is flushed after each of your write operations, so you won’t lose any part of it.
 
-
-
 <br><br>
-
-
 
 <a name="assert-confusing">
 
-### Tests fail and assertion message is confusing and not helpful at all. Why?
+### Tests fail and assertion message is confusing and unhelpful
 
 </a>
 
 This question often applies to C and C++ kata, but not only. Some test or assertion libraries used by CodeWars do not have a nice way to specify additional assertion messages for failed test cases, or authors did not think or care about adding these. If this is a case, you unfortunately need to debug the kata in other way (for example by [printing test input](#print-output)), and eventually [raise an issue](#post-discourse) about confusing assertion messages.
 
 
-
-
-
-
 <br><br>
 
 ***
 
-## When the tests just crashed one way or another  
+## When the tests crash or don't complete
 
 <br>
-
-
 
 <a name="timeout">
 
@@ -198,12 +184,12 @@ There are a few possible causes:
 
 <a name="maxbuffer">
 
-### I get Max Buffer Size Reached (x.x MiB). Why?
+### I get Max Buffer Size Reached (1.5 MiB)
 
 </a>
 
 Sometimes, you see all the tests green, 0 failed tests and then "exit code 137" in red at the top of the output panel.  
-If you see "STDERR, Max Buffer Size Reached (x.x MiB)" at the bottom of it, that means too much things were printed to the console during the tests and they were interrupted.
+If you see "STDERR, Max Buffer Size Reached (1.5 MiB)" at the bottom of it, that means too much things were printed to the console during the tests and they were interrupted.
 
 ![BufferLimitImageExample](https://i.imgur.com/MoulSek.png)
 
@@ -222,7 +208,7 @@ _Note: this buffer error can actually become useful in some cases. See ["I get E
 
 <a name="exitcode">
 
-### I get `Exit code: some number`, or a message about some strange signal with some number. What  does it mean?
+### I get `Exit code: some number`, or a message about some strange signal with some number
 
 </a>
 
@@ -233,7 +219,7 @@ It usually means that the test run either crashed, or was forcibly terminated by
 
 <a name="memorysaturation">
 
-### I get an empty output panel with "nothing was written to STDOUT or STDERR". Why?
+### I get an empty output panel with "nothing was written to STDOUT or STDERR"
 
 </a>
 
@@ -241,15 +227,11 @@ This happens when your code is consuming all the memory the runner/docker allowe
 Facing this error means either that your code ran into an infinite loop where it created too many objects/data structures, or that the kata is really heavy about the amount of data and you need to mircootpimize further the way you handle them. In any case, that means you need to change a bit (at least) your approach to solve the problem.
 
 
-
-
-
-
 <br><br>
 
 ***
 
-## When... all of the previous aren't enough...
+## Miscellaneous
 
 <br>
 
