@@ -303,7 +303,7 @@ You can search for additional help on CodeWars gitter chats: [general](https://g
 
 ### [C, C++] Signal 11 - `SIGSEGV`
 
-`SIGSEGV` is usually raised when a program accesses a memory location in invalid way. Language standard defines such memory access as **undefined behavior** which means that such invalid code may, or may not, manifest in one way or another. It's not guaranteed that invalid memory access will always raise SIGSEGV.
+`SIGSEGV` is usually raised when a program accesses a memory location in an invalid way. Language standard defines such memory access as **undefined behavior** which means that such invalid code may, or may not, manifest in one way or another. It's not guaranteed that invalid memory access will always raise SIGSEGV.
 If you encounter such signal when solving a kata, it means that your solution contains some error related to memory access. The signal itself does not necessarily have to be emitted directly by your solution. It can originate from the test suite if your solution returned a pointer which test suite cannot reliably operate on. But still, it's probably some bug in your solution what causes the error.  There are many possible causes which can lead to SIGSEGV, and in kata these usually are:
  - accessing an array outside of its bounds, often caused by off-by-one errors, or character buffers missing space for a null terminator
  - modification of string literals. Note that not every input parameter passed as `char[]` or `char*` can be modified. Program will probably crash if you modify an argument which is a string literal.
@@ -316,7 +316,7 @@ If you encounter such signal when solving a kata, it means that your solution co
 
 ### [C, C++] Signal 6 - `SIGABRT`
 
-`SIGABRT` means that your solution destroyed internal structures of your program or its runtime, or damaged them in some way . Just like with `SIGSEGV`, there are many possible reasons for `SIGABRT`, but when it comes to kata, the most common are:
+`SIGABRT` means that your solution destroyed internal structures of your program or its runtime, or damaged them in some way. Just like with `SIGSEGV`, there are many possible reasons for `SIGABRT`, but when it comes to kata, the most common are:
  - out-of-bounds writes to arrays or memory buffers, which happen to overwrite important control structures of the program located in neighborhood of such buffer. For example off-by-one writes, modification of memory located *before* some array, writing past the end of a string buffer, etc.
  - double `free`
 
