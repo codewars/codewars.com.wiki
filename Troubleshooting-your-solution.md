@@ -301,10 +301,27 @@ You can search for additional help on CodeWars gitter chats: [general](https://g
 
 </a>
 
-### [C, C++] Signal 6
+### [C, C++] Signal 11 - `SIGSEGV`
+
+`SIGSEGV` is usually raised when a program accesses a memory location in invalid way. Language standard defines such memory access as **undefined behavior** which means that such invalid code may, or may not, manifest in one way or another. It's not guaranteed that invalid memory access will always raise SIGSEGV.
+If you encounter such signal when solving a kata, it means that your solution contains some error related to memory access. The signal itself does not necessarily have to be emitted directly by your solution. It can originate from the test suite if your solution returned a pointer which test suite cannot reliably operate on. But still, it's probably some bug in your solution what causes the error.  There are many possible causes which can lead to SIGSEGV, and in kata these usually are:
+ - accessing an array outside of its bounds, often caused by off-by-one errors, or character buffers missing space for a null terminator
+ - modification of string literals. Note that not every input parameter passed as `char[]` or `char*` can be modified. Program will probably crash if you modify an argument which is a string literal.
+ - returning a string literal or pointer to static/global array from your solution. While it's very often not mentioned explicitly in kata descriptions, kata tests **usually** require you to return freeable buffers and they attempt to deallocate them when tests end. When you return a pointer to statically allocated buffer, test suite will crash trying to free it.
+ - returning a pointer to stack variable from your solution - this happens especially when you return a pointer to VLA array. As your function returns, all stack variables are destroyed and pointers returned by your solution become immediately invalid. Test suite attempts to perform some assertions on such invalid pointers and crashes.
+ - returning `NULL` when it's not expected - if test suite is not constructed correctly it can skip a null check if it does not expect `NULL` to be returned, and attempts to access contents of returned pointer right away, leading to crash.
+ - dereferencing a `NULL` pointer - `NULL` was passed in as input parameter, or some library function (e.g. `malloc`) returned `NULL` and your solution did not check the return value but directly accessed memory assuming a valid pointer was returned.
+ - missing null terminator in returned string - test suite cannot find the end of a string buffer returned by you and reaches past its end.
+ - infinite/too deep recursion
+
+### [C, C++] Signal 6 - `SIGABRT`
+
+`SIGABRT` means that your solution destroyed internal structures of your program or its runtime, or damaged them in some way . Just like with `SIGSEGV`, there are many possible reasons for `SIGABRT`, but when it comes to kata, the most common are:
+ - out-of-bounds writes to arrays or memory buffers, which happen to overwrite important control structures of the program located in neighborhood of such buffer. For example off-by-one writes, modification of memory located *before* some array, writing past the end of a string buffer, etc.
+ - double `free`
+
+### [Python] Exit code 137
 
 TBD
 
-### [C, C++] Signal 11
 
-TBD
