@@ -27,7 +27,7 @@ Here you may find some usual problems you may face while solving katas on codewa
 ### When the tests just crash one way or another
 
 * [I get Execution Timeout. Why?](#timeout)
-* [I get Max Buffer Size Reached (x.x MiB). Why?](#maxbuffer)   (TODO)
+* [I get Max Buffer Size Reached (x.x MiB). Why?](#maxbuffer)
 * [I get `Exit code: some number`, or a message about some strange signal with some number. What  does it mean?](#exitcode)
 * [I get an empty output panel with "nothing was written to STDOUT or STDERR". Why?](#memorysaturation)
 
@@ -198,9 +198,20 @@ There are a few possible causes:
 
 <a name="maxbuffer">
 
-### I get Max Buffer Size Reached (x.x MiB). Why?  (TODO)
+### I get Max Buffer Size Reached (x.x MiB). Why?
 
 </a>
+
+Sometimes, you see all the tests green, 0 failed tests and then "exit code 137" in red at the top of the output panel.  
+If you see "STDERR, Max Buffer Size Reached (x.x MiB)" at the bottom of it, that means too much things were printed to the console during the tests and they were interrupted. Several things may cause this:
+
+* You're printing stuff to the console in your code and it got trapped into an infinite loop or did too much recursive calls, printing at each step/depth.
+* You're only printing the input at the beginning of your function, but you forgot that some inputs are ___huge___ (on performances intensive katas, printing one single input array can already overflow the buffer).
+* In some rare cases, some katas may be pretty "printing intensive", either because there are a lot of assertions printed to the console (those infos and all things related to test output formatting are part of the buffer!), or because they are generating code that is used to display hmtl/JS stuff to the console (_thinking about myjinxin2015's ["play game series"](https://www.codewars.com/kata/search/my-languages?q=play%20game%20series&) or his ["canvas Fun" series](https://www.codewars.com/kata/search/my-languages?q=canvas&), for instance_) and you may reach the buffer limit even if you dont print much to the console.
+
+In any case, to by pass that problem, you need to remove the statements printing to the console in your code.
+
+_Note: this buffer error can actually become usefull in some cases. See ["I get Execution Timeout. Why?"](#timeout) just above._
 
 
 <br><br>
