@@ -1,6 +1,5 @@
 Crystal 0.34 was added, but the following are not compatible. Please help to update them.
 
-Crystal kata not using 0.34
 1. [Alex & snooker: points earned.](https://www.codewars.com/kata/58b96d99404be9187c000003/crystal)
 1. [Alex & snooker: scores.](https://www.codewars.com/kata/58b28e5830473070e5000007/crystal)
 1. [All Star Code Challenge #28](https://www.codewars.com/kata/5866e6992e8d9cdbcd00040a/crystal)
