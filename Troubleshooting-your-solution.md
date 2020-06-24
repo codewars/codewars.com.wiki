@@ -307,8 +307,14 @@ Probably nothing. Go through following checklist and see which applies to you:
 You can search for additional help on CodeWars gitter chats: [general](https://gitter.im/Codewars/codewars.com) or [kata solving help](https://gitter.im/Codewars/codewars.com/kata-solving-help). There’s always someone hanging out there, and usually users are very willing to help. Usually.
 
 
+<br><br>
+
+
 
 ***
+
+<br><br>
+
 
 <a name="appendix-errorcodes">
 
