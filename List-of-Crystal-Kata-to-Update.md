@@ -1,11 +1,10 @@
 Crystal 0.34 was added, but the following are not compatible. Please help to update them.
 
-1. [A Rule of Divisibility by 13](https://www.codewars.com/kata/564057bc348c7200bd0000ff/crystal)
+Crystal kata not using 0.34
 1. [Alex & snooker: points earned.](https://www.codewars.com/kata/58b96d99404be9187c000003/crystal)
 1. [Alex & snooker: scores.](https://www.codewars.com/kata/58b28e5830473070e5000007/crystal)
 1. [All Star Code Challenge #28](https://www.codewars.com/kata/5866e6992e8d9cdbcd00040a/crystal)
 1. [Arrays and hex color codes](https://www.codewars.com/kata/597a660f59873cc353000061/crystal)
-1. [ASCII Fun #1: X- Shape](https://www.codewars.com/kata/5906436806d25f846400009b/crystal)
 1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/crystal)
 1. [Basics 08: Find next higher number with same Bits (1's)](https://www.codewars.com/kata/56bdd0aec5dc03d7780010a5/crystal)
 1. [Beginner - Reduce but Grow](https://www.codewars.com/kata/57f780909f7e8e3183000078/crystal)
