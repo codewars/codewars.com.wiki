@@ -226,6 +226,9 @@ It usually means that the test run either crashed, or was forcibly terminated by
 This happens when your code is consuming all the memory the runner/docker allowed it to use during the tests. It's pretty inconvenient when this happens because it just makes crash the sandbox inwhich your code is executed and ends up giving you no feedback at all.  
 Facing this error means either that your code ran into an infinite loop where it created too many objects/data structures, or that the kata is really heavy about the amount of data and you need to mirco-optimize further the way you handle them. In any case, that means you need to change (at least) a bit your approach to solve the problem.
 
+_Note:_
+
+_In some languages (python, ruby, ...), you can instead get this message: `Response received but no data was written to STDOUT or STDERR`, if you're running the example tests while they are empty of any assertion (hence, when they actually weren't written by the author. You may encounter the case on old katas from time to time). So check the presence of sample tests first, before you begin to rewrite your whole code... ;) And keep in mind you still can use the full test suite to debug your code, using `Attempt`._
 
 <br><br>
 
