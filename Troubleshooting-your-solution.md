@@ -224,7 +224,7 @@ It usually means that the test run either crashed, or was forcibly terminated by
 </a>
 
 This happens when your code is consuming all the memory the runner/docker allowed it to use during the tests. It's pretty inconvenient when this happens because it just makes crash the sandbox inwhich your code is executed and ends up giving you no feedback at all.  
-Facing this error means either that your code ran into an infinite loop where it created too many objects/data structures, or that the kata is really heavy about the amount of data and you need to mircootpimize further the way you handle them. In any case, that means you need to change a bit (at least) your approach to solve the problem.
+Facing this error means either that your code ran into an infinite loop where it created too many objects/data structures, or that the kata is really heavy about the amount of data and you need to mirco-optimize further the way you handle them. In any case, that means you need to change (at least) a bit your approach to solve the problem.
 
 
 <br><br>
