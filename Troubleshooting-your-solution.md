@@ -328,6 +328,6 @@ If you encounter such signal when solving a kata, it means that your solution co
 
 ### Exit code 137
 
-Exit code 137 usually means that too much output was printed to console. You can find more details on this problem [here](#i-get-max-buffer-size-reached-xx-mib-why).
+Exit code 137 usually means that too much output was printed to console. You can find more details on this problem [here](#i-get-max-buffer-size-reached-15-mib).
 
 
