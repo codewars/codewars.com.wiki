@@ -195,7 +195,8 @@ If you see "STDERR, Max Buffer Size Reached (1.5 MiB)" at the bottom of it, that
 
 Several things may cause this:
 
-* Your code printed too many steps (loop rounds or recursive calls) or got trapped in an infinite loop where you print to the console.
+* You print your answer to the console instead of returning it. 
+* You want to debug your solution printing to the console, and your code printed too many steps (loop rounds or recursive calls) or got trapped in an infinite loop.
 * You're only printing the input at the beginning of your function, but you forgot that some inputs are ___huge___ (on performances intensive katas, printing one single input array can already overflow the buffer).
 * In some rare cases, some kata may be pretty "printing intensive", either because there are a lot of assertions printed to the console (those infos and all things related to test output formatting are part of the buffer!), or because they are generating code that is used to display hmtl/JS stuff to the console (_thinking about myjinxin2015's ["play game series"](https://www.codewars.com/kata/search/my-languages?q=play%20game%20series&) or his ["canvas Fun" series](https://www.codewars.com/kata/search/my-languages?q=canvas&), for instance_) and you may reach the buffer limit even if you don't print much to the console.
 
