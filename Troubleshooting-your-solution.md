@@ -16,7 +16,7 @@ This guide covers common problems you may run into as a newcomer solving kata on
 * [When I print my answer it looks exactly the same as the expected output, yet tests fail](#expected-the-same)
 
 
-### Error messages and printing your output
+### Error messages and printing your input/output
 
 * [How can I see which input causes my solution to fail?](#print-input)
 * [I want to print something to the console but it's not showing up! (C/C++ related)](#no-print)
@@ -117,7 +117,7 @@ There is a couple of possible reasons for such behavior:
 
 ***
 
-## Error messages and printing your output
+## Error messages and printing your input/output
 
 <br>
 
