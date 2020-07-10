@@ -1,1 +1,0 @@
-https://reyesvictor.github.io/#/
