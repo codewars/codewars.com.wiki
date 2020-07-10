@@ -325,7 +325,30 @@ If you encounter such signal when solving a kata, it means that your solution co
 
 `SIGABRT` means that your solution destroyed internal structures of your program or its runtime, or damaged them in some way. Just like with `SIGSEGV`, there are many possible reasons for `SIGABRT`, but when it comes to kata, the most common are:
  - out-of-bounds writes to arrays or memory buffers, which happen to overwrite important control structures of the program located in neighborhood of such buffer. For example off-by-one writes, modification of memory located *before* some array, writing past the end of a string buffer, etc.
+ - `free` called on a non-freeable pointer: a pointer pointing to a global memory, static memory, string literal, or stack (for example, VLA). Signal can originate not only from your solution, but also from test suite when you return non-freeable pointer from your solution and test suite attempts to `free` it.
  - double `free`
+
+### [C++] `ERROR: UndefinedBehaviorSanitizer: SEGV on unknown address 0x000000000000`
+
+Following error accompanied by a stack trace is also somewhat common:
+
+```
+UndefinedBehaviorSanitizer:DEADLYSIGNAL
+==1==ERROR: UndefinedBehaviorSanitizer: SEGV on unknown address 0x000000000000 (pc 0x000000427771 bp 0x000000000000 sp 0x7ffda06a2ba0 T1)
+==1==The signal is caused by a READ memory access.
+==1==Hint: address points to the zero page.
+==1==WARNING: invalid path to external symbolizer!
+==1==WARNING: Failed to use and restart external symbolizer!
+    #0 0x427770  (/workspace/test+0x427770)
+    ... snip ...
+    #10 0x405159  (/workspace/test+0x405159)
+
+UndefinedBehaviorSanitizer can not provide additional info.
+==1==ABORTING
+```
+
+On CodeWars, this error was usually seen when a solution attempted to dereference a past-the-end iterator, usually returned by `end( )` or by some function which signals some negative outcome by returning `end` iterator (for example, `std::find(myvec.begin(), myvec.end(), someValue)` will return `myvec.end()` if value is not found). 
+
 
 ### Exit code 137
 
