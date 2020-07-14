@@ -139,7 +139,7 @@ Most (all?) languages on CodeWars support writing to standard output. You can us
 
 <a name="no-print">
 
-### I want to print something to the console but it's not showing up! (C/C++ related)
+### I want to print something to the console but it's not showing up!
 
 </a>
 
