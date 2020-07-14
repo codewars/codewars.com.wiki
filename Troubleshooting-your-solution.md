@@ -19,7 +19,7 @@ This guide covers common problems you may run into as a newcomer solving kata on
 ### Error messages and printing your input/output
 
 * [How can I see which input causes my solution to fail?](#print-input)
-* [I want to print something to the console but it's not showing up! (C/C++ related)](#no-print)
+* [I want to print something to the console but it's not showing up!](#no-print)
 * [Tests fail and assertion message is confusing and unhelpful](#assert-confusing)
 
 
