@@ -380,6 +380,17 @@ _Suggestions:_
     * the "hard one" is too close to the 2 kyus, but has homogeneous versions
     * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each others and have generally not the random tests.
 
+## Haversine distance
+
+- [ ] [The Captain's Distance Request](https://www.codewars.com/kata/524ada2bdc2121b521000353)
+   - JS + CoffeeScript
+   - rank seems to be appropriate
+   - a bit more complex input format makes the problem slightly more challenging
+- [ ] [Save Mark Watney- The Martian!](https://www.codewars.com/kata/57fcadd2334ad3bbbc00023c)
+   - JS + TS
+   - overranked
+   - simpler input  format
+
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
@@ -394,6 +405,7 @@ _Suggestions:_
   - Close duplicate of https://www.codewars.com/kata/grasshopper-debug-sayhello
 - [ ] https://www.codewars.com/kata/see-you-next-happy-year/
   - same problem as https://www.codewars.com/kata/simple-fun-number-144-distinct-digit-year/, copy-pasted function body to solve in C
+
 ---
 
 Resolved:
