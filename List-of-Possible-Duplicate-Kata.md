@@ -24,7 +24,7 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 * the :small_orange_diamond: denotes Beta kata
 
-* th :small_red_triangle: denotes kata currently in draft state
+* the :small_red_triangle: denotes kata currently in draft state
 
 ---
 
@@ -271,11 +271,11 @@ _Suggestion: retire the beta (ruby only) version._
 
 ## Primality Check
 
-- [ ] https://www.codewars.com/kata/check-for-prime-numbers
-- [ ] https://www.codewars.com/kata/prime-numbers
-- [ ] https://www.codewars.com/kata/is-a-number-prime
-- [ ] https://www.codewars.com/kata/check-if-number-is-prime-without-loops
-- [ ] https://www.codewars.com/kata/is-a-prime
+- [ ] https://www.codewars.com/kata/is-a-number-prime - many language versions, redone to allow only O(sqrt n) solutions in all languages, suggested to be kept
+- [ ] https://www.codewars.com/kata/check-for-prime-numbers - allows O(n) solutions, 2 language versions. 7 kyu _could_ be appropriate for such requirements
+- [ ] https://www.codewars.com/kata/prime-numbers - allows O(n) solutions, 3 language versions
+- [ ] https://www.codewars.com/kata/check-if-number-is-prime-without-loops - allows O(n) solutions, pointless restriction, 2 language versions
+- [ ] ~~https://www.codewars.com/kata/is-a-prime~~ - not really a duplicate
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/is-it-prime~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/is-prime-number~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/check-if-a-number-is-prime~~
