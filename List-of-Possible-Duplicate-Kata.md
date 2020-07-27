@@ -12,6 +12,7 @@ This page currently uses the following format:
 - [ ] link to kata
     - any notes on this specific kata
 - [ ] :small_orange_diamond: link to beta kata
+- [x] :small_red_triangle: link to draft
 - [x] :small_orange_diamond: ~~link to beta kata~~, retired
 
 Overall notes/summary on this topic, suggestions, ...
@@ -22,6 +23,8 @@ Overall notes/summary on this topic, suggestions, ...
 Information like "this has X but not Y", what makes this different, etc will be useful.
 
 * the :small_orange_diamond: denotes Beta kata
+
+* th :small_red_triangle: denotes Beta kata
 
 ---
 
@@ -236,9 +239,9 @@ _Suggestion: retire the beta (ruby only) version._
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/happy-numbers-3~~
 - [x] :small_orange_diamond: ~~https://www.codewars.com/kata/happy-numbers-4~~
 - [ ] :small_orange_diamond: https://www.codewars.com/kata/testing-the-porges-hypothesis
-- [ ] :small_red_triangle: https://www.codewars.com/kata/happy-numbers
+- [x] :small_red_triangle: https://www.codewars.com/kata/happy-numbers
   - draft
-- [ ] :small_red_triangle: https://www.codewars.com/kata/happy-numbers-1
+- [x] :small_red_triangle: https://www.codewars.com/kata/happy-numbers-1
   - draft
 
 ## Integer Factorization
