@@ -24,7 +24,7 @@ Information like "this has X but not Y", what makes this different, etc will be 
 
 * the :small_orange_diamond: denotes Beta kata
 
-* th :small_red_triangle: denotes Beta kata
+* th :small_red_triangle: denotes kata currently in draft state
 
 ---
 
