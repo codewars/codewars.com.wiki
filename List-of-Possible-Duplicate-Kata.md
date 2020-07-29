@@ -381,7 +381,7 @@ _Suggestions:_
 - Keep the 2 kyus
 - Keep one of the published 3 kyus, but here is the trick:
     * the "hard one" is too close to the 2 kyus, but has homogeneous versions
-    * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each others and have generally not the random tests.
+    * the "not hard" is further so more interesting as a companion for the 2 kyus, but as more languages that aren't consistent with each other and have generally not the random tests.
 
 ## Haversine distance
 
@@ -393,7 +393,16 @@ _Suggestions:_
    - JS + TS
    - overranked
    - simpler input  format
+## Look-and-say sequence
 
+- [ ] [The Look and Say sequence](https://www.codewars.com/kata/5263c5d011f4233c9d000561)
+- [ ] [Look and say numbers](https://www.codewars.com/kata/53ea07c9247bc3fcaa00084d)
+- [ ] :small_orange_diamond: [Look-and-say numbers](https://www.codewars.com/kata/53efa66adcb09cd1cd00003e)
+- [ ] [Simple Fun #299: Look And Say And Sum](https://www.codewars.com/kata/5922828c80a27c049c000078)
+- [ ] [Look and say sequence generator](https://www.codewars.com/kata/592421cb7312c23a990000cf)
+- [ ] [Conway's Look and Say - Generalized](https://www.codewars.com/kata/530045e3c7c0f4d3420001af)
+- [ ] [Print count and numbers](https://www.codewars.com/kata/559af787b4b8eac78b000022)
+- [ ] :small_orange_diamond: [Look and Say. How was it?](https://www.codewars.com/kata/56e3781c93c3d9fec600011d)
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
