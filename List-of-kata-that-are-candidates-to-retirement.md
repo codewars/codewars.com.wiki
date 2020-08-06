@@ -46,4 +46,4 @@ This page currently uses the following format:
 
 - [ ] [Function 3 - multiplying two numbers](https://www.codewars.com/kata/523b66342d0c301ae400003b) - another "Multiply" kata
 
--[ ] [Calculate Is Perfect Square](https://www.codewars.com/kata/5ad111e4d523676aef000091/)
+- [ ] [Calculate Is Perfect Square](https://www.codewars.com/kata/5ad111e4d523676aef000091/)
