@@ -47,3 +47,5 @@ This page currently uses the following format:
 - [ ] [Function 3 - multiplying two numbers](https://www.codewars.com/kata/523b66342d0c301ae400003b) - another "Multiply" kata
 
 - [ ] [Calculate Is Perfect Square](https://www.codewars.com/kata/5ad111e4d523676aef000091/)
+
+- [ ] [Can you test it for me?](https://www.codewars.com/kata/568f9d15bb0d0bf2a8000009) - the task is writing tests using the old test framework
