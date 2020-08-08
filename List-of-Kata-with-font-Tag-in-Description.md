@@ -77,7 +77,6 @@ You may also want to clean up the description as well.
 1. [Coding 3min : Tidy up the room](https://www.codewars.com/kata/5703ace6e55d30d3e0001029)
 1. [Coding 3min : toLoverCase()](https://www.codewars.com/kata/5713b0253b510cd97f001148)
 1. [Coding 3min : Waiting for a Bus](https://www.codewars.com/kata/57070eff924f343280000015)
-1. [Coding 3min: Bug in Apple](https://www.codewars.com/kata/56fe97b3cc08ca00e4000dc9)
 1. [Coding 3min: Collatz Array(Split or merge)](https://www.codewars.com/kata/56fe9d579b7bb6b027000001)
 1. [Coding 3min: Father and Son](https://www.codewars.com/kata/56fe9a0c11086cd842000008)
 1. [Coding 3min: Give me the equation](https://www.codewars.com/kata/56fe9b65cc08cafbc5000de3)
