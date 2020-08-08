@@ -167,7 +167,6 @@ You may also want to clean up the description as well.
 1. [Map and  Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a)
 1. [Mastermind](https://www.codewars.com/kata/58a848258a6909dd35000003)
 1. [Maze Runner](https://www.codewars.com/kata/58663693b359c4a6560001d6)
-1. [MTV Cribs](https://www.codewars.com/kata/5834a44e44ff289b5a000075)
 1. [myjinxin katas #001 : Rotate, Remove, Rerurn](https://www.codewars.com/kata/57dab71714e53f4bc9000310)
 1. [myjinxin katas #002 : Hotel room number](https://www.codewars.com/kata/57dde8f7f6df9b27cd001324)
 1. [myjinxin katas #003 : Crossword puzzle](https://www.codewars.com/kata/57e0954f7db0a256710009f5)
