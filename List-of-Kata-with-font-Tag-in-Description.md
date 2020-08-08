@@ -71,7 +71,6 @@ You may also want to clean up the description as well.
 1. [Coding 3min : Regular expression compression](https://www.codewars.com/kata/570bae4b0237999e940016e9)
 1. [Coding 3min : Remove screws I](https://www.codewars.com/kata/5710a50d336aed828100055a)
 1. [Coding 3min : Remove screws II](https://www.codewars.com/kata/5710a8fd336aed00d9000594)
-1. [Coding 3min : Series circuit](https://www.codewars.com/kata/57164342794d30e78d000a20)
 1. [Coding 3min : Special factor](https://www.codewars.com/kata/570e5d0b93214b1a950015b1)
 1. [Coding 3min : Symmetric Sort](https://www.codewars.com/kata/5705aeb041e5befba20010ba)
 1. [Coding 3min : Tidy up the room](https://www.codewars.com/kata/5703ace6e55d30d3e0001029)
