@@ -160,10 +160,6 @@ You may also want to clean up the description as well.
 1. [It is written in the stars](https://www.codewars.com/kata/5888a57cbf87c25c840000c6)
 1. [Kids and candies](https://www.codewars.com/kata/56cca888a9d0f25985000036)
 1. [Linear equations N x M, complete solution space,  fraction representation](https://www.codewars.com/kata/56464cf3f982b2e10d000015)
-1. [Mahjong winning hand Validation #1: DA SI XI(大四喜)](https://www.codewars.com/kata/5780c47a9fb2a5308f000124)
-1. [Mahjong winning hand Validation #2: DA SAN YUAN(大三元)](https://www.codewars.com/kata/5781dd349fb2a52d03000024)
-1. [Mahjong winning hand Validation #3: LV YI SE(绿一色)](https://www.codewars.com/kata/578205fe0a8eb285eb0000b2)
-1. [Mahjong winning hand Validation #5: YI SE SI BU GAO(一色四步高)](https://www.codewars.com/kata/5783abfda1b8d50c3c0001c0)
 1. [Map and  Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a)
 1. [Mastermind](https://www.codewars.com/kata/58a848258a6909dd35000003)
 1. [Maze Runner](https://www.codewars.com/kata/58663693b359c4a6560001d6)
@@ -225,3 +221,15 @@ You may also want to clean up the description as well.
 1. [What's your running pace?](https://www.codewars.com/kata/578b8c0e84ac69a4d20004c8)
 1. [Working With Coloured Numbers](https://www.codewars.com/kata/57f891255cae44b2e10000c5)
 1. [Working With Coloured Numbers II](https://www.codewars.com/kata/57fb33039610ce3b490000f9)
+
+
+---
+
+These need significant reformatting:
+
+- Inline images with `style="display: inline;"`
+
+1. [Mahjong winning hand Validation #1: DA SI XI(大四喜)](https://www.codewars.com/kata/5780c47a9fb2a5308f000124)
+1. [Mahjong winning hand Validation #2: DA SAN YUAN(大三元)](https://www.codewars.com/kata/5781dd349fb2a52d03000024)
+1. [Mahjong winning hand Validation #3: LV YI SE(绿一色)](https://www.codewars.com/kata/578205fe0a8eb285eb0000b2)
+1. [Mahjong winning hand Validation #5: YI SE SI BU GAO(一色四步高)](https://www.codewars.com/kata/5783abfda1b8d50c3c0001c0)
