@@ -15,7 +15,7 @@ The following kata are not compatible.
 1. ~~[Incidence Geometry #2](https://www.codewars.com/kata/5e889a3c0f55ed0032f1879f/lean)~~
 1. ~~[Incidence Geometry #3](https://www.codewars.com/kata/5e889bcd0f55ed0023f11b2e/lean)~~
 1. ~~[Incidence Geometry #4](https://www.codewars.com/kata/5e889e710f55ed0015f17e84/lean)~~
-1. [Incidence Geometry #8](https://www.codewars.com/kata/5e88a6657912b20021d49d18/lean)
+1. ~~[Incidence Geometry #8](https://www.codewars.com/kata/5e88a6657912b20021d49d18/lean)~~
 1. [Index 2 subgroup is normal](https://www.codewars.com/kata/5ea443f79decd50033ace790/lean)
 1. [Limit of the arithmetic mean](https://www.codewars.com/kata/5ea0f6ffe12c94001e82e4e0/lean)
 1. [Linear projection](https://www.codewars.com/kata/5eb3c5999ee8630001e9e616/lean)
