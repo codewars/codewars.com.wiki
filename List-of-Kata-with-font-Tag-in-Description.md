@@ -214,5 +214,12 @@ You may also want to clean up the description as well.
 1. [Visa application centre](https://www.codewars.com/kata/58544b74c029e204ec000059)
 1. [What Color is Your Name?](https://www.codewars.com/kata/5705c699cb729350870003b7)
 1. [What's your running pace?](https://www.codewars.com/kata/578b8c0e84ac69a4d20004c8)
+
+---
+
+The following doesn't have huge text, but should be improved.
+
+Difficult to read because of the custom colors (may be also unreadable in light mode):
+
 1. [Working With Coloured Numbers](https://www.codewars.com/kata/57f891255cae44b2e10000c5)
 1. [Working With Coloured Numbers II](https://www.codewars.com/kata/57fb33039610ce3b490000f9)
