@@ -12,10 +12,6 @@ The following kata are not compatible.
 1. [Every group of order 4 is commutative](https://www.codewars.com/kata/5e8eb40a802e03001ba0733a/lean)
 1. [Finite group action](https://www.codewars.com/kata/5e92b1ab0a365a0029b25911/lean)
 1. [Group Is Not Union Of Two Proper Subgroups](https://www.codewars.com/kata/5ea8056e449f540001a2dab2/lean)
-1. ~~[Incidence Geometry #2](https://www.codewars.com/kata/5e889a3c0f55ed0032f1879f/lean)~~
-1. ~~[Incidence Geometry #3](https://www.codewars.com/kata/5e889bcd0f55ed0023f11b2e/lean)~~
-1. ~~[Incidence Geometry #4](https://www.codewars.com/kata/5e889e710f55ed0015f17e84/lean)~~
-1. ~~[Incidence Geometry #8](https://www.codewars.com/kata/5e88a6657912b20021d49d18/lean)~~
 1. [Index 2 subgroup is normal](https://www.codewars.com/kata/5ea443f79decd50033ace790/lean)
 1. [Limit of the arithmetic mean](https://www.codewars.com/kata/5ea0f6ffe12c94001e82e4e0/lean)
 1. [Linear projection](https://www.codewars.com/kata/5eb3c5999ee8630001e9e616/lean)
@@ -26,10 +22,8 @@ The following kata are not compatible.
 1. [New induction scheme on integers](https://www.codewars.com/kata/5eb2c73ff08e28002471b09e/lean)
 1. [Odd + Even = Odd? Even * Anything = Even? Prove it!](https://www.codewars.com/kata/5e998b42dcf07b0001581def/lean)
 1. [Order-preserving bijection from rationals to non-zero rationals](https://www.codewars.com/kata/5e8f2337e8e292002f80a1ca/lean)
-1. ~~[Program Verification #3: Tail-recursive sum](https://www.codewars.com/kata/5c8b4215a99b9c000d07d7b2/lean)~~
 1. [Prove that a ^ 4 - b ^ 4 = (a - b) * (a + b) * (a ^ 2 + b ^ 2), using nats](https://www.codewars.com/kata/5eac8d8845655d003300f5b5/lean)
 1. [Prove that any Inverse of an Involutive Function is itself](https://www.codewars.com/kata/5eb8aefefaa14a0001c915e8/lean)
 1. [Pullbacks and pushouts](https://www.codewars.com/kata/5e94241850beae003435e5a2/lean)
 1. [Pushouts and epimorphisms](https://www.codewars.com/kata/5e93287b911cba000f877aed/lean)
-1. ~~[Real Chebyshev](https://www.codewars.com/kata/5d2bd8e414a6ef001a0421d2/lean)~~
 1. [Verified Horner's method](https://www.codewars.com/kata/5d0e57ec1c5fdd000146b7d9/lean)
