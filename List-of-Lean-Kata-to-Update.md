@@ -15,7 +15,6 @@ The following kata are not compatible.
 1. [Index 2 subgroup is normal](https://www.codewars.com/kata/5ea443f79decd50033ace790/lean)
 1. [Limit of the arithmetic mean](https://www.codewars.com/kata/5ea0f6ffe12c94001e82e4e0/lean)
 1. [Linear projection](https://www.codewars.com/kata/5eb3c5999ee8630001e9e616/lean)
-1. [Mathematical Analysis - Limits of Sequences #4](https://www.codewars.com/kata/5e9985252d3a920029a7b020/lean)
 1. [Mathematical Analysis - Limits of Sequences #5](https://www.codewars.com/kata/5ea24f59c3928c002e0be59c/lean)
 1. [New induction scheme on integers](https://www.codewars.com/kata/5eb2c73ff08e28002471b09e/lean)
 1. [Odd + Even = Odd? Even * Anything = Even? Prove it!](https://www.codewars.com/kata/5e998b42dcf07b0001581def/lean)
