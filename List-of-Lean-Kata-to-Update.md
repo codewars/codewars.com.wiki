@@ -12,7 +12,7 @@ The following kata are not compatible.
 1. [Every group of order 4 is commutative](https://www.codewars.com/kata/5e8eb40a802e03001ba0733a/lean)
 1. [Finite group action](https://www.codewars.com/kata/5e92b1ab0a365a0029b25911/lean)
 1. [Group Is Not Union Of Two Proper Subgroups](https://www.codewars.com/kata/5ea8056e449f540001a2dab2/lean)
-1. [Incidence Geometry #2](https://www.codewars.com/kata/5e889a3c0f55ed0032f1879f/lean)
+1. ~~[Incidence Geometry #2](https://www.codewars.com/kata/5e889a3c0f55ed0032f1879f/lean)~~
 1. [Incidence Geometry #3](https://www.codewars.com/kata/5e889bcd0f55ed0023f11b2e/lean)
 1. [Incidence Geometry #4](https://www.codewars.com/kata/5e889e710f55ed0015f17e84/lean)
 1. [Incidence Geometry #8](https://www.codewars.com/kata/5e88a6657912b20021d49d18/lean)
