@@ -32,6 +32,10 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [IQ Test](https://www.codewars.com/kata/552c028c030765286c00007d)
    - Copy of [IQ Test](https://codeforces.com/problemset/problem/25/A) problem from Codeforces
    - probably has to be retired ([see here why](#codeforces))
+ - [Johny and Trees](https://www.codewars.com/kata/552a79d9bbaaf41f99000fcf)
+   - Copy of [Pashmak and Garden](https://codeforces.com/problemset/problem/459/A) problem from Codeforces, with very minor edits
+   - Still in beta
+   - probably has to be retired ([see here why](#codeforces))
  - [STRONGN Strong Number (Special Numbers Series #2)](https://www.codewars.com/kata/5a4d303f880385399b000001)
    - Possibly a copy from SPOJ: https://www.spoj.com/problems/STRONGN/
    - "Strong numbers" seem to be somewhat popular topic of coding problems, but presence of **STRONGN** tag suggests it was heavily inspired (to say the least) by SPOJ platform.
