@@ -45,6 +45,9 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
    - I could not find any information on licensing of SPOJ problems.
  - [Fantabulous birthday](https://www.codewars.com/kata/5be83eb488c754f304000185)
    - Copy of [Fibsieve`s Fantabulous Birthday](http://lightoj.com/volume_showproblem.php?problem=1008) from **Light OJ** but it's not possible to view it without registration.
+ - [Points in Segment](https://www.codewars.com/kata/5baa25f3246d071df90002b7/)
+   - Copy of [Points in Segments](https://codeforces.com/problemset/problem/1015/A)
+   - probably has to be retired ([see here why](#codeforces))
 
 
 ## Licensing information of exploited sites
