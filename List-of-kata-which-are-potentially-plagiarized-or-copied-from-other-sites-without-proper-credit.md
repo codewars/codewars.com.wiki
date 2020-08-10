@@ -9,10 +9,15 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
 
  - [Artificial Rain](https://www.codewars.com/kata/5c1bb3d8e514df60b1000242)
    - Copy of [Petya and Countryside](https://codeforces.com/problemset/problem/66/B) from Codeforces.
+   - probably has to be retired ([see here why](#codeforces)) 
  - [Fantabulous birthday](https://www.codewars.com/kata/5be83eb488c754f304000185)
    - Google search exposes a couple of hits, problems seems to originate from **Light OJ** (http://lightoj.com/login_main.php?url=volume_showproblem.php?problem=1008) but it's not possible to view it without registration.
  - [Double Cola](https://www.codewars.com/kata/551dd1f424b7a4cdae0001f0/discuss/python)
    - Copy of [Double Cola](https://codeforces.com/problemset/problem/82/A) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
+ - [Vasya - Clerk](https://www.codewars.com/kata/555615a77ebc7c2c8a0000b8) 
+   - Copy of [Cinema line](https://codeforces.com/problemset/problem/349/A) problem from Codeforces 
+   - probably has to be retired ([see here why](#codeforces))
  - [STRONGN Strong Number (Special Numbers Series #2)](https://www.codewars.com/kata/5a4d303f880385399b000001)
    - Possibly a copy from SPOJ: https://www.spoj.com/problems/STRONGN/
    - "Strong numbers" seem to be somewhat popular topic of coding problems, but presence of **STRONGN** tag suggests it was heavily inspired (to say the least) by SPOJ platform.
