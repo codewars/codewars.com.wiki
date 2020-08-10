@@ -16,7 +16,6 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [Vasya - Clerk](https://www.codewars.com/kata/555615a77ebc7c2c8a0000b8) 
    - Copy of [Cinema line](https://codeforces.com/problemset/problem/349/A) problem from Codeforces 
    - probably has to be retired ([see here why](#codeforces))
- - ~~[Vasya and Drinks](https://www.codewars.com/kata/5555f47156d55fba5c000143)~~  (retired), Copy of [Drinks](https://codeforces.com/problemset/problem/200/B) problem from Codeforces
  - [Where is Vasya?](https://www.codewars.com/kata/554754ac9d8ac3be120000b2)
    - Copy of [The number of positions](https://codeforces.com/problemset/problem/124/A) problem from Codeforces
    - probably has to be retired ([see here why](#codeforces))
@@ -128,3 +127,6 @@ Licensing information can be found here: https://projecteuler.net/copyright
 This probably means that each problem originating from Project Euler needs credits and preferrably a link to original problem.
 
 ## Kata which have been already handled
+
+ - ~~[Johny and Trees](https://www.codewars.com/kata/552a79d9bbaaf41f99000fcf)~~ (retired), Copy of [Pashmak and Garden](https://codeforces.com/problemset/problem/459/A) problem from Codeforces, with very minor edits
+ - ~~[Vasya and Drinks](https://www.codewars.com/kata/5555f47156d55fba5c000143)~~  (retired), Copy of [Drinks](https://codeforces.com/problemset/problem/200/B) problem from Codeforces
