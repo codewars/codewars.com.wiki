@@ -49,6 +49,64 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
    - Copy of [Points in Segments](https://codeforces.com/problemset/problem/1015/A) from Codeforces
    - probably has to be retired ([see here why](#codeforces))
 
+ - [Fancy number](https://www.codewars.com/kata/598abbe504c6a8ca2d0000a4)
+   - Copy of [Fancy number](https://codeforces.com/problemset/problem/118/C) problem from Codeforces
+   - Still in beta
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [Restoration of permutation](https://www.codewars.com/kata/598827ae6b92e7d58f000001)
+   - Copy of [Restoration of permutation](https://codeforces.com/problemset/problem/67/B) problem from Codeforces
+   - Still in beta
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [Flipping game](https://www.codewars.com/kata/59841e5084533834d6000025)
+   - Copy of [Flipping game](https://codeforces.com/problemset/problem/327/A) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [Hungry Sequence](https://www.codewars.com/kata/59842c635dacec84e500001d)
+   - Copy of [Hungry Sequence](https://codeforces.com/problemset/problem/327/B) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [Magic Five](https://www.codewars.com/kata/59843a95b8a720846200009e)
+   - Copy of [Magic Five](https://codeforces.com/problemset/problem/327/C) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
+ 
+ - [Caesar's Legions](https://www.codewars.com/kata/598c00487beaca86ba000047)
+   - Copy of [Caesar's Legions](https://codeforces.com/problemset/problem/118/D) problem with Codeforces
+   - Still in beta
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [Restaurant Tables](https://www.codewars.com/kata/598c1bc6a04cd3b8dd000012)
+   - Copy of [Restaurant Tables](https://codeforces.com/problemset/problem/828/A) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [Presents](https://www.codewars.com/kata/598d6fd5b383eda05c000046)
+   - Copy of [Presents](https://codeforces.com/problemset/problem/136/A) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [Obtaining the String](https://www.codewars.com/kata/5bab83fffe6c0c52b8000172)
+   - Copy of [Obtaining the String](https://codeforces.com/problemset/problem/1015/B) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [Permutations](https://www.codewars.com/kata/5993eec34f5d9f2504000051)
+   - Copy of [Permutations](https://codeforces.com/problemset/problem/124/B) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [Replacement](https://www.codewars.com/kata/598d89971928a085c000001a)
+   - Copy of [Replacement](https://codeforces.com/problemset/problem/136/C) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [Ternary Logic](https://www.codewars.com/kata/598d79f7b1954bc4cc000028)
+   - Copy of [Ternary Logic](https://codeforces.com/problemset/problem/136/B) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [String Task](https://www.codewars.com/kata/598ab63c7367483c890000f4)
+   - Copy of [String Task](https://codeforces.com/problemset/problem/118/A) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
+
+ - [Partial Teacher](https://www.codewars.com/kata/59847be2dff3ac9f0200011f)
+   - Copy of [Partial Teacher](https://codeforces.com/problemset/problem/67/A) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
 
 ## Licensing information of exploited sites
 
