@@ -44,11 +44,13 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [Fancy number](https://www.codewars.com/kata/598abbe504c6a8ca2d0000a4)
    - Copy of [Fancy number](https://codeforces.com/problemset/problem/118/C) problem from Codeforces
    - Still in beta
+   - contains very vague credits note, probably not very useful
    - probably has to be retired ([see here why](#codeforces))
 
  - [Restoration of permutation](https://www.codewars.com/kata/598827ae6b92e7d58f000001)
    - Copy of [Restoration of permutation](https://codeforces.com/problemset/problem/67/B) problem from Codeforces
    - Still in beta
+   - contains very vague credits note, probably not very useful
    - probably has to be retired ([see here why](#codeforces))
 
  - [Flipping game](https://www.codewars.com/kata/59841e5084533834d6000025)
@@ -66,6 +68,7 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [Caesar's Legions](https://www.codewars.com/kata/598c00487beaca86ba000047)
    - Copy of [Caesar's Legions](https://codeforces.com/problemset/problem/118/D) problem with Codeforces
    - Still in beta
+   - contains very vague credits note, probably not very useful
    - probably has to be retired ([see here why](#codeforces))
 
  - [Restaurant Tables](https://www.codewars.com/kata/598c1bc6a04cd3b8dd000012)
