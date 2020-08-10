@@ -44,7 +44,7 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
    - "Strong numbers" seem to be somewhat popular topic of coding problems, but presence of **STRONGN** tag suggests it was heavily inspired (to say the least) by SPOJ platform.
    - I could not find any information on licensing of SPOJ problems.
  - [Fantabulous birthday](https://www.codewars.com/kata/5be83eb488c754f304000185)
-   - Google search exposes a couple of hits, problems seems to originate from **Light OJ** (http://lightoj.com/login_main.php?url=volume_showproblem.php?problem=1008) but it's not possible to view it without registration.
+   - Copy of [Fibsieve`s Fantabulous Birthday](http://lightoj.com/volume_showproblem.php?problem=1008) from **Light OJ** but it's not possible to view it without registration.
 
 
 ## Licensing information of exploited sites
