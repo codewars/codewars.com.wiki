@@ -23,6 +23,9 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [Where is Vasya?](https://www.codewars.com/kata/554754ac9d8ac3be120000b2)
    - Probably a copy of a problem from Codeforces, but I cannot find it there on the site. Google search for fragments of description returns some pages which suggest that problem originates from there, but I was not able to find it directly on Codeforces.
    - Probably has to be retired
+ - [Vasya and Stairs](https://www.codewars.com/kata/55251c0d2142d7b4ab000aef)
+   - Copy of [Dreamoon and Stairs](https://codeforces.com/problemset/problem/476/A) from Codeforces, with minor edits
+   - Probably has to be retired
  - [STRONGN Strong Number (Special Numbers Series #2)](https://www.codewars.com/kata/5a4d303f880385399b000001)
    - Possibly a copy from SPOJ: https://www.spoj.com/problems/STRONGN/
    - "Strong numbers" seem to be somewhat popular topic of coding problems, but presence of **STRONGN** tag suggests it was heavily inspired (to say the least) by SPOJ platform.
