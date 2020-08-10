@@ -16,10 +16,7 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [Vasya - Clerk](https://www.codewars.com/kata/555615a77ebc7c2c8a0000b8) 
    - Copy of [Cinema line](https://codeforces.com/problemset/problem/349/A) problem from Codeforces 
    - probably has to be retired ([see here why](#codeforces))
- - [Vasya and Drinks](https://www.codewars.com/kata/5555f47156d55fba5c000143)
-   - Copy of [Drinks](https://codeforces.com/problemset/problem/200/B) problem from Codeforces
-   - Still in beta
-   - probably has to be retired ([see here why](#codeforces))
+ - ~~[Vasya and Drinks](https://www.codewars.com/kata/5555f47156d55fba5c000143)~~  (retired), Copy of [Drinks](https://codeforces.com/problemset/problem/200/B) problem from Codeforces
  - [Where is Vasya?](https://www.codewars.com/kata/554754ac9d8ac3be120000b2)
    - Copy of [The number of positions](https://codeforces.com/problemset/problem/124/A) problem from Codeforces
    - probably has to be retired ([see here why](#codeforces))
@@ -31,10 +28,6 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
    - probably has to be retired ([see here why](#codeforces))
  - [IQ Test](https://www.codewars.com/kata/552c028c030765286c00007d)
    - Copy of [IQ Test](https://codeforces.com/problemset/problem/25/A) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
- - [Johny and Trees](https://www.codewars.com/kata/552a79d9bbaaf41f99000fcf)
-   - Copy of [Pashmak and Garden](https://codeforces.com/problemset/problem/459/A) problem from Codeforces, with very minor edits
-   - Still in beta
    - probably has to be retired ([see here why](#codeforces))
  - [Watermelon](https://www.codewars.com/kata/55192f4ecd82ff826900089e)
    - Copy of [Watermelon](https://codeforces.com/problemset/problem/4/a) problem from Codeforces
@@ -133,3 +126,5 @@ Licensing information can be found here: https://projecteuler.net/copyright
 > Under the CC Licence it is a requirement, but it should also be a matter of courtesy. You are entirely at liberty to use the material as it is or adapt it. If you choose to use the content as it appears on the website, then you could say something like, "The following problem is taken from Project Euler." If you modify the problem then you could say something like, "The following problem was inspired by Problem xxx at Project Euler." But please note that the terms of the licence require that any derivative work will be subject to the same licence.
 
 This probably means that each problem originating from Project Euler needs credits and preferrably a link to original problem.
+
+## Kata which have been already handled
