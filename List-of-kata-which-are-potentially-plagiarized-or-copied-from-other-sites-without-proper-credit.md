@@ -36,6 +36,9 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
    - Copy of [Pashmak and Garden](https://codeforces.com/problemset/problem/459/A) problem from Codeforces, with very minor edits
    - Still in beta
    - probably has to be retired ([see here why](#codeforces))
+ - [Watermelon](https://www.codewars.com/kata/55192f4ecd82ff826900089e)
+   - Copy of [Watermelon](https://codeforces.com/problemset/problem/4/a) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
  - [STRONGN Strong Number (Special Numbers Series #2)](https://www.codewars.com/kata/5a4d303f880385399b000001)
    - Possibly a copy from SPOJ: https://www.spoj.com/problems/STRONGN/
    - "Strong numbers" seem to be somewhat popular topic of coding problems, but presence of **STRONGN** tag suggests it was heavily inspired (to say the least) by SPOJ platform.
