@@ -21,7 +21,7 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
    - Still in beta
    - probably has to be retired ([see here why](#codeforces))
  - [Where is Vasya?](https://www.codewars.com/kata/554754ac9d8ac3be120000b2)
-   - Probably a copy of a problem from Codeforces, but I cannot find it there on the site. Google search for fragments of description returns some pages which suggest that problem originates from there, but I was not able to find it directly on Codeforces.
+   - Copy of [The number of positions](https://codeforces.com/problemset/problem/124/A) problem from Codeforces
    - probably has to be retired ([see here why](#codeforces))
  - [Vasya and Stairs](https://www.codewars.com/kata/55251c0d2142d7b4ab000aef)
    - Copy of [Dreamoon and Stairs](https://codeforces.com/problemset/problem/476/A) from Codeforces, with minor edits
