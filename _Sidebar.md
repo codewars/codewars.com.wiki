@@ -37,6 +37,7 @@
 - [List of Possible Duplicate Kata](https://github.com/Codewars/codewars.com/wiki/List-of-Possible-Duplicate-Kata)
 - [List of kata that are candidates to retirement](https://github.com/Codewars/codewars.com/wiki/List-of-kata-that-are-candidates-to-retirement)
 - [List of Kata with font Tag in Description (possibly broken)](https://github.com/codewars/codewars.com/wiki/List-of-Kata-with-font-Tag-in-Description)
+- [List of kata which are potentially plagiarized or copied from other sites without proper credit](https://github.com/codewars/codewars.com/wiki/List-of-kata-which-are-potentially-plagiarized-or-copied-from-other-sites-without-proper-credit)
 
 #### To Update
 
