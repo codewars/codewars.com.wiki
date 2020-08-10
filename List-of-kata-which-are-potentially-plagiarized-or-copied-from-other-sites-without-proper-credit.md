@@ -128,3 +128,4 @@ This probably means that each problem originating from Project Euler needs credi
  - ~~[Vasya and Drinks](https://www.codewars.com/kata/5555f47156d55fba5c000143)~~  (retired), Copy of [Drinks](https://codeforces.com/problemset/problem/200/B) problem from Codeforces
  - ~~[Fancy number](https://www.codewars.com/kata/598abbe504c6a8ca2d0000a4)~~ (retired), Copy of [Fancy number](https://codeforces.com/problemset/problem/118/C) problem from Codeforces
    - contains very vague credits note, probably not very useful
+ - ~~[Black Square](https://www.codewars.com/kata/598d61807cccda3cdd00000a/discuss#5f1dc6e16ddabc00243af17e)~~ (retired), Copy of [Black Square](https://codeforces.com/problemset/problem/828/B) problem from Codeforces
