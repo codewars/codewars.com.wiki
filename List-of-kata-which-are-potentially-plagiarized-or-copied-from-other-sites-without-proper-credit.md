@@ -9,7 +9,7 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
 
  - [Artificial Rain](https://www.codewars.com/kata/5c1bb3d8e514df60b1000242)
    - Copy of [Petya and Countryside](https://codeforces.com/problemset/problem/66/B) from Codeforces.
-   - probably has to be retired ([see here why](#codeforces)) 
+   - probably has to be retired ([see here why](#codeforces))
  - [Double Cola](https://www.codewars.com/kata/551dd1f424b7a4cdae0001f0/discuss/python)
    - Copy of [Double Cola](https://codeforces.com/problemset/problem/82/A) problem from Codeforces
    - probably has to be retired ([see here why](#codeforces))
@@ -19,16 +19,19 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [Vasya and Drinks](https://www.codewars.com/kata/5555f47156d55fba5c000143)
    - Copy of [Drinks](https://codeforces.com/problemset/problem/200/B) problem from Codeforces
    - Still in beta
-   - probably has to be retired
+   - probably has to be retired ([see here why](#codeforces))
  - [Where is Vasya?](https://www.codewars.com/kata/554754ac9d8ac3be120000b2)
    - Probably a copy of a problem from Codeforces, but I cannot find it there on the site. Google search for fragments of description returns some pages which suggest that problem originates from there, but I was not able to find it directly on Codeforces.
-   - Probably has to be retired
+   - probably has to be retired ([see here why](#codeforces))
  - [Vasya and Stairs](https://www.codewars.com/kata/55251c0d2142d7b4ab000aef)
    - Copy of [Dreamoon and Stairs](https://codeforces.com/problemset/problem/476/A) from Codeforces, with minor edits
-   - Probably has to be retired
+   - probably has to be retired ([see here why](#codeforces))
  - [The Great Game](https://www.codewars.com/kata/553bee3d8234ef49fe000025)
    - Copy of [The Great Game](https://codeforces.com/problemset/problem/409/A) problem from Codeforces
-   - Probably has to be retired
+   - probably has to be retired ([see here why](#codeforces))
+ - [IQ Test](https://www.codewars.com/kata/552c028c030765286c00007d)
+   - Copy of [IQ Test](https://codeforces.com/problemset/problem/25/A) problem from Codeforces
+   - probably has to be retired ([see here why](#codeforces))
  - [STRONGN Strong Number (Special Numbers Series #2)](https://www.codewars.com/kata/5a4d303f880385399b000001)
    - Possibly a copy from SPOJ: https://www.spoj.com/problems/STRONGN/
    - "Strong numbers" seem to be somewhat popular topic of coding problems, but presence of **STRONGN** tag suggests it was heavily inspired (to say the least) by SPOJ platform.
