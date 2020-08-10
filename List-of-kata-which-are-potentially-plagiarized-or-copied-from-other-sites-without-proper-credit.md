@@ -40,13 +40,6 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [Points in Segment](https://www.codewars.com/kata/5baa25f3246d071df90002b7/)
    - Copy of [Points in Segments](https://codeforces.com/problemset/problem/1015/A) from Codeforces
    - probably has to be retired ([see here why](#codeforces))
-
- - [Fancy number](https://www.codewars.com/kata/598abbe504c6a8ca2d0000a4)
-   - Copy of [Fancy number](https://codeforces.com/problemset/problem/118/C) problem from Codeforces
-   - Still in beta
-   - contains very vague credits note, probably not very useful
-   - probably has to be retired ([see here why](#codeforces))
-
  - [Restoration of permutation](https://www.codewars.com/kata/598827ae6b92e7d58f000001)
    - Copy of [Restoration of permutation](https://codeforces.com/problemset/problem/67/B) problem from Codeforces
    - Still in beta
@@ -133,3 +126,5 @@ This probably means that each problem originating from Project Euler needs credi
 
  - ~~[Johny and Trees](https://www.codewars.com/kata/552a79d9bbaaf41f99000fcf)~~ (retired), Copy of [Pashmak and Garden](https://codeforces.com/problemset/problem/459/A) problem from Codeforces, with very minor edits
  - ~~[Vasya and Drinks](https://www.codewars.com/kata/5555f47156d55fba5c000143)~~  (retired), Copy of [Drinks](https://codeforces.com/problemset/problem/200/B) problem from Codeforces
+ - ~~[Fancy number](https://www.codewars.com/kata/598abbe504c6a8ca2d0000a4)~~ (retired), Copy of [Fancy number](https://codeforces.com/problemset/problem/118/C) problem from Codeforces
+   - contains very vague credits note, probably not very useful
