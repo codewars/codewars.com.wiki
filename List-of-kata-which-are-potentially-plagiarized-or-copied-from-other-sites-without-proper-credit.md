@@ -26,6 +26,9 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [Vasya and Stairs](https://www.codewars.com/kata/55251c0d2142d7b4ab000aef)
    - Copy of [Dreamoon and Stairs](https://codeforces.com/problemset/problem/476/A) from Codeforces, with minor edits
    - Probably has to be retired
+ - [The Great Game](https://www.codewars.com/kata/553bee3d8234ef49fe000025)
+   - Copy of [The Great Game](https://codeforces.com/problemset/problem/409/A) problem from Codeforces
+   - Probably has to be retired
  - [STRONGN Strong Number (Special Numbers Series #2)](https://www.codewars.com/kata/5a4d303f880385399b000001)
    - Possibly a copy from SPOJ: https://www.spoj.com/problems/STRONGN/
    - "Strong numbers" seem to be somewhat popular topic of coding problems, but presence of **STRONGN** tag suggests it was heavily inspired (to say the least) by SPOJ platform.
