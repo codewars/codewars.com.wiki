@@ -403,6 +403,14 @@ _Suggestions:_
 - [ ] [Conway's Look and Say - Generalized](https://www.codewars.com/kata/530045e3c7c0f4d3420001af)
 - [ ] [Print count and numbers](https://www.codewars.com/kata/559af787b4b8eac78b000022)
 - [ ] :small_orange_diamond: [Look and Say. How was it?](https://www.codewars.com/kata/56e3781c93c3d9fec600011d)
+
+## Flatten an object
+
+- [ ] :small_orange_diamond: [Parsing JSON leaves](https://www.codewars.com/kata/59b065ba8173abcf92000135)
+- [ ] :small_orange_diamond: [Flatten Object](https://www.codewars.com/kata/5824daf7c4d7f388600002a3)
+- [ ] :small_orange_diamond: [Flatten A Nested Dictionary That Contains Lists](https://www.codewars.com/kata/5cde541f52ed7f000c0aa9a0)
+- [ ] [Flatten a Nested Map](https://www.codewars.com/kata/52859abdf8fc1b12e0000141)
+- [ ] :small_orange_diamond: [Flatten nested map with generators](https://www.codewars.com/kata/5645f5c18ef0b11a84000066)
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
