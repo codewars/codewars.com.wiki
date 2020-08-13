@@ -411,6 +411,11 @@ _Suggestions:_
 - [ ] :small_orange_diamond: [Flatten A Nested Dictionary That Contains Lists](https://www.codewars.com/kata/5cde541f52ed7f000c0aa9a0)
 - [ ] [Flatten a Nested Map](https://www.codewars.com/kata/52859abdf8fc1b12e0000141)
 - [ ] :small_orange_diamond: [Flatten nested map with generators](https://www.codewars.com/kata/5645f5c18ef0b11a84000066)
+
+## Palindrome builder
+
+- [ ] [Simple Fun #78: Build Palindrome](https://www.codewars.com/kata/58942f9175f2c78f4b000108)
+- [ ] [Palindrome Builder](https://www.codewars.com/kata/58efb6ef0849132bf000008f)
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
