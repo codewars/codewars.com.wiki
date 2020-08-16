@@ -51,7 +51,6 @@ You may also want to clean up the description as well.
 1. [Coding 3min : Balance Attraction](https://www.codewars.com/kata/57033601e55d30d3e0000633)
 1. [Coding 3min : Count animals](https://www.codewars.com/kata/571249a0159cde165f00088a)
 1. [Coding 3min : Excel Puzzle #1](https://www.codewars.com/kata/571b75ad8d8c9c27cc0019a2)
-1. [Coding 3min : Excel Puzzle #2](https://www.codewars.com/kata/571d7ea72b97f286520009bb)
 1. [Coding 3min : Excel Puzzle #3](https://www.codewars.com/kata/571dc01dd3a1d22ecc0001ad)
 1. [Coding 3min : Find the murderer](https://www.codewars.com/kata/570f3fc5b29c702c5500043e)
 1. [Coding 3min : Guess the Hat](https://www.codewars.com/kata/570ef7a834e61306da00035b)
