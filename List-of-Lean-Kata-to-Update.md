@@ -17,7 +17,6 @@ The following kata are not compatible.
 1. [New induction scheme on integers](https://www.codewars.com/kata/5eb2c73ff08e28002471b09e/lean)
 1. [Odd + Even = Odd? Even * Anything = Even? Prove it!](https://www.codewars.com/kata/5e998b42dcf07b0001581def/lean)
 1. [Order-preserving bijection from rationals to non-zero rationals](https://www.codewars.com/kata/5e8f2337e8e292002f80a1ca/lean)
-1. [Prove that a ^ 4 - b ^ 4 = (a - b) * (a + b) * (a ^ 2 + b ^ 2), using nats](https://www.codewars.com/kata/5eac8d8845655d003300f5b5/lean)
 1. [Prove that any Inverse of an Involutive Function is itself](https://www.codewars.com/kata/5eb8aefefaa14a0001c915e8/lean)
 1. [Pullbacks and pushouts](https://www.codewars.com/kata/5e94241850beae003435e5a2/lean)
 1. [Pushouts and epimorphisms](https://www.codewars.com/kata/5e93287b911cba000f877aed/lean)
