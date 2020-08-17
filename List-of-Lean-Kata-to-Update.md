@@ -11,7 +11,6 @@ The following kata are not compatible.
 1. [Every group of order 4 is commutative](https://www.codewars.com/kata/5e8eb40a802e03001ba0733a/lean)
 1. [Finite group action](https://www.codewars.com/kata/5e92b1ab0a365a0029b25911/lean)
 1. [Group Is Not Union Of Two Proper Subgroups](https://www.codewars.com/kata/5ea8056e449f540001a2dab2/lean)
-1. [Index 2 subgroup is normal](https://www.codewars.com/kata/5ea443f79decd50033ace790/lean)
 1. [Limit of the arithmetic mean](https://www.codewars.com/kata/5ea0f6ffe12c94001e82e4e0/lean)
 1. [Linear projection](https://www.codewars.com/kata/5eb3c5999ee8630001e9e616/lean)
 1. [Odd + Even = Odd? Even * Anything = Even? Prove it!](https://www.codewars.com/kata/5e998b42dcf07b0001581def/lean)
