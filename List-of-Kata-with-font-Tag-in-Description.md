@@ -54,7 +54,6 @@ You may also want to clean up the description as well.
 1. [Coding 3min : Excel Puzzle #3](https://www.codewars.com/kata/571dc01dd3a1d22ecc0001ad)
 1. [Coding 3min : Find the murderer](https://www.codewars.com/kata/570f3fc5b29c702c5500043e)
 1. [Coding 3min : Guess the Hat](https://www.codewars.com/kata/570ef7a834e61306da00035b)
-1. [Coding 3min : Hacker and change](https://www.codewars.com/kata/5714396153ac217d5500049f)
 1. [Coding 3min : Half it I](https://www.codewars.com/kata/5716e15d2668e209b7000784)
 1. [Coding 3min : Half it II](https://www.codewars.com/kata/5716ec6a794d30bd5f001a7e)
 1. [Coding 3min : Half it III](https://www.codewars.com/kata/5716f027672b2063bb000517)
