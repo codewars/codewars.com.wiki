@@ -169,7 +169,6 @@ You may also want to clean up the description as well.
 1. [Shortest code: Max Value](https://www.codewars.com/kata/57075f6d4f2c293f0c0014be)
 1. [Shortest Code: Symmetric Sort](https://www.codewars.com/kata/57049a1946edc26dbc00074a)
 1. [Shortest Code: Trypophobia](https://www.codewars.com/kata/56fe107569510b1b1b0002a5)
-1. [Shortest code: Virus in Apple](https://www.codewars.com/kata/56ffd817140fcc0c3900099b)
 1. [Simple beads count](https://www.codewars.com/kata/58712dfa5c538b6fc7000569)
 1. [Simple Fun #289: Sum The Difference](https://www.codewars.com/kata/591d0fd7c09ee0021400005b)
 1. [Simple Fun #369: Count Binary Substring I](https://www.codewars.com/kata/59eea9a13d09a75fd10002c5)
