@@ -8,7 +8,6 @@ The following kata are not compatible.
 1. [An undesirable property of the category of rings](https://www.codewars.com/kata/5ebd8f0b31c2d8003287ef2e/lean)
 1. [Diagonal subgroup](https://www.codewars.com/kata/5eb806b4e7c54e00246f70e1/lean)
 1. [Divisibility by 19](https://www.codewars.com/kata/5eb801967cd701001e52d668/lean)
-1. [Every group of order 4 is commutative](https://www.codewars.com/kata/5e8eb40a802e03001ba0733a/lean)
 1. [Finite group action](https://www.codewars.com/kata/5e92b1ab0a365a0029b25911/lean)
 1. [Limit of the arithmetic mean](https://www.codewars.com/kata/5ea0f6ffe12c94001e82e4e0/lean)
 1. [Linear projection](https://www.codewars.com/kata/5eb3c5999ee8630001e9e616/lean)
