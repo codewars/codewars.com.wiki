@@ -40,12 +40,6 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [Points in Segment](https://www.codewars.com/kata/5baa25f3246d071df90002b7/)
    - Copy of [Points in Segments](https://codeforces.com/problemset/problem/1015/A) from Codeforces
    - probably has to be retired ([see here why](#codeforces))
- - [Restoration of permutation](https://www.codewars.com/kata/598827ae6b92e7d58f000001)
-   - Copy of [Restoration of permutation](https://codeforces.com/problemset/problem/67/B) problem from Codeforces
-   - Still in beta
-   - contains very vague credits note, probably not very useful
-   - probably has to be retired ([see here why](#codeforces))
-
  - [Flipping game](https://www.codewars.com/kata/59841e5084533834d6000025)
    - Copy of [Flipping game](https://codeforces.com/problemset/problem/327/A) problem from Codeforces
    - probably has to be retired ([see here why](#codeforces))
@@ -58,12 +52,6 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
    - Copy of [Magic Five](https://codeforces.com/problemset/problem/327/C) problem from Codeforces
    - probably has to be retired ([see here why](#codeforces))
  
- - [Caesar's Legions](https://www.codewars.com/kata/598c00487beaca86ba000047)
-   - Copy of [Caesar's Legions](https://codeforces.com/problemset/problem/118/D) problem with Codeforces
-   - Still in beta
-   - contains very vague credits note, probably not very useful
-   - probably has to be retired ([see here why](#codeforces))
-
  - [Restaurant Tables](https://www.codewars.com/kata/598c1bc6a04cd3b8dd000012)
    - Copy of [Restaurant Tables](https://codeforces.com/problemset/problem/828/A) problem from Codeforces
    - probably has to be retired ([see here why](#codeforces))
@@ -129,3 +117,11 @@ This probably means that each problem originating from Project Euler needs credi
  - ~~[Fancy number](https://www.codewars.com/kata/598abbe504c6a8ca2d0000a4)~~ (retired), Copy of [Fancy number](https://codeforces.com/problemset/problem/118/C) problem from Codeforces
    - contains very vague credits note, probably not very useful
  - ~~[Black Square](https://www.codewars.com/kata/598d61807cccda3cdd00000a/discuss#5f1dc6e16ddabc00243af17e)~~ (retired), Copy of [Black Square](https://codeforces.com/problemset/problem/828/B) problem from Codeforces
+ - ~~[Caesar's Legions](https://www.codewars.com/kata/598c00487beaca86ba000047)~~ (retired)
+   - Copy of [Caesar's Legions](https://codeforces.com/problemset/problem/118/D) problem with Codeforces
+   - Still in beta
+   - contains very vague credits note, probably not very useful
+ - ~~[Restoration of permutation](https://www.codewars.com/kata/598827ae6b92e7d58f000001)~~ (retired)
+   - Copy of [Restoration of permutation](https://codeforces.com/problemset/problem/67/B) problem from Codeforces
+   - Still in beta
+   - contains very vague credits note, probably not very useful
