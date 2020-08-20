@@ -49,3 +49,5 @@ This page currently uses the following format:
 - [ ] [Calculate Is Perfect Square](https://www.codewars.com/kata/5ad111e4d523676aef000091/)
 
 - [ ] [Can you test it for me?](https://www.codewars.com/kata/568f9d15bb0d0bf2a8000009) - the task is writing tests using the old test framework
+
+- [ ] [List Students by Class](https://www.codewars.com/kata/55046415decf05f45c0007dc) - task is uninteresting, only 1 test, no random tests, so, task is artificial like hell, uses `/n` instead of `\n`, sort of a duplicate. => doesn't worth the work to be fixed.
