@@ -188,7 +188,6 @@ You may also want to clean up the description as well.
 1. [Vending Machine](https://www.codewars.com/kata/586e6d4cb98de09e3800014f)
 1. [Visa application centre](https://www.codewars.com/kata/58544b74c029e204ec000059)
 1. [What Color is Your Name?](https://www.codewars.com/kata/5705c699cb729350870003b7)
-1. [What's your running pace?](https://www.codewars.com/kata/578b8c0e84ac69a4d20004c8)
 
 ---
 
