@@ -260,6 +260,7 @@ _Suggestion: retire the beta (ruby only) version._
 
 - [ ] https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c
 - [ ] https://www.codewars.com/kata/52f4261c95d6bff39a003096
+- [ ] https://www.codewars.com/kata/56001790ac99763af400008c/
 
 ## Pascal Triangle
 
