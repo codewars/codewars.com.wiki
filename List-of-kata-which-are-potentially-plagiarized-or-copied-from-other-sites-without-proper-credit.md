@@ -5,6 +5,7 @@ If copied kata is still in beta, a post labeled issue should be raised in its di
 
 Some topics are very popular, so it can be difficult to tell if some problem is a copy, or not. Sometimes you can find some hints, like exact wording, exactly the same examples, etc. In case of any doubts state them here, and use your common sense to judge the extent of the issue.
 
+
 ## List of kata
 
 ### CodeForces
@@ -30,6 +31,41 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [String Task](https://www.codewars.com/kata/598ab63c7367483c890000f4) | [String Task](https://codeforces.com/problemset/problem/118/A)
  - [Partial Teacher](https://www.codewars.com/kata/59847be2dff3ac9f0200011f) | [Partial Teacher](https://codeforces.com/problemset/problem/67/A)
 
+### Codesignal
+
+Note: In order to view the problem on codesignal you've to register on the website.
+
+- [Simple Fun #1: Seats in Theater](https://www.codewars.com/kata/588417e576933b0ec9000045) | [Seats in Theater
+](https://app.codesignal.com/arcade/code-arcade/intro-gates/bszFiQAog96G9CXKg)
+- [Simple Fun #2: Circle of Numbers](https://www.codewars.com/kata/58841cb52a077503c4000015) | [circleOfNumbers](https://app.codesignal.com/arcade/code-arcade/intro-gates/vExYvcGnFsEYSt8nQ)
+- [Simple Fun #3: Late Ride](https://www.codewars.com/kata/588422ba4e8efb583d00007d) | [lateRide](https://app.codesignal.com/arcade/code-arcade/intro-gates/aiKck9MwwAKyF8D4L)
+- [Simple Fun #5: Knapsack Light](https://www.codewars.com/kata/58842a2b4e8efb92b7000080) | [knapsackLight](https://app.codesignal.com/arcade/intro/level-9/r9azLYp2BDZPyzaG2)
+- [Simple Fun #29: Is MAC48 Address?](https://www.codewars.com/kata/5886faac54a7111c21000072) | [isMAC48Address](https://app.codesignal.com/arcade/intro/level-10/HJ2thsvjL25iCvvdm)
+- [Simple Fun #35: Different Squares](https://www.codewars.com/kata/588805ca44c7e8c3a100013c) | [differentSquares](https://app.codesignal.com/arcade/intro/level-12/fQpfgxiY6aGiGHLtv)
+- [Simple Fun #41: Elections Winners](https://www.codewars.com/kata/58881b859ab1e053240000cc) | [electionWinner](https://app.codesignal.com/arcade/intro/level-10/8RiRRM3yvbuAd3MNg)
+- [Simple Fun #42: Are Similar?](https://www.codewars.com/kata/588820169ab1e053240000e0) | [areSimilar](https://app.codesignal.com/arcade/intro/level-4/xYXfzQmnhBvEKJwXP)
+- [Simple Fun #64: Almost Increasing Sequence](https://www.codewars.com/kata/5893e7578afa367a61000036) | (should be repaired)
+- [Simple Fun #65: Matrix Elements Sum](https://www.codewars.com/kata/5893eb36779ce5faab0000da) | [matrixElementsSum](https://app.codesignal.com/arcade/intro/level-2/xskq4ZxLyqQMCLshr)
+
+- [Simple Fun #67: Array Change](https://www.codewars.com/kata/5893f43b779ce54da4000124) | [arrayChange](https://app.codesignal.com/arcade/intro/level-4/xvkRbxYkdHdHNCKjg)
+- [Simple Fun #68: Palindrome Rearranging](https://www.codewars.com/kata/5893fa478a8a23ef82000031) | [palindromeRearranging](https://app.codesignal.com/arcade/intro/level-4/Xfeo7r9SBSpo3Wico)
+- [Simple Fun #69: Are Equally Strong?](https://www.codewars.com/kata/5894017082b9fb62c50000df) | [areEquallyStrong](https://app.codesignal.com/arcade/intro/level-5/g6dc9KJyxmFjB98dL)
+- [Simple Fun #70: Avoid Obstacles](https://www.codewars.com/kata/5894045b8a8a230d0c000077) | [avoidObstacles](https://app.codesignal.com/arcade/intro/level-5/XC9Q2DhRRKQrfLhb5)
+- [Simple Fun #72: Absolute Values Sum Minimization](https://www.codewars.com/kata/589414918afa367b4800015c) | [absoluteValuesSumMinimization](https://app.codesignal.com/arcade/intro/level-7/ZFnQkq9RmMiyE6qtq)  
+:small_orange_diamond: [Simple Fun #73: Strings Rearrangement](https://www.codewars.com/kata/58941b1ec5d31ac28300007f) | (should be fixed)
+- [Simple Fun #74: Growing Plant](https://www.codewars.com/kata/58941fec8afa3618c9000184) | [growingPlant](https://app.codesignal.com/arcade/intro/level-9/xHvruDnQCx7mYom3T)
+- [Simple Fun #75: Digit Degree](https://www.codewars.com/kata/589422431a88082ea600002a) | [digitDegree](https://app.codesignal.com/arcade/intro/level-9/hoLtYWbjdrD2PF6yo)
+- [Simple Fun #77: Is Beautiful String?](https://www.codewars.com/kata/58942c43c5d31a77eb0000ea)| [isBeautifulString](https://app.codesignal.com/arcade/intro/level-10/PHSQhLEw3K2CmhhXE)
+- [Simple Fun #78: Build Palindrome](https://www.codewars.com/kata/58942f9175f2c78f4b000108) | [buidPalindrome](https://app.codesignal.com/arcade/intro/level-10/ppZ9zSufpjyzAsSEx)
+- [Simple Fun #79: Delete a Digit](https://www.codewars.com/kata/5894318275f2c75695000146) | [deleteDigit](https://app.codesignal.com/arcade/intro/level-11/vpfeqDwGZSzYNm2uX)
+- [Simple Fun #81: Digits Product](https://www.codewars.com/kata/589436311a8808bf560000f9) | (will be updated soon)
+- [Simple Fun #83: MineSweeper](https://www.codewars.com/kata/58952e29f0902eae8b0000cb) | [Minesweeper](https://app.codesignal.com/arcade/intro/level-5/ZMR5n7vJbexnLrgaM)
+- [Simple Fun #84: Box Blur](https://www.codewars.com/kata/5895326bcc949f496b00003e) | [boxBlur](https://app.codesignal.com/arcade/intro/level-5/5xPitc3yT3dqS7XkP)
+- [Simple Fun #88: Sort By Height](https://www.codewars.com/kata/589577f0d1b93ae32a000001) | [sortByHeight](https://app.codesignal.com/arcade/intro/level-3/D6qmdBL2NYz49XHwM)
+---
+- [Chess Fun #1: Chess Board Cell Color](https://www.codewars.com/kata/5894134c8afa3618c9000146) | [chessBoardCellColor](https://app.codesignal.com/arcade/intro/level-6/t97bpjfrMDZH8GJhi)
+- [Chess Fun #2: Bishop And Pawn](https://www.codewars.com/kata/589425c2561a35dd1a0000a2) | [bishopAndPawn](https://app.codesignal.com/arcade/intro/level-9/6M57rMTFB9MeDeSWo)
+- [Chess Fun #3: Chess Knight](https://www.codewars.com/kata/589433358420bf25950000b6) | [chessKnight](https://app.codesignal.com/arcade/intro/level-11/pwRLrkrNpnsbgMndb)
 
 ### SPOJ
  - [STRONGN Strong Number (Special Numbers Series #2)](https://www.codewars.com/kata/5a4d303f880385399b000001)
