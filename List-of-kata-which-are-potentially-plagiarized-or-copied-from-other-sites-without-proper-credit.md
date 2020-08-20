@@ -46,7 +46,6 @@ Note: In order to view the problem on codesignal you've to register on the websi
 - [Simple Fun #42: Are Similar?](https://www.codewars.com/kata/588820169ab1e053240000e0) | [areSimilar](https://app.codesignal.com/arcade/intro/level-4/xYXfzQmnhBvEKJwXP)
 - [Simple Fun #64: Almost Increasing Sequence](https://www.codewars.com/kata/5893e7578afa367a61000036) | [almostIncreasingSequence](https://app.codesignal.com/arcade/intro/level-2/2mxbGwLzvkTCKAJMG)
 - [Simple Fun #65: Matrix Elements Sum](https://www.codewars.com/kata/5893eb36779ce5faab0000da) | [matrixElementsSum](https://app.codesignal.com/arcade/intro/level-2/xskq4ZxLyqQMCLshr)
-
 - [Simple Fun #67: Array Change](https://www.codewars.com/kata/5893f43b779ce54da4000124) | [arrayChange](https://app.codesignal.com/arcade/intro/level-4/xvkRbxYkdHdHNCKjg)
 - [Simple Fun #68: Palindrome Rearranging](https://www.codewars.com/kata/5893fa478a8a23ef82000031) | [palindromeRearranging](https://app.codesignal.com/arcade/intro/level-4/Xfeo7r9SBSpo3Wico)
 - [Simple Fun #69: Are Equally Strong?](https://www.codewars.com/kata/5894017082b9fb62c50000df) | [areEquallyStrong](https://app.codesignal.com/arcade/intro/level-5/g6dc9KJyxmFjB98dL)
