@@ -7,82 +7,39 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
 
 ## List of kata
 
- - [Artificial Rain](https://www.codewars.com/kata/5c1bb3d8e514df60b1000242)
-   - Copy of [Petya and Countryside](https://codeforces.com/problemset/problem/66/B) from Codeforces.
-   - probably has to be retired ([see here why](#codeforces))
- - [Double Cola](https://www.codewars.com/kata/551dd1f424b7a4cdae0001f0/discuss/python)
-   - Copy of [Double Cola](https://codeforces.com/problemset/problem/82/A) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
- - [Vasya - Clerk](https://www.codewars.com/kata/555615a77ebc7c2c8a0000b8) 
-   - Copy of [Cinema line](https://codeforces.com/problemset/problem/349/A) problem from Codeforces 
-   - probably has to be retired ([see here why](#codeforces))
- - [Where is Vasya?](https://www.codewars.com/kata/554754ac9d8ac3be120000b2)
-   - Copy of [The number of positions](https://codeforces.com/problemset/problem/124/A) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
- - [Vasya and Stairs](https://www.codewars.com/kata/55251c0d2142d7b4ab000aef)
-   - Copy of [Dreamoon and Stairs](https://codeforces.com/problemset/problem/476/A) from Codeforces, with minor edits
-   - probably has to be retired ([see here why](#codeforces))
- - [The Great Game](https://www.codewars.com/kata/553bee3d8234ef49fe000025)
-   - Copy of [The Great Game](https://codeforces.com/problemset/problem/409/A) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
- - [IQ Test](https://www.codewars.com/kata/552c028c030765286c00007d)
-   - Copy of [IQ Test](https://codeforces.com/problemset/problem/25/A) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
- - [Watermelon](https://www.codewars.com/kata/55192f4ecd82ff826900089e)
-   - Copy of [Watermelon](https://codeforces.com/problemset/problem/4/a) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
+### CodeForces
+
+ - [Artificial Rain](https://www.codewars.com/kata/5c1bb3d8e514df60b1000242) | [Petya and Countryside](https://codeforces.com/problemset/problem/66/B)
+ - [Double Cola](https://www.codewars.com/kata/551dd1f424b7a4cdae0001f0) | [Double Cola](https://codeforces.com/problemset/problem/82/A)
+ - [Vasya - Clerk](https://www.codewars.com/kata/555615a77ebc7c2c8a0000b8) | [Cinema line](https://codeforces.com/problemset/problem/349/A)
+ - [Where is Vasya?](https://www.codewars.com/kata/554754ac9d8ac3be120000b2) | [The number of positions](https://codeforces.com/problemset/problem/124/A)
+ - [Vasya and Stairs](https://www.codewars.com/kata/55251c0d2142d7b4ab000aef) | [Dreamoon and Stairs](https://codeforces.com/problemset/problem/476/A)
+ - [The Great Game](https://www.codewars.com/kata/553bee3d8234ef49fe000025) | [The Great Game](https://codeforces.com/problemset/problem/409/A)
+ - [IQ Test](https://www.codewars.com/kata/552c028c030765286c00007d) | [IQ Test](https://codeforces.com/problemset/problem/25/A)
+ - [Watermelon](https://www.codewars.com/kata/55192f4ecd82ff826900089e) | [Watermelon](https://codeforces.com/problemset/problem/4/a)
+ - [Points in Segment](https://www.codewars.com/kata/5baa25f3246d071df90002b7) | [Points in Segments](https://codeforces.com/problemset/problem/1015/A)
+ - [Flipping game](https://www.codewars.com/kata/59841e5084533834d6000025) | [Flipping game](https://codeforces.com/problemset/problem/327/A)
+ - [Hungry Sequence](https://www.codewars.com/kata/59842c635dacec84e500001d) | [Hungry Sequence](https://codeforces.com/problemset/problem/327/B)
+ - [Magic Five](https://www.codewars.com/kata/59843a95b8a720846200009e) | [Magic Five](https://codeforces.com/problemset/problem/327/C)
+ - [Restaurant Tables](https://www.codewars.com/kata/598c1bc6a04cd3b8dd000012) | [Restaurant Tables](https://codeforces.com/problemset/problem/828/A)
+ - [Presents](https://www.codewars.com/kata/598d6fd5b383eda05c000046) | [Presents](https://codeforces.com/problemset/problem/136/A)
+ - [Obtaining the String](https://www.codewars.com/kata/5bab83fffe6c0c52b8000172) | [Obtaining the String](https://codeforces.com/problemset/problem/1015/B)
+ - [Permutations](https://www.codewars.com/kata/5993eec34f5d9f2504000051) | [Permutations](https://codeforces.com/problemset/problem/124/B)
+ - [Replacement](https://www.codewars.com/kata/598d89971928a085c000001a) | [Replacement](https://codeforces.com/problemset/problem/136/C)
+ - [Ternary Logic](https://www.codewars.com/kata/598d79f7b1954bc4cc000028) | [Ternary Logic](https://codeforces.com/problemset/problem/136/B)
+ - [String Task](https://www.codewars.com/kata/598ab63c7367483c890000f4) | [String Task](https://codeforces.com/problemset/problem/118/A)
+ - [Partial Teacher](https://www.codewars.com/kata/59847be2dff3ac9f0200011f) | [Partial Teacher](https://codeforces.com/problemset/problem/67/A)
+
+
+### SPOJ
  - [STRONGN Strong Number (Special Numbers Series #2)](https://www.codewars.com/kata/5a4d303f880385399b000001)
    - Possibly a copy from SPOJ: https://www.spoj.com/problems/STRONGN/
    - "Strong numbers" seem to be somewhat popular topic of coding problems, but presence of **STRONGN** tag suggests it was heavily inspired (to say the least) by SPOJ platform.
    - I could not find any information on licensing of SPOJ problems.
- - [Fantabulous birthday](https://www.codewars.com/kata/5be83eb488c754f304000185)
+   
+### LightOJ
+ - [Fantabulous birthday](https://www.codewars.com/kata/5be83eb488c754f304000185) | 
    - Copy of [Fibsieve`s Fantabulous Birthday](http://lightoj.com/volume_showproblem.php?problem=1008) from **Light OJ** but it's not possible to view it without registration.
- - [Points in Segment](https://www.codewars.com/kata/5baa25f3246d071df90002b7/)
-   - Copy of [Points in Segments](https://codeforces.com/problemset/problem/1015/A) from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
- - [Flipping game](https://www.codewars.com/kata/59841e5084533834d6000025)
-   - Copy of [Flipping game](https://codeforces.com/problemset/problem/327/A) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
-
- - [Hungry Sequence](https://www.codewars.com/kata/59842c635dacec84e500001d)
-   - Copy of [Hungry Sequence](https://codeforces.com/problemset/problem/327/B) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
-
- - [Magic Five](https://www.codewars.com/kata/59843a95b8a720846200009e)
-   - Copy of [Magic Five](https://codeforces.com/problemset/problem/327/C) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
- 
- - [Restaurant Tables](https://www.codewars.com/kata/598c1bc6a04cd3b8dd000012)
-   - Copy of [Restaurant Tables](https://codeforces.com/problemset/problem/828/A) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
-
- - [Presents](https://www.codewars.com/kata/598d6fd5b383eda05c000046)
-   - Copy of [Presents](https://codeforces.com/problemset/problem/136/A) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
-
- - [Obtaining the String](https://www.codewars.com/kata/5bab83fffe6c0c52b8000172)
-   - Copy of [Obtaining the String](https://codeforces.com/problemset/problem/1015/B) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
-
- - [Permutations](https://www.codewars.com/kata/5993eec34f5d9f2504000051)
-   - Copy of [Permutations](https://codeforces.com/problemset/problem/124/B) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
-
- - [Replacement](https://www.codewars.com/kata/598d89971928a085c000001a)
-   - Copy of [Replacement](https://codeforces.com/problemset/problem/136/C) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
-
- - [Ternary Logic](https://www.codewars.com/kata/598d79f7b1954bc4cc000028)
-   - Copy of [Ternary Logic](https://codeforces.com/problemset/problem/136/B) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
-
- - [String Task](https://www.codewars.com/kata/598ab63c7367483c890000f4)
-   - Copy of [String Task](https://codeforces.com/problemset/problem/118/A) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
-
- - [Partial Teacher](https://www.codewars.com/kata/59847be2dff3ac9f0200011f)
-   - Copy of [Partial Teacher](https://codeforces.com/problemset/problem/67/A) problem from Codeforces
-   - probably has to be retired ([see here why](#codeforces))
 
 ## Licensing information of exploited sites
 
