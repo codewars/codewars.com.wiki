@@ -52,7 +52,7 @@ Note: In order to view the problem on codesignal you've to register on the websi
 - [Simple Fun #69: Are Equally Strong?](https://www.codewars.com/kata/5894017082b9fb62c50000df) | [areEquallyStrong](https://app.codesignal.com/arcade/intro/level-5/g6dc9KJyxmFjB98dL)
 - [Simple Fun #70: Avoid Obstacles](https://www.codewars.com/kata/5894045b8a8a230d0c000077) | [avoidObstacles](https://app.codesignal.com/arcade/intro/level-5/XC9Q2DhRRKQrfLhb5)
 - [Simple Fun #72: Absolute Values Sum Minimization](https://www.codewars.com/kata/589414918afa367b4800015c) | [absoluteValuesSumMinimization](https://app.codesignal.com/arcade/intro/level-7/ZFnQkq9RmMiyE6qtq)  
-:small_orange_diamond: [Simple Fun #73: Strings Rearrangement](https://www.codewars.com/kata/58941b1ec5d31ac28300007f) | (should be fixed)
+- (in beta) [Simple Fun #73: Strings Rearrangement](https://www.codewars.com/kata/58941b1ec5d31ac28300007f) | (should be fixed)
 - [Simple Fun #74: Growing Plant](https://www.codewars.com/kata/58941fec8afa3618c9000184) | [growingPlant](https://app.codesignal.com/arcade/intro/level-9/xHvruDnQCx7mYom3T)
 - [Simple Fun #75: Digit Degree](https://www.codewars.com/kata/589422431a88082ea600002a) | [digitDegree](https://app.codesignal.com/arcade/intro/level-9/hoLtYWbjdrD2PF6yo)
 - [Simple Fun #77: Is Beautiful String?](https://www.codewars.com/kata/58942c43c5d31a77eb0000ea)| [isBeautifulString](https://app.codesignal.com/arcade/intro/level-10/PHSQhLEw3K2CmhhXE)
