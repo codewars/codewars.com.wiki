@@ -65,6 +65,11 @@ Note: In order to view the problem on codesignal you've to register on the websi
 - [Chess Fun #1: Chess Board Cell Color](https://www.codewars.com/kata/5894134c8afa3618c9000146) | [chessBoardCellColor](https://app.codesignal.com/arcade/intro/level-6/t97bpjfrMDZH8GJhi)
 - [Chess Fun #2: Bishop And Pawn](https://www.codewars.com/kata/589425c2561a35dd1a0000a2) | [bishopAndPawn](https://app.codesignal.com/arcade/intro/level-9/6M57rMTFB9MeDeSWo)
 - [Chess Fun #3: Chess Knight](https://www.codewars.com/kata/589433358420bf25950000b6) | [chessKnight](https://app.codesignal.com/arcade/intro/level-11/pwRLrkrNpnsbgMndb)
+- [Chess Fun #4: Bishop Diagonal](https://www.codewars.com/kata/5897e394fcc4b9c310000051) | [Bishop diagonal](https://app.codesignal.com/arcade/code-arcade/chess-tavern/wGLCfzpdcA2o9kSpD)
+- [Chess Fun #5: Whose Turn?](https://www.codewars.com/kata/5897e572948beb7858000089) | [Whose Turn?](https://app.codesignal.com/arcade/code-arcade/chess-tavern/SJRNgqggTaktuCJGj)
+- [Chess Fun #6: Chess Bishop Dream](https://www.codewars.com/kata/5897ea323387497f460001a0) | [Chess Bishop Dream](https://app.codesignal.com/arcade/code-arcade/chess-tavern/FfjPkYvo9ah6wgXem)
+- [Chess Fun #7: Chess Triangle](https://www.codewars.com/kata/5897eebff3d21495a70000df) | [Chess Triangle](https://app.codesignal.com/arcade/code-arcade/chess-tavern/NhRZQrrMqeWYL9L9Z)
+- [Chess Fun #8: Amazon Checkmate](https://www.codewars.com/kata/5897f30d948beb78580000b2) | [Amazon Checkmade](https://app.codesignal.com/arcade/code-arcade/chess-tavern/3hvEEqS7wuoEMZJJC)
 
 ### SPOJ
  - [STRONGN Strong Number (Special Numbers Series #2)](https://www.codewars.com/kata/5a4d303f880385399b000001)
