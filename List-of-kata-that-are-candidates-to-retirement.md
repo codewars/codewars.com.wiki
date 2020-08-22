@@ -31,14 +31,11 @@ This page currently uses the following format:
 ---
 
 
-- [x] ~~[:small_orange_diamond: Edit That Brochure](https://www.codewars.com/kata/edit-that-brochure)~~ Retired
-  - one single test / so, no random tests / bad setup of the tests (expecting a list while the input contains hashes...) / troubles with the description (code blocks missing in ruby) / no sample tests in ruby
-
-- [ ] [Template Strings](https://www.codewars.com/kata/55a14f75ceda999ced000048) - the requirements are not enforced, and nobody will waste their time on fixing such low-effort task; concatenating strings is not something worth being a kata (at least in high-level languages), and doing so using template strings is not worthwhile either
-
 - [ ] [Number toString](https://www.codewars.com/kata/53934feec44762736c00044b) - assigning a variable is not a task deserving to be a kata
 
-- [ ] [You Can't Code Under Pressure #1](https://www.codewars.com/kata/53ee5429ba190077850011d4) - duplicate of the "Multiply" kata
+- [ ] [Calculate Is Perfect Square](https://www.codewars.com/kata/5ad111e4d523676aef000091/)
+
+- [ ] [Can you test it for me?](https://www.codewars.com/kata/568f9d15bb0d0bf2a8000009) - the task is writing tests using the old test framework
 
 - [ ] [Function 1 - hello world](https://www.codewars.com/kata/523b4ff7adca849afe000035) - returning a fixed value is not a task deserving to be a kata
 
@@ -46,8 +43,17 @@ This page currently uses the following format:
 
 - [ ] [Function 3 - multiplying two numbers](https://www.codewars.com/kata/523b66342d0c301ae400003b) - another "Multiply" kata
 
-- [ ] [Calculate Is Perfect Square](https://www.codewars.com/kata/5ad111e4d523676aef000091/)
-
-- [ ] [Can you test it for me?](https://www.codewars.com/kata/568f9d15bb0d0bf2a8000009) - the task is writing tests using the old test framework
+- [ ] [Is it a rainbow?](https://www.codewars.com/kata/59e7202ffc3c4952940000a9/javascript) - low quality, close duplicate of a lot of others. It adds nothing to the database.
 
 - [ ] [List Students by Class](https://www.codewars.com/kata/55046415decf05f45c0007dc) - task is uninteresting, only 1 test, no random tests, so, task is artificial like hell, uses `/n` instead of `\n`, sort of a duplicate. => doesn't worth the work to be fixed.
+
+- [ ] [Template Strings](https://www.codewars.com/kata/55a14f75ceda999ced000048) - the requirements are not enforced, and nobody will waste their time on fixing such low-effort task; concatenating strings is not something worth being a kata (at least in high-level languages), and doing so using template strings is not worthwhile either
+
+- [ ] [You Can't Code Under Pressure #1](https://www.codewars.com/kata/53ee5429ba190077850011d4) - duplicate of the "Multiply" kata
+
+
+---
+
+
+- [x] ~~[:small_orange_diamond: Edit That Brochure](https://www.codewars.com/kata/edit-that-brochure)~~ Retired
+  - one single test / so, no random tests / bad setup of the tests (expecting a list while the input contains hashes...) / troubles with the description (code blocks missing in ruby) / no sample tests in ruby
