@@ -26,7 +26,7 @@ You earn honor when you accomplish certain goals on Codewars.
 | Completed Kata (Yellow)       |     8 | completion of a "novice" level kata (6kyu and 5kyu) |
 | Completed Kata (Blue)         |    32 | completion of a "competent" level kata (4kyu and 3kyu) |
 | Completed Kata (Purple)       |   128 | completion of a "proficient" level kata (2kyu and 1 kyu) |
-| Completed Kata (Beta)         |     2 | when the kata is approved, you get the points missing according to its actual approved rank |
+| Completed Kata (Beta)         |     4 | when the kata is approved, you get the points missing according to its actual approved rank |
 
 
 |  Achieving rank progress         | Honor | Description  |
