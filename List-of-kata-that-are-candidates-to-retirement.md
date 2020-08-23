@@ -35,6 +35,8 @@ This page currently uses the following format:
 
 - [ ] [Can you test it for me?](https://www.codewars.com/kata/568f9d15bb0d0bf2a8000009) - the task is writing tests using the old test framework
 
+- [ ] [Common error catcher](https://www.codewars.com/kata/55fc0ac0181d7bb79900003f) - bad explanations - _very_ bad tests (the random inputs are ordered strings) - close duplicate while low quality.
+
 - [ ] [Function 1 - hello world](https://www.codewars.com/kata/523b4ff7adca849afe000035) - returning a fixed value is not a task deserving to be a kata
 
 - [ ] [Function 2 - squaring an argument](https://www.codewars.com/kata/523b623152af8a30c6000027) - another "Multiply" kata
@@ -50,7 +52,6 @@ This page currently uses the following format:
 - [ ] [Template Strings](https://www.codewars.com/kata/55a14f75ceda999ced000048) - the requirements are not enforced, and nobody will waste their time on fixing such low-effort task; concatenating strings is not something worth being a kata (at least in high-level languages), and doing so using template strings is not worthwhile either
 
 - [ ] [You Can't Code Under Pressure #1](https://www.codewars.com/kata/53ee5429ba190077850011d4) - duplicate of the "Multiply" kata
-
 
 ---
 
