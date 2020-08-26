@@ -5,7 +5,6 @@ The following kata are not compatible.
 1. [(5^5^5^5^5-1)/(5^5^(5^5^5-1)-1) isn't prime](https://www.codewars.com/kata/5e987757eb3b570001edb6cd/lean)
 1. [A random fact about filtering](https://www.codewars.com/kata/5cb9dc6f98b230001cbe2cea/lean)
 1. [a^2=b^3+11](https://www.codewars.com/kata/5e97af00b13ab700244eaae9/lean)
-1. [An undesirable property of the category of rings](https://www.codewars.com/kata/5ebd8f0b31c2d8003287ef2e/lean)
 1. [Diagonal subgroup](https://www.codewars.com/kata/5eb806b4e7c54e00246f70e1/lean)
 1. [Divisibility by 19](https://www.codewars.com/kata/5eb801967cd701001e52d668/lean)
 1. [Finite group action](https://www.codewars.com/kata/5e92b1ab0a365a0029b25911/lean)
