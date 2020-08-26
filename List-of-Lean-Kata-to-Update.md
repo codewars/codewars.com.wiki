@@ -6,7 +6,6 @@ The following kata are not compatible.
 1. [A random fact about filtering](https://www.codewars.com/kata/5cb9dc6f98b230001cbe2cea/lean)
 1. [a^2=b^3+11](https://www.codewars.com/kata/5e97af00b13ab700244eaae9/lean)
 1. [Limit of the arithmetic mean](https://www.codewars.com/kata/5ea0f6ffe12c94001e82e4e0/lean)
-1. [Linear projection](https://www.codewars.com/kata/5eb3c5999ee8630001e9e616/lean)
 1. [Odd + Even = Odd? Even * Anything = Even? Prove it!](https://www.codewars.com/kata/5e998b42dcf07b0001581def/lean)
 1. [Prove that any Inverse of an Involutive Function is itself](https://www.codewars.com/kata/5eb8aefefaa14a0001c915e8/lean)
 1. [Pullbacks and pushouts](https://www.codewars.com/kata/5e94241850beae003435e5a2/lean)
