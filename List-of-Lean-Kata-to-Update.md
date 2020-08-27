@@ -3,4 +3,3 @@ Lean v3.18.4 with mathlib [78655b6](https://github.com/leanprover-community/math
 The following kata are not compatible.
 
 1. [A random fact about filtering](https://www.codewars.com/kata/5cb9dc6f98b230001cbe2cea/lean)
-1. [a^2=b^3+11](https://www.codewars.com/kata/5e97af00b13ab700244eaae9/lean)
