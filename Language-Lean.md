@@ -1,7 +1,6 @@
-### Versions
+### Version
 
-- 3.7.2 with mathlib ([ecdb138](https://github.com/leanprover-community/mathlib/tree/ecdb13831d4671eb304c41e78adb5b280c2fc365))
-- 3.11.0 with mathlib ([51e2b4c](https://github.com/leanprover-community/mathlib/tree/51e2b4ccef20e49bc24ef86a6afe6e48196abbcf))
+3.18.4 with mathlib ([78655b6](https://github.com/leanprover-community/mathlib/tree/78655b6eef558ccb36772934ed98ed83d9a56802))
 
 ### Test Frameworks
 
