@@ -46,6 +46,5 @@
 - [List of Haskell Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Haskell-Kata-to-Update)
 - [List of Java Kata to Update](https://github.com/codewars/codewars.com/wiki/List-of-Java-Kata-to-Update)
 - [List of JavaScript Kata to Update](https://github.com/codewars/codewars.com/wiki/List-of-JavaScript-Kata-to-Update)
-- [List of Lean Kata to Update](https://github.com/codewars/codewars.com/wiki/List-of-Lean-Kata-to-Update)
 - [List of PHP Kata to Update to PHP 7.4](https://github.com/codewars/codewars.com/wiki/List-of-PHP-Kata-to-Update-to-PHP-7.4)
 - [List of TypeScript Kata to Update to 3.x](https://github.com/Codewars/codewars.com/wiki/List-of-TypeScript-Kata-to-Update-to-3.x)
