@@ -7,4 +7,3 @@ The following kata are not compatible.
 1. [a^2=b^3+11](https://www.codewars.com/kata/5e97af00b13ab700244eaae9/lean)
 1. [Odd + Even = Odd? Even * Anything = Even? Prove it!](https://www.codewars.com/kata/5e998b42dcf07b0001581def/lean)
 1. [Prove that any Inverse of an Involutive Function is itself](https://www.codewars.com/kata/5eb8aefefaa14a0001c915e8/lean)
-1. [Verified Horner's method](https://www.codewars.com/kata/5d0e57ec1c5fdd000146b7d9/lean)
