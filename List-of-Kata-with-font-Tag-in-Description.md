@@ -176,5 +176,4 @@ The following doesn't have huge text, but should be improved.
 
 Difficult to read because of the custom colors (may be also unreadable in light mode):
 
-1. [Working With Coloured Numbers](https://www.codewars.com/kata/57f891255cae44b2e10000c5)
-1. [Working With Coloured Numbers II](https://www.codewars.com/kata/57fb33039610ce3b490000f9)
+1. None
