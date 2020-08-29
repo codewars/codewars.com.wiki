@@ -64,7 +64,6 @@ You may also want to clean up the description as well.
 1. [Coding 3min : Symmetric Sort](https://www.codewars.com/kata/5705aeb041e5befba20010ba)
 1. [Coding 3min : Tidy up the room](https://www.codewars.com/kata/5703ace6e55d30d3e0001029)
 1. [Coding 3min : Waiting for a Bus](https://www.codewars.com/kata/57070eff924f343280000015)
-1. [Coding 3min: Trypophobia](https://www.codewars.com/kata/56fe9ffbc25bf33fff000f7c)
 1. [Coloured Lattice Points Forming Coloured Triangles](https://www.codewars.com/kata/57cebf1472f98327760003cd)
 1. [Connect 4](https://www.codewars.com/kata/586c0909c1923fdb89002031)
 1. [Counter: Pythonize your Java!! (VERBOSE)](https://www.codewars.com/kata/5a3832c18882f32aca0000d2)
