@@ -155,20 +155,15 @@ You may also want to clean up the description as well.
 1. [Simple Fun #8: Kill K-th Bit](https://www.codewars.com/kata/58844f1a76933b1cd0000023)
 1. [Simple Fun #82: Star Rotation](https://www.codewars.com/kata/58943e3e8a8a238752000118)
 1. [Snakes and Ladders](https://www.codewars.com/kata/587136ba2eefcb92a9000027)
-1. [So Easy: Charge time calculation](https://www.codewars.com/kata/57ea0ee4491a151fc5000acf)
 1. [Solving Linear Equations N x N (Gauss, Part 1/2)](https://www.codewars.com/kata/56b468a9b2230c6385000031)
 1. [Stargate SG-1: Cute and Fuzzy (Improved version)](https://www.codewars.com/kata/59669eba1b229e32a300001a)
 1. [String Templates - Bug Fixing #5](https://www.codewars.com/kata/55c90cad4b0fe31a7200001f)
 1. [The 8 Elements Of Spells](https://www.codewars.com/kata/5bd0298bcb1ff838b90000f2)
-1. [The Greatest Warrior](https://www.codewars.com/kata/5941c545f5c394fef900000c)
-1. [Total Sums of Coefficients of a Binomial Raised to the Nth-Power](https://www.codewars.com/kata/584a6d9d7d22f8fa09000094)
 1. [Treebeard #Determine Tree Age](https://www.codewars.com/kata/5a79c9beb17101c1e8000141)
 1. [Ulam Sequences (performance edition)](https://www.codewars.com/kata/5ac94db76bde60383d000038)
-1. [Unary Messages](https://www.codewars.com/kata/5e5ccbda30e9d0001ec77bb6)
 1. [User class for Banking System](https://www.codewars.com/kata/5a03af9606d5b65ff7000009)
 1. [Vending Machine](https://www.codewars.com/kata/586e6d4cb98de09e3800014f)
 1. [Visa application centre](https://www.codewars.com/kata/58544b74c029e204ec000059)
-1. [What Color is Your Name?](https://www.codewars.com/kata/5705c699cb729350870003b7)
 
 ---
 
