@@ -66,7 +66,14 @@ Note: In order to view the problem on codesignal you've to register on the websi
 - [Simple Fun #81: Digits Product](https://www.codewars.com/kata/589436311a8808bf560000f9) | [digitsProduct](https://app.codesignal.com/arcade/intro/level-12/NJJhENpgheFRQbPRA)
 - [Simple Fun #83: MineSweeper](https://www.codewars.com/kata/58952e29f0902eae8b0000cb) | [Minesweeper](https://app.codesignal.com/arcade/intro/level-5/ZMR5n7vJbexnLrgaM)
 - [Simple Fun #84: Box Blur](https://www.codewars.com/kata/5895326bcc949f496b00003e) | [boxBlur](https://app.codesignal.com/arcade/intro/level-5/5xPitc3yT3dqS7XkP)
+- [Simple Fun #85: Polygon Perimeter](https://www.codewars.com/kata/58953a5a41c97914d7000070) | [Polygon Perimeter](https://app.codesignal.com/arcade/code-arcade/waterfall-of-integration/L7KWEYbPoornGyf7K)
+- [Simple Fun #86: is Information Consistent?](https://www.codewars.com/kata/58956f5ff780edf4a70000a2) | [Is Information Consistent?](https://app.codesignal.com/arcade/code-arcade/waterfall-of-integration/jkuhbNn7AdeCC7z7R)
+- [Simple Fun #87: Shuffled Array](https://www.codewars.com/kata/589573e3f0902e8919000109) | [Shuffled Array](https://app.codesignal.com/arcade/code-arcade/sorting-outpost/s4BEFMcpLdGbjX9KX)
 - [Simple Fun #88: Sort By Height](https://www.codewars.com/kata/589577f0d1b93ae32a000001) | [sortByHeight](https://app.codesignal.com/arcade/intro/level-3/D6qmdBL2NYz49XHwM)
+- [Simple Fun #89: Boxes Packing](https://www.codewars.com/kata/58957c5041c979cf9e00002f) | [Boxes Packing](https://app.codesignal.com/arcade/code-arcade/sorting-outpost/9y4wLpcqnNozn92tG)
+- [Simple Fun #90: Rows Rearranging](https://www.codewars.com/kata/58958ef541c9794213000090) | [Rows Rearranging](https://app.codesignal.com/arcade/code-arcade/sorting-outpost/vuXQuYFReJPe6hHAf)
+- [Simple Fun #91: Unique Digit Products](https://www.codewars.com/kata/5897d94dd07028546c00009d) | [Unique Digit Products](https://app.codesignal.com/arcade/code-arcade/sorting-outpost/oY6FASrCMEqkxwcAC)
+- [Simple Fun #92: Digit Difference Sort](https://www.codewars.com/kata/5897df29fcc4b9c310000030) | [digit difference sort](https://app.codesignal.com/arcade/code-arcade/sorting-outpost/2SFFWqkhkqC7mMBse)
 ---
 - [Chess Fun #1: Chess Board Cell Color](https://www.codewars.com/kata/5894134c8afa3618c9000146) | [chessBoardCellColor](https://app.codesignal.com/arcade/intro/level-6/t97bpjfrMDZH8GJhi)
 - [Chess Fun #2: Bishop And Pawn](https://www.codewars.com/kata/589425c2561a35dd1a0000a2) | [bishopAndPawn](https://app.codesignal.com/arcade/intro/level-9/6M57rMTFB9MeDeSWo)
@@ -76,6 +83,12 @@ Note: In order to view the problem on codesignal you've to register on the websi
 - [Chess Fun #6: Chess Bishop Dream](https://www.codewars.com/kata/5897ea323387497f460001a0) | [Chess Bishop Dream](https://app.codesignal.com/arcade/code-arcade/chess-tavern/FfjPkYvo9ah6wgXem)
 - [Chess Fun #7: Chess Triangle](https://www.codewars.com/kata/5897eebff3d21495a70000df) | [Chess Triangle](https://app.codesignal.com/arcade/code-arcade/chess-tavern/NhRZQrrMqeWYL9L9Z)
 - [Chess Fun #8: Amazon Checkmate](https://www.codewars.com/kata/5897f30d948beb78580000b2) | [Amazon Checkmate](https://app.codesignal.com/arcade/code-arcade/chess-tavern/3hvEEqS7wuoEMZJJC)
+---
+- [Challenge Fun #1: Contours Shifting](https://www.codewars.com/kata/589536a01dd837c5f000010a) | [Contours Shifting](https://app.codesignal.com/arcade/code-arcade/waterfall-of-integration/LfP67YRDw2rxoLmeP)
+- [Challenge Fun #2: Gravitation](https://www.codewars.com/kata/58954096f780edd09a0001ce) | [Gravitation](https://app.codesignal.com/arcade/code-arcade/waterfall-of-integration/hqrYesGKEaKQnv7Sv)
+- [Challenge Fun #3: Correct Nonogram](https://www.codewars.com/kata/58954c4fd1b93a19520000c8) | [Correct Nonogram](https://app.codesignal.com/arcade/code-arcade/waterfall-of-integration/TTsQFn3ppXCk9uTXs)
+- [Challenge Fun #4: Maximum Sum](https://www.codewars.com/kata/589584c0f780ed726b0000c8) | [Maximum Sum](https://app.codesignal.com/arcade/code-arcade/sorting-outpost/64koZSDqndwYxFZj6)
+
 
 ### SPOJ
  - [STRONGN Strong Number (Special Numbers Series #2)](https://www.codewars.com/kata/5a4d303f880385399b000001)
