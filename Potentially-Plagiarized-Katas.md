@@ -1,5 +1,6 @@
+This wiki is supposed to contain katas which are potentially plagiarized or copied from other sites without proper credit.
 
-If you add a kata here, please add some information on it, including a site it comes from, and what action should be taken to rectify the problem (add credits, delete the kata, etc.) You can also add some general note about licensing information of original site, if it's not already here.
+If you add a kata here, please add some information on it, including a site it comes from, and what action should be taken to rectify the problem (add credits, delete the kata, etc.) You can also add some general notes about the licensing information of the original site if it's not already here.
 
 If copied kata is still in beta, a post labeled issue should be raised in its discourse to prevent its approval, and an issue should be raised in Codewars Github repo, so admins could retire it before it gets accepted.
 
@@ -92,7 +93,7 @@ Note: In order to view the problem on codesignal you've to register on the websi
 
 Licensing information can be found here: https://codeforces.com/blog/entry/967 . Most important excerpt would be:
 
-> You may publish the texts of Codeforces problems in any open sources, but you must preserve a direct link to the site http://codeforces.ru (http://codeforces.com for English statements) and indicate Codeforces as the problem source. These data should be located in the close proximity to the statement, be easily noticeable and readable. It is forbidden to publish Codeforces problems in open sources supporting automatic testing (such as online judges or similar resources).
+> You may publish the texts of Codeforces problems in any open sources, but you must preserve a direct link to the site http://codeforces.ru (http://codeforces.com for English statements) and indicate Codeforces as the problem source. These data should be located in close proximity to the statement, be easily noticeable and readable. It is forbidden to publish Codeforces problems in open sources supporting automatic testing (such as online judges or similar resources).
 
 This probably means that all problems "inspired" by Codeforces must be removed from Codewars.
 
