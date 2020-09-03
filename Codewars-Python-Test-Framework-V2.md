@@ -127,24 +127,24 @@ Due to the issue of being impossible to catch exceptions thrown from a child pro
 ## Example Test Fixture
 
 ```python
-@describe('Fixed Tests')
+@test.describe('Fixed Tests')
 def fixed_tests():
 
     # Basic Tests: Test the basic behavior (basic understanding of the task).
-    @it('Basic Test Cases')
+    @test.it('Basic Test Cases')
     def basic_tests():
         test.assert_equals(two_oldest_ages([2, 4, 6, 9, 12, 14]), [12, 14])
 
     # Edge Cases: Test the edge cases, which are not common but hard to correctly solve.
     # These are needed because "rare but hard cases" are not well-covered by random tests only.
-    @it('Edge Cases')
+    @test.it('Edge Cases')
     def edge_case_tests():
         test.assert_equals(two_oldest_ages([0, 0, 0, 0, 0, 0]), [0, 0])
 
 # Random tests: Test the behavior against your reference solution.
 # This is mainly to prevent the warrior passing the tests by hardcoding the fixed cases.
 # The functions `random`, `randint`, `choice`, `shuffle`, and `sample` inside Python's `random` module will be helpful.
-@describe('Random Tests')
+@test.describe('Random Tests')
 def random_tests():
 
     # The reference solution should be placed here, in order to prevent the warrior from abusing your reference solution
@@ -162,7 +162,7 @@ def random_tests():
 
     # The number of random tests must be enough to test every possible aspects of the input.
     # The rule of thumb is 100 tests, but you have to think carefully according to the requirements of your Kata.
-    @it('Random Test Cases')
+    @test.it('Random Test Cases')
     def random_test_cases():
         for _ in range(100):
             _do_one_test()
