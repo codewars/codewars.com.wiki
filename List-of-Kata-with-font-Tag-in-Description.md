@@ -20,7 +20,6 @@ You may also want to clean up the description as well.
 1. [Are you Geometric or Arithmetic? No, I´m both of them.](https://www.codewars.com/kata/58a5a575b6c660adca0000a7)
 1. [Basics 01: Convert any Number (Double) to Fraction](https://www.codewars.com/kata/569792aa413feea7b3000036)
 1. [Basics 02: String - Array - Result?](https://www.codewars.com/kata/56b5dc05e3a3a7691c000c1e)
-1. [Basics 04: Rotate Matrix](https://www.codewars.com/kata/56b5dd1702a30326ce000b02)
 1. [Basics 05: Text Search](https://www.codewars.com/kata/56b78faebd06e61870001191)
 1. [Basics 09: Shifting Bits, right...?](https://www.codewars.com/kata/56c1c1e4876de7e0cb000a10)
 1. [Basics 10: Shifting Bits, left...?](https://www.codewars.com/kata/56c1c1ed0e10121d77000a56)
