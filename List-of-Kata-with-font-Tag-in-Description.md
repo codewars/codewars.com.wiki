@@ -30,7 +30,6 @@ You may also want to clean up the description as well.
 1. [Closest friends](https://www.codewars.com/kata/58791aa554a6783827000221)
 1. [Code Adventurer Guild: HongKong](https://www.codewars.com/kata/5939f09c193f71b5fc0000fa)
 1. [Coding 3min : Count animals](https://www.codewars.com/kata/571249a0159cde165f00088a)
-1. [Coding 3min : Excel Puzzle #1](https://www.codewars.com/kata/571b75ad8d8c9c27cc0019a2)
 1. [Coding 3min : Excel Puzzle #3](https://www.codewars.com/kata/571dc01dd3a1d22ecc0001ad)
 1. [Coding 3min : Remove screws II](https://www.codewars.com/kata/5710a8fd336aed00d9000594)
 1. [Crazy programmer 01: find  SuperMan](https://www.codewars.com/kata/56d3c1eb3323a88d0a000305)
@@ -87,13 +86,9 @@ You may also want to clean up the description as well.
 1. [Linear equations N x M, complete solution space,  fraction representation](https://www.codewars.com/kata/56464cf3f982b2e10d000015)
 1. [Map and  Filter to Get a Special Sequence of Integers](https://www.codewars.com/kata/58224b5334c53a4294000b5a)
 1. [Mastermind](https://www.codewars.com/kata/58a848258a6909dd35000003)
-1. [myjinxin katas #002 : Hotel room number](https://www.codewars.com/kata/57dde8f7f6df9b27cd001324)
 1. [myjinxin katas #003 : Crossword puzzle](https://www.codewars.com/kata/57e0954f7db0a256710009f5)
 1. [myjinxin katas #004 : Soldier's queue training(easy version)](https://www.codewars.com/kata/57e23d378a8b8de758000b41)
 1. [myjinxin katas #005 : Age Of Wind](https://www.codewars.com/kata/57e8b423f9f182e1ac000405)
-1. [myjinxin's Fairy tales #001 : Aladdin's lamp and three wishes](https://www.codewars.com/kata/57de02e2f5ec16bda100074f)
-1. [myjinxin's Fairy tales #003 : Ali Baba and the Forty Thieves II](https://www.codewars.com/kata/57deb6a8f6df9befb2000013)
-1. [myjinxin's Fairy tales #004 : Ali Baba and the Forty Thieves III](https://www.codewars.com/kata/57df37d31dbd8f298b000165)
 1. [not So Easy: Count characters 2](https://www.codewars.com/kata/57fdcc3898f76d74730006d6)
 1. [not So Easy: Create a page index of an article](https://www.codewars.com/kata/57ec8487c7fe1316ac000b05)
 1. [not So Easy: Replace character according to shape](https://www.codewars.com/kata/57f44ed37b70985e01000094)
@@ -114,7 +109,6 @@ You may also want to clean up the description as well.
 1. [Simple beads count](https://www.codewars.com/kata/58712dfa5c538b6fc7000569)
 1. [Simple Fun #289: Sum The Difference](https://www.codewars.com/kata/591d0fd7c09ee0021400005b)
 1. [Simple Fun #369: Count Binary Substring I](https://www.codewars.com/kata/59eea9a13d09a75fd10002c5)
-1. [Simple Fun #370: Four Sum](https://www.codewars.com/kata/59f1fbfba5e12902ba000128)
 1. [Simple Fun #371: Four Sum II](https://www.codewars.com/kata/59f14f8ea41dfd7e6c0000fd)
 1. [Simple Fun #55: Cyclic String](https://www.codewars.com/kata/58899594b832f80348000122)
 1. [Simple Fun #8: Kill K-th Bit](https://www.codewars.com/kata/58844f1a76933b1cd0000023)
@@ -122,18 +116,9 @@ You may also want to clean up the description as well.
 1. [Snakes and Ladders](https://www.codewars.com/kata/587136ba2eefcb92a9000027)
 1. [Solving Linear Equations N x N (Gauss, Part 1/2)](https://www.codewars.com/kata/56b468a9b2230c6385000031)
 1. [Stargate SG-1: Cute and Fuzzy (Improved version)](https://www.codewars.com/kata/59669eba1b229e32a300001a)
-1. [String Templates - Bug Fixing #5](https://www.codewars.com/kata/55c90cad4b0fe31a7200001f)
 1. [The 8 Elements Of Spells](https://www.codewars.com/kata/5bd0298bcb1ff838b90000f2)
 1. [Treebeard #Determine Tree Age](https://www.codewars.com/kata/5a79c9beb17101c1e8000141)
 1. [Ulam Sequences (performance edition)](https://www.codewars.com/kata/5ac94db76bde60383d000038)
 1. [User class for Banking System](https://www.codewars.com/kata/5a03af9606d5b65ff7000009)
 1. [Vending Machine](https://www.codewars.com/kata/586e6d4cb98de09e3800014f)
 1. [Visa application centre](https://www.codewars.com/kata/58544b74c029e204ec000059)
-
----
-
-The following doesn't have huge text, but should be improved.
-
-Difficult to read because of the custom colors (may be also unreadable in light mode):
-
-1. None
