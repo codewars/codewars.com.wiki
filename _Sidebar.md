@@ -48,3 +48,4 @@
 - [List of JavaScript Kata to Update](https://github.com/codewars/codewars.com/wiki/List-of-JavaScript-Kata-to-Update)
 - [List of PHP Kata to Update to PHP 7.4](https://github.com/codewars/codewars.com/wiki/List-of-PHP-Kata-to-Update-to-PHP-7.4)
 - [List of TypeScript Kata to Update to 3.x](https://github.com/Codewars/codewars.com/wiki/List-of-TypeScript-Kata-to-Update-to-3.x)
+- [List of Swift Kata to Update to 5.3](https://github.com/codewars/codewars.com/wiki/List-of-Swift-Kata-to-Update)
