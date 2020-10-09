@@ -9,6 +9,5 @@ The following kata are not compatible with Lean v3.20.0 with mathlib `da66bb81bf
 1. [Index 2 subgroup is normal](https://www.codewars.com/kata/5ea443f79decd50033ace790/lean)
 1. [Limit of the arithmetic mean](https://www.codewars.com/kata/5ea0f6ffe12c94001e82e4e0/lean)
 1. [Order-preserving bijection from rationals to non-zero rationals](https://www.codewars.com/kata/5e8f2337e8e292002f80a1ca/lean)
-1. [Prove that a ^ 4 - b ^ 4 = (a - b) * (a + b) * (a ^ 2 + b ^ 2), using nats](https://www.codewars.com/kata/5eac8d8845655d003300f5b5/lean)
 1. [Prove that this sequence contains only integers](https://www.codewars.com/kata/5e90debc151f6b002b405672/lean)
 1. [Squareful segments](https://www.codewars.com/kata/5eb4186d508d49000145c793/lean)
