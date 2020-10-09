@@ -13,5 +13,4 @@ The following kata are not compatible with Lean v3.20.0 with mathlib `da66bb81bf
 1. [Program Verification #4: Exponentiation by squaring](https://www.codewars.com/kata/5c8b4799133e6c0009c7b096/lean)
 1. [Prove that a ^ 4 - b ^ 4 = (a - b) * (a + b) * (a ^ 2 + b ^ 2), using nats](https://www.codewars.com/kata/5eac8d8845655d003300f5b5/lean)
 1. [Prove that this sequence contains only integers](https://www.codewars.com/kata/5e90debc151f6b002b405672/lean)
-1. [Squared triangular numbers](https://www.codewars.com/kata/5d64d9c0a5aad20001b2d9f8/lean)
 1. [Squareful segments](https://www.codewars.com/kata/5eb4186d508d49000145c793/lean)
