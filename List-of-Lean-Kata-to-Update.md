@@ -2,7 +2,6 @@ The following kata are not compatible with Lean v3.20.0 with mathlib `da66bb81bf
 
 1. [(5^5^5^5^5-1)/(5^5^(5^5^5-1)-1) isn't prime](https://www.codewars.com/kata/5e987757eb3b570001edb6cd/lean)
 1. [Easy Fermat](https://www.codewars.com/kata/5e8aa432792ce30025db012e/lean)
-1. [Evaluating the type safety of a toy language](https://www.codewars.com/kata/5cfd36be4c60c3001b8fb38a/lean)
 1. [Find the number of bits and the bits with proof](https://www.codewars.com/kata/5e8b9787c2eb9f0029aa73a0/lean)
 1. [Generalised Pell x^2-37y^2=3](https://www.codewars.com/kata/5e9e1eb0a2b32800019a648a/lean)
 1. [If a^b + 1 is prime, then a is even](https://www.codewars.com/kata/5ebba64d6d3d0c003305db14/lean)
