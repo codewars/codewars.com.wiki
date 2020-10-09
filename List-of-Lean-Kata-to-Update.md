@@ -15,5 +15,4 @@ The following kata are not compatible with Lean v3.20.0 with mathlib `da66bb81bf
 1. [Prove that this sequence contains only integers](https://www.codewars.com/kata/5e90debc151f6b002b405672/lean)
 1. [Squared triangular numbers](https://www.codewars.com/kata/5d64d9c0a5aad20001b2d9f8/lean)
 1. [Squareful segments](https://www.codewars.com/kata/5eb4186d508d49000145c793/lean)
-1. [This square is perfect](https://www.codewars.com/kata/5c8dda57b0a26000015f1a7a/lean)
 1. [Verified Horner's method](https://www.codewars.com/kata/5d0e57ec1c5fdd000146b7d9/lean)
