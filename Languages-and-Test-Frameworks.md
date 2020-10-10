@@ -38,6 +38,7 @@ The following languages are supported. Click on one to learn more about the envi
 - [BF](https://github.com/Codewars/codewars.com/wiki/Language-BF)
 - [CFML](https://github.com/Codewars/codewars.com/wiki/Language-CFML)
 - [COBOL](https://github.com/codewars/codewars.com/wiki/Language-COBOL)
+- [CommonLisp](https://github.com/codewars/codewars.com/wiki/Language-CommonLisp)
 - [Elm](https://github.com/Codewars/codewars.com/wiki/Language-Elm)
 - [Erlang](https://github.com/Codewars/codewars.com/wiki/Language-Erlang)
 - [Factor](https://github.com/Codewars/codewars.com/wiki/Language-Factor)
@@ -64,10 +65,9 @@ The following languages are supported. Click on one to learn more about the envi
 ### Languages without Test Support
 
 - D
-- Lisp (Common Lisp)
 - Perl
 - Raku
 
 ---
 
-You can also request a new language. See [the list of requested languages](https://github.com/Codewars/codewars-runner-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Arequest%2Flanguage).
+You can also request a new language. See [the list of requested languages](https://github.com/codewars/runner/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Arequest%2Flanguage).
