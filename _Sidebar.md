@@ -41,7 +41,6 @@
 
 #### To Update
 
-- [List of Coq Kata to Update](https://github.com/codewars/codewars.com/wiki/List-of-Coq-Kata-to-Update)
 - [List of Crystal Kata to Update](https://github.com/codewars/codewars.com/wiki/List-of-Crystal-Kata-to-Update)
 - [List of C# Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-C-Sharp-Kata-to-Update)
 - [List of Haskell Kata to Update](https://github.com/Codewars/codewars.com/wiki/List-of-Haskell-Kata-to-Update)
