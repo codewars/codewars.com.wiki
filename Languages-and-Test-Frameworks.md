@@ -50,10 +50,12 @@ The following languages are supported. Click on one to learn more about the envi
 - [Nim](https://github.com/Codewars/codewars.com/wiki/Language-Nim)
 - [Objective-C](https://github.com/Codewars/codewars.com/wiki/Language-Objective-C)
 - [OCaml](https://github.com/Codewars/codewars.com/wiki/Language-OCaml)
+- [Perl](https://github.com/codewars/codewars.com/wiki/Language-Perl)
 - [PowerShell](https://github.com/Codewars/codewars.com/wiki/Language-PowerShell)
 - [Prolog](https://github.com/Codewars/codewars.com/wiki/Language-Prolog)
 - [PureScript](https://github.com/Codewars/codewars.com/wiki/Language-PureScript)
 - [R](https://github.com/Codewars/codewars.com/wiki/Language-R)
+- [Raku](https://github.com/codewars/codewars.com/wiki/Language-Raku)
 - [Reason](https://github.com/Codewars/codewars.com/wiki/Language-Reason)
 - [Solidity](https://github.com/Codewars/codewars.com/wiki/Language-Solidity)
 - [VB.NET](https://github.com/Codewars/codewars.com/wiki/Language-VB)
@@ -61,8 +63,6 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
-- [Perl](https://github.com/codewars/codewars.com/wiki/Language-Perl)
-- [Raku](https://github.com/codewars/codewars.com/wiki/Language-Raku)
 
 ### Languages without Test Support
 
