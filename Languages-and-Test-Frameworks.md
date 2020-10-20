@@ -61,12 +61,12 @@ The following languages are supported. Click on one to learn more about the envi
 ### Upcoming
 
 - [Chapel](https://github.com/Codewars/codewars.com/wiki/Language-Chapel)
+- [Perl](https://github.com/codewars/codewars.com/wiki/Language-Perl)
+- [Raku](https://github.com/codewars/codewars.com/wiki/Language-Raku)
 
 ### Languages without Test Support
 
 - D
-- Perl
-- Raku
 
 ---
 
