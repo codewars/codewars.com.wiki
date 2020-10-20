@@ -1,6 +1,5 @@
 ### Versions
 
-- 8.11
 - 8.12
 
 ### Test Frameworks
