@@ -15,11 +15,12 @@ Beta
 ```perl
 package Solution;
 
-use 5.006;
+use v5.30;
 use strict;
 use warnings;
+use Exporter qw(import);
 
-our @EXPORT = qw(add);
+our @EXPORT_OK = qw(add);
 
 sub add {
     my $a = shift;
@@ -37,11 +38,13 @@ sub add {
 # Instead of the above, `Test::Most` can be used instead to reduce boilerplate.
 use Test::Most;
 # The name of the solution package is inferred from the code.
-use Solution;
+use Solution qw(add);
 
 subtest "add" => sub {
-  is(Solution::add(1, 1), 2);
+  is(add(1, 1), 2);
 };
+# or
+is(add(2, 2), 4);
 
 done_testing();
 ```
