@@ -15,7 +15,7 @@ Beta
 ```perl
 package Solution;
 
-use v5.30;
+use 5.030;
 use strict;
 use warnings;
 use Exporter qw(import);
