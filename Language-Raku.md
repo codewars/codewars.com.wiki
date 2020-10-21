@@ -30,6 +30,8 @@ use Solution;
 subtest "test add", {
     is(add(1, 1), 2);
 }
+# or
+is(add(2, 2), 4);
 
 done-testing;
 ```
