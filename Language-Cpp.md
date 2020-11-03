@@ -1,6 +1,6 @@
 ### Versions
 
-- Clang 8 C++17 (`-std=c++17 -pthread -lm -lcrypto -ldl -O2 -Wall -Wextra -fsanitize=return`) with `libstdc++-9`
+- Clang 8 C++17 (`-std=c++17 -pthread -lm -lcrypto -ldl -ltbb -lfmt -O2 -Wall -Wextra -fsanitize=return`) with `libstdc++-9`
 
 ### Test Frameworks
 
@@ -15,7 +15,9 @@ Some changes were made in order to produce output for Codewars and support C++17
 12 seconds
 
 ### Packages
-None
+
+- `range-v3`
+- `fmt`
 
 ### Services
 None
