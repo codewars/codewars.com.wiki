@@ -266,7 +266,8 @@ Probably nothing. Go through following checklist and see which applies to you:
 
 </a>
 
-* Use [code formatting](https://github.com/codewars/codewars.com/wiki/Markdown-Formatting) when posting blocks of code.
+* Do not post your solution in discourse after you complete a kata. It's not really necessary, and if anyone is interested, they can always see it on "Solutions" tab on a kata page.
+* Use [code formatting](https://github.com/codewars/codewars.com/wiki/Markdown-Formatting#block-code-formatting) when posting blocks of code.
 * Use **spoiler flag** when your posts contain parts of solution (even not working one), or if it mentions anything what might reveal details of solution.
 * Say what language version you are referring to.
 * Mark your post with **Question** label if you have some problems solving the kata and want to ask for help.
