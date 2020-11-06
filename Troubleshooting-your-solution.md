@@ -153,8 +153,9 @@ Sometimes test suite crashes or is forcibly aborted by test runner, and in such 
 
 </a>
 
-This question often applies to C and C++ kata, but not only. Some test or assertion libraries used by CodeWars do not have a nice way to specify additional assertion messages for failed test cases, or authors did not think or care about adding these. If this is a case, you unfortunately need to debug the kata in other way (for example by [printing test input](#print-output)), and eventually [raise an issue](#post-discourse) about confusing assertion messages.
-
+This question often applies to C and C++ kata, but not only.
+* Some test or assertion libraries used by CodeWars do not have a nice way to specify additional assertion messages for failed test cases, or authors did not think or care about adding these. If this is a case, you unfortunately need to debug the kata in other way (for example by [printing test input](#print-output)), and eventually [raise an issue](#post-discourse) about confusing assertion messages.
+* There's a known issue related to test framework used by C++ (Snowhouse), which causes that boolean values are inconsistently presented in assertion messages as numbers `0` and `1`. It's possible that if solution is expected to return `true` or `false`, assertion message can look like `Expected: false, Actual: 1`. It does not mean that your solution returned an integer, but it means that your solution returned `true`, while it should return `false`. 
 
 <br><br>
 
