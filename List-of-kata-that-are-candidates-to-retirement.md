@@ -53,8 +53,11 @@ This page currently uses the following format:
 
 - [ ] [You Can't Code Under Pressure #1](https://www.codewars.com/kata/53ee5429ba190077850011d4) - duplicate of the "Multiply" kata
 
+- [ ] [Gotta start somewhere - Code Tracker #1](https://www.codewars.com/kata/56c50206dd8e23e8bc0023b2/) - the description is awfully bad and try to disguise the total lack of sense/specifications of a very bad idea behind a "somewhat" backstory. Tests are bad. See [comment here](https://www.codewars.com/kata/56c50206dd8e23e8bc0023b2/discuss/javascript#5fae5c9e38d1dd002e93d963).
+
 ---
 
 
 - [x] ~~[:small_orange_diamond: Edit That Brochure](https://www.codewars.com/kata/edit-that-brochure)~~ Retired
   - one single test / so, no random tests / bad setup of the tests (expecting a list while the input contains hashes...) / troubles with the description (code blocks missing in ruby) / no sample tests in ruby
+
