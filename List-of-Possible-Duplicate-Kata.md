@@ -418,6 +418,15 @@ _Suggestions:_
 - [ ] [Simple Fun #78: Build Palindrome](https://www.codewars.com/kata/58942f9175f2c78f4b000108)
 - [ ] [Palindrome Builder](https://www.codewars.com/kata/58efb6ef0849132bf000008f)
 - [ ] [Make a Palindrome](https://www.codewars.com/kata/53629117f81a7f9b9e000d1e/)
+
+## Minimum Coin Change
+
+- [ ] [Simple Fun #165: Withdraw](https://www.codewars.com/kata/58afce23b0e8046a960000eb)
+- [ ] [Calculator: Coin Combination](https://www.codewars.com/kata/564d0490e96393fc5c000029)
+- [ ] [Counting Change Combinations](https://www.codewars.com/kata/541af676b589989aed0009e7)
+- [ ] [Minimum Number of Coins](https://www.codewars.com/kata/557f138eb472f5caa7000062)
+- [ ] [Minimum dollar bill's count](https://www.codewars.com/kata/58e4d3530e1018e155000058)
+
 ## Other
 - [ ] https://www.codewars.com/kata/summarize-ranges
   - 3 languages only; duplicate of https://www.codewars.com/kata/range-extraction
