@@ -32,6 +32,7 @@ Some topics are very popular, so it can be difficult to tell if some problem is 
  - [Vasya and Stairs](https://www.codewars.com/kata/55251c0d2142d7b4ab000aef) | [Dreamoon and Stairs](https://codeforces.com/problemset/problem/476/A)
  - [Where is Vasya?](https://www.codewars.com/kata/554754ac9d8ac3be120000b2) | [The number of positions](https://codeforces.com/problemset/problem/124/A)
  - [Watermelon](https://www.codewars.com/kata/55192f4ecd82ff826900089e) | [Watermelon](https://codeforces.com/problemset/problem/4/a)
+ - [Jackie's Game](https://www.codewars.com/kata/59a727dad0a5fff37f0000cd) | [Godsend](https://codeforces.com/problemset/problem/841/B)
 
 ### Codesignal
 
