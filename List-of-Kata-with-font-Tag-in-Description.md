@@ -25,7 +25,6 @@ You may also want to clean up the description as well.
 1. [Brian's Brain](https://www.codewars.com/kata/58ea7328d986f6b1d3000025)
 1. [Broken Image - Puzzles #1](https://www.codewars.com/kata/55a85659b0e763acc2000015)
 1. [Bulk up!](https://www.codewars.com/kata/5863f1c8b359c4dd4e000001)
-1. [Calculator: The game--Play game Series #11](https://www.codewars.com/kata/5aefb889d2ee276a73000063)
 1. ~~[Check and Mate?](https://www.codewars.com/kata/52fcc820f7214727bc0004b7)~~ -> contains "font" in the description, but only as css `style` attributes
 1. [Closest friends](https://www.codewars.com/kata/58791aa554a6783827000221)
 1. [Code Adventurer Guild: HongKong](https://www.codewars.com/kata/5939f09c193f71b5fc0000fa)
