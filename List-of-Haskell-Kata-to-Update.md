@@ -46,31 +46,6 @@ If a kata uses `hidden` from Codewars wrapper, it needs to be rewritten using [~
 ##### [Multiplying numbers as strings](https://www.codewars.com/kata/55911ef14065454c75000062/haskell)  
 Haskell version should be **removed** because this kata is pointless in Haskell (limitation cannot be enforced by virtue).
 
-##### [I Liked the SQL Better...](https://www.codewars.com/kata/53d2c97d7152a59b64001033/haskell)  
-Haskell version in GHC 8.2 gives this message because [persistent](https://hackage.haskell.org/package/persistent) is not installed:
-```
-src/Movies.hs:5:1: error:
-    Could not find module ‘Database.Persist’
-    Use -v to see a list of the files searched for.
-  |
-5 | import Database.Persist (insertMany)
-  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-src/Movies.hs:6:1: error:
-    Could not find module ‘Database.Persist.Sqlite’
-    Use -v to see a list of the files searched for.
-  |
-6 | import Database.Persist.Sqlite (runSqlite, runMigration)
-  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-src/Movies.hs:7:1: error:
-    Could not find module ‘Database.Persist.TH’
-    Use -v to see a list of the files searched for.
-  |
-7 | import Database.Persist.TH (mkPersist, mkMigrate, persistUpperCase, share, sqlSettings)
-  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-```
-
 ### List of Kata
 
 The following kata doesn't have GHC 8.2 supported:
