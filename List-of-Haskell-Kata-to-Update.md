@@ -13,7 +13,7 @@ The following kata are not compatible with the new GHC 8.8.4. Please help with u
 1. [Interpolation Phalanx](https://www.codewars.com/kata/543cb1d8f6b726292d0000d7/haskell)
 1. <del>[Longest Path in a Grid](https://www.codewars.com/kata/5fc8fd994e1e830009510e92/haskell)</del>
 1. [Metric Units - 1](https://www.codewars.com/kata/5264f5685fda8ed370000265/haskell)
-1. [Minimum Transactions](https://www.codewars.com/kata/5eb5155b80e7b8002dd10226/haskell)
+1. <del>[Minimum Transactions](https://www.codewars.com/kata/5eb5155b80e7b8002dd10226/haskell)</del>
 1. [Product Groups](https://www.codewars.com/kata/5413819730b07c4c6b000067/haskell)
 1. [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d/haskell)
 1. [Simple Interactive Interpreter](https://www.codewars.com/kata/52ffcfa4aff455b3c2000750/haskell)
