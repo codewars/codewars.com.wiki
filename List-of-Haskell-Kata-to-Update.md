@@ -6,7 +6,7 @@ The following kata are not compatible with the new GHC 8.8.4. Please help with u
 1. [Daggerlang](https://www.codewars.com/kata/543adc5dc921a46f3e000029/haskell)
 1. [Fill in the gaps in my timesheet.](https://www.codewars.com/kata/564871e795df155582000013/haskell)
 1. <del>[Find the smallest solution](https://www.codewars.com/kata/5fc2b40107eafd000d3c0b47/haskell)</del>
-1. [foldMap all the things!](https://www.codewars.com/kata/543d218022e0f307fb000173/haskell)
+1. <del>[foldMap all the things!](https://www.codewars.com/kata/543d218022e0f307fb000173/haskell)</del>
 1. [Grouped by commas](https://www.codewars.com/kata/5274e122fc75c0943d000148/haskell)
 1. [Hughes' List](https://www.codewars.com/kata/5432d1c4913a65b67d00008d/haskell)
 1. [I Liked the SQL Better...](https://www.codewars.com/kata/53d2c97d7152a59b64001033/haskell)
