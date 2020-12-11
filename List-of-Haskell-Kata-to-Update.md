@@ -11,7 +11,7 @@ The following kata are not compatible with the new GHC 8.8.4. Please help with u
 1. [Hughes' List](https://www.codewars.com/kata/5432d1c4913a65b67d00008d/haskell)
 1. [I Liked the SQL Better...](https://www.codewars.com/kata/53d2c97d7152a59b64001033/haskell)
 1. [Interpolation Phalanx](https://www.codewars.com/kata/543cb1d8f6b726292d0000d7/haskell)
-1. [Longest Path in a Grid](https://www.codewars.com/kata/5fc8fd994e1e830009510e92/haskell)
+1. <del>[Longest Path in a Grid](https://www.codewars.com/kata/5fc8fd994e1e830009510e92/haskell)</del>
 1. [Metric Units - 1](https://www.codewars.com/kata/5264f5685fda8ed370000265/haskell)
 1. [Minimum Transactions](https://www.codewars.com/kata/5eb5155b80e7b8002dd10226/haskell)
 1. [Product Groups](https://www.codewars.com/kata/5413819730b07c4c6b000067/haskell)
