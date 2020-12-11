@@ -19,7 +19,7 @@ The following kata are not compatible with the new GHC 8.8.4. Please help with u
 1. [Simple Interactive Interpreter](https://www.codewars.com/kata/52ffcfa4aff455b3c2000750/haskell)
 1. <del>[The King lives! the Elvis operator](https://www.codewars.com/kata/5bdfc4d718bcfdbe3a00010d/haskell)</del>
 1. [The most untyped typed language?](https://www.codewars.com/kata/5e924bda0a365a0033b12782/haskell)
-1. [Two Sum](https://www.codewars.com/kata/52c31f8e6605bcc646000082/haskell)
+1. <del>[Two Sum](https://www.codewars.com/kata/52c31f8e6605bcc646000082/haskell)</del>
 1. [What's a beet counter to do?](https://www.codewars.com/kata/5bb5880f3cc0597aae00003f/haskell)
 1. [What's a beet packer to do?](https://www.codewars.com/kata/5b8898fecc7c036dec00012b/haskell)
 1. [Yet another Collatz kata](https://www.codewars.com/kata/5fbfa1f738c33e00082025e0/haskell)
