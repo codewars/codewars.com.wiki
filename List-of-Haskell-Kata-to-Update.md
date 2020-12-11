@@ -14,7 +14,7 @@ The following kata are not compatible with the new GHC 8.8.4. Please help with u
 1. [The most untyped typed language?](https://www.codewars.com/kata/5e924bda0a365a0033b12782/haskell) - error `Simplifier ticks exhausted` ?!?
 1. [What's a beet counter to do?](https://www.codewars.com/kata/5bb5880f3cc0597aae00003f/haskell)
 1. [What's a beet packer to do?](https://www.codewars.com/kata/5b8898fecc7c036dec00012b/haskell)
-1. [Yet another Collatz kata](https://www.codewars.com/kata/5fbfa1f738c33e00082025e0/haskell)
+1. <del>[Yet another Collatz kata](https://www.codewars.com/kata/5fbfa1f738c33e00082025e0/haskell)</del>
 
 ---
 
