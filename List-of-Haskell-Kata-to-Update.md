@@ -9,7 +9,7 @@ The following kata are not compatible with the new GHC 8.8.4. Please help with u
 1. [Interpolation Phalanx](https://www.codewars.com/kata/543cb1d8f6b726292d0000d7/haskell)
 1. [Metric Units - 1](https://www.codewars.com/kata/5264f5685fda8ed370000265/haskell)
 1. <del>[Product Groups](https://www.codewars.com/kata/5413819730b07c4c6b000067/haskell)</del>
-1. [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d/haskell)
+1. [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d/haskell) - reference solution wants unavailable `Text.ParserCombinators.Poly` - replace?
 1. [Simple Interactive Interpreter](https://www.codewars.com/kata/52ffcfa4aff455b3c2000750/haskell)
 1. [The most untyped typed language?](https://www.codewars.com/kata/5e924bda0a365a0033b12782/haskell) - error `Simplifier ticks exhausted` ?!?
 1. <del>[What's a beet counter to do?](https://www.codewars.com/kata/5bb5880f3cc0597aae00003f/haskell)</del>
