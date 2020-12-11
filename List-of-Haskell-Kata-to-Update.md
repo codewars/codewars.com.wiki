@@ -1,25 +1,17 @@
 The following kata are not compatible with the new GHC 8.8.4. Please help with updating.
 
 1. [(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell)
-1. <del>[Breaking into words](https://www.codewars.com/kata/552fd698ac49561baf00006e/haskell)</del>
 1. [Ch02 - effective plusNat](https://www.codewars.com/kata/5f874da45e9ce2001988c6bd/haskell)
-1. <del>[Daggerlang](https://www.codewars.com/kata/543adc5dc921a46f3e000029/haskell)</del>
 1. [Fill in the gaps in my timesheet.](https://www.codewars.com/kata/564871e795df155582000013/haskell)
-1. <del>[Find the smallest solution](https://www.codewars.com/kata/5fc2b40107eafd000d3c0b47/haskell)</del>
-1. <del>[foldMap all the things!](https://www.codewars.com/kata/543d218022e0f307fb000173/haskell)</del>
 1. [Grouped by commas](https://www.codewars.com/kata/5274e122fc75c0943d000148/haskell)
 1. [Hughes' List](https://www.codewars.com/kata/5432d1c4913a65b67d00008d/haskell)
 1. [I Liked the SQL Better...](https://www.codewars.com/kata/53d2c97d7152a59b64001033/haskell)
 1. [Interpolation Phalanx](https://www.codewars.com/kata/543cb1d8f6b726292d0000d7/haskell)
-1. <del>[Longest Path in a Grid](https://www.codewars.com/kata/5fc8fd994e1e830009510e92/haskell)</del>
 1. [Metric Units - 1](https://www.codewars.com/kata/5264f5685fda8ed370000265/haskell)
-1. <del>[Minimum Transactions](https://www.codewars.com/kata/5eb5155b80e7b8002dd10226/haskell)</del>
 1. [Product Groups](https://www.codewars.com/kata/5413819730b07c4c6b000067/haskell)
 1. [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d/haskell)
 1. [Simple Interactive Interpreter](https://www.codewars.com/kata/52ffcfa4aff455b3c2000750/haskell)
-1. <del>[The King lives! the Elvis operator](https://www.codewars.com/kata/5bdfc4d718bcfdbe3a00010d/haskell)</del>
 1. [The most untyped typed language?](https://www.codewars.com/kata/5e924bda0a365a0033b12782/haskell) - error `Simplifier ticks exhausted` ?!?
-1. <del>[Two Sum](https://www.codewars.com/kata/52c31f8e6605bcc646000082/haskell)</del>
 1. [What's a beet counter to do?](https://www.codewars.com/kata/5bb5880f3cc0597aae00003f/haskell)
 1. [What's a beet packer to do?](https://www.codewars.com/kata/5b8898fecc7c036dec00012b/haskell)
 1. [Yet another Collatz kata](https://www.codewars.com/kata/5fbfa1f738c33e00082025e0/haskell)
