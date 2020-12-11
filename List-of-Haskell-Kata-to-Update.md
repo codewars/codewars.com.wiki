@@ -17,7 +17,7 @@ The following kata are not compatible with the new GHC 8.8.4. Please help with u
 1. [Product Groups](https://www.codewars.com/kata/5413819730b07c4c6b000067/haskell)
 1. [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d/haskell)
 1. [Simple Interactive Interpreter](https://www.codewars.com/kata/52ffcfa4aff455b3c2000750/haskell)
-1. [The King lives! the Elvis operator](https://www.codewars.com/kata/5bdfc4d718bcfdbe3a00010d/haskell)
+1. <del>[The King lives! the Elvis operator](https://www.codewars.com/kata/5bdfc4d718bcfdbe3a00010d/haskell)</del>
 1. [The most untyped typed language?](https://www.codewars.com/kata/5e924bda0a365a0033b12782/haskell)
 1. [Two Sum](https://www.codewars.com/kata/52c31f8e6605bcc646000082/haskell)
 1. [What's a beet counter to do?](https://www.codewars.com/kata/5bb5880f3cc0597aae00003f/haskell)
