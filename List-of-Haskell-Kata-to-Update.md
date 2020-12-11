@@ -2,7 +2,7 @@ The following kata are not compatible with the new GHC 8.8.4. Please help with u
 
 1. [(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell)
 1. [Ch02 - effective plusNat](https://www.codewars.com/kata/5f874da45e9ce2001988c6bd/haskell)
-1. [Fill in the gaps in my timesheet.](https://www.codewars.com/kata/564871e795df155582000013/haskell)
+1. <del>[Fill in the gaps in my timesheet.](https://www.codewars.com/kata/564871e795df155582000013/haskell)</del>
 1. [Grouped by commas](https://www.codewars.com/kata/5274e122fc75c0943d000148/haskell)
 1. [Hughes' List](https://www.codewars.com/kata/5432d1c4913a65b67d00008d/haskell)
 1. [I Liked the SQL Better...](https://www.codewars.com/kata/53d2c97d7152a59b64001033/haskell)
