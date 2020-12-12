@@ -6,7 +6,7 @@ The following kata are not compatible with the new GHC 8.8.4. Please help with u
 1. <del>[Metric Units - 1](https://www.codewars.com/kata/5264f5685fda8ed370000265/haskell)</del>
 1. [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d/haskell) - reference solution wants unavailable `Text.ParserCombinators.Poly` - replace?
 1. [Simple Interactive Interpreter](https://www.codewars.com/kata/52ffcfa4aff455b3c2000750/haskell)
-1. [The most untyped typed language?](https://www.codewars.com/kata/5e924bda0a365a0033b12782/haskell) - error `Simplifier ticks exhausted` ?!?
+1. <del>[The most untyped typed language?](https://www.codewars.com/kata/5e924bda0a365a0033b12782/haskell)</del>
 
 ---
 
