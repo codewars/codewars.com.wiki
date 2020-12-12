@@ -1,6 +1,6 @@
 The following kata are not compatible with the new GHC 8.8.4. Please help with updating.
 
-1. [(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell)
+1. [(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell) - needs -O0 in tests ( Johan can't edit yet )
 1. [I Liked the SQL Better...](https://www.codewars.com/kata/53d2c97d7152a59b64001033/haskell)
 1. [Interpolation Phalanx](https://www.codewars.com/kata/543cb1d8f6b726292d0000d7/haskell) - Johan can't ( yet ) edit. simple `instance Monoid` needs splitting
 1. <del>[Metric Units - 1](https://www.codewars.com/kata/5264f5685fda8ed370000265/haskell)</del>
