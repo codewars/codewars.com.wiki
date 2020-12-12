@@ -2,17 +2,15 @@
 
 - Node 8.x
 - Node 10.x
+- Node 12.x
 
 ### Test Frameworks
 
 - [Codewars](https://github.com/Codewars/codewars.com/wiki/Codewars-JavaScript-Test-Framework)
 
-Starting from Node 10.x, [Mocha][mocha] is used instead of our custom test framework.
-[Codewars' assertion methods](https://github.com/Codewars/codewars.com/wiki/Codewars-JavaScript-Test-Framework) are still available for now.
+Starting from Node 10.x, [Mocha][mocha] is used instead of our custom test framework. [Codewars' assertion methods](https://github.com/Codewars/codewars.com/wiki/Codewars-JavaScript-Test-Framework) under `Test` are still defined. However, those are wrappers around [Chai](https://chaijs.com/) assertions for backwards compatibility. Any new tests should not use them and existing tests should consider using Chai directly.
 
-For new tests, using [Chai](https://chaijs.com/) is recommended.
-
-You can use it by requiring "chai":
+Starting from Node 12.x, `Test` is no longer defined. For backwards compatibility, you can import a package: `const Test = require("@codewars/test-compat");`. Any new tests should use Chai instead.
 
 ```javascript
 const chai = require("chai");
@@ -22,7 +20,9 @@ const chai = require("chai");
 
 If the failure output for deep equality is truncated, `chai.config.truncateThreshold` can be adjusted. Setting this to `0` will disable the truncation.
 
-#### Example for Node v10.x
+If you're creating a kata, try inserting an example in the kata editor to get started.
+
+#### Example for Node v10.x/v12.x
 
 ```javascript
 const chai = require("chai");
