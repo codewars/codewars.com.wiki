@@ -50,6 +50,7 @@ The following languages are supported. Click on one to learn more about the envi
 - [Nim](https://github.com/Codewars/codewars.com/wiki/Language-Nim)
 - [Objective-C](https://github.com/Codewars/codewars.com/wiki/Language-Objective-C)
 - [OCaml](https://github.com/Codewars/codewars.com/wiki/Language-OCaml)
+- [Pascal](https://github.com/codewars/codewars.com/wiki/Language-Pascal)
 - [Perl](https://github.com/codewars/codewars.com/wiki/Language-Perl)
 - [PowerShell](https://github.com/Codewars/codewars.com/wiki/Language-PowerShell)
 - [Prolog](https://github.com/Codewars/codewars.com/wiki/Language-Prolog)
