@@ -73,7 +73,6 @@ You may also want to clean up the description as well.
 1. [I guess this is a 6kyu kata #7: Fruit Ninja II](https://www.codewars.com/kata/57d60e5476da831f5600011e)
 1. [I guess this is a 6kyu kata #8: Treasure Map](https://www.codewars.com/kata/57d63b45ec1670518c000259)
 1. [I guess this is a 6kyu kata #9: Squeeze two strings](https://www.codewars.com/kata/57d7935d1a6282fa28000041)
-1. [Infinitely Nested Radicals](https://www.codewars.com/kata/5af2b240d2ee2764420000a2)
 1. [It is written in the stars](https://www.codewars.com/kata/5888a57cbf87c25c840000c6)
 1. [Kids and candies](https://www.codewars.com/kata/56cca888a9d0f25985000036)
 1. [Linear equations N x M, complete solution space,  fraction representation](https://www.codewars.com/kata/56464cf3f982b2e10d000015)
