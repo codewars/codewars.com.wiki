@@ -1,7 +1,7 @@
 The following kata are not compatible with the new GHC 8.8.4. Please help with updating.
 
 1. <del>[(A+B)+C=A+(B+C)? Prove it!](https://www.codewars.com/kata/5c2fcbcba305ad2c4a91122d/haskell)</del>
-1. [Interpolation Phalanx](https://www.codewars.com/kata/543cb1d8f6b726292d0000d7/haskell) - Johan can't ( yet ) edit. simple `instance Monoid` needs splitting
+1. [Interpolation Phalanx](https://www.codewars.com/kata/543cb1d8f6b726292d0000d7/haskell) - `instance Monoid` needs splitting; lots of updates required.
 1. [Regular expression parser](https://www.codewars.com/kata/5470c635304c127cad000f0d/haskell) - reference solution wants unavailable `Text.ParserCombinators.Poly` - replace?
 1. [Simple Interactive Interpreter](https://www.codewars.com/kata/52ffcfa4aff455b3c2000750/haskell)
 
