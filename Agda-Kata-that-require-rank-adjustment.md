@@ -11,5 +11,5 @@ N/A means that the Codewarrior has not solved the Kata yet and is therefore unab
 | [Heterogenous Equality on sized vectors](https://www.codewars.com/kata/5c87786accafc44db95eb8cc) | `2 kyu` | `6 kyu` | `6 kyu` | `6 kyu` | Y | Re-ranked at `5 kyu` |
 | [I'm now 360 degree different from the past](https://www.codewars.com/kata/5c7fdf0b00718714fd002bd2) | `4 kyu` | `7 kyu` | `7 kyu` | `7 kyu` | Y | Re-ranked at `6 kyu` |
 | [Typeclass is garbage](https://www.codewars.com/kata/5c87e641a2fc6d2b42f4b610/agda) | `2 kyu` | N/A | `6 kyu` | `6 kyu` | Y | Re-ranked at `5 kyu` |
-| [String formatting, type-safely](https://www.codewars.com/kata/5c7fe5c859036f142eccaabb/agda) | `2 kyu` | N/A | N/A | `4 kyu` | N | |
-| [Modular operations on Finite data type](https://www.codewars.com/kata/5c8607124c6e850009ff5ef7) | `1 kyu` | N/A | N/A | `4 kyu` | N | |
+| [String formatting, type-safely](https://www.codewars.com/kata/5c7fe5c859036f142eccaabb/agda) | `2 kyu` | N/A | N/A | `4 kyu` ([ShreckYe](https://www.codewars.com/kata/5ca40e41bfaf24001980d07a/discuss#5fe64280e2a06e000d1cdb16): `2 kyu`) | N | |
+| [Modular operations on Finite data type](https://www.codewars.com/kata/5c8607124c6e850009ff5ef7) | `1 kyu` | N/A | N/A | `4 kyu` ([ShreckYe](https://www.codewars.com/kata/5ca40e41bfaf24001980d07a/discuss#5fe64280e2a06e000d1cdb16): `3 kyu`) | N | |
