@@ -1,19 +1,11 @@
 ### Versions
 
-- GHC 7.10.3 ([LTS Haskell 6.24](https://www.stackage.org/lts-6.24))
 - GHC 8.2.2 ([LTS Haskell 10.4](https://www.stackage.org/lts-10.4))
+- GHC 8.8.4 ([LTS Haskell 16.25](https://www.stackage.org/lts-16.25))
 
 ### Test Frameworks
 
-#### GHC 7.10.3
-
-Codewars (wraps Hspec)
-
-#### GHC 8.2.2
-
 [Hspec](http://hspec.github.io/)
-
-Note that tests written for 7.10.3 are not compatible with 8.2.2.
 
 ```haskell
 module ExampleSpec where
@@ -27,7 +19,7 @@ spec = do
         it "adds Nums" $ do
             (add 1 1) `shouldBe` (2 :: Integer)
 
--- Adding the following line might make this compatible with 7.10
+-- Optional
 main = hspec spec
 ```
 
@@ -41,17 +33,6 @@ The common convention is: If the solution's module name is e.g. `YourKata.SomeTa
 12 seconds
 
 ### Packages
-
-#### GHC 7.10.3
-
-- esqualeto
-- haskell-src-exts
-- ifelse
-- lens
-- parsec
-- persistent-sqlite
-- persistent-template
-- split
 
 #### GHC 8.2.2
 
@@ -71,10 +52,43 @@ The common convention is: If the solution's module name is e.g. `YourKata.SomeTa
 - regex-tdfa
 - regex-posix
 - hspec
-- [hspec-codewars](https://github.com/Codewars/hspec-codewars)
+- [hspec-codewars](https://github.com/codewars/hspec-codewars)
 - hspec-contrib
 - HUnit-approx
 - haskell-src-exts
+
+#### GHC 8.8.4
+
+```yaml
+# From package.yaml
+# See https://www.stackage.org/lts-16.25 for versions
+dependencies:
+- base >= 4.7 && < 5
+- attoparsec
+- haskell-src-exts
+- hspec
+- hspec-attoparsec
+- hspec-codewars # https://github.com/codewars/hspec-codewars
+- hspec-contrib
+- hspec-formatters-codewars
+- hspec-megaparsec
+- HUnit-approx
+- lens
+- megaparsec
+- mtl
+- parsec
+- persistent
+- persistent-sqlite
+- persistent-template
+- random
+- regex-pcre
+- regex-posix
+- regex-tdfa
+- split
+- text
+- transformers
+- vector
+```
 
 ### Services
 
