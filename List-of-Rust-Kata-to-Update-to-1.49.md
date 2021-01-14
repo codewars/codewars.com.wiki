@@ -2,7 +2,6 @@ Rust 1.49 was added, but the following kata are not compatible. Please help upda
 
 This is most likely because `rand` changed `gen_range(a, b)` to `gen_range(a..b)`.
 
-1. [■□ Pattern □■ : Zoom](https://www.codewars.com/kata/56e6705b715e72fef0000647/rust)
 1. [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/rust)
 1. [16+18=214](https://www.codewars.com/kata/5effa412233ac3002a9e471d/rust)
 1. [8kyu interpreters: HQ9+](https://www.codewars.com/kata/591588d49f4056e13f000001/rust)
