@@ -2,17 +2,8 @@ Rust 1.49 was added, but the following kata are not compatible. Please help upda
 
 This is most likely because `rand` changed `gen_range(a, b)` to `gen_range(a..b)`.
 
-1. [1/n- Cycle](https://www.codewars.com/kata/5a057ec846d843c81a0000ad/rust)
-1. [16+18=214](https://www.codewars.com/kata/5effa412233ac3002a9e471d/rust)
-1. [8kyu interpreters: HQ9+](https://www.codewars.com/kata/591588d49f4056e13f000001/rust)
 1. [A floating-point system](https://www.codewars.com/kata/5df754981f177f0032259090/rust)
-1. [A Rule of Divisibility by 7](https://www.codewars.com/kata/55e6f5e58f7817808e00002e/rust)
-1. [Abbreviate a Two Word Name](https://www.codewars.com/kata/57eadb7ecd143f4c9c0000a3/rust)
 1. [Address Book by State](https://www.codewars.com/kata/59d0ee709f0cbcf65400003b/rust)
-1. [Adjacent repeated words in a string](https://www.codewars.com/kata/5245a9138ca049e9a10007b8/rust)
-1. [All Inclusive?](https://www.codewars.com/kata/5700c9acc1555755be00027e/rust)
-1. [Alphabet symmetry](https://www.codewars.com/kata/59d9ff9f7905dfeed50000b0/rust)
-1. [Alphabetical Addition](https://www.codewars.com/kata/5d50e3914861a500121e1958/rust)
 1. [Alternate capitalization](https://www.codewars.com/kata/59cfc000aeb2844d16000075/rust)
 1. [altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557/rust)
 1. [Apparently-Modifying Strings](https://www.codewars.com/kata/5b049d57de4c7f6a6c0001d7/rust)
