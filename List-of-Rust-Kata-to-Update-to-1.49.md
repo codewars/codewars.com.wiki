@@ -2,12 +2,7 @@ Rust 1.49 was added, but the following kata are not compatible. Please help upda
 
 This is most likely because `rand` changed `gen_range(a, b)` to `gen_range(a..b)`.
 
-1. [A floating-point system](https://www.codewars.com/kata/5df754981f177f0032259090/rust)
-1. [Address Book by State](https://www.codewars.com/kata/59d0ee709f0cbcf65400003b/rust)
-1. [Alternate capitalization](https://www.codewars.com/kata/59cfc000aeb2844d16000075/rust)
-1. [altERnaTIng cAsE <=> ALTerNAtiNG CaSe](https://www.codewars.com/kata/56efc695740d30f963000557/rust)
 1. [Apparently-Modifying Strings](https://www.codewars.com/kata/5b049d57de4c7f6a6c0001d7/rust)
-1. [Are You Playing Banjo?](https://www.codewars.com/kata/53af2b8861023f1d88000832/rust)
 1. [Array element parity](https://www.codewars.com/kata/5a092d9e46d843b9db000064/rust)
 1. [Array Leaders (Array Series #3)](https://www.codewars.com/kata/5a651865fd56cb55760000e0/rust)
 1. [Array.diff](https://www.codewars.com/kata/523f5d21c841566fde000009/rust)
