@@ -2,13 +2,8 @@ Rust 1.49 was added, but the following kata are not compatible. Please help upda
 
 This is most likely because `rand` changed `gen_range(a, b)` to `gen_range(a..b)`.
 
-1. [Apparently-Modifying Strings](https://www.codewars.com/kata/5b049d57de4c7f6a6c0001d7/rust)
-1. [Array element parity](https://www.codewars.com/kata/5a092d9e46d843b9db000064/rust)
-1. [Array Leaders (Array Series #3)](https://www.codewars.com/kata/5a651865fd56cb55760000e0/rust)
 1. [Array.diff](https://www.codewars.com/kata/523f5d21c841566fde000009/rust)
 1. [Assembler interpreter (part II)](https://www.codewars.com/kata/58e61f3d8ff24f774400002c/rust)
-1. [Automorphic Number (Special Numbers Series  #6)](https://www.codewars.com/kata/5a58d889880385c2f40000aa/rust)
-1. [Backspaces in string](https://www.codewars.com/kata/5727bb0fe81185ae62000ae3/rust)
 1. [Balanced Number (Special Numbers Series #1 ) ](https://www.codewars.com/kata/5a4e3782880385ba68000018/rust)
 1. [Basics 08: Find next higher number with same Bits (1's)](https://www.codewars.com/kata/56bdd0aec5dc03d7780010a5/rust)
 1. [BECOME IMMORTAL](https://www.codewars.com/kata/59568be9cc15b57637000054/rust)
