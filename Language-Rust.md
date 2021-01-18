@@ -1,6 +1,7 @@
 ### Versions
 
-- 1.44 (Rust 2018)
+- 1.44 (`edition = "2018"`)
+- 1.49 (`edition = "2018"`)
 
 ### Test Frameworks
 
@@ -41,6 +42,32 @@ mod tests {
   - `serde_derive`: `1.0.111`
   - `serde_json`: `1.0.53`
 - `text_io`: `0.1.8`
+
+#### 1.49
+
+```toml
+[dependencies]
+bit-set = "0.5.2"
+chrono = "0.4.19"
+futures = "0.3.10"
+im = "15.0.0"
+itertools = "0.10.0"
+lazy_static = "1.4.0"
+num = "0.3.1"
+once_cell = "1.5.2"
+rand = "0.8.1"
+regex = "1.4.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+text_io = "0.1.8"
+thiserror = "1.0.23"
+tokio = { version = "1.0.1", features = ["full"] }
+tokio-util = { version = "0.6.1", features = ["full"] }
+
+[dev-dependencies]
+quickcheck = "1.0.1"
+quickcheck_macros = "1.0.0"
+```
 
 
 ### Services
