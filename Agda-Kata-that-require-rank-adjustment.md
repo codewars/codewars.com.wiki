@@ -1,1 +1,1 @@
-This page has been moved to the [contint-issues repository](https://github.com/codewars/content-issues/wiki).
+This page has been moved to the [content-issues repository](https://github.com/codewars/content-issues/wiki/Agda-Kata-that-require-rank-adjustment).
