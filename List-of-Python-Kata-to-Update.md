@@ -3500,7 +3500,6 @@ List of Python kata without `@test.it` in submission tests:
 1. [Unflatten a list (Harder than easy)](https://www.codewars.com/kata/57e5aa1d7fbcc988800001ae/python)
 1. [Unicode Math](https://www.codewars.com/kata/582fe441fd25e9773e0009cb/python)
 1. [Unicode Total](https://www.codewars.com/kata/572b6b2772a38bc1e700007a/python)
-1. [Unique digit sequence II - Optimization problem](https://www.codewars.com/kata/599846fbc2bd3a62a4000031/python)
 1. [Unique In Order](https://www.codewars.com/kata/54e6533c92449cc251001667/python)
 1. [Unique Pairs](https://www.codewars.com/kata/540c013634e6bac0350000a5/python)
 1. [Unique string characters](https://www.codewars.com/kata/5a262cfb8f27f217f700000b/python)
