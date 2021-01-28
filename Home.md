@@ -1,3 +1,7 @@
+**DEPRECATED** We're currently working on the [new documentation](https://docs.codewars.com/). Any [feedback and contributions](https://github.com/codewars/docs) are appreciated.
+
+---
+
 Welcome to the [codewars.com](https://www.codewars.com) wiki!
 
 This wiki is editable by the community and meant to be a resource for learning more about Codewars. 
