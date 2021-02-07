@@ -1,1 +1,0 @@
-This page has been moved to the [content-issues repository](https://github.com/codewars/content-issues/wiki/List-of-kata-that-are-candidates-to-retirement).
