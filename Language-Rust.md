@@ -45,6 +45,7 @@ mod tests {
 [dependencies]
 bit-set = "0.5.2"
 chrono = "0.4.19"
+fancy-regex = "0.4.1"
 futures = "0.3.10"
 im = "15.0.0"
 itertools = "0.10.0"
