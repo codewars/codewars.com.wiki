@@ -1,6 +1,5 @@
 ### Versions
 
-- GHC 8.2.2 ([LTS Haskell 10.4](https://www.stackage.org/lts-10.4))
 - GHC 8.8.4 ([LTS Haskell 16.25](https://www.stackage.org/lts-16.25))
 
 ### Test Frameworks
@@ -33,29 +32,6 @@ The common convention is: If the solution's module name is e.g. `YourKata.SomeTa
 12 seconds
 
 ### Packages
-
-#### GHC 8.2.2
-
-- split
-- lens
-- transformers
-- mtl
-- text
-- vector
-- random
-- parsec
-- megaparsec
-  - hspec-megaparsec
-- attoparsec
-  - hspec-attoparsec
-- regex-pcre
-- regex-tdfa
-- regex-posix
-- hspec
-- [hspec-codewars](https://github.com/codewars/hspec-codewars)
-- hspec-contrib
-- HUnit-approx
-- haskell-src-exts
 
 #### GHC 8.8.4
 
