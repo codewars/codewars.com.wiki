@@ -38,6 +38,7 @@
 - [List of kata that are candidates to retirement](https://github.com/Codewars/codewars.com/wiki/List-of-kata-that-are-candidates-to-retirement)
 - [List of Kata with font Tag in Description (possibly broken)](https://github.com/codewars/codewars.com/wiki/List-of-Kata-with-font-Tag-in-Description)
 - [Potentially Plagiarized Katas](https://github.com/codewars/codewars.com/wiki/Potentially-Plagiarized-Katas)
+- [List of Kata not editable anymore due to rank inconsistencies](https://github.com/codewars/codewars.com/wiki/List-of-Kata-not-editable-anymore-due-to-rank-inconsistencies)
 
 #### To Update
 
