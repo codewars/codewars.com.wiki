@@ -9,7 +9,7 @@ Rank has been changed bypassing the data actually present in the database. The i
 
 if you see something like this in the edit panel of an approved kata:  
 ![](https://files.gitter.im/55a6cd165e0d51bd787b7d36/irU7/image.png)  
-(_no rank set while approved_)
+(_no rank set despite being approved_)
 
 Then this kata needs to be added to the current list.
 
