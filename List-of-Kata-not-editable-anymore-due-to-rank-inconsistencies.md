@@ -5,6 +5,14 @@ Here are listed the known kata that aren't editable anymore without a trick, due
 Rank has been changed bypassing the data actually present in the database. The inconsistency introduced that way forbids any new change through the edit panel except for admins. 
 (note: unknow behaviour about translations approval, for now).
 
+### Symptoms
+
+if you see something like this in the edit panel of an approved kata:
+![](https://files.gitter.im/55a6cd165e0d51bd787b7d36/irU7/image.png)
+(_no rank set while approved_)
+
+Then this kata needs to be added to the current list.
+
 ### Work around
 
 If you need to update one of those kata, contact a mod, giving him [this link](https://github.com/codewars/issues/issues/100) _(note: private repo, you cannot access it)_.
