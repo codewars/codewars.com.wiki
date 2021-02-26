@@ -116,7 +116,7 @@ There is a score for the overall score as well as for each language that drive y
 | 1 dan                 | 35,759 |
 | 2 dan                 | 97,225 |
 
-When a kata is completed, you always received a set amount of honor points based on the level of the kata as well as an internal score that counts toward your next rank.  Since every rank requires a higher score than the last, Completing an easy kata well below your current rank will result in little progress.  However completing a hard kata above your current rank will give you much more progress towards leveling up.  As such, completing a lot of low level katas will give you a lot of honor, but will not increase your rank very quickly.  Completing more hard katas will level your rank faster.
+When a kata is completed, you always received a set amount of honor points based on the level of the kata as well as an internal score that counts toward your next rank.  Since every rank requires a higher score than the last, Completing an easy kata well below your current rank will result in little progress.  However completing a hard kata above your current rank will give you much more progress towards leveling up.  As such, completing a lot of low level katas will give you a lot of honor, but will not increase your rank very quickly.  Completing harder katas will level your rank faster.
 
 This table shows the amount of score you gain every time you complete a kata of a given level.  Remember, every kata completion counts toward the rank of that language, but only the first completion of a given kata counts toward your overall rank/score.
 
