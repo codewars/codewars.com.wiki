@@ -20,6 +20,8 @@ opt-level = 3
 
 Rust kata uses builtin `#[test]`.
 
+## Example
+
 ```rust
 pub fn add(x: i32, y: i32) -> i32 { x + y }
 ```
@@ -34,6 +36,7 @@ mod tests {
     }
 }
 ```
+Preloaded code is written to `preloaded.rs` since 1.50.
 
 ### Timeout
 12 seconds
