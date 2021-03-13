@@ -20,7 +20,7 @@ opt-level = 3
 
 Rust kata uses builtin `#[test]`.
 
-## Example
+### Example
 
 ```rust
 pub fn add(x: i32, y: i32) -> i32 { x + y }
