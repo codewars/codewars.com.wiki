@@ -5,6 +5,7 @@ Beta
 ### Versions
 
 - 1.0
+- 1.5
 
 ### Test Frameworks
 
@@ -54,7 +55,13 @@ end
 12 seconds
 
 ### Packages
-None
+#### 1.5
+```toml
+[deps]
+DataStructures = "864edb3b-99cc-5e75-8d2d-829cb0a9cfe8" # version = "0.18.9"
+IterTools = "c8e1da08-722c-5040-9ed9-7db0dc04731e" # version = "1.3.0"
+Lazy = "50d2b5c4-7a5e-59d5-8109-a42b560f39c0" # version = "0.15.1"
+```
 
 ### Services
 None
