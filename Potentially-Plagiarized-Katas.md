@@ -1,0 +1,1 @@
+Moved to [content issues](https://github.com/codewars/content-issues/wiki/Potentially-Plagiarized-Kata) repository.
