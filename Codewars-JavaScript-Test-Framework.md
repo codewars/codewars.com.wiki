@@ -1,3 +1,5 @@
+**DEPRECATED** Do not use this for new kata. Use [Mocha](https://mochajs.org/) + [Chai](https://www.chaijs.com/) instead. See [JavaScript Authoring](https://docs.codewars.com/languages/javascript/authoring/) doc, and [JavaScript](https://github.com/Codewars/codewars.com/wiki/Language-JavaScript) page.
+
 ### Basic Setup
 
 ```javascript
