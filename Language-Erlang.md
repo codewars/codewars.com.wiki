@@ -1,12 +1,1 @@
-### Versions
-20.0
-### Test Frameworks
-[EUnit](http://erlang.org/doc/apps/eunit/chapter.html)
-### Timeout
-12 seconds
-### Packages
-None
-### Services
-None
-### Language ID
-`erlang`
+> Moved to https://docs.codewars.com/languages/erlang

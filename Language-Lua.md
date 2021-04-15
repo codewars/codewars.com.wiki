@@ -1,12 +1,1 @@
-### Versions
-5.3
-### Test Frameworks
-[busted](https://olivinelabs.com/busted/)
-### Timeout
-12 seconds
-### Packages
-None 
-### Services
-None
-### Language ID
-`lua`
+> Moved to https://docs.codewars.com/languages/lua

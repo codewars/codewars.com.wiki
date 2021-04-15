@@ -1,12 +1,1 @@
-### Versions
-1.12.4
-### Test Frameworks
-Codewars
-### Timeout
-12 seconds
-### Packages
-None 
-### Services
-None
-### Language ID
-`coffeescript`
+> Moved to https://docs.codewars.com/languages/coffeescript
