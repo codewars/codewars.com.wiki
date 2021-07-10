@@ -198,7 +198,7 @@ Note that similar principles apply to interpreted languages (e.g. JavaScript, Py
 ---
 
 ## Write good tests, and utilize both fixed and random test cases
-While the old katas are usually lazy and only has a few tests, nowadays if you try to pull off the same trick you'll instantly get yelled at with all the `Needs random tests!!!!!11!1` and your satisfaction rating plummets to 0%.
+While the old katas are usually lazy and only have a few tests, nowadays if you try to pull off the same trick you'll instantly get yelled at with all the `Needs random tests!!!!!11!1` and your satisfaction rating plummets to 0%.
 
 The key thing about tests is that a test should perform two things:
 1. Accept all conforming solutions
