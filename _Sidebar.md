@@ -28,9 +28,6 @@
 - [[Creating your first kata|Tutorial:-Create-Your-First-Kata]]
 - [[Troubleshooting your solution|Troubleshooting-your-solution]]
 
-### Snippets
-- [[Random testing in JavaScript|Snippets:-Random-testing-in-JavaScript]]
-
 ### Kata QA
 
 - Moved to [`content-issues`](https://github.com/codewars/content-issues/wiki)
