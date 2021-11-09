@@ -33,11 +33,5 @@
 
 ### Kata QA
 
-- [Agda Kata that require rank adjustment](https://github.com/codewars/codewars.com/wiki/Agda-Kata-that-require-rank-adjustment)
-- [List of Possible Duplicate Kata](https://github.com/Codewars/codewars.com/wiki/List-of-Possible-Duplicate-Kata)
-- [Potentially Plagiarized Katas](https://github.com/codewars/codewars.com/wiki/Potentially-Plagiarized-Katas)
-- [List of Kata not editable anymore due to rank inconsistencies](https://github.com/codewars/codewars.com/wiki/List-of-Kata-not-editable-anymore-due-to-rank-inconsistencies)
-
-#### To Update
-
 - Moved to [`content-issues`](https://github.com/codewars/content-issues/wiki)
+- [List of Kata not editable anymore due to rank inconsistencies](https://github.com/codewars/codewars.com/wiki/List-of-Kata-not-editable-anymore-due-to-rank-inconsistencies)
