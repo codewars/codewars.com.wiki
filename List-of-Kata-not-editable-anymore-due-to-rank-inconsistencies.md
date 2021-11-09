@@ -22,3 +22,4 @@ If you need to update one of those kata, contact a mod, giving him [this link](h
 * [4x4 Skyscrapers](https://www.codewars.com/kata/5671d975d81d6c1c87000022/)
 * [Brainscrambler - Esoteric programming #3](https://www.codewars.com/kata/56941f177c0a52aef50000a2)
 * maybe [The builder of things](https://www.codewars.com/kata/5571d9fc11526780a000011a/) (_B4B: I know the rank has been changed but I cannot access the edit panel to check if that's causing a problem or not_)
+* [String searching with wildcard](https://www.codewars.com/kata/546c7f89bed2e12fb300056f)
