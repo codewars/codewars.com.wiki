@@ -2,7 +2,7 @@ Here are listed the known kata that aren't editable anymore without a trick, due
 
 ### Reason
 
-Ranking has been changed to a value not provided by the front-end, causing the rank select to become unset by default. When trying to re-publish, this cases an empty value to be passed to the server, which is treated as setting kata to beta, which is blocked by back-end as this requires additional privileges.
+Ranking has been changed to a value not provided by the front-end, causing the rank select to become unset by default. When trying to re-publish, this cases an empty value to be passed to the server, which is treated as setting kata to beta, which is blocked by back-end as this requires additional privileges.  
 (note: unknown behaviour about translations approval, for now).
 
 ### Symptoms
@@ -17,7 +17,7 @@ Then this kata needs to be added to the current list.
 
 If you need to update one of those kata, contact a mod, giving him [this link](https://github.com/codewars/issues/issues/100) _(note: private repo, you cannot access it)_.
 
-Alternatively, you can check the current rank of the kata, and change the `<option>` elements in the Rank `<select>` element so it is available for selection; then the kata rank will be correctly set during re-publish.
+Alternatively, you can check the current rank of the kata, and change the `<option>` elements in the Rank `<select>` element so the current rank is available for selection; then the kata rank will be correctly set during re-publish.
 
 ### Known affected kata
 
