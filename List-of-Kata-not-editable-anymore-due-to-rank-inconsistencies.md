@@ -26,3 +26,4 @@ Alternatively, you can check the current rank of the kata, and change the `<opti
 * maybe [The builder of things](https://www.codewars.com/kata/5571d9fc11526780a000011a/) (_B4B: I know the rank has been changed but I cannot access the edit panel to check if that's causing a problem or not_)
 * [String searching with wildcard](https://www.codewars.com/kata/546c7f89bed2e12fb300056f)
 * [Javascript filter - 3](https://www.codewars.com/kata/525f0459fb9570f9ff00005d)
+* [String searching with wildcard](https://www.codewars.com/kata/546c7f89bed2e12fb300056f/) (Alternative approach is not possible; the actual rank is not present in the rank choices)
