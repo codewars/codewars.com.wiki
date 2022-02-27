@@ -83,15 +83,17 @@ Returns a string representation of the object.
 
 #### `Test.randomize(array)`
 
-Returns a shuffled array.
+Returns a shuffled array (new array).
 
 #### `Test.randomNumber()`
 
-Returns a random integer.
+Returns a random integer between 0-100 (inclusive).
 
 #### `Test.randomToken()`
 
 Returns a random string of characters.
+- Length range: between 1-9 (inclusive)
+- Character range: digits (0-9) and lowercase letters (a-z)
 
 #### `Test.sample(array)`
 
